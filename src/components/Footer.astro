@@ -1,9 +1,7 @@
 ---
 // The shared footer: the design sovereignty and language-evaluation already had (a brand row under the page's own
 // acknowledgements and references, passed in as children), with the side-by-side robot and GOOEY.AI wordmark as its
-// logo. The wordmark is one shared copy, built to /_astro/; through gooey.ai that resolves against the pages.dev
-// origin of the injected <base>.
-import wordmark from '../assets/gooey-wordmark.png';
+// logo. The logo is the header's own page-relative assets/gooey-logo-horizontal.png, so a page loads it once.
 
 interface Props {
   /** The text after "© 2026 Gooey.AI —". */
@@ -16,7 +14,7 @@ const { note } = Astro.props;
     <slot />
     <div class="foot-brand">
       <a href="https://gooey.ai/" target="_blank" rel="noopener noreferrer" aria-label="Gooey.AI home">
-        <img src={wordmark.src} alt="Gooey.AI" />
+        <img src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span>© 2026 Gooey.AI — {note}</span>
     </div>
