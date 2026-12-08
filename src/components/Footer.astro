@@ -1,0 +1,36 @@
+---
+// The shared footer: the design sovereignty and language-evaluation already had (a brand row under the page's own
+// acknowledgements and references, passed in as children), with the side-by-side robot and GOOEY.AI wordmark as its
+// logo. The wordmark is one shared copy, built to /_astro/; through gooey.ai that resolves against the pages.dev
+// origin of the injected <base>.
+import wordmark from '../assets/gooey-wordmark.png';
+
+interface Props {
+  /** The text after "© 2026 Gooey.AI —". */
+  note: string;
+}
+const { note } = Astro.props;
+---
+<footer class="site-footer">
+  <div class="site-footer-inner">
+    <slot />
+    <div class="foot-brand">
+      <a href="https://gooey.ai/" target="_blank" rel="noopener noreferrer" aria-label="Gooey.AI home">
+        <img src={wordmark.src} alt="Gooey.AI" />
+      </a>
+      <span>© 2026 Gooey.AI — {note}</span>
+    </div>
+  </div>
+</footer>
+<style is:global>
+  .site-footer { border-top: 1px solid var(--gy-line-soft); background: var(--gy-surface-50); }
+  /* Lines up with the page's own content column: --maxw is set per page; 1016px is sovereignty's footer column. */
+  .site-footer-inner { width: min(var(--maxw, 1016px), calc(100% - 2 * var(--pad-x))); margin: 0 auto; padding: 54px 0 64px; }
+  /* The note wraps below the logo when the two don't fit on one line (phones). */
+  .foot-brand { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--gy-line-soft); }
+  .foot-brand a { flex: none; }
+  /* Without acknowledgements above it, the brand row needs no divider of its own. */
+  .foot-brand:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
+  .foot-brand img { display: block; height: 24px; width: auto; }
+  .foot-brand span { font-size: 13px; color: var(--gy-ink-soft); }
+</style>
