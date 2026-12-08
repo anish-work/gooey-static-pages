@@ -8,7 +8,10 @@ Each hand-written page is a folder in `public/` (`public/sovereignty/`,
 framework and pages are edited directly, but the site is built: `npm run build`
 (Astro; Node version in `.nvmrc`) copies `public/` into `dist/` as it is and adds
 the generated `language/` and `models/` folders, which stay at the repo root.
-The move to Astro is planned in `docs/astro-migration.md`.
+The move to Astro is planned in `docs/astro-migration.md`. Pages already moved
+(so far `digital-public-good`) are `src/pages/<name>/index.astro`, built on
+`src/layouts/BaseLayout.astro`; their images and other assets stay in
+`public/<name>/`.
 
 Checks of what the site serves read `dist/`, so run `npm ci` once, then
 `npm run build` before running them.
@@ -101,19 +104,20 @@ shape, button color). `scripts/site_header.py` is now the single canonical
 copy of that header's HTML and CSS. Every page still embeds its own literal
 copy — there's no shared include, because each page is served standalone
 through the gooey.ai proxy — but the copies must be byte-identical (aside
-from each page's own `<span class="h-title">` text).
+from each page's own `<span class="h-title">` text). Pages built with Astro
+get it from `src/components/Header.astro` (through `BaseLayout`), whose
+markup and CSS must equal `site_header.py`'s.
 
-**Adding a new top-level page** (`public/<name>/index.html`)**:** copy `HEADER_HTML`/`HEADER_CSS` from
-`scripts/site_header.py` into the new page verbatim (substituting the
-page's title), give the page's `:root` a `--pad-x: clamp(20px, 4vw, 60px);`
-and `--site-header-h: 60px;`, wire up a scroll listener that toggles
-`.scrolled` on `#siteHeader` (see the comment at the bottom of
-`scripts/site_header.py` for the four-line version), and add the page to
-`PAGES` in that same file.
+**Adding a new top-level page:** create `src/pages/<name>/index.astro` on
+`BaseLayout` (see `src/pages/digital-public-good/index.astro`): it brings the
+header, its scroll listener, the footer, the tokens and the SEO tags. Put the
+page's assets in `public/<name>/`, including `assets/gooey-logo.png`, which
+the header loads relative to the page. Add the page to `PAGES` in
+`scripts/site_header.py`.
 
 **Changing the header design on purpose:** edit `HEADER_CSS`/`HEADER_HTML`
-in `scripts/site_header.py` first, then paste the result into every page
-listed in `PAGES`.
+in `scripts/site_header.py` and in `src/components/Header.astro`, then paste
+the result into every other page listed in `PAGES`.
 
 Either way, verify with:
 
@@ -226,7 +230,9 @@ most 60 characters, descriptions of 120-155, and a share card rendered from the 
 - **Generated pages** (`/language`, `/models`, `/research/papers`) get them from their builders (see section 5).
 - **Hand-written pages** keep their HTML, but the block of tags at the top of `<head>`, between
   `<!-- SEO: generated ... -->` and `<!-- /SEO -->`, is written from `scripts/static_seo.json`. Edit the JSON, not
-  the block. **A new top-level page must get an entry there**; the check fails until it has one.
+  the block. **A new top-level page must get an entry there**; the check fails until it has one. A page built with
+  Astro has no block to edit: `build_static_seo.py` writes its tags to `src/data/seo.json`, and
+  `src/components/Seo.astro` renders them.
 
 After changing a page's entry, title, numbers or share picture:
 
@@ -259,8 +265,8 @@ app (gooey-server), which should list this file.
    (for `/language/<name>` pages, or any change to `language/_src/` or `scripts/language_faq.py`)
    `python3 scripts/build_static_seo.py --check`, `python3 scripts/check_og_images.py` and
    `python3 scripts/build_sitemap.py --check` (every page)
-   `python3 scripts/compare_tree.py` and `node scripts/compare_pages.mjs --check-only` (CI runs both during the
-   migration; see `docs/astro-migration.md`, section 5)
+   `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
+   section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
 6. Actually load the page in a browser and check it — these scripts catch
    drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
    gooey.ai does.
