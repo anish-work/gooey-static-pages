@@ -8,13 +8,17 @@ exactly what happened before this file existed: sovereignty, research and
 ecocost each ended up with a different header position, button shape and
 button color.
 
-So this file is the source of truth instead. When the header design changes,
-edit HEADER_CSS/HEADER_HTML here, then paste the result into every page in
-PAGES. `python3 scripts/check_site_header.py` verifies they haven't drifted —
-run it (or let CI run it) before opening a PR that touches a page's header.
+So this file is the source of truth instead. Pages built with Astro
+(src/pages/) get the header from src/components/Header.astro, through
+src/layouts/BaseLayout.astro; the generated pages and the pages not yet moved
+to Astro still carry a pasted copy. When the header design changes, edit
+HEADER_CSS/HEADER_HTML here and in Header.astro, then paste the result into
+every other page in PAGES. `python3 scripts/check_site_header.py` verifies
+they haven't drifted — run it (or let CI run it) before opening a PR that
+touches a page's header.
 
-Adding a new top-level page? Add it to PAGES with its title, and copy
-HEADER_CSS/HEADER_HTML into its <head>/<body> like the existing pages do.
+Adding a new top-level page? Build it on BaseLayout and add it to PAGES with
+its title.
 """
 
 from __future__ import annotations
