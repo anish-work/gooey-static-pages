@@ -228,8 +228,7 @@ def changed_files(base: str) -> set[pathlib.Path] | None:
         detail = getattr(e, "stderr", "") or str(e)
         print(f"warning: can't diff against {base!r} ({detail.strip()}); checking every page strictly", file=sys.stderr)
         return None
-    served = (site_paths.served(site_paths.REPO / n) for n in names if n)
-    return {(ROOT / s).resolve() for s in served if s}
+    return {(ROOT / s).resolve() for n in names if n for s in site_paths.served(site_paths.REPO / n)}
 
 
 def _rel(path: pathlib.Path) -> pathlib.Path | str:
