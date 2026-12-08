@@ -1,0 +1,41 @@
+---
+// Every hand-written page's shell. Rules from docs/astro-migration.md section 3 that this file keeps:
+//   * <!-- GOOEY-BASE-HREF --> comes before any stylesheet, script or asset reference: the gooey.ai proxy replaces it
+//     with <base href="<the page's pages.dev folder>/">, which every relative URL on the page depends on;
+//   * the header's Login link is the first ">Login<" in the document (the proxy swaps in the user's name).
+import '../styles/tokens.css';
+import '../styles/global.css';
+import Footer from '../components/Footer.astro';
+import Header from '../components/Header.astro';
+import Seo from '../components/Seo.astro';
+
+interface Props {
+  /** The page's folder, as in scripts/static_seo.json. */
+  route: string;
+  /** The page title the header shows once you scroll (scripts/site_header.py PAGES). */
+  title: string;
+  /** The text after "© 2026 Gooey.AI —" in the footer. */
+  footerNote: string;
+}
+const { route, title, footerNote } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- GOOEY-BASE-HREF -->
+    <Seo route={route} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <slot name="head" />
+  </head>
+  <body>
+    <slot name="before-header" />
+    <Header title={title} />
+    <slot />
+    <Footer note={footerNote}><slot name="footer" /></Footer>
+    <slot name="after-footer" />
+  </body>
+</html>
