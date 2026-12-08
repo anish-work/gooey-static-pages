@@ -1,0 +1,26 @@
+/* Base rules for every page built with BaseLayout: only declarations all hand-written pages already set the same way.
+   Everything else about html, body, img and a still differs between pages, so it stays in each page's CSS.
+   /fonts/ is root-absolute: through gooey.ai it resolves against the pages.dev origin of the injected <base>. */
+@font-face {
+  font-family: "Domine";
+  src:
+    url("/fonts/Domine-VariableFont_wght.ttf") format("truetype-variations"),
+    url("/fonts/Domine-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  color: var(--gy-ink);
+  font-family: var(--gy-font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+img {
+  max-width: 100%;
+}
