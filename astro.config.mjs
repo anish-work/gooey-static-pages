@@ -24,6 +24,9 @@ const generatedPages = {
 export default defineConfig({
   output: 'static',
   trailingSlash: 'always',
-  build: { format: 'directory' },
+  // Each page carries its own CSS, as the hand-written pages always have: no /_astro/*.css to fetch through the proxy.
+  build: { format: 'directory', inlineStylesheets: 'always' },
+  // Ported pages keep their markup as written; collapsing whitespace can move inline elements.
+  compressHTML: false,
   integrations: [generatedPages],
 });
