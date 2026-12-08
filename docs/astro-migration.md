@@ -239,8 +239,10 @@ changes, and the CI diff.
 **Decided in Phase 2:**
 
 1. **Footer:** one design on every page: sovereignty's layout (an optional acknowledgements block, then a brand row),
-   with digital-public-good's robot-and-wordmark logo in the brand row. `Footer.astro` takes the text after
-   "© 2026 Gooey.AI —" as a prop and the acknowledgements as its slot.
+   with the robot-beside-wordmark logo in the brand row. `Footer.astro` takes the text after "© 2026 Gooey.AI —" as a
+   prop and the acknowledgements as its slot. **The header uses the same logo** on every page that has it,
+   `assets/gooey-logo-horizontal.png` next to each page (it was the stacked `gooey-logo.png`). Share cards keep the
+   stacked logo, so no `og:image` URL changes.
 2. **Tokens:** every `--gy-*` token is in `src/styles/tokens.css`, including those only one page uses. Open for the
    designer, before Phase 7: `--gy-blue` and `--gy-blue-soft` are sovereignty's `#789ed6` and `#b8d4ee` there, but
    `language/assets/language-page.css` uses the same names for the brand indigo `#2f2db5` and `#f0efff`.

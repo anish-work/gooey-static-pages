@@ -111,8 +111,8 @@ markup and CSS must equal `site_header.py`'s.
 **Adding a new top-level page:** create `src/pages/<name>/index.astro` on
 `BaseLayout` (see `src/pages/digital-public-good/index.astro`): it brings the
 header, its scroll listener, the footer, the tokens and the SEO tags. Put the
-page's assets in `public/<name>/`, including `assets/gooey-logo.png`, which
-the header loads relative to the page. Add the page to `PAGES` in
+page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`,
+which the header and footer load relative to the page. Add the page to `PAGES` in
 `scripts/site_header.py`.
 
 **Changing the header design on purpose:** edit `HEADER_CSS`/`HEADER_HTML`
@@ -178,7 +178,7 @@ Each model has a page per language (`models/<model-slug>/<language-slug>/`, e.g.
 `models/gpt-5-6-sol/kinyarwanda/`), generated from `language/_src/model.tmpl` and
 `language/_src/models.json` (maker, open weights, hosting regions, optional previous version) plus the
 language's data, with `language/assets/language-model.{css,js}`. `models/` is its own top-level route, so it needs
-`models/assets/gooey-logo.png` for the shared header, and gooey.ai must proxy it like `language`.
+`models/assets/gooey-logo-horizontal.png` for the shared header, and gooey.ai must proxy it like `language`.
 A model page's "What changed since <previous model>" section (`language/_src/model-changed.tmpl`) appears only when
 `models.json` lists the model it replaced (`replaces`) and an archived snapshot of the language (`page.json`
 `archive`) ran that model on the same questions; otherwise it is left out. See the docstring of

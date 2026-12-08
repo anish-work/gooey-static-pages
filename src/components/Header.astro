@@ -1,7 +1,8 @@
 ---
 // The shared header. Its markup and CSS are scripts/site_header.py's HEADER_HTML and HEADER_CSS, which the generated
 // pages still copy; scripts/check_site_header.py fails if the two drift apart. The logo is page-relative: every page
-// folder has its own assets/gooey-logo.png. The proxy replaces the first ">Login<" in the page with the user's name.
+// folder has its own assets/gooey-logo-horizontal.png. The proxy replaces the first ">Login<" in the page with the
+// user's name.
 interface Props {
   title: string;
 }
@@ -9,7 +10,7 @@ const { title } = Astro.props;
 ---
 <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">{title}</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>

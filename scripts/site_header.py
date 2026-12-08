@@ -131,7 +131,7 @@ HEADER_CSS = """      .site-header {
 # {title} is the only thing that varies per page.
 HEADER_HTML = """    <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">{title}</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>
