@@ -81,6 +81,7 @@ HEADER_CSS = """      .site-header {
         border-bottom: 1px solid var(--gy-line-soft);
       }
       .site-header .logo-link {
+        flex: none;
         display: flex;
         align-items: center;
       }
@@ -102,11 +103,11 @@ HEADER_CSS = """      .site-header {
       .site-header.scrolled .h-title {
         opacity: 1;
       }
+      /* Block, not flex, so a long signed-in name ends in an ellipsis instead of squashing the logo. */
       .site-header .login-btn {
         margin-left: auto;
-        flex: none;
-        display: inline-flex;
-        align-items: center;
+        min-width: 0;
+        display: block;
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
@@ -118,6 +119,8 @@ HEADER_CSS = """      .site-header {
         line-height: 1;
         text-decoration: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition:
           border-color 0.15s ease,
           background 0.15s ease;
