@@ -20,7 +20,7 @@
 
   /* Not in the Figma set; the server added them for its own surfaces. */
   --gooey-brand: #027d70; /* the Ask Gooey mark's green. Open: these pages' teal is --gooey-teal-700 */
-  --gooey-danger: #c0392b; /* destructive action. Open: these pages' red is --gooey-red */
+  --gooey-danger: #c0392b; /* destructive action */
   --gooey-warn: #f0a020; /* the app's unpublished-changes dot */
   --gooey-ok-wash: #eaf6ee; /* the app run bar's cost tint */
   --gooey-row-selected: #eae7e3; /* the app model picker's selected row */
@@ -34,8 +34,8 @@
 
   --gooey-radius-xs: 8px; /* radius/xs - buttons */
   --gooey-radius-sm: 10px; /* controls in a row */
-  --gooey-radius-md: 16px; /* Open: the server has 12px (cards) */
-  --gooey-radius-lg: 24px; /* Open: the server has 16px (panels) */
+  --gooey-radius-md: 12px; /* cards */
+  --gooey-radius-lg: 16px; /* panels, the About portrait */
   --gooey-radius-pill: 32px; /* radius/pill */
   --gooey-radius-full: 99px; /* radius/full - avatars, round dots */
 
@@ -93,7 +93,6 @@
   --gooey-blue-soft: rgb(184, 212, 238);
   --gooey-blue-tint: rgb(235, 242, 251);
   --gooey-green: rgb(34, 167, 93);
-  --gooey-red: rgb(220, 53, 69);
 
   --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
   --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);

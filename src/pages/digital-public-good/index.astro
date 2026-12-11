@@ -74,7 +74,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .founder-letter h2 { margin: 0; font-size: var(--gooey-text-2xl); }
       .founder-letter blockquote { margin: 0; }
       .founder-letter blockquote p { max-width: 80ch; margin: 0; color: var(--text-primary); font-size: var(--gooey-text-base); }
-      .badge-card { width: min(100%, 320px); justify-self: end; background: var(--gooey-white); border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-md); padding: var(--gooey-space-6); text-decoration: none; }
+      .badge-card { width: min(100%, 320px); justify-self: end; background: var(--gooey-white); border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-lg); padding: var(--gooey-space-6); text-decoration: none; }
       .badge-card:hover { border-color: var(--control-edge); }
       .badge-card img { width: 100%; height: auto; }
       .badge-note { display: block; margin: var(--gooey-space-5) 0 0; color: var(--text-secondary); font-size: var(--gooey-text-md); text-align: center; }
@@ -83,15 +83,15 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .section-grid { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,2fr); gap: var(--column-gap); align-items: start; }
       .section-num { display: inline-block; margin-right: var(--gooey-space-2); color: var(--text-secondary); font-size: var(--gooey-text-xs); font-weight: var(--gooey-weight-medium); font-variant-numeric: tabular-nums; }
       .section-num + .eyebrow { display: inline; }
-      .section-side-image { margin: var(--gooey-space-6) 0 0; border-radius: var(--gooey-radius-md); overflow: hidden; background: var(--bg-panel); }
+      .section-side-image { margin: var(--gooey-space-6) 0 0; border-radius: var(--gooey-radius-lg); overflow: hidden; background: var(--bg-panel); }
       .section-side-image img { width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: center; }
-      .impact-carousel { margin: var(--gooey-space-6) 0 0; border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-md); background: var(--bg-page); }
+      .impact-carousel { margin: var(--gooey-space-6) 0 0; border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-lg); background: var(--bg-page); }
       .carousel-viewport { position: relative; aspect-ratio: 1; overflow: hidden; touch-action: pan-y; }
       .carousel-slide { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: var(--gooey-space-4); opacity: 0; visibility: hidden; }
       .carousel-slide.active { opacity: 1; visibility: visible; }
       .carousel-slide img,.carousel-slide video { width: 100%; height: 100%; object-fit: contain; }
-      .carousel-image-open { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: var(--gooey-radius-md) var(--gooey-radius-md) 0 0; background: transparent; cursor: zoom-in; }
-      .image-viewer { width: min(1200px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: var(--gooey-space-4); border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-md); background: var(--bg-page); color: var(--text-primary); }
+      .carousel-image-open { position: absolute; inset: 0; width: 100%; height: 100%; padding: 0; border: 0; border-radius: var(--gooey-radius-lg) var(--gooey-radius-lg) 0 0; background: transparent; cursor: zoom-in; }
+      .image-viewer { width: min(1200px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); padding: var(--gooey-space-4); border: 1px solid var(--line-soft); border-radius: var(--gooey-radius-lg); background: var(--bg-page); color: var(--text-primary); }
       .image-viewer::backdrop { background: rgb(0 0 0 / 75%); }
       .image-viewer-close { display: flex; margin-left: auto; margin-bottom: var(--gooey-space-3); cursor: pointer; }
       .image-viewer img { display: block; width: 100%; height: auto; max-height: calc(100dvh - 180px); object-fit: contain; }
@@ -123,7 +123,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .principle h3 { margin: 0; font-size: var(--gooey-text-base); }
       .technology-heading { margin-bottom: var(--gooey-space-6); }
       .technology-heading h2 { margin-bottom: 0; }
-      .technology-image { margin: 0 0 var(--gooey-space-6); overflow: hidden; border-radius: var(--gooey-radius-md); background: var(--bg-panel); }
+      .technology-image { margin: 0 0 var(--gooey-space-6); overflow: hidden; border-radius: var(--gooey-radius-lg); background: var(--bg-panel); }
       .technology-image a { display: block; }
       .technology-image img { width: 100%; height: auto; }
       .technology-list { max-width: 80ch; margin: 0 0 var(--gooey-space-5); padding-left: var(--gooey-space-6); }
