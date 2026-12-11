@@ -50,24 +50,24 @@
 
       /* Tokens lifted from the Gooey.AI design system (colors_and_type.css) */
       :root {
-        --gy-ink: rgb(10, 16, 33);
-        --gy-ink-muted: rgb(75, 88, 122);
-        --gy-ink-soft: rgb(90, 98, 117);
-        --gy-ink-meta: rgb(99, 99, 99);
-        --gy-white: rgb(255, 255, 255);
-        --gy-surface-50: rgb(251, 250, 248);
-        --gy-surface-100: rgb(247, 245, 242);
-        --gy-surface-200: rgb(241, 238, 234);
-        --gy-surface-300: rgb(235, 231, 226);
-        --gy-line: rgb(217, 217, 217);
-        --gy-line-soft: rgb(230, 230, 230);
-        --gy-line-strong: rgb(185, 185, 185);
-        --gy-teal-700: #00998a;
-        --gy-teal-800: #00766b;
-        --gy-font-sans:
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-soft: rgb(90, 98, 117);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: rgb(255, 255, 255);
+        --gooey-surface-50: rgb(251, 250, 248);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-surface-200: rgb(241, 238, 234);
+        --gooey-surface-300: rgb(235, 231, 226);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-line-strong: rgb(185, 185, 185);
+        --gooey-teal-700: #00998a;
+        --gooey-teal-800: #00766b;
+        --gooey-font-ui:
           "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
           sans-serif;
-        --gy-font-serif:
+        --gooey-font-heading:
           "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
 
         /* the design's container rhythm */
@@ -91,16 +91,16 @@
         padding: 0;
       }
       body {
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        font-family: var(--gy-font-sans);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font-family: var(--gooey-font-ui);
         -webkit-font-smoothing: antialiased;
       }
       img {
         max-width: 100%;
       }
       a {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         text-decoration: none;
       }
       a:hover {
@@ -111,7 +111,7 @@
       [tabindex]:focus-visible,
       input:focus-visible,
       select:focus-visible {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .skip-link {
@@ -120,8 +120,8 @@
         top: -48px;
         z-index: 100;
         padding: 8px 16px;
-        background: var(--gy-ink);
-        color: var(--gy-white);
+        background: var(--gooey-ink);
+        color: var(--gooey-white);
         border-radius: 8px;
         font-size: 14px;
         text-decoration: none;
@@ -129,7 +129,7 @@
       }
       .skip-link:focus-visible {
         top: 8px;
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
 
@@ -148,9 +148,10 @@
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
+        flex: none;
         display: flex;
         align-items: center;
       }
@@ -160,7 +161,7 @@
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -172,29 +173,31 @@
       .site-header.scrolled .h-title {
         opacity: 1;
       }
+      /* Block, not flex, so a long signed-in name ends in an ellipsis instead of squashing the logo. */
       .site-header .login-btn {
         margin-left: auto;
-        flex: none;
-        display: inline-flex;
-        align-items: center;
+        min-width: 0;
+        display: block;
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
         text-decoration: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition:
           border-color 0.15s ease,
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
 
@@ -205,10 +208,10 @@
         padding: var(--pad-y) var(--pad-x);
       }
       section {
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       h2.sec-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(26px, 3.4vw, 32px);
         line-height: 110%;
@@ -227,7 +230,7 @@
         align-items: start;
       }
       .hero h1 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(44px, 7vw, 64px);
         line-height: 100%;
@@ -253,7 +256,7 @@
         width: 1px;
         height: 0.82em;
         margin: 0 0.12em;
-        background: var(--gy-line);
+        background: var(--gooey-line-default);
       }
       .hero-side {
         display: flex;
@@ -284,7 +287,7 @@
       .showing {
         font-size: 14px;
         font-weight: 500;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .chips {
         display: flex;
@@ -308,7 +311,7 @@
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 14px;
         font-weight: 500;
         line-height: 100%;
@@ -317,21 +320,21 @@
         cursor: pointer;
         flex: 0 0 auto;
         white-space: nowrap;
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        border: 1px solid var(--gy-line);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        border: 1px solid var(--gooey-line-default);
         transition:
           background 0.15s ease,
           color 0.15s ease,
           border-color 0.15s ease;
       }
       .chip:hover {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
       }
       .chip[aria-pressed="true"] {
-        background: var(--gy-ink);
-        color: var(--gy-white);
-        border-color: var(--gy-ink);
+        background: var(--gooey-ink);
+        color: var(--gooey-white);
+        border-color: var(--gooey-ink);
       }
       .chip .ic {
         font-size: 13px;
@@ -341,7 +344,7 @@
       .paper-list {
         display: flex;
         flex-direction: column;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
         margin: 0;
         padding: 0;
         list-style: none;
@@ -351,7 +354,7 @@
         grid-template-columns: 240px minmax(0, 1fr);
         gap: clamp(16px, 3vw, 32px);
         padding: 36px 0;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
         align-items: start;
       }
       .paper:last-child {
@@ -370,12 +373,12 @@
         font-weight: 500;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: var(--gy-teal-800);
+        color: var(--gooey-teal-800);
       }
       .paper-where {
         font-size: 14px;
         font-weight: 500;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
       }
       .paper-logo {
         height: 40px;
@@ -389,7 +392,7 @@
       .paper-note {
         font-size: 14px;
         line-height: 140%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .paper-body {
         display: flex;
@@ -403,7 +406,7 @@
         gap: 16px;
       }
       .paper-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 22px;
         line-height: 130%;
@@ -435,7 +438,7 @@
         font-weight: 500;
         padding: 7px 12px;
         border-radius: 8px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         background: transparent;
         border: 0;
         font-family: inherit;
@@ -445,41 +448,41 @@
       .pdf-btn:hover,
       .cite-btn:hover,
       .cite-btn[aria-expanded="true"] {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
       .citation-panel {
         padding: 16px 18px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 10px;
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .citation-panel[hidden] {
         display: none;
       }
       .citation-panel p {
         margin: 0 0 12px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         font-size: 14px;
         line-height: 1.55;
       }
       .copy-citation {
         padding: 7px 11px;
-        border: 1px solid var(--gy-line);
+        border: 1px solid var(--gooey-line-default);
         border-radius: 8px;
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        font: 500 13px var(--gy-font-sans);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font: 500 13px var(--gooey-font-ui);
         cursor: pointer;
       }
       .copy-citation:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
       }
       .paper-blurb {
         font-size: 16px;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0;
         text-wrap: pretty;
       }
@@ -504,17 +507,17 @@
       }
       .paper-orgs img[alt="Gooey.AI"] {
         object-fit: contain;
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
         padding: 3px;
       }
       .paper-authornames {
         font-size: 14px;
         line-height: 140%;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       .empty {
         padding: 36px 0;
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
       }
 
       /* ---------- vision ---------- */
@@ -557,11 +560,11 @@
       }
       .focus .ic {
         font-size: 32px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         line-height: 1;
       }
       .focus h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         line-height: 130%;
@@ -586,7 +589,7 @@
         height: 96px;
         border-radius: 50%;
         flex: none;
-        background-color: var(--gy-surface-300);
+        background-color: var(--gooey-surface-300);
         background-repeat: no-repeat;
         background-size: cover;
         background-position: center;
@@ -595,7 +598,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
         font-size: 26px;
         font-weight: 600;
       }
@@ -615,7 +618,7 @@
       .profile .role {
         font-size: 14px;
         line-height: 140%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0;
         text-wrap: pretty;
       }
@@ -625,13 +628,13 @@
         gap: 6px;
         font-size: 14px;
         font-weight: 500;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         align-self: flex-start;
       }
 
       /* ---------- featured articles ---------- */
       .articles-sec {
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .cards {
         display: grid;
@@ -639,8 +642,8 @@
         gap: clamp(16px, 2vw, 24px);
       }
       .card {
-        background: var(--gy-white);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-white);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 24px;
         padding: 24px;
         display: flex;
@@ -653,7 +656,7 @@
         justify-content: space-between;
         gap: 12px;
         padding-bottom: 16px;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .card-head .label {
         display: flex;
@@ -662,11 +665,11 @@
       }
       .card-head .ic {
         font-size: 16px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         line-height: 1;
       }
       .card-head h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         margin: 0;
@@ -674,7 +677,7 @@
       .card-head .all {
         font-size: 14px;
         font-weight: 500;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .card ul {
         list-style: none;
@@ -706,7 +709,7 @@
       .card li .meta {
         font-size: 12px;
         font-weight: 500;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
 
       /* ---------- responsive (breakpoints match the design) ---------- */
@@ -786,7 +789,7 @@
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">Gooey.AI Research</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>

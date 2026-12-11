@@ -1,0 +1,103 @@
+/* Gooey design tokens, shared by every page built with BaseLayout.
+   The first block is gooey-server's design system (the main app's tokens): its names, in its order, and its values
+   written as it writes them. Where this repo's value differs, the token keeps this repo's value and says "open";
+   docs/design-tokens.md lists those for a decision. Tokens the server doesn't have come after, in their own block.
+   Page layout values that differ between pages (--maxw, --pad-y) stay in the page's own :root. */
+:root {
+  /* ---- gooey-server's set ---- */
+
+  --gooey-ink: #0a1021; /* ink */
+  --gooey-line-default: #d9d9d9; /* line */
+  --gooey-line-soft: #e6e6e6; /* line-soft */
+  --gooey-surface-50: #fbfaf8; /* surface-50 */
+  --gooey-surface-100: #f7f5f2; /* surface-100 */
+  --gooey-surface-200: #f1eeea; /* surface-200. Open: the server has #f1f2f4 */
+  --gooey-bg-page: #fffefd; /* bg */
+  --gooey-scrim: rgb(10 16 33 / 30%); /* the app drawer's backdrop */
+
+  --gooey-line-strong: #b9b9b9; /* line/strong */
+  --gooey-ink-muted: #4b587a; /* ink-muted (= text/secondary) */
+
+  /* Not in the Figma set; the server added them for its own surfaces. */
+  --gooey-brand: #027d70; /* the Ask Gooey mark's green. Open: these pages' teal is --gooey-teal-700 */
+  --gooey-danger: #c0392b; /* destructive action */
+  --gooey-warn: #f0a020; /* the app's unpublished-changes dot */
+  --gooey-ok-wash: #eaf6ee; /* the app run bar's cost tint */
+  --gooey-row-selected: #eae7e3; /* the app model picker's selected row */
+
+  --gooey-space-1: 4px; /* space/1 */
+  --gooey-space-2: 8px; /* space/2 */
+  --gooey-space-3: 12px; /* space/3 */
+  --gooey-space-4: 16px; /* space/4 */
+  --gooey-space-5: 20px; /* on the 4px step, not in Figma */
+  --gooey-space-6: 24px; /* on the 4px step, not in Figma */
+
+  --gooey-radius-xs: 8px; /* radius/xs - buttons */
+  --gooey-radius-sm: 10px; /* controls in a row */
+  --gooey-radius-md: 12px; /* cards */
+  --gooey-radius-lg: 16px; /* panels, the About portrait */
+  --gooey-radius-pill: 32px; /* radius/pill */
+  --gooey-radius-full: 99px; /* radius/full - avatars, round dots */
+
+  /* Open: the server falls back to basiercircle, the app's old face, which these pages never load. */
+  --gooey-font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --gooey-font-heading: "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  --gooey-font-mono: var(
+    --bs-font-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    "Liberation Mono",
+    "Courier New",
+    monospace
+  );
+
+  /* Type scale, by step; the px is at the 16px root. */
+  --gooey-text-xs: 0.75rem; /* 12 */
+  --gooey-text-sm: 0.8125rem; /* 13 */
+  --gooey-text-md: 0.875rem; /* 14 */
+  --gooey-text-base: 1rem; /* 16 */
+  --gooey-text-lg: 1.25rem; /* 20 */
+  --gooey-text-xl: 1.5rem; /* 24 */
+  --gooey-text-2xl: 2rem; /* 32 */
+
+  --gooey-leading-none: 1;
+  --gooey-leading-tight: 1.2;
+  --gooey-leading-normal: 1.5;
+
+  --gooey-weight-regular: 400;
+  --gooey-weight-medium: 500;
+  --gooey-weight-semibold: 600;
+  --gooey-weight-bold: 700;
+
+  --gooey-tracking-caps: 0.04em; /* uppercase eyebrow labels */
+
+  --gooey-control-height: 40px; /* text inputs and selects */
+
+  --gooey-accent: #02c4c8; /* the brand cyan: checked toggles, sliders, focus */
+  --gooey-accent-ring: rgb(2 196 200 / 30%);
+
+  /* ---- Only on these pages, not in gooey-server's set (docs/design-tokens.md) ---- */
+
+  --gooey-ink-soft: rgb(90, 98, 117);
+  --gooey-ink-meta: rgb(99, 99, 99);
+  --gooey-white: #fff;
+  --gooey-surface-150: rgb(244, 241, 238);
+  --gooey-surface-300: rgb(235, 231, 226);
+
+  --gooey-teal-700: #00998a;
+  --gooey-teal-800: #00766b;
+  /* Open for the designer: sovereignty's #789ed6 here, the brand indigo #2f2db5 on the generated language pages. */
+  --gooey-blue: rgb(120, 158, 214);
+  --gooey-blue-soft: rgb(184, 212, 238);
+  --gooey-blue-tint: rgb(235, 242, 251);
+  --gooey-green: rgb(34, 167, 93);
+
+  --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
+  --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
+
+  /* The shared header (scripts/site_header.py) reads these two; page content columns use --pad-x. */
+  --site-header-h: 60px;
+  --pad-x: clamp(20px, 4vw, 60px);
+}

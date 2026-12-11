@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 0  # check_links.py --base needs history to find the PR's changed pages; compare_tree.py needs origin/master
+          fetch-depth: 0  # check_links.py --base needs history to find the PR's changed pages
       - uses: actions/setup-node@v4
         with:
           node-version-file: .nvmrc
@@ -40,6 +40,8 @@ jobs:
           fi
       - name: Check header/button consistency across pages
         run: python3 scripts/check_site_header.py
+      - name: Check Astro pages use the --gooey-* design tokens
+        run: python3 scripts/check_tokens.py
       - name: Check language pages match their template
         run: python3 scripts/check_language_pages.py
       - name: Test shared language FAQ generation
@@ -50,9 +52,6 @@ jobs:
         run: python3 scripts/check_og_images.py
       - name: Check the sitemap lists every page
         run: python3 scripts/build_sitemap.py --check
-      # Phase 1 of docs/astro-migration.md: the build must serve exactly the files master serves.
-      - name: Compare the built site's files with master's
-        run: python3 scripts/compare_tree.py --ref origin/master
       - name: Install the browser for the proxy smoke test
         run: npx playwright install --with-deps chromium
       - name: Load every page through the gooey.ai proxy imitation

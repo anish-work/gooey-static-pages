@@ -8,13 +8,17 @@ exactly what happened before this file existed: sovereignty, research and
 ecocost each ended up with a different header position, button shape and
 button color.
 
-So this file is the source of truth instead. When the header design changes,
-edit HEADER_CSS/HEADER_HTML here, then paste the result into every page in
-PAGES. `python3 scripts/check_site_header.py` verifies they haven't drifted —
-run it (or let CI run it) before opening a PR that touches a page's header.
+So this file is the source of truth instead. Pages built with Astro
+(src/pages/) get the header from src/components/Header.astro, through
+src/layouts/BaseLayout.astro; the generated pages and the pages not yet moved
+to Astro still carry a pasted copy. When the header design changes, edit
+HEADER_CSS/HEADER_HTML here and in Header.astro, then paste the result into
+every other page in PAGES. `python3 scripts/check_site_header.py` verifies
+they haven't drifted — run it (or let CI run it) before opening a PR that
+touches a page's header.
 
-Adding a new top-level page? Add it to PAGES with its title, and copy
-HEADER_CSS/HEADER_HTML into its <head>/<body> like the existing pages do.
+Adding a new top-level page? Build it on BaseLayout and add it to PAGES with
+its title.
 """
 
 from __future__ import annotations
@@ -74,9 +78,10 @@ HEADER_CSS = """      .site-header {
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
+        flex: none;
         display: flex;
         align-items: center;
       }
@@ -86,7 +91,7 @@ HEADER_CSS = """      .site-header {
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -98,36 +103,38 @@ HEADER_CSS = """      .site-header {
       .site-header.scrolled .h-title {
         opacity: 1;
       }
+      /* Block, not flex, so a long signed-in name ends in an ellipsis instead of squashing the logo. */
       .site-header .login-btn {
         margin-left: auto;
-        flex: none;
-        display: inline-flex;
-        align-items: center;
+        min-width: 0;
+        display: block;
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
         text-decoration: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition:
           border-color 0.15s ease,
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }"""
 
 # {title} is the only thing that varies per page.
 HEADER_HTML = """    <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">{title}</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>

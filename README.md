@@ -7,7 +7,8 @@ repo-wide checks (link validity, header/button consistency) that CI runs on
 every PR.
 
 Each folder in `public/` maps to a URL path. `npm run build` (Astro) copies `public/` into `dist/`, the site root,
-as it is, and adds `language/` and `models/` (generated pages, kept at the repo root). The move to Astro is planned in
+as it is, builds the pages already moved to Astro (`src/pages/`), and adds `language/` and `models/` (generated pages,
+kept at the repo root). The move to Astro is planned in
 [docs/astro-migration.md](docs/astro-migration.md); until its cutover, production still deploys `master` as described
 below.
 
@@ -32,6 +33,11 @@ gooey-static-pages/
 │   │   ├── assets/ ...
 │   │   └── images/ ...
 │   └── pages-sitemap.xml
+├── src/
+│   ├── pages/digital-public-good/index.astro  ← /digital-public-good (its images stay in public/)
+│   ├── layouts/, components/, styles/         ← the shared page shell, header, footer and the
+│   │                                             gooey-server design tokens (docs/design-tokens.md)
+│   └── data/seo.json          ← search tags, written by scripts/build_static_seo.py
 ├── language/, models/         ← generated pages, copied into dist/ by the build
 └── dist/                      ← the built site (npm run build; not committed)
 ```
