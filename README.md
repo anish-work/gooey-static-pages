@@ -35,7 +35,8 @@ gooey-static-pages/
 │   └── pages-sitemap.xml
 ├── src/
 │   ├── pages/digital-public-good/index.astro  ← /digital-public-good (its images stay in public/)
-│   ├── layouts/, components/, styles/         ← the shared page shell, header, footer and tokens
+│   ├── layouts/, components/, styles/         ← the shared page shell, header, footer and the
+│   │                                             gooey-server design tokens (docs/design-tokens.md)
 │   └── data/seo.json          ← search tags, written by scripts/build_static_seo.py
 ├── language/, models/         ← generated pages, copied into dist/ by the build
 └── dist/                      ← the built site (npm run build; not committed)

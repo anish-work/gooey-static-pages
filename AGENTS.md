@@ -16,7 +16,7 @@ The move to Astro is planned in `docs/astro-migration.md`. Pages already moved
 Checks of what the site serves read `dist/`, so run `npm ci` once, then
 `npm run build` before running them.
 
-Six things have already gone wrong once in this repo and are easy to get
+Seven things have already gone wrong once in this repo and are easy to get
 wrong again, so they're enforced by scripts instead of just written down
 here:
 
@@ -253,6 +253,38 @@ page**; CI fails (`--check`) if it is stale,
 or if a page's canonical URL is missing or doesn't match its folder. gooey.ai's own sitemap belongs to the Gooey
 app (gooey-server), which should list this file.
 
+## 7. Every colour, font, size and space comes from a design token
+
+The design system is gooey-server's: the `--gooey-*` tokens of the main Gooey.AI app. `src/styles/tokens.css` holds the
+same set under the same names; `docs/design-tokens.md` says where the two still differ. Pages drifted apart when each
+wrote its own hex values and pixel sizes, so whenever you write or change CSS:
+
+- **Use a `--gooey-*` token for every colour, font family, font size, font weight, line height, letter spacing, border
+  radius and spacing** (margin, padding, gap, inset, top/right/bottom/left): `color: var(--gooey-ink)`,
+  `gap: var(--gooey-space-3)`, `font-size: var(--gooey-text-md)`, `font-weight: var(--gooey-weight-semibold)`,
+  `line-height: var(--gooey-leading-tight)`, `border-radius: var(--gooey-radius-xs)`. Never a hex, `rgb()`,
+  `hsl()`, colour name, or a px/rem/em value for any of those. `0`, `auto` and percentages are fine.
+- **If no token fits, stop and ask.** Don't write the raw value, don't round to the nearest token without saying so,
+  and don't add a token on your own. Say which token is closest and what the design asked for.
+- **Don't invent or redefine tokens.** A token is added to `tokens.css` only once the team agrees: with gooey-server's
+  exact name and value if the server has it, otherwise in the file's "only on these pages" block and in
+  `docs/design-tokens.md`. A page never redefines a token (`:root { --gooey-ink: ... }`) or keeps a scale of its own
+  (`--space-2: 8px`). It may alias a token for a role (`--text-primary: var(--gooey-ink)`) and keep layout values
+  the server has no token for (`--maxw`, `--section-space`; the list is `LAYOUT` in `scripts/check_tokens.py`).
+- **Don't resolve an "open" token yourself.** Where gooey-server and this repo disagree, `tokens.css` keeps this
+  repo's value and says "open"; the decision is the team's.
+- Widths, heights, border widths, breakpoints and durations aren't tokens.
+
+```bash
+python3 scripts/check_tokens.py
+```
+
+It checks every `<style>` block and `style=""` in `src/` (no build needed), and fails on a raw value or on a
+`var(--gooey-*)` that `tokens.css` doesn't define. It skips `Header.astro`, whose CSS must equal `site_header.py`'s
+(section 4). The hand-written and generated pages aren't on tokens yet and aren't checked: when you edit one, use
+the tokens its own `:root` already defines and add no new raw values. A value with no token goes in the script's
+`EXCEPTIONS`, with its reason, only after the team has decided it. This runs in CI on every PR.
+
 ## Before opening a PR for a new or edited page
 
 1. Before making any change, run `git status` and `git pull --ff-only` as
@@ -261,6 +293,7 @@ app (gooey-server), which should list this file.
 3. `python3 scripts/check_route_clashes.py`
 4. `python3 scripts/check_links.py --base origin/master`
 5. `python3 scripts/check_site_header.py` (if the page has the shared header)
+   `python3 scripts/check_tokens.py` (any change to CSS under `src/`)
    `python3 scripts/check_language_pages.py` and `python3 scripts/test_language_faq.py`
    (for `/language/<name>` pages, or any change to `language/_src/` or `scripts/language_faq.py`)
    `python3 scripts/build_static_seo.py --check`, `python3 scripts/check_og_images.py` and

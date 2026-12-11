@@ -257,6 +257,10 @@ changes, and the CI diff.
    the proxy they resolve against the `<base href>` origin, `pages.dev`.
 7. **`compare_tree.py` leaves CI** after Phase 1: every later phase changes served files on purpose. It stays a local
    tool whose output goes in each PR's evidence.
+8. **The tokens are gooey-server's.** They were renamed from `--gy-*` to the main app's `--gooey-*` names on every page,
+   and `tokens.css` holds the server's whole set. Where the two disagree, this repo's value stays, marked "open", until
+   the team decides; `docs/design-tokens.md` lists each one. `scripts/check_tokens.py` (in CI) fails on raw values in
+   `src/`, so each page that moves to Astro in a later phase moves onto the tokens too.
 
 **Done when:** `digital-public-good` matches `master` in the comparison except for listed intended differences, and
 everything from Phase 1 still passes.
