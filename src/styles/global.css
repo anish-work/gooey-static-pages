@@ -17,8 +17,8 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  color: var(--gy-ink);
-  font-family: var(--gy-font-sans);
+  color: var(--gooey-ink);
+  font-family: var(--gooey-font-ui);
   -webkit-font-smoothing: antialiased;
 }
 img {

@@ -10,20 +10,20 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <style is:global>
       :root {
         --maxw: 1120px;
-        /* GAIDS roles and scale (the --gy-* tokens are in src/styles/tokens.css).
+        /* GAIDS roles and scale (the --gooey-* tokens are in src/styles/tokens.css).
            Editorial widths, media ratios and section spacing >24px are page layout values. */
-        --text-primary: var(--gy-ink);
-        --text-secondary: var(--gy-ink-muted);
-        --bg-page: var(--gy-bg);
-        --bg-surface: var(--gy-surface-50);
-        --bg-panel: var(--gy-surface-100);
-        --action-primary: var(--gy-ink);
-        --action-on-primary: var(--gy-white);
-        --action-hover: var(--gy-ink-muted);
-        --line-soft: var(--gy-line-soft);
+        --text-primary: var(--gooey-ink);
+        --text-secondary: var(--gooey-ink-muted);
+        --bg-page: var(--gooey-bg-page);
+        --bg-surface: var(--gooey-surface-50);
+        --bg-panel: var(--gooey-surface-100);
+        --action-primary: var(--gooey-ink);
+        --action-on-primary: var(--gooey-white);
+        --action-hover: var(--gooey-ink-muted);
+        --line-soft: var(--gooey-line-soft);
         /* Secondary ink as a control edge: >=6.3:1 on the page's neutral surfaces. */
-        --control-edge: var(--gy-ink-muted);
-        --focus-ring: var(--gy-ink-muted);
+        --control-edge: var(--gooey-ink-muted);
+        --focus-ring: var(--gooey-ink-muted);
         --space-1: 4px;
         --space-2: 8px;
         --space-3: 12px;
@@ -51,12 +51,12 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .skip-link { position: fixed; top: -100%; left: var(--space-4); z-index: 100; background: var(--action-primary); color: var(--action-on-primary); padding: var(--space-3) var(--space-4); border-radius: var(--radius-small); }
       .skip-link:focus { top: var(--space-2); }
       .progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; }
-      .progress i { display: block; height: 100%; width: 0; background: var(--gy-ink); }
+      .progress i { display: block; height: 100%; width: 0; background: var(--gooey-ink); }
       .wrap { width: min(var(--maxw), calc(100% - 2 * var(--pad-x))); margin: 0 auto; }
       .hero { padding: calc(var(--site-header-h) + var(--section-space)) 0 var(--section-space); border-bottom: 1px solid var(--line-soft); }
       .hero-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--column-gap); align-items: center; }
       .eyebrow { margin: 0 0 var(--space-3); color: var(--text-secondary); font-weight: 500; font-size: var(--text-meta); line-height: 1.5; }
-      h1,h2,h3 { font-family: var(--gy-font-serif); font-weight: 400; line-height: 1.2; letter-spacing: 0; overflow-wrap: anywhere; }
+      h1,h2,h3 { font-family: var(--gooey-font-heading); font-weight: 400; line-height: 1.2; letter-spacing: 0; overflow-wrap: anywhere; }
       h1 { max-width: 20ch; margin: 0 0 var(--space-6); font-size: var(--text-h1); }
       .hero-dek { max-width: 60ch; margin: 0 0 var(--space-6); color: var(--text-primary); font-size: var(--text-reading); }
       .actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
@@ -88,7 +88,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .founder-letter h2 { margin: 0; font-size: var(--text-h2); }
       .founder-letter blockquote { margin: 0; }
       .founder-letter blockquote p { max-width: 80ch; margin: 0; color: var(--text-primary); font-size: var(--text-reading); }
-      .badge-card { width: min(100%, 320px); justify-self: end; background: var(--gy-white); border: 1px solid var(--line-soft); border-radius: var(--radius-big); padding: var(--space-6); text-decoration: none; }
+      .badge-card { width: min(100%, 320px); justify-self: end; background: var(--gooey-white); border: 1px solid var(--line-soft); border-radius: var(--radius-big); padding: var(--space-6); text-decoration: none; }
       .badge-card:hover { border-color: var(--control-edge); }
       .badge-card img { width: 100%; height: auto; }
       .badge-note { display: block; margin: var(--space-5) 0 0; color: var(--text-secondary); font-size: var(--text-body); text-align: center; }
@@ -116,7 +116,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .impact-carousel .impact-grid .impact { display: none; padding: var(--space-4); border-top: 0; }
       .impact-carousel .impact-grid .impact.active { display: grid; }
       .carousel-controls { display: flex; align-items: center; justify-content: center; gap: var(--space-2); padding: var(--space-2); border-top: 1px solid var(--line-soft); }
-      .carousel-arrow { min-width: var(--control-height); min-height: var(--control-height); border: 1px solid var(--control-edge); border-radius: var(--radius-small); background: var(--bg-page); color: var(--text-primary); font: 500 var(--text-body)/1.2 var(--gy-font-sans); cursor: pointer; }
+      .carousel-arrow { min-width: var(--control-height); min-height: var(--control-height); border: 1px solid var(--control-edge); border-radius: var(--radius-small); background: var(--bg-page); color: var(--text-primary); font: 500 var(--text-body)/1.2 var(--gooey-font-ui); cursor: pointer; }
       .carousel-arrow:hover { background: var(--bg-panel); }
       .carousel-arrow.prev { margin-right: auto; }
       .carousel-arrow.next { margin-left: auto; }

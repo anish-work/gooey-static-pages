@@ -1,42 +1,42 @@
-/* Gooey design tokens (--gy-*), shared by every page built with BaseLayout.
+/* Gooey design tokens (--gooey-*), shared by every page built with BaseLayout.
    Values are the ones the hand-written pages already used; each was the same on every page that defined it.
    Page layout values that differ between pages (--maxw, --pad-y) stay in the page's own :root.
-   Open question for the designer: --gy-blue here is sovereignty's #789ed6, but the generated language pages use
-   --gy-blue for the brand indigo #2f2db5 (docs/astro-migration.md, Phase 2 decisions). */
+   Open question for the designer: --gooey-blue here is sovereignty's #789ed6, but the generated language pages use
+   --gooey-blue for the brand indigo #2f2db5 (docs/astro-migration.md, Phase 2 decisions). */
 :root {
-  --gy-font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-  --gy-font-serif: "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
+  --gooey-font-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --gooey-font-heading: "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
 
-  --gy-ink: rgb(10, 16, 33);
-  --gy-ink-muted: rgb(75, 88, 122);
-  --gy-ink-soft: rgb(90, 98, 117);
-  --gy-ink-meta: rgb(99, 99, 99);
+  --gooey-ink: rgb(10, 16, 33);
+  --gooey-ink-muted: rgb(75, 88, 122);
+  --gooey-ink-soft: rgb(90, 98, 117);
+  --gooey-ink-meta: rgb(99, 99, 99);
 
-  --gy-white: #fff;
-  --gy-bg: rgb(255, 254, 253);
-  --gy-surface-50: rgb(251, 250, 248);
-  --gy-surface-100: rgb(247, 245, 242);
-  --gy-surface-150: rgb(244, 241, 238);
-  --gy-surface-200: rgb(241, 238, 234);
-  --gy-surface-300: rgb(235, 231, 226);
+  --gooey-white: #fff;
+  --gooey-bg-page: rgb(255, 254, 253);
+  --gooey-surface-50: rgb(251, 250, 248);
+  --gooey-surface-100: rgb(247, 245, 242);
+  --gooey-surface-150: rgb(244, 241, 238);
+  --gooey-surface-200: rgb(241, 238, 234);
+  --gooey-surface-300: rgb(235, 231, 226);
 
-  --gy-line: rgb(217, 217, 217);
-  --gy-line-soft: rgb(230, 230, 230);
-  --gy-line-strong: rgb(185, 185, 185);
+  --gooey-line-default: rgb(217, 217, 217);
+  --gooey-line-soft: rgb(230, 230, 230);
+  --gooey-line-strong: rgb(185, 185, 185);
 
-  --gy-teal-700: #00998a;
-  --gy-teal-800: #00766b;
-  --gy-blue: rgb(120, 158, 214);
-  --gy-blue-soft: rgb(184, 212, 238);
-  --gy-blue-tint: rgb(235, 242, 251);
-  --gy-green: rgb(34, 167, 93);
-  --gy-red: rgb(220, 53, 69);
+  --gooey-teal-700: #00998a;
+  --gooey-teal-800: #00766b;
+  --gooey-blue: rgb(120, 158, 214);
+  --gooey-blue-soft: rgb(184, 212, 238);
+  --gooey-blue-tint: rgb(235, 242, 251);
+  --gooey-green: rgb(34, 167, 93);
+  --gooey-red: rgb(220, 53, 69);
 
-  --gy-radius-md: 16px;
-  --gy-radius-lg: 24px;
-  --gy-radius-full: 99px;
-  --gy-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
-  --gy-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
+  --gooey-radius-md: 16px;
+  --gooey-radius-lg: 24px;
+  --gooey-radius-full: 99px;
+  --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
+  --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
 
   /* The shared header (scripts/site_header.py) reads these two; page content columns use --pad-x. */
   --site-header-h: 60px;

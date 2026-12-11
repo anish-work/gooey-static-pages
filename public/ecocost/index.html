@@ -53,23 +53,23 @@
 
       /* Tokens lifted from the Gooey.AI design system (colors_and_type.css) */
       :root {
-        --gy-ink: rgb(10, 16, 33);
-        --gy-ink-muted: rgb(75, 88, 122);
-        --gy-ink-soft: rgb(90, 98, 117);
-        --gy-ink-meta: rgb(99, 99, 99);
-        --gy-white: rgb(255, 255, 255);
-        --gy-surface-50: rgb(251, 250, 248);
-        --gy-surface-100: rgb(247, 245, 242);
-        --gy-surface-200: rgb(241, 238, 234);
-        --gy-surface-300: rgb(235, 231, 226);
-        --gy-line: rgb(217, 217, 217);
-        --gy-line-soft: rgb(230, 230, 230);
-        --gy-line-strong: rgb(185, 185, 185);
-        --gy-teal-700: #00998a;
-        --gy-font-sans:
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-soft: rgb(90, 98, 117);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: rgb(255, 255, 255);
+        --gooey-surface-50: rgb(251, 250, 248);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-surface-200: rgb(241, 238, 234);
+        --gooey-surface-300: rgb(235, 231, 226);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-line-strong: rgb(185, 185, 185);
+        --gooey-teal-700: #00998a;
+        --gooey-font-ui:
           "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
           sans-serif;
-        --gy-font-serif:
+        --gooey-font-heading:
           "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
 
         /* the design's container rhythm */
@@ -93,16 +93,16 @@
         padding: 0;
       }
       body {
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        font-family: var(--gy-font-sans);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font-family: var(--gooey-font-ui);
         -webkit-font-smoothing: antialiased;
       }
       img {
         max-width: 100%;
       }
       a {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         text-decoration: none;
       }
       a:hover {
@@ -113,7 +113,7 @@
       [tabindex]:focus-visible,
       input:focus-visible,
       select:focus-visible {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .skip-link {
@@ -122,8 +122,8 @@
         top: -48px;
         z-index: 100;
         padding: 8px 16px;
-        background: var(--gy-ink);
-        color: var(--gy-white);
+        background: var(--gooey-ink);
+        color: var(--gooey-white);
         border-radius: 8px;
         font-size: 14px;
         text-decoration: none;
@@ -131,7 +131,7 @@
       }
       .skip-link:focus-visible {
         top: 8px;
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .hero-lede a,
@@ -159,7 +159,7 @@
         display: block;
         height: 100%;
         width: 0;
-        background: var(--gy-teal-700);
+        background: var(--gooey-teal-700);
         transition: width 90ms linear;
       }
 
@@ -177,7 +177,7 @@
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
         flex: none;
@@ -190,7 +190,7 @@
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -210,9 +210,9 @@
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
@@ -225,8 +225,8 @@
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
 
@@ -237,10 +237,10 @@
         padding: var(--pad-y) var(--pad-x);
       }
       section {
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       h2.sec-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(26px, 3.4vw, 32px);
         line-height: 110%;
@@ -261,11 +261,11 @@
         font-weight: 600;
         letter-spacing: 0.04em;
         text-transform: uppercase;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         margin-bottom: 18px;
       }
       .hero h1 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(38px, 5.6vw, 58px);
         line-height: 106%;
@@ -275,12 +275,12 @@
         text-wrap: pretty;
       }
       .hero-dek {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-style: italic;
         font-weight: 400;
         font-size: clamp(19px, 2vw, 22px);
         line-height: 140%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0 0 18px;
         max-width: 52ch;
         text-wrap: pretty;
@@ -289,7 +289,7 @@
         margin: 0;
         font-size: clamp(16px, 1.4vw, 17px);
         line-height: 160%;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         max-width: 68ch;
         text-wrap: pretty;
       }
@@ -308,10 +308,10 @@
         text-wrap: pretty;
       }
       .prose.muted {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .prose i {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* ---------- two-col (problem / theory of change) ---------- */
@@ -329,7 +329,7 @@
         line-height: 150%;
       }
       .two-col h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(20px, 2.2vw, 24px);
         line-height: 120%;
@@ -337,7 +337,7 @@
       }
       .two-col p {
         margin: 0;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         text-wrap: pretty;
       }
 
@@ -357,9 +357,9 @@
         font-weight: 500;
         padding: 8px 14px;
         border-radius: 32px;
-        border: 1px solid var(--gy-line);
-        color: var(--gy-ink-muted);
-        background: var(--gy-surface-50);
+        border: 1px solid var(--gooey-line-default);
+        color: var(--gooey-ink-muted);
+        background: var(--gooey-surface-50);
       }
 
       /* ---------- coalition ---------- */
@@ -374,16 +374,16 @@
         flex-direction: column;
         gap: 12px;
         padding: 22px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
       }
       .coalition .ic {
         font-size: 24px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         line-height: 1;
       }
       .coalition h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         line-height: 130%;
@@ -393,7 +393,7 @@
         margin: 0;
         font-size: 14px;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         text-wrap: pretty;
       }
 
@@ -415,13 +415,13 @@
         height: auto;
         display: block;
         border-radius: 16px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         box-shadow: 0 0 20px 0 rgba(10, 16, 33, 0.06);
       }
       figure.figure figcaption {
         font-size: 13px;
         line-height: 150%;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       /* desktop and mobile mockups side by side at equal height */
       .figure-grid.mockups {
@@ -453,22 +453,22 @@
         padding: 0;
         display: flex;
         flex-direction: column;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       ol.steps > li {
         display: grid;
         grid-template-columns: 56px minmax(0, 1fr);
         gap: clamp(12px, 3vw, 24px);
         padding: 28px 0;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .step-n {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 22px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .steps h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 19px;
         margin: 0 0 8px;
@@ -477,7 +477,7 @@
         margin: 0;
         font-size: 15px;
         line-height: 155%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         text-wrap: pretty;
       }
       .steps ul {
@@ -488,19 +488,19 @@
         gap: 6px;
         font-size: 14px;
         line-height: 145%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* ---------- data tables ---------- */
       .tbl-head {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 19px;
         margin: 32px 0 4px;
       }
       .tbl-wrap {
         margin-top: 14px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
         overflow-x: auto;
         box-shadow: 0 1px 3px 0 rgba(10, 16, 33, 0.05);
@@ -512,7 +512,7 @@
         font-size: 14px;
       }
       table.tbl thead tr {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
       }
       table.tbl th {
         text-align: left;
@@ -520,29 +520,29 @@
         font-weight: 700;
         letter-spacing: 0.07em;
         text-transform: uppercase;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         padding: 14px 20px;
-        border-bottom: 1px solid var(--gy-line);
+        border-bottom: 1px solid var(--gooey-line-default);
         white-space: nowrap;
       }
       table.tbl td {
         padding: 16px 20px;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
         vertical-align: top;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       table.tbl td:first-child {
         font-weight: 600;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         width: 30%;
         white-space: nowrap;
       }
       table.tbl tbody tr:nth-child(even) {
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       table.tbl tbody tr:hover {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
       }
       table.tbl tr:last-child td {
         border-bottom: none;
@@ -562,33 +562,33 @@
         gap: 10px;
         padding: 28px;
         border-radius: 20px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       .cta-card.primary {
-        background: var(--gy-ink);
-        border-color: var(--gy-ink);
+        background: var(--gooey-ink);
+        border-color: var(--gooey-ink);
       }
       .cta-card .ic {
         font-size: 22px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .cta-card.primary .ic {
         color: #7fe7db;
       }
       .cta-card h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 19px;
         margin: 4px 0 0;
       }
       .cta-card.primary h3 {
-        color: var(--gy-white);
+        color: var(--gooey-white);
       }
       .cta-card p {
         margin: 0;
         font-size: 14px;
         line-height: 155%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .cta-card.primary p {
         color: rgba(255, 255, 255, 0.7);
@@ -602,7 +602,7 @@
         font-weight: 600;
         padding: 10px 20px;
         border-radius: 32px;
-        background: var(--gy-ink);
+        background: var(--gooey-ink);
         color: #fff;
         margin-top: 6px;
       }
@@ -639,9 +639,9 @@
         flex-direction: column;
         gap: 14px;
         padding: 24px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .pg-form label {
         display: flex;
@@ -654,27 +654,27 @@
         font-weight: 600;
         letter-spacing: 0.04em;
         text-transform: uppercase;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-form select,
       .pg-form input {
         width: 100%;
         font: inherit;
         font-size: 15px;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         padding: 10px 12px;
-        border: 1px solid var(--gy-line);
+        border: 1px solid var(--gooey-line-default);
         border-radius: 10px;
-        background: var(--gy-white);
+        background: var(--gooey-white);
       }
       .pg-form select:focus,
       .pg-form input:focus {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: -1px;
         border-color: transparent;
       }
       .pg-form :disabled {
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
         cursor: progress;
       }
       .pg-tokens {
@@ -684,7 +684,7 @@
       }
       .pg-code {
         border-radius: 12px;
-        background: var(--gy-ink);
+        background: var(--gooey-ink);
         overflow: hidden;
       }
       .pg-code-head {
@@ -724,10 +724,10 @@
         gap: 10px;
         margin: 0;
         padding: 24px;
-        border: 1px dashed var(--gy-line);
+        border: 1px dashed var(--gooey-line-default);
         border-radius: 16px;
         font-size: 15px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-status[hidden] {
         display: none;
@@ -753,12 +753,12 @@
         flex-direction: column;
         gap: 4px;
         padding: 18px 20px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
       }
       .pg-stats .k {
         font-size: 13px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-stats b {
         font-size: clamp(24px, 2.6vw, 30px);
@@ -766,16 +766,16 @@
         line-height: 120%;
       }
       .pg-stats > div:first-child b {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .pg-stats small {
         font-size: 13px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-block {
         margin-top: 12px;
         padding: 18px 20px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
       }
       .pg-row {
@@ -786,7 +786,7 @@
       }
       .pg-meta {
         font-size: 14px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-method {
         display: flex;
@@ -805,7 +805,7 @@
         margin-top: 14px;
         border-radius: 6px;
         overflow: hidden;
-        background: var(--gy-surface-200);
+        background: var(--gooey-surface-200);
       }
       .pg-legend {
         display: flex;
@@ -815,7 +815,7 @@
         padding: 0;
         list-style: none;
         font-size: 13px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .pg-legend i {
         display: inline-block;
@@ -827,7 +827,7 @@
       }
       .pg-json {
         margin-top: 12px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
         overflow: hidden;
       }
@@ -839,8 +839,8 @@
       }
       .pg-json pre {
         max-height: 360px;
-        border-top: 1px solid var(--gy-line-soft);
-        background: var(--gy-surface-50);
+        border-top: 1px solid var(--gooey-line-soft);
+        background: var(--gooey-surface-50);
       }
       @media (max-width: 900px) {
         .pg {
@@ -862,7 +862,7 @@
         gap: 16px;
         flex-wrap: wrap;
         padding: 28px var(--pad-x);
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .site-footer .flogo {
         height: 20px;
@@ -871,10 +871,10 @@
       }
       .site-footer small {
         font-size: 13px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       .site-footer a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* ---------- figure spotlight (click to enlarge) ---------- */
@@ -882,7 +882,7 @@
         cursor: zoom-in;
       }
       figure.figure img:focus-visible {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 3px;
       }
       .spotlight {
@@ -908,7 +908,7 @@
         max-width: 100%;
         max-height: 100%;
         border-radius: 12px;
-        background: var(--gy-white);
+        background: var(--gooey-white);
         box-shadow: 0 0 16px 0 rgba(0, 0, 0, 0.12);
       }
       .spotlight-close {
@@ -922,7 +922,7 @@
         border: 0;
         border-radius: 99px;
         background: rgba(255, 255, 255, 0.14);
-        color: var(--gy-white);
+        color: var(--gooey-white);
         font-size: 18px;
         cursor: pointer;
       }

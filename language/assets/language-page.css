@@ -10,26 +10,26 @@
 }
 
 :root {
-  --gy-ink: rgb(10, 16, 33);
-  --gy-ink-muted: rgb(75, 88, 122);
-  --gy-ink-soft: rgb(90, 98, 117);
-  --gy-white: rgb(255, 255, 255);
-  --gy-surface-50: rgb(251, 250, 248);
-  --gy-surface-100: rgb(247, 245, 242);
-  --gy-surface-200: rgb(241, 238, 234);
-  --gy-line: rgb(217, 217, 217);
-  --gy-line-soft: rgb(230, 230, 230);
-  --gy-line-strong: rgb(185, 185, 185);
-  --gy-blue: #3430b8;
-  --gy-blue-soft: #eeefff;
-  --gy-teal: #007f73;
-  --gy-mint: #d8f7ee;
-  --gy-yellow: #ffcf26;
-  --gy-lilac: #e1dcff;
-  --gy-font-sans:
+  --gooey-ink: rgb(10, 16, 33);
+  --gooey-ink-muted: rgb(75, 88, 122);
+  --gooey-ink-soft: rgb(90, 98, 117);
+  --gooey-white: rgb(255, 255, 255);
+  --gooey-surface-50: rgb(251, 250, 248);
+  --gooey-surface-100: rgb(247, 245, 242);
+  --gooey-surface-200: rgb(241, 238, 234);
+  --gooey-line-default: rgb(217, 217, 217);
+  --gooey-line-soft: rgb(230, 230, 230);
+  --gooey-line-strong: rgb(185, 185, 185);
+  --gooey-blue: #3430b8;
+  --gooey-blue-soft: #eeefff;
+  --gooey-teal: #007f73;
+  --gooey-mint: #d8f7ee;
+  --gooey-yellow: #ffcf26;
+  --gooey-lilac: #e1dcff;
+  --gooey-font-ui:
     "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
     sans-serif;
-  --gy-font-serif:
+  --gooey-font-heading:
     "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
   --pad-x: clamp(20px, 4vw, 60px);
   --site-header-h: 60px;
@@ -46,9 +46,9 @@ html {
 }
 body {
   margin: 0;
-  background: var(--gy-white);
-  color: var(--gy-ink);
-  font-family: var(--gy-font-sans);
+  background: var(--gooey-white);
+  color: var(--gooey-ink);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
@@ -77,7 +77,7 @@ p {
 h1,
 h2,
 h3 {
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   line-height: 1.12;
   letter-spacing: -0.025em;
 }
@@ -100,7 +100,7 @@ h3 {
   z-index: 100;
   padding: 9px 14px;
   border-radius: 8px;
-  background: var(--gy-ink);
+  background: var(--gooey-ink);
   color: white;
   text-decoration: none;
 }
@@ -111,7 +111,7 @@ a:focus-visible,
 button:focus-visible,
 select:focus-visible,
 summary:focus-visible {
-  outline: 3px solid var(--gy-yellow);
+  outline: 3px solid var(--gooey-yellow);
   outline-offset: 3px;
 }
 
@@ -123,7 +123,7 @@ summary:focus-visible {
   padding-block: clamp(64px, 8vw, 108px);
 }
 .section + .section {
-  border-top: 1px solid var(--gy-line-soft);
+  border-top: 1px solid var(--gooey-line-soft);
 }
 .date-pill::before,
 .plain-pill::before {
@@ -140,11 +140,11 @@ summary:focus-visible {
   width: 3px;
   height: var(--h, 10px);
   border-radius: 4px;
-  background: var(--gy-blue);
+  background: var(--gooey-blue);
 }
 .metric-card,
 .card {
-  border: 1px solid var(--gy-line);
+  border: 1px solid var(--gooey-line-default);
   border-radius: 16px;
   background: white;
 }
@@ -152,12 +152,12 @@ summary:focus-visible {
   margin: 22px 0 0;
   padding: 18px 20px;
   border-radius: 12px;
-  background: var(--gy-surface-50);
-  color: var(--gy-ink-muted);
+  background: var(--gooey-surface-50);
+  color: var(--gooey-ink-muted);
   font-size: 12px;
 }
 .translation {
-  color: var(--gy-ink-muted);
+  color: var(--gooey-ink-muted);
   font-size: 12px;
 }
 
@@ -195,16 +195,16 @@ summary:focus-visible {
 
 /* The Figma frame is the visual source of truth for this page. */
 :root {
-  --gy-ink: #111522;
-  --gy-ink-muted: #646a76;
-  --gy-ink-soft: #6f7480;
-  --gy-line: #d8d9dd;
-  --gy-line-soft: #e7e7e9;
-  --gy-surface-50: #fafafa;
-  --gy-surface-100: #f7f7f6;
-  --gy-surface-200: #ededed;
-  --gy-blue: #3531bc;
-  --gy-blue-soft: #f0efff;
+  --gooey-ink: #111522;
+  --gooey-ink-muted: #646a76;
+  --gooey-ink-soft: #6f7480;
+  --gooey-line-default: #d8d9dd;
+  --gooey-line-soft: #e7e7e9;
+  --gooey-surface-50: #fafafa;
+  --gooey-surface-100: #f7f7f6;
+  --gooey-surface-200: #ededed;
+  --gooey-blue: #3531bc;
+  --gooey-blue-soft: #f0efff;
   --maxw: 1032px;
 }
 body {
@@ -216,7 +216,7 @@ h2,
 h3,
 summary,
 .site-header .h-title {
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   letter-spacing: -0.025em;
 }
 h1 {
@@ -272,7 +272,7 @@ h3 {
 .feature-card h3,
 .pick-card h3,
 .more-body h3 {
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
 }
 
 /* Figma frame "2 · /language/kinyarwanda (hub)": values below are the measured design tokens. */
@@ -287,13 +287,13 @@ h3 {
   --line-strong: #8c8f99;
   --icon-muted: #8c8f99;
   --brand-blue: #2f2db5;
-  --gy-ink: var(--text-primary);
-  --gy-ink-muted: var(--text-secondary);
-  --gy-ink-soft: var(--text-tertiary);
-  --gy-line: var(--line-default);
-  --gy-line-soft: var(--line-soft);
-  --gy-blue: var(--brand-blue);
-  --gy-surface-100: var(--bg-panel);
+  --gooey-ink: var(--text-primary);
+  --gooey-ink-muted: var(--text-secondary);
+  --gooey-ink-soft: var(--text-tertiary);
+  --gooey-line-default: var(--line-default);
+  --gooey-line-soft: var(--line-soft);
+  --gooey-blue: var(--brand-blue);
+  --gooey-surface-100: var(--bg-panel);
   --maxw: 1032px;
 }
 body {
@@ -322,7 +322,7 @@ main {
 .board h2,
 .pick h2,
 .chart-title {
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-weight: 500;
   letter-spacing: 0;
 }
@@ -1011,7 +1011,7 @@ main {
   line-height: 1.2;
 }
 .stat.big b {
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-size: 48px;
   font-weight: 400;
   letter-spacing: -0.96px;
@@ -1099,7 +1099,7 @@ main {
 .cta-band h2,
 .chains h2 {
   margin: 0;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 32px;
   font-weight: 500;
   letter-spacing: 0;
@@ -1135,7 +1135,7 @@ main {
   top: 26px;
   left: 16px;
   margin: 0;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   font-weight: 600;
   letter-spacing: 0;
@@ -1482,7 +1482,7 @@ main {
   align-items: center;
   gap: 6px;
   margin-top: 4px;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 0;
@@ -1515,7 +1515,7 @@ main {
 .panel .p-stat b {
   display: block;
   margin-top: 4px;
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-size: 48px;
   font-weight: 400;
   letter-spacing: -0.96px;
@@ -1865,7 +1865,7 @@ main {
 }
 .lab-id h3 {
   margin: 0;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 18px;
   font-weight: 500;
   letter-spacing: 0;
@@ -1993,7 +1993,7 @@ main {
   align-items: center;
   gap: 16px;
   margin: 0;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   font-weight: 500;
   letter-spacing: 0;
@@ -2392,7 +2392,7 @@ main {
   justify-content: space-between;
   padding: 16px 0 0;
   cursor: pointer;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   font-weight: 500;
   line-height: 19px;
@@ -2431,7 +2431,7 @@ main {
 }
 .page-footer h2 {
   margin: 0 0 20px;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 16px;
   font-weight: 600;
   letter-spacing: 0;
@@ -2454,10 +2454,10 @@ main {
   gap: 12px;
   height: 44px;
   padding: 0 16px 0 10px;
-  border: 1px solid var(--gy-line);
+  border: 1px solid var(--gooey-line-default);
   border-radius: 32px;
-  background: var(--gy-white);
-  color: var(--gy-ink);
+  background: var(--gooey-white);
+  color: var(--gooey-ink);
   font-weight: 500;
   text-decoration: none;
   transition: border-color 0.15s ease-out;
@@ -2470,23 +2470,23 @@ main {
   white-space: nowrap;
 }
 a.lang-pill:hover {
-  border-color: var(--gy-line-strong);
+  border-color: var(--gooey-line-strong);
 }
 a.lang-pill:focus-visible {
-  outline: 2px solid var(--gy-ink);
+  outline: 2px solid var(--gooey-ink);
   outline-offset: 2px;
 }
 span.lang-pill {
-  border-color: var(--gy-line-soft);
-  background: var(--gy-surface-50);
-  color: var(--gy-ink-muted);
+  border-color: var(--gooey-line-soft);
+  background: var(--gooey-surface-50);
+  color: var(--gooey-ink-muted);
 }
 .lang-flag {
   flex: none;
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  box-shadow: 0 0 0 1px var(--gy-line-soft);
+  box-shadow: 0 0 0 1px var(--gooey-line-soft);
 }
 .lang-arrow {
   flex: none;
@@ -2502,7 +2502,7 @@ a.lang-pill.lang-pill-new {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  background: var(--gy-surface-50);
+  background: var(--gooey-surface-50);
   font-weight: 600;
 }
 .lang-all {
@@ -2510,7 +2510,7 @@ a.lang-pill.lang-pill-new {
   align-items: center;
   height: 44px;
   padding-left: 4px;
-  color: var(--gy-ink-muted);
+  color: var(--gooey-ink-muted);
   font-weight: 600;
 }
 .legal {
@@ -3106,7 +3106,7 @@ body[data-hl="priv"] :is(.col, .val, .ct-row, .sc-point)[data-g="sov"] {
    Hub page redesign (Figma "Language pages", frame "2 · /language/kinyarwanda (hub)", node 969:8213).
    Everything here is scoped to body.hub, the /language/<name> page: the ai-agent and model pages link this
    stylesheet too and keep the rules above. */
-.hub .top h1, .hub .board h2, .hub .pick h2, .hub .sec-head h2, .hub .more h2, .hub .faq h2, .hub .cta-band h2, .hub .chains h2, .hub .chart-title { font-family: var(--gy-font-serif); font-weight: 400; }
+.hub .top h1, .hub .board h2, .hub .pick h2, .hub .sec-head h2, .hub .more h2, .hub .faq h2, .hub .cta-band h2, .hub .chains h2, .hub .chart-title { font-family: var(--gooey-font-heading); font-weight: 400; }
 
 /* Hero: map on the left, copy and the recommended chain on the right */
 .hub .top { align-items: stretch; }
@@ -3147,7 +3147,7 @@ body[data-hl="priv"] :is(.col, .val, .ct-row, .sc-point)[data-g="sov"] {
 
 /* Pick matrix: column heads without descriptions, "Best for" row labels, cards without blurbs */
 .hub .corner, .hub .col-head { height: auto; padding: 0; }
-.hub .col-title strong, .hub .row-title { font-family: var(--gy-font-serif); font-weight: 400; }
+.hub .col-title strong, .hub .row-title { font-family: var(--gooey-font-heading); font-weight: 400; }
 .hub .row-head { gap: 8px; padding-top: 8px; }
 .best-for { color: var(--text-tertiary); font-size: 11px; font-weight: 500; letter-spacing: 0.66px; line-height: 13px; text-transform: uppercase; }
 @media (min-width: 1101px) { .hub .matrix { grid-template-rows: auto auto auto; } }
@@ -3295,7 +3295,7 @@ body[data-hl="priv"] :is(.col, .val, .ct-row, .sc-point)[data-g="sov"] {
 .hub .lab-about { gap: 16px; }
 .hub .lab-slide .lab-tile { width: 56px; height: 56px; border-radius: 12px; background: var(--bg-page); box-shadow: 0 1px 3px rgba(10, 16, 33, 0.08); }
 .hub .lab-slide .lab-id { gap: 8px; }
-.hub .lab-slide .lab-id h3 { font-family: var(--gy-font-serif); font-size: 32px; font-weight: 400; line-height: 1.1; }
+.hub .lab-slide .lab-id h3 { font-family: var(--gooey-font-heading); font-size: 32px; font-weight: 400; line-height: 1.1; }
 .hub .lab-slide .lab-blurb { color: var(--text-primary); font-size: 16px; line-height: 1.5; }
 .hub .lab-slide .lab-btn { margin-top: auto; border-color: var(--text-primary); background: var(--text-primary); color: var(--bg-page); }
 .hub .lab-slide .lab-btn:hover { opacity: 0.9; }
@@ -3624,7 +3624,7 @@ body[data-hl="priv"] :is(.col, .val, .ct-row, .sc-point)[data-g="sov"] {
 }
 .cta-card h3 {
   margin: 0;
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-size: 20px;
   font-weight: 600;
   line-height: 1.25;

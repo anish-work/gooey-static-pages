@@ -47,34 +47,34 @@
       }
       @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
       :root {
-        --gy-ink: rgb(10, 16, 33);
-        --gy-ink-muted: rgb(75, 88, 122);
-        --gy-ink-soft: rgb(90, 98, 117);
-        --gy-ink-meta: rgb(99, 99, 99);
-        --gy-white: #fff;
-        --gy-bg: rgb(255, 254, 253);
-        --gy-surface-50: rgb(251, 250, 248);
-        --gy-surface-100: rgb(247, 245, 242);
-        --gy-surface-150: rgb(244, 241, 238);
-        --gy-surface-200: rgb(241, 238, 234);
-        --gy-line: rgb(217, 217, 217);
-        --gy-line-soft: rgb(230, 230, 230);
-        --gy-line-strong: rgb(185, 185, 185);
-        --gy-teal-700: rgb(0, 153, 138);
-        --gy-green: rgb(34, 167, 93);
-        --gy-red: rgb(220, 53, 69);
-        --gy-blue: rgb(120, 158, 214);
-        --gy-blue-tint: rgb(235, 242, 251);
-        --gy-blue-soft: rgb(184, 212, 238);
-        --gy-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
-        --gy-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
-        --gy-radius-md: 16px;
-        --gy-radius-lg: 24px;
-        --gy-radius-full: 99px;
-        --gy-font-sans:
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-soft: rgb(90, 98, 117);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: #fff;
+        --gooey-bg-page: rgb(255, 254, 253);
+        --gooey-surface-50: rgb(251, 250, 248);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-surface-150: rgb(244, 241, 238);
+        --gooey-surface-200: rgb(241, 238, 234);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-line-strong: rgb(185, 185, 185);
+        --gooey-teal-700: rgb(0, 153, 138);
+        --gooey-green: rgb(34, 167, 93);
+        --gooey-red: rgb(220, 53, 69);
+        --gooey-blue: rgb(120, 158, 214);
+        --gooey-blue-tint: rgb(235, 242, 251);
+        --gooey-blue-soft: rgb(184, 212, 238);
+        --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
+        --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
+        --gooey-radius-md: 16px;
+        --gooey-radius-lg: 24px;
+        --gooey-radius-full: 99px;
+        --gooey-font-ui:
           "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
           sans-serif;
-        --gy-font-serif:
+        --gooey-font-heading:
           "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
         --c-ink: #0a1021;
         --c-blue: #789ed6;
@@ -95,11 +95,11 @@
       }
       body {
         margin: 0;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 16px;
         line-height: 1.5;
-        color: var(--gy-ink);
-        background: var(--gy-bg);
+        color: var(--gooey-ink);
+        background: var(--gooey-bg-page);
         -webkit-font-smoothing: antialiased;
       }
       img {
@@ -107,7 +107,7 @@
         display: block;
       }
       a {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         text-underline-offset: 2px;
       }
       a:focus-visible,
@@ -115,7 +115,7 @@
       [tabindex]:focus-visible,
       input:focus-visible,
       select:focus-visible {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .skip-link {
@@ -124,8 +124,8 @@
         top: -48px;
         z-index: 100;
         padding: 8px 16px;
-        background: var(--gy-ink);
-        color: var(--gy-white);
+        background: var(--gooey-ink);
+        color: var(--gooey-white);
         border-radius: 8px;
         font-size: 14px;
         text-decoration: none;
@@ -133,7 +133,7 @@
       }
       .skip-link:focus-visible {
         top: 8px;
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
 
@@ -151,7 +151,7 @@
         display: block;
         height: 100%;
         width: 0;
-        background: var(--gy-teal-700);
+        background: var(--gooey-teal-700);
         transition: width 90ms linear;
       }
       .site-header {
@@ -167,7 +167,7 @@
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
         flex: none;
@@ -180,7 +180,7 @@
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -200,9 +200,9 @@
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
@@ -215,8 +215,8 @@
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
 
@@ -226,7 +226,7 @@
         display: flex;
         align-items: center;
         position: relative;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
         overflow: hidden;
         padding: 80px 0 40px;
       }
@@ -279,11 +279,11 @@
         font-weight: 600;
         letter-spacing: 0.14em;
         text-transform: uppercase;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin-bottom: 24px;
       }
       .hero h1 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 700;
         font-size: clamp(42px, 7vw, 84px);
         line-height: 1.02;
@@ -292,10 +292,10 @@
         max-width: 15ch;
       }
       .hero .dek {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-style: italic;
         font-size: clamp(20px, 2.5vw, 28px);
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         line-height: 1.34;
         margin: 0 0 30px;
         max-width: 30ch;
@@ -313,25 +313,25 @@
         height: 56px;
         border-radius: 50%;
         object-fit: cover;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       .hero .byline {
         display: flex;
         align-items: center;
         gap: 12px;
         font-size: 14.5px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         flex-wrap: wrap;
       }
       .hero .byline b {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         font-weight: 600;
       }
       .hero .byline .dot {
         width: 3px;
         height: 3px;
         border-radius: 50%;
-        background: var(--gy-line-strong);
+        background: var(--gooey-line-strong);
       }
 
       /* SCROLLYTELLING */
@@ -345,7 +345,7 @@
         align-items: start;
       }
       .scrolly + .scrolly {
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
         padding-top: 4vh;
       }
       .col-text {
@@ -445,11 +445,11 @@
         width: 100%;
         object-fit: contain;
         border-radius: 10px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       .dataset-trio-item figcaption {
         font-size: 12px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         text-align: center;
         line-height: 1.4;
       }
@@ -469,12 +469,12 @@
       }
       .culture-stack-item figcaption {
         font-size: 12px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         text-align: center;
         line-height: 1.4;
       }
       .culture-stack-item figcaption a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .culture-stack img {
         max-height: 36vh;
@@ -506,13 +506,13 @@
       }
       .figlayer figcaption {
         font-size: 12.5px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         text-align: center;
         line-height: 1.5;
         max-width: 90%;
       }
       .figlayer figcaption a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .figlayer .badge {
         position: absolute;
@@ -522,23 +522,23 @@
         font-weight: 700;
         letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: var(--gy-ink-soft);
-        border: 1px solid var(--gy-line-soft);
+        color: var(--gooey-ink-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 99px;
         padding: 4px 11px;
-        background: var(--gy-bg);
+        background: var(--gooey-bg-page);
       }
       .stage-meta {
         position: absolute;
         right: 6px;
         bottom: 18px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 12px;
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
         letter-spacing: 0.06em;
       }
       .stage-meta b {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         font-weight: 700;
       }
 
@@ -554,7 +554,7 @@
         max-height: 62vh;
       }
       .chart-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 18px;
         margin: 0 0 2px;
         text-align: center;
@@ -571,14 +571,14 @@
         align-items: center;
         gap: 6px;
         font-size: 12px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         cursor: pointer;
         user-select: none;
         padding: 2px 3px;
         border-radius: 5px;
       }
       .chart-legend .li:hover {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
       }
       .chart-legend .li.off {
         opacity: 0.34;
@@ -595,15 +595,15 @@
         border-radius: 2px;
       }
       text.tick {
-        fill: var(--gy-ink-soft);
+        fill: var(--gooey-ink-soft);
         font-size: 12px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
       }
       text.axlbl {
-        fill: var(--gy-ink-muted);
+        fill: var(--gooey-ink-muted);
         font-size: 12px;
         font-weight: 600;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
       }
       #pubChart text.tick {
         font-size: 14px;
@@ -629,12 +629,12 @@
       }
       .bench-chip {
         appearance: none;
-        border: 1.5px solid var(--gy-line);
-        background: var(--gy-surface-50);
-        color: var(--gy-ink-muted);
-        border-radius: var(--gy-radius-full);
+        border: 1.5px solid var(--gooey-line-default);
+        background: var(--gooey-surface-50);
+        color: var(--gooey-ink-muted);
+        border-radius: var(--gooey-radius-full);
         padding: 6px 14px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13.5px;
         font-weight: 600;
         line-height: 1.2;
@@ -645,14 +645,14 @@
           border-color 0.15s ease;
       }
       .bench-chip:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
-        color: var(--gy-ink);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
+        color: var(--gooey-ink);
       }
       .bench-chip.active {
-        background: var(--gy-ink);
-        border-color: var(--gy-ink);
-        color: var(--gy-white);
+        background: var(--gooey-ink);
+        border-color: var(--gooey-ink);
+        color: var(--gooey-white);
       }
       .bench-panels {
         display: flex;
@@ -692,14 +692,14 @@
         cursor: pointer;
       }
       .gemsel {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         font-weight: 600;
-        color: var(--gy-ink);
-        border: 1px solid var(--gy-line);
+        color: var(--gooey-ink);
+        border: 1px solid var(--gooey-line-default);
         border-radius: 8px;
         padding: 7px 10px;
-        background: var(--gy-white);
+        background: var(--gooey-white);
         max-width: 100%;
         margin-bottom: 4px;
       }
@@ -708,7 +708,7 @@
         font-weight: 700;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         text-align: center;
       }
 
@@ -738,14 +738,14 @@
         font-weight: 700;
         letter-spacing: 0.1em;
         text-transform: uppercase;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         margin-bottom: 16px;
       }
       .step-eyebrow .n {
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
       }
       .step h2 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(28px, 3.4vw, 38px);
         line-height: 1.12;
@@ -753,14 +753,14 @@
         margin: 0 0 18px;
       }
       .step h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 22px;
         line-height: 1.25;
         margin: 26px 0 8px;
       }
       .step h4 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         line-height: 1.3;
@@ -770,7 +770,7 @@
         font-size: 18px;
         line-height: 1.62;
         margin: 0 0 18px;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
       }
       .step p:last-child {
         margin-bottom: 0;
@@ -782,10 +782,10 @@
       .step .pull {
         margin: 6px 0 0;
         padding: 4px 0 4px 22px;
-        border-left: 3px solid var(--gy-teal-700);
+        border-left: 3px solid var(--gooey-teal-700);
       }
       .step .pull p {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 23px;
         line-height: 1.32;
         margin: 0;
@@ -805,7 +805,7 @@
       }
       .step .pull .by {
         font-size: 14px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin-top: 12px;
       }
       .step .mini {
@@ -855,7 +855,7 @@
       }
       .step-text-cols-figure figcaption {
         font-size: 12.5px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         margin-top: 8px;
         line-height: 1.4;
       }
@@ -865,27 +865,27 @@
       .hausa-scatter-wrap {
         width: 100%;
         background: rgb(232, 240, 248);
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 12px;
         padding: 10px 8px 6px;
       }
       .hausa-scatter-wrap h4 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         line-height: 1.3;
         margin: 0;
         padding: 6px 12px 0;
         text-align: center;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
       }
       .hausa-scatter-wrap .hausa-scatter-byline {
         margin: 0;
         padding: 0 12px 8px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         line-height: 1.4;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         text-align: center;
       }
       .hausa-scatter-wrap .hausa-scatter-byline a {
@@ -964,38 +964,38 @@
       .step .mini .m {
         display: flex;
         gap: 12px;
-        background: var(--gy-surface-50);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-surface-50);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 12px;
         padding: 14px;
       }
       .step .mini .m i {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         font-size: 17px;
         margin-top: 2px;
       }
       .step .mini .m h5 {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-weight: 700;
         font-size: 14px;
         margin: 0 0 4px;
       }
       .step .mini .m p {
         font-size: 13.5px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0;
         line-height: 1.5;
       }
       .step .goal-n {
         font-size: 12px;
         font-weight: 700;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         letter-spacing: 0.06em;
         margin-top: 22px;
       }
       .step .callout {
-        background: var(--gy-blue-tint);
-        border: 1px solid var(--gy-blue-soft);
+        background: var(--gooey-blue-tint);
+        border: 1px solid var(--gooey-blue-soft);
         border-radius: 12px;
         padding: 16px 18px;
         display: flex;
@@ -1010,11 +1010,11 @@
       .step .callout p {
         font-size: 14.5px;
         line-height: 1.55;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0;
       }
       .step .callout b {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
       }
 
       .lever-grid {
@@ -1025,8 +1025,8 @@
         max-width: 540px;
       }
       .lever-grid .lg-card {
-        background: var(--gy-surface-50);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-surface-50);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 12px;
         padding: 12px 14px;
         display: flex;
@@ -1034,21 +1034,21 @@
         gap: 6px;
       }
       .lever-grid .lg-card i {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         font-size: 16px;
         line-height: 1;
       }
       .lever-grid .lg-card h5 {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-weight: 700;
         font-size: 13px;
         margin: 0;
         line-height: 1.25;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
       }
       .lever-grid .lg-card p {
         font-size: 12px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0;
         line-height: 1.45;
       }
@@ -1090,7 +1090,7 @@
         width: 100%;
         padding: 0;
         grid-template-columns: none;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       .scrolly-img-slide .step-img-slide {
         position: relative;
@@ -1137,7 +1137,7 @@
         width: 100%;
         padding: 0;
         grid-template-columns: none;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       .scrolly-quote .step-quote {
         position: relative;
@@ -1155,7 +1155,7 @@
         justify-content: center;
       }
       .scrolly-quote .step-quote h2 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 700;
         font-size: clamp(36px, 6vw, 72px);
         line-height: 1.06;
@@ -1176,7 +1176,7 @@
         width: 100%;
         padding: 0;
         grid-template-columns: none;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       .scrolly-hscroll .media {
         display: none;
@@ -1269,7 +1269,7 @@
         margin-top: 12px;
       }
       .hscroll-track-inline:focus {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 4px;
       }
       .hcard {
@@ -1277,8 +1277,8 @@
         scroll-snap-align: start;
         display: flex;
         flex-direction: column;
-        background: var(--gy-surface-50);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-surface-50);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
         overflow: hidden;
         min-height: min(72vh, 640px);
@@ -1287,13 +1287,13 @@
         width: 100%;
         aspect-ratio: 16/10;
         object-fit: cover;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
         max-height: 42vh;
       }
       .hcard-media {
         position: relative;
         overflow: hidden;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
         flex: none;
       }
       .hcard-media img {
@@ -1330,10 +1330,10 @@
         text-underline-offset: 2px;
       }
       .hcard-cite a:hover {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .hcard h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 22px;
         line-height: 1.2;
@@ -1342,13 +1342,13 @@
       .hcard p {
         font-size: 15.5px;
         line-height: 1.58;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0 20px 22px;
         flex: 1;
       }
       .hcards-stage-hint {
         font-size: 13px;
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
         text-align: center;
         padding: 20px;
       }
@@ -1361,7 +1361,7 @@
         display: flex;
         align-items: center;
         gap: 10px;
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 17px;
         margin: 0 0 8px;
       }
@@ -1369,7 +1369,7 @@
         border-radius: 4px;
       }
       .chart-brand a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* mobile inline visual (after each step) */
@@ -1493,7 +1493,7 @@
           object-fit: contain;
           max-height: 70vh;
           border-radius: 12px;
-          border: 1px solid var(--gy-line-soft);
+          border: 1px solid var(--gooey-line-soft);
         }
         .mobile-flow .inline-vis .chart-brand {
           font-size: 14px;
@@ -1659,13 +1659,13 @@
         position: fixed;
         z-index: 80;
         pointer-events: none;
-        background: var(--gy-ink);
+        background: var(--gooey-ink);
         color: #fff;
         border-radius: 10px;
         padding: 9px 12px;
         font-size: 12.5px;
         line-height: 1.45;
-        box-shadow: var(--gy-shadow-md);
+        box-shadow: var(--gooey-shadow-md);
         max-width: 250px;
         opacity: 0;
         transform: translateY(4px);
@@ -1694,8 +1694,8 @@
 
       /* footer */
       .site-footer {
-        border-top: 1px solid var(--gy-line-soft);
-        background: var(--gy-surface-50);
+        border-top: 1px solid var(--gooey-line-soft);
+        background: var(--gooey-surface-50);
       }
       .site-footer .wrap {
         max-width: 1080px;
@@ -1706,7 +1706,7 @@
         max-width: 680px;
       }
       .ack h4 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 22px;
         margin: 0 0 14px;
@@ -1716,28 +1716,28 @@
         padding: 0;
         list-style: none;
         font-size: 14px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         line-height: 1.9;
       }
       .ack ul b {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         font-weight: 600;
       }
       .ref {
         font-size: 12.5px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         margin-top: 22px;
         line-height: 1.6;
       }
       .ref a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         word-break: break-word;
       }
       .refs {
         margin-top: 28px;
       }
       .refs h4 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         margin: 0 0 12px;
@@ -1746,14 +1746,14 @@
         margin: 0;
         padding: 0 0 0 1.2em;
         font-size: 12.5px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         line-height: 1.65;
       }
       .ref-list li {
         margin: 0 0 10px;
       }
       .ref-list a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         word-break: break-word;
       }
       .foot-brand {
@@ -1762,14 +1762,14 @@
         gap: 12px;
         margin-top: 32px;
         padding-top: 22px;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       .foot-brand img {
         height: 24px;
       }
       .foot-brand span {
         font-size: 13px;
-        color: var(--gy-ink-soft);
+        color: var(--gooey-ink-soft);
       }
     </style>
   </head>
@@ -2647,9 +2647,9 @@
           <h2>Foster locally deployable frontier models</h2>
           <p
             style="
-              font-family: var(--gy-font-serif);
+              font-family: var(--gooey-font-heading);
               font-style: italic;
-              color: var(--gy-ink-muted);
+              color: var(--gooey-ink-muted);
               font-size: 20px;
             "
           >
@@ -3402,14 +3402,14 @@
             public agencies, cultural institutions, and civil society
             organizations that ask a more grounded question:
           </p>
-          <h2 style="font-style: italic; color: var(--gy-ink)">
+          <h2 style="font-style: italic; color: var(--gooey-ink)">
             "Does this AI help our people, in our language, on our terms?"
           </h2>
           <p
             style="
-              font-family: var(--gy-font-serif);
+              font-family: var(--gooey-font-heading);
               font-size: 22px;
-              color: var(--gy-teal-700);
+              color: var(--gooey-teal-700);
             "
           >
             That is the sovereignty worth building.
@@ -4393,7 +4393,7 @@
         s += `<text class="tick" x="${px(2027.4)}" y="${m.t + 14}" text-anchor="middle" fill="${PALETTE.teal}" style="font-weight:600">Future plans →</text>`;
         for (let v = 0; v <= 100; v += 25) {
           const y = py(v);
-          s += `<line x1="${m.l}" y1="${y}" x2="${W - m.r}" y2="${y}" stroke="var(--gy-line-soft)"/><text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end">$${v}B</text>`;
+          s += `<line x1="${m.l}" y1="${y}" x2="${W - m.r}" y2="${y}" stroke="var(--gooey-line-soft)"/><text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end">$${v}B</text>`;
         }
         for (let v = 2024; v <= 2029; v++) {
           const x = px(v);
@@ -4438,7 +4438,7 @@
         let s = "";
         for (let v = 0; v <= 40; v += 10) {
           const y = py(v);
-          s += `<line x1="${m.l}" y1="${y}" x2="${W - m.r}" y2="${y}" stroke="var(--gy-line-soft)"/><text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end">${v}%</text>`;
+          s += `<line x1="${m.l}" y1="${y}" x2="${W - m.r}" y2="${y}" stroke="var(--gooey-line-soft)"/><text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end">${v}%</text>`;
         }
         PUB_YEARS.forEach((yr, i) => {
           s += `<text class="tick" x="${px(i)}" y="${H - m.b + 17}" text-anchor="middle">'${("" + yr).slice(2)}</text>`;
@@ -4459,7 +4459,7 @@
           const ly = py(ser.d[ser.d.length - 1]);
           s += `<text x="${px(PUB_YEARS.length - 1) - 3}" y="${ly - 7}" text-anchor="end" style="font-size:14px;font-weight:700;fill:${ser.c}">${ser.n} ${ser.d[ser.d.length - 1]}%</text>`;
         });
-        s += `<line class="pub-vline" x1="${m.l}" y1="${m.t}" x2="${m.l}" y2="${H - m.b}" stroke="var(--gy-ink-soft)" stroke-width="1" stroke-dasharray="4 3" opacity="0"/>`;
+        s += `<line class="pub-vline" x1="${m.l}" y1="${m.t}" x2="${m.l}" y2="${H - m.b}" stroke="var(--gooey-ink-soft)" stroke-width="1" stroke-dasharray="4 3" opacity="0"/>`;
         s += `<rect class="pub-hit" x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}" fill="transparent"/>`;
         svg.innerHTML = s;
         const hit = svg.querySelector(".pub-hit");
@@ -4546,7 +4546,7 @@
         const titleH = mobile ? 34 : 32;
         const rowGap = mobile ? 8 : 7;
         const H = titleH + entries.length * (rowH + rowGap) + 6;
-        let s = `<text x="0" y="17" style="font-size:15px;fill:var(--gy-ink)"><tspan font-weight="700">${bench.name}</tspan><tspan dx="8" style="font-size:${fontSize}px;fill:var(--gy-ink-soft)">${bench.subtitle}</tspan></text>`;
+        let s = `<text x="0" y="17" style="font-size:15px;fill:var(--gooey-ink)"><tspan font-weight="700">${bench.name}</tspan><tspan dx="8" style="font-size:${fontSize}px;fill:var(--gooey-ink-soft)">${bench.subtitle}</tspan></text>`;
         entries.forEach((e, i) => {
           const y = titleH + i * (rowH + rowGap);
           const norm = e.score / max;
@@ -4554,9 +4554,9 @@
           const fmt = isElo ? e.score : `${e.score}%`;
           const barY = y + (rowH - barH) / 2;
           const textY = y + (mobile ? 18 : 17);
-          s += `<text x="0" y="${textY}" style="font-size:${fontSize}px;font-weight:${e.hl ? 700 : 500};fill:var(--gy-ink)">${e.label}</text>`;
+          s += `<text x="0" y="${textY}" style="font-size:${fontSize}px;font-weight:${e.hl ? 700 : 500};fill:var(--gooey-ink)">${e.label}</text>`;
           s += `<rect class="barseg" data-model="${e.k}" x="${barX}" y="${barY}" width="${w}" height="${barH}" rx="3" fill="${e.c}" fill-opacity="${e.hl ? 0.95 : 0.82}"/>`;
-          s += `<text x="${barX + w + 6}" y="${textY}" style="font-size:${fontSize}px;font-weight:${e.hl ? 700 : 400};fill:var(--gy-ink)">${fmt}</text>`;
+          s += `<text x="${barX + w + 6}" y="${textY}" style="font-size:${fontSize}px;font-weight:${e.hl ? 700 : 400};fill:var(--gooey-ink)">${fmt}</text>`;
         });
         svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
         svg.innerHTML = s;
@@ -4702,25 +4702,25 @@
           const y = py(v);
           s += `<line x1="${m.l}" y1="${y}" x2="${W - m.r}" y2="${y}" stroke="rgba(10,16,33,0.08)" stroke-width="1" stroke-dasharray="3 4"/>`;
           if (v % 10 === 0 || v === 5) {
-            s += `<text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end" style="font-size:13.5px;fill:var(--gy-ink-soft)">${v}</text>`;
+            s += `<text class="tick" x="${m.l - 8}" y="${y + 4}" text-anchor="end" style="font-size:13.5px;fill:var(--gooey-ink-soft)">${v}</text>`;
           }
         }
         for (let v = 0.3; v <= 0.8; v += 0.1) {
           const x = px(v);
           s += `<line x1="${x}" y1="${m.t}" x2="${x}" y2="${H - m.b}" stroke="rgba(10,16,33,0.08)" stroke-width="1" stroke-dasharray="3 4"/>`;
-          s += `<text class="tick" x="${x}" y="${H - m.b + 18}" text-anchor="middle" style="font-size:13.5px;fill:var(--gy-ink-soft)">${v.toFixed(1)}</text>`;
+          s += `<text class="tick" x="${x}" y="${H - m.b + 18}" text-anchor="middle" style="font-size:13.5px;fill:var(--gooey-ink-soft)">${v.toFixed(1)}</text>`;
         }
-        s += `<text x="${m.l + plotW / 2}" y="${H - 8}" text-anchor="middle" style="font-size:13.5px;font-weight:600;fill:var(--gy-ink)">🧠 Accuracy (mean)</text>`;
+        s += `<text x="${m.l + plotW / 2}" y="${H - 8}" text-anchor="middle" style="font-size:13.5px;font-weight:600;fill:var(--gooey-ink)">🧠 Accuracy (mean)</text>`;
         const brandLineY = H - 8;
         const brandWordH = 16;
         const brandWordW = (550 / 102) * brandWordH;
         const brandImgX = W - m.r - brandWordW;
         const brandImgY = brandLineY - brandWordH + 1;
-        s += `<text x="${brandImgX - 5}" y="${brandLineY}" text-anchor="end" style="font-size:12px;fill:var(--gy-ink)">©</text>`;
+        s += `<text x="${brandImgX - 5}" y="${brandLineY}" text-anchor="end" style="font-size:12px;fill:var(--gooey-ink)">©</text>`;
         s += `<image class="hausa-scatter-brand-logo" href="assets/gooey-wordmark.png" x="${brandImgX}" y="${brandImgY}" width="${brandWordW}" height="${brandWordH}" aria-label="Gooey.AI"/>`;
-        s += `<text x="${W - m.r - 10}" y="${m.t + plotH - 10}" text-anchor="end" style="font-size:13.5px;fill:var(--gy-ink-soft)">More accurate →</text>`;
-        s += `<text transform="translate(16 ${m.t + plotH / 2}) rotate(-90)" text-anchor="middle" style="font-size:13.5px;font-weight:600;fill:var(--gy-ink)">🐇 Latency (median)</text>`;
-        s += `<text x="${m.l + 10}" y="${m.t + 18}" style="font-size:13.5px;fill:var(--gy-ink-soft)">↓ Lower is better</text>`;
+        s += `<text x="${W - m.r - 10}" y="${m.t + plotH - 10}" text-anchor="end" style="font-size:13.5px;fill:var(--gooey-ink-soft)">More accurate →</text>`;
+        s += `<text transform="translate(16 ${m.t + plotH / 2}) rotate(-90)" text-anchor="middle" style="font-size:13.5px;font-weight:600;fill:var(--gooey-ink)">🐇 Latency (median)</text>`;
+        s += `<text x="${m.l + 10}" y="${m.t + 18}" style="font-size:13.5px;fill:var(--gooey-ink-soft)">↓ Lower is better</text>`;
         let defs = "";
         HAUSA_MODELS.forEach((d) => {
           const { lx, ly, cx, cy } = logoBox(d);
@@ -4731,7 +4731,7 @@
           const iy = ly + pad;
           defs += `<clipPath id="${clipId}"><rect x="${lx}" y="${ly}" width="${logoSize}" height="${logoSize}" rx="${logoRx}"/></clipPath>`;
           s += `<g class="dot-hit" data-id="${d.id}">`;
-          s += `<rect class="dot-box" x="${lx}" y="${ly}" width="${logoSize}" height="${logoSize}" rx="${logoRx}" fill="#fff" stroke="var(--gy-line-soft)" stroke-width="1"/>`;
+          s += `<rect class="dot-box" x="${lx}" y="${ly}" width="${logoSize}" height="${logoSize}" rx="${logoRx}" fill="#fff" stroke="var(--gooey-line-soft)" stroke-width="1"/>`;
           s += `<g clip-path="url(#${clipId})">`;
           if (d.logoPath) {
             s += `<svg class="dot-logo" x="${ix}" y="${iy}" width="${inner}" height="${inner}" viewBox="${d.logoViewBox || "0 0 32 32"}"><path d="${d.logoPath}" fill="#76B900"/></svg>`;
@@ -4749,7 +4749,7 @@
             const bx = cx - bw / 2;
             const by = cy + logoR + 6;
             s += `<rect x="${bx}" y="${by}" width="${bw}" height="22" rx="11" fill="#E8F6F4" stroke="#99D5CC" stroke-width="1"/>`;
-            s += `<text x="${bx + badgePadL}" y="${by + 15}" style="font-size:13.5px;font-weight:600;fill:var(--gy-teal-700)">${badgeLabel}</text>`;
+            s += `<text x="${bx + badgePadL}" y="${by + 15}" style="font-size:13.5px;font-weight:600;fill:var(--gooey-teal-700)">${badgeLabel}</text>`;
           }
           s += `</g>`;
         });
@@ -4762,14 +4762,14 @@
               `<b>${d.label}</b><div class="tt-row"><span class="tt-k">Accuracy</span><span>${d.accuracy.toFixed(2)}</span></div><div class="tt-row"><span class="tt-k">Latency</span><span>${d.latency.toFixed(2)}</span></div>`,
               e,
             );
-            g.querySelector(".dot-box")?.setAttribute("stroke", "var(--gy-teal-700)");
+            g.querySelector(".dot-box")?.setAttribute("stroke", "var(--gooey-teal-700)");
           });
           g.addEventListener("mousemove", moveTip);
           g.addEventListener("mouseleave", () => {
             hideTip();
             g.querySelector(".dot-box")?.setAttribute(
               "stroke",
-              "var(--gy-line-soft)",
+              "var(--gooey-line-soft)",
             );
           });
         });
@@ -4790,8 +4790,8 @@
         CLAUDE.forEach((row, gi) => {
           const gy = m.t + gi * gh;
           const isElo = row.unit === "elo";
-          s += `<text x="0" y="${gy + 13}" style="font-size:12.5px;font-weight:600;fill:var(--gy-ink)">${row.bench}</text>`;
-          s += `<text x="0" y="${gy + 27}" style="font-size:12px;fill:var(--gy-ink-soft)">${row.set}</text>`;
+          s += `<text x="0" y="${gy + 13}" style="font-size:12.5px;font-weight:600;fill:var(--gooey-ink)">${row.bench}</text>`;
+          s += `<text x="0" y="${gy + 27}" style="font-size:12px;fill:var(--gooey-ink-soft)">${row.set}</text>`;
           CLAUDE_COLS.forEach((col, ci) => {
             const raw = row.v[col.k];
             const norm = isElo ? raw / eloMax : raw / 100;
@@ -4799,7 +4799,7 @@
             const by = gy + 34 + ci * ((gh - 40) / 4);
             const bh = (gh - 40) / 4 - 3;
             s += `<rect class="barseg" data-g="${gi}" data-c="${ci}" x="120" y="${by}" width="${w}" height="${bh}" rx="2.5" fill="${col.c}" fill-opacity="${col.hl ? 0.95 : 0.8}"/>`;
-            s += `<text x="${120 + w + 5}" y="${by + bh - 1}" style="font-size:12px;font-weight:${col.hl ? 700 : 400};fill:var(--gy-ink)">${isElo ? raw : raw + "%"}</text>`;
+            s += `<text x="${120 + w + 5}" y="${by + bh - 1}" style="font-size:12px;font-weight:${col.hl ? 700 : 400};fill:var(--gooey-ink)">${isElo ? raw : raw + "%"}</text>`;
           });
         });
         svg.innerHTML = s;
