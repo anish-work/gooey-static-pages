@@ -40,6 +40,8 @@ jobs:
           fi
       - name: Check header/button consistency across pages
         run: python3 scripts/check_site_header.py
+      - name: Check Astro pages use the --gooey-* design tokens
+        run: python3 scripts/check_tokens.py
       - name: Check language pages match their template
         run: python3 scripts/check_language_pages.py
       - name: Test shared language FAQ generation

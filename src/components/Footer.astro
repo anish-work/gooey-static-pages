@@ -25,10 +25,10 @@ const { note } = Astro.props;
   /* Lines up with the page's own content column: --maxw is set per page; 1016px is sovereignty's footer column. */
   .site-footer-inner { width: min(var(--maxw, 1016px), calc(100% - 2 * var(--pad-x))); margin: 0 auto; padding: 54px 0 64px; }
   /* The note wraps below the logo when the two don't fit on one line (phones). */
-  .foot-brand { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--gooey-line-soft); }
+  .foot-brand { display: flex; flex-wrap: wrap; align-items: center; gap: var(--gooey-space-3); margin-top: 32px; padding-top: 22px; border-top: 1px solid var(--gooey-line-soft); }
   .foot-brand a { flex: none; }
   /* Without acknowledgements above it, the brand row needs no divider of its own. */
   .foot-brand:first-child { margin-top: 0; padding-top: 0; border-top: 0; }
   .foot-brand img { display: block; height: 24px; width: auto; }
-  .foot-brand span { font-size: 13px; color: var(--gooey-ink-soft); }
+  .foot-brand span { font-size: var(--gooey-text-sm); color: var(--gooey-ink-soft); }
 </style>
