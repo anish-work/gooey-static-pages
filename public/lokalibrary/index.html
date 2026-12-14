@@ -50,23 +50,23 @@
 
       /* Tokens lifted from the Gooey.AI design system (colors_and_type.css) */
       :root {
-        --gy-ink: rgb(10, 16, 33);
-        --gy-ink-muted: rgb(75, 88, 122);
-        --gy-ink-soft: rgb(90, 98, 117);
-        --gy-ink-meta: rgb(99, 99, 99);
-        --gy-white: rgb(255, 255, 255);
-        --gy-surface-50: rgb(251, 250, 248);
-        --gy-surface-100: rgb(247, 245, 242);
-        --gy-surface-200: rgb(241, 238, 234);
-        --gy-surface-300: rgb(235, 231, 226);
-        --gy-line: rgb(217, 217, 217);
-        --gy-line-soft: rgb(230, 230, 230);
-        --gy-line-strong: rgb(185, 185, 185);
-        --gy-teal-700: #00998a;
-        --gy-font-sans:
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-soft: rgb(90, 98, 117);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: rgb(255, 255, 255);
+        --gooey-surface-50: rgb(251, 250, 248);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-surface-200: rgb(241, 238, 234);
+        --gooey-surface-300: rgb(235, 231, 226);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-line-strong: rgb(185, 185, 185);
+        --gooey-teal-700: #00998a;
+        --gooey-font-ui:
           "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
           sans-serif;
-        --gy-font-serif:
+        --gooey-font-heading:
           "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
 
         /* the design's container rhythm */
@@ -90,16 +90,16 @@
         padding: 0;
       }
       body {
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        font-family: var(--gy-font-sans);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font-family: var(--gooey-font-ui);
         -webkit-font-smoothing: antialiased;
       }
       img {
         max-width: 100%;
       }
       a {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         text-decoration: none;
       }
       a:hover {
@@ -108,7 +108,7 @@
       a:focus-visible,
       button:focus-visible,
       [tabindex]:focus-visible {
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .skip-link {
@@ -117,8 +117,8 @@
         top: -48px;
         z-index: 100;
         padding: 8px 16px;
-        background: var(--gy-ink);
-        color: var(--gy-white);
+        background: var(--gooey-ink);
+        color: var(--gooey-white);
         border-radius: 8px;
         font-size: 14px;
         text-decoration: none;
@@ -126,7 +126,7 @@
       }
       .skip-link:focus-visible {
         top: 8px;
-        outline: 2px solid var(--gy-teal-700);
+        outline: 2px solid var(--gooey-teal-700);
         outline-offset: 2px;
       }
       .hero-lede a,
@@ -149,7 +149,7 @@
         display: block;
         height: 100%;
         width: 0;
-        background: var(--gy-teal-700);
+        background: var(--gooey-teal-700);
         transition: width 90ms linear;
       }
 
@@ -167,9 +167,10 @@
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
+        flex: none;
         display: flex;
         align-items: center;
       }
@@ -179,7 +180,7 @@
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -191,29 +192,31 @@
       .site-header.scrolled .h-title {
         opacity: 1;
       }
+      /* Block, not flex, so a long signed-in name ends in an ellipsis instead of squashing the logo. */
       .site-header .login-btn {
         margin-left: auto;
-        flex: none;
-        display: inline-flex;
-        align-items: center;
+        min-width: 0;
+        display: block;
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
         text-decoration: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition:
           border-color 0.15s ease,
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
 
@@ -224,10 +227,10 @@
         padding: var(--pad-y) var(--pad-x);
       }
       section {
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       h2.sec-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: clamp(26px, 3.4vw, 32px);
         line-height: 110%;
@@ -260,16 +263,16 @@
         font-weight: 600;
         letter-spacing: 0.04em;
         text-transform: uppercase;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         margin-bottom: 18px;
       }
       .hero-dek {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-style: italic;
         font-weight: 400;
         font-size: clamp(19px, 2vw, 22px);
         line-height: 140%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         margin: 0 0 18px;
         max-width: 52ch;
         text-wrap: pretty;
@@ -278,7 +281,7 @@
         margin: 0;
         font-size: clamp(16px, 1.4vw, 17px);
         line-height: 160%;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         max-width: 68ch;
         text-wrap: pretty;
       }
@@ -297,7 +300,7 @@
         text-wrap: pretty;
       }
       .prose.muted {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .prose.wide {
         max-width: 100ch;
@@ -332,12 +335,12 @@
         object-fit: cover;
         display: block;
         border-radius: 16px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       .gallery figcaption {
         font-size: 13px;
         line-height: 150%;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       @media (max-width: 900px) {
         .overview-grid {
@@ -356,7 +359,7 @@
         gap: 10px;
         font-size: 16px;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         max-width: 70ch;
       }
 
@@ -376,9 +379,9 @@
         font-weight: 500;
         padding: 8px 14px;
         border-radius: 32px;
-        border: 1px solid var(--gy-line);
-        color: var(--gy-ink-muted);
-        background: var(--gy-surface-50);
+        border: 1px solid var(--gooey-line-default);
+        color: var(--gooey-ink-muted);
+        background: var(--gooey-surface-50);
       }
 
       /* ---------- stat band ---------- */
@@ -393,13 +396,13 @@
         flex-direction: column;
         gap: 4px;
         padding: 18px 20px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .stats .k {
         font-size: 13px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .stats b {
         font-size: clamp(24px, 2.6vw, 30px);
@@ -407,11 +410,11 @@
         line-height: 120%;
       }
       .stats > div:first-child b {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .stats small {
         font-size: 13px;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* ---------- cards (aims / partners / outputs) ---------- */
@@ -426,16 +429,16 @@
         flex-direction: column;
         gap: 12px;
         padding: 22px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
       }
       .cards .ic {
         font-size: 24px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         line-height: 1;
       }
       .cards h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 18px;
         line-height: 130%;
@@ -445,7 +448,7 @@
         margin: 0;
         font-size: 14px;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         text-wrap: pretty;
       }
       .cards img.plogo {
@@ -456,10 +459,10 @@
         align-self: flex-start;
       }
       .cards .bignum {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: clamp(28px, 3vw, 34px);
         line-height: 110%;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
 
       /* ---------- steps ---------- */
@@ -469,26 +472,26 @@
         padding: 0;
         display: flex;
         flex-direction: column;
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       ol.steps > li {
         display: grid;
         grid-template-columns: 56px minmax(0, 1fr);
         gap: clamp(12px, 3vw, 24px);
         padding: 28px 0;
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       ol.steps > li:last-child {
         border-bottom: 0;
         padding-bottom: 0;
       }
       .step-n {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 22px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .steps h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 19px;
         margin: 0 0 8px;
@@ -497,7 +500,7 @@
         margin: 0;
         font-size: 15px;
         line-height: 155%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
         text-wrap: pretty;
       }
 
@@ -515,33 +518,33 @@
         gap: 10px;
         padding: 28px;
         border-radius: 20px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       .cta-card.primary {
-        background: var(--gy-ink);
-        border-color: var(--gy-ink);
+        background: var(--gooey-ink);
+        border-color: var(--gooey-ink);
       }
       .cta-card .ic {
         font-size: 22px;
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       .cta-card.primary .ic {
         color: #7fe7db;
       }
       .cta-card h3 {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         font-size: 19px;
         margin: 4px 0 0;
       }
       .cta-card.primary h3 {
-        color: var(--gy-white);
+        color: var(--gooey-white);
       }
       .cta-card p {
         margin: 0;
         font-size: 14px;
         line-height: 155%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .cta-card.primary p {
         color: rgba(255, 255, 255, 0.7);
@@ -555,7 +558,7 @@
         font-weight: 600;
         padding: 10px 20px;
         border-radius: 32px;
-        background: var(--gy-ink);
+        background: var(--gooey-ink);
         color: #fff;
         margin-top: 6px;
       }
@@ -572,7 +575,7 @@
         gap: 16px;
         flex-wrap: wrap;
         padding: 28px var(--pad-x);
-        background: var(--gy-surface-50);
+        background: var(--gooey-surface-50);
       }
       .site-footer .flogo {
         height: 20px;
@@ -581,10 +584,10 @@
       }
       .site-footer small {
         font-size: 13px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       .site-footer a {
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
 
       /* ---------- scroll reveal ---------- */
@@ -625,7 +628,7 @@
     <div class="progress"><i id="progbar"></i></div>
     <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">LokaLibrary</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>

@@ -16,7 +16,7 @@ when the PR is open and wait for my review.
 
 ## 1. Goal
 
-- One `Header`, one `Footer` and one global stylesheet built on the `--gy-*` tokens, used by every page.
+- One `Header`, one `Footer` and one global stylesheet built on the `--gooey-*` tokens, used by every page.
 - Page content kept in Markdown and data files wherever the page's shape allows, so editing copy doesn't mean editing
   a 2,000-line HTML file.
 - Built with Astro, still hosted on Cloudflare Pages, still served through the gooey.ai proxy.
@@ -105,7 +105,7 @@ Python that writes into hand-written pages or next to them today:
 - **Footer:** no shared source, and three designs. `site-footer` with an acknowledgement block (sovereignty,
   language-evaluation); with a logo link (ecocost, lokalibrary); with the wordmark (digital-public-good); research has
   none. Generated pages use their own `page-footer` from the templates.
-- **Tokens:** every hand-written page defines `--gy-*` tokens in its own `:root`. Only 10 `--gy-*` tokens appear on
+- **Tokens:** every hand-written page defines `--gooey-*` tokens in its own `:root`. Only 10 `--gooey-*` tokens appear on
   all six pages (`font-sans`, `font-serif`, `ink`, `ink-muted`, `line`, `line-soft`, `line-strong`, `surface-50`,
   `surface-100`, `white`), plus the header's `--pad-x` and `--site-header-h`. Conflicts: `--maxw` is 1120px on some
   pages and 1320px on others; some colours are written as `#fff` on one page and `rgb(255,255,255)` on another.
@@ -167,7 +167,7 @@ Phase 0 settles them.
    screenshot; document what was done.
 3. **`scripts/compare_tree.py`.** Compares the files the site serves on `master` with `dist/`, by path and content
    hash. It prints added, removed and changed files, ignoring repo-only files (`scripts/`, `docs/`, `.github/`,
-   root `*.md`, `language/_src/`, `node_modules/`).
+   root `*.md`, `language/_src/`, `node_modules/`). CI ran it in Phase 1 only (Phase 2 decision 7).
 
 ## 6. Phases
 
@@ -212,7 +212,7 @@ changes, and the CI diff.
 
 **Goal:** the shared building blocks exist, and one page proves them.
 
-- `src/styles/tokens.css`: every `--gy-*` token used by the six pages. Also take an inventory of the tokens in the
+- `src/styles/tokens.css`: every `--gooey-*` token used by the six pages. Also take an inventory of the tokens in the
   generated pages' CSS (`language/assets/*.css`, the paper pages' inline CSS), so each conflict is decided once, not
   again in Phase 7; generated pages don't switch to `tokens.css` until Phase 7. List every conflict for the
   maintainer, with the pages on each side and a proposal (for example `--maxw` as a per-template setting, not a
@@ -235,6 +235,32 @@ changes, and the CI diff.
   now provide).
 
 **Maintainer decisions:** footer design; each token conflict.
+
+**Decided in Phase 2:**
+
+1. **Footer:** one design on every page: sovereignty's layout (an optional acknowledgements block, then a brand row),
+   with the robot-beside-wordmark logo in the brand row. `Footer.astro` takes the text after "© 2026 Gooey.AI —" as a
+   prop and the acknowledgements as its slot. **The header uses the same logo** on every page that has it,
+   `assets/gooey-logo-horizontal.png` next to each page (it was the stacked `gooey-logo.png`). Share cards keep the
+   stacked logo, so no `og:image` URL changes.
+2. **Tokens:** every `--gooey-*` token is in `src/styles/tokens.css`, including those only one page uses. Open for the
+   designer, before Phase 7: `--gooey-blue` and `--gooey-blue-soft` are sovereignty's `#789ed6` and `#b8d4ee` there, but
+   `language/assets/language-page.css` uses the same names for the brand indigo `#2f2db5` and `#f0efff`.
+3. **Greys on the generated pages:** in Phase 7 they adopt the shared values: `--gooey-ink-muted` `#4b587a` (was
+   `#565a66`), `--gooey-ink-soft` `#5a6275` (`#717580`), `--gooey-surface-50` `#fbfaf8` (`#fafafa`), `--gooey-surface-200`
+   `#f1eeea` (`#ededed`), `--gooey-line-default` `#d9d9d9` (`#d1d3d9`), `--gooey-line-soft` `#e6e6e6` (`#e0e1e5`).
+4. **`--maxw`** stays in each page's own `:root` (1320px on most pages, 1120px on digital-public-good, 1032px on
+   language pages).
+5. **Inter** loads `400;500;600;700` on every page, so text that asked for 700 where it wasn't loaded gets bolder.
+6. **CSS is inlined** into each page (`build.inlineStylesheets: 'always'`), as the hand-written pages always were. Images
+   a component imports (the footer logo) and the shared Domine font are root-absolute (`/_astro/`, `/fonts/`); through
+   the proxy they resolve against the `<base href>` origin, `pages.dev`.
+7. **`compare_tree.py` leaves CI** after Phase 1: every later phase changes served files on purpose. It stays a local
+   tool whose output goes in each PR's evidence.
+8. **The tokens are gooey-server's.** They were renamed from `--gy-*` to the main app's `--gooey-*` names on every page,
+   and `tokens.css` holds the server's whole set. Where the two disagree, this repo's value stays, marked "open", until
+   the team decides; `docs/design-tokens.md` lists each one. `scripts/check_tokens.py` (in CI) fails on raw values in
+   `src/`, so each page that moves to Astro in a later phase moves onto the tokens too.
 
 **Done when:** `digital-public-good` matches `master` in the comparison except for listed intended differences, and
 everything from Phase 1 still passes.
@@ -320,7 +346,8 @@ Work on `master` (Astro is live), one PR per page kind: language → ai-agent �
   JSON, or move to TypeScript. Propose which, with the trade-offs, before porting.
 - Share images (`build_og_images.py`) stay in Python unless there's a reason to move them.
 - **Maintainer decision before porting:** whether generated pages switch to the shared `tokens.css`, global CSS and
-  Footer. The tokens and global CSS are invisible where the values already match. The footer is a visible change:
+  Footer. The tokens and global CSS are invisible where the values already match (the greys are decided, and
+  `--gooey-blue` is with the designer: Phase 2 decisions 2 and 3). The footer is a visible change:
   language pages have a `page-footer` with the language list, and paper pages have no footer or Login link. Show
   screenshots of the options.
 - CTA click tracking must survive: check through the proxy imitation that `language-links.js` still calls `gtag`.

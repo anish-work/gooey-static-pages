@@ -8,12 +8,15 @@ Each hand-written page is a folder in `public/` (`public/sovereignty/`,
 framework and pages are edited directly, but the site is built: `npm run build`
 (Astro; Node version in `.nvmrc`) copies `public/` into `dist/` as it is and adds
 the generated `language/` and `models/` folders, which stay at the repo root.
-The move to Astro is planned in `docs/astro-migration.md`.
+The move to Astro is planned in `docs/astro-migration.md`. Pages already moved
+(so far `digital-public-good`) are `src/pages/<name>/index.astro`, built on
+`src/layouts/BaseLayout.astro`; their images and other assets stay in
+`public/<name>/`.
 
 Checks of what the site serves read `dist/`, so run `npm ci` once, then
 `npm run build` before running them.
 
-Six things have already gone wrong once in this repo and are easy to get
+Seven things have already gone wrong once in this repo and are easy to get
 wrong again, so they're enforced by scripts instead of just written down
 here:
 
@@ -101,19 +104,20 @@ shape, button color). `scripts/site_header.py` is now the single canonical
 copy of that header's HTML and CSS. Every page still embeds its own literal
 copy — there's no shared include, because each page is served standalone
 through the gooey.ai proxy — but the copies must be byte-identical (aside
-from each page's own `<span class="h-title">` text).
+from each page's own `<span class="h-title">` text). Pages built with Astro
+get it from `src/components/Header.astro` (through `BaseLayout`), whose
+markup and CSS must equal `site_header.py`'s.
 
-**Adding a new top-level page** (`public/<name>/index.html`)**:** copy `HEADER_HTML`/`HEADER_CSS` from
-`scripts/site_header.py` into the new page verbatim (substituting the
-page's title), give the page's `:root` a `--pad-x: clamp(20px, 4vw, 60px);`
-and `--site-header-h: 60px;`, wire up a scroll listener that toggles
-`.scrolled` on `#siteHeader` (see the comment at the bottom of
-`scripts/site_header.py` for the four-line version), and add the page to
-`PAGES` in that same file.
+**Adding a new top-level page:** create `src/pages/<name>/index.astro` on
+`BaseLayout` (see `src/pages/digital-public-good/index.astro`): it brings the
+header, its scroll listener, the footer, the tokens and the SEO tags. Put the
+page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`,
+which the header and footer load relative to the page. Add the page to `PAGES` in
+`scripts/site_header.py`.
 
 **Changing the header design on purpose:** edit `HEADER_CSS`/`HEADER_HTML`
-in `scripts/site_header.py` first, then paste the result into every page
-listed in `PAGES`.
+in `scripts/site_header.py` and in `src/components/Header.astro`, then paste
+the result into every other page listed in `PAGES`.
 
 Either way, verify with:
 
@@ -174,7 +178,7 @@ Each model has a page per language (`models/<model-slug>/<language-slug>/`, e.g.
 `models/gpt-5-6-sol/kinyarwanda/`), generated from `language/_src/model.tmpl` and
 `language/_src/models.json` (maker, open weights, hosting regions, optional previous version) plus the
 language's data, with `language/assets/language-model.{css,js}`. `models/` is its own top-level route, so it needs
-`models/assets/gooey-logo.png` for the shared header, and gooey.ai must proxy it like `language`.
+`models/assets/gooey-logo-horizontal.png` for the shared header, and gooey.ai must proxy it like `language`.
 A model page's "What changed since <previous model>" section (`language/_src/model-changed.tmpl`) appears only when
 `models.json` lists the model it replaced (`replaces`) and an archived snapshot of the language (`page.json`
 `archive`) ran that model on the same questions; otherwise it is left out. See the docstring of
@@ -226,7 +230,9 @@ most 60 characters, descriptions of 120-155, and a share card rendered from the 
 - **Generated pages** (`/language`, `/models`, `/research/papers`) get them from their builders (see section 5).
 - **Hand-written pages** keep their HTML, but the block of tags at the top of `<head>`, between
   `<!-- SEO: generated ... -->` and `<!-- /SEO -->`, is written from `scripts/static_seo.json`. Edit the JSON, not
-  the block. **A new top-level page must get an entry there**; the check fails until it has one.
+  the block. **A new top-level page must get an entry there**; the check fails until it has one. A page built with
+  Astro has no block to edit: `build_static_seo.py` writes its tags to `src/data/seo.json`, and
+  `src/components/Seo.astro` renders them.
 
 After changing a page's entry, title, numbers or share picture:
 
@@ -247,6 +253,38 @@ page**; CI fails (`--check`) if it is stale,
 or if a page's canonical URL is missing or doesn't match its folder. gooey.ai's own sitemap belongs to the Gooey
 app (gooey-server), which should list this file.
 
+## 7. Every colour, font, size and space comes from a design token
+
+The design system is gooey-server's: the `--gooey-*` tokens of the main Gooey.AI app. `src/styles/tokens.css` holds the
+same set under the same names; `docs/design-tokens.md` says where the two still differ. Pages drifted apart when each
+wrote its own hex values and pixel sizes, so whenever you write or change CSS:
+
+- **Use a `--gooey-*` token for every colour, font family, font size, font weight, line height, letter spacing, border
+  radius and spacing** (margin, padding, gap, inset, top/right/bottom/left): `color: var(--gooey-ink)`,
+  `gap: var(--gooey-space-3)`, `font-size: var(--gooey-text-md)`, `font-weight: var(--gooey-weight-semibold)`,
+  `line-height: var(--gooey-leading-tight)`, `border-radius: var(--gooey-radius-xs)`. Never a hex, `rgb()`,
+  `hsl()`, colour name, or a px/rem/em value for any of those. `0`, `auto` and percentages are fine.
+- **If no token fits, stop and ask.** Don't write the raw value, don't round to the nearest token without saying so,
+  and don't add a token on your own. Say which token is closest and what the design asked for.
+- **Don't invent or redefine tokens.** A token is added to `tokens.css` only once the team agrees: with gooey-server's
+  exact name and value if the server has it, otherwise in the file's "only on these pages" block and in
+  `docs/design-tokens.md`. A page never redefines a token (`:root { --gooey-ink: ... }`) or keeps a scale of its own
+  (`--space-2: 8px`). It may alias a token for a role (`--text-primary: var(--gooey-ink)`) and keep layout values
+  the server has no token for (`--maxw`, `--section-space`; the list is `LAYOUT` in `scripts/check_tokens.py`).
+- **Don't resolve an "open" token yourself.** Where gooey-server and this repo disagree, `tokens.css` keeps this
+  repo's value and says "open"; the decision is the team's.
+- Widths, heights, border widths, breakpoints and durations aren't tokens.
+
+```bash
+python3 scripts/check_tokens.py
+```
+
+It checks every `<style>` block and `style=""` in `src/` (no build needed), and fails on a raw value or on a
+`var(--gooey-*)` that `tokens.css` doesn't define. It skips `Header.astro`, whose CSS must equal `site_header.py`'s
+(section 4). The hand-written and generated pages aren't on tokens yet and aren't checked: when you edit one, use
+the tokens its own `:root` already defines and add no new raw values. A value with no token goes in the script's
+`EXCEPTIONS`, with its reason, only after the team has decided it. This runs in CI on every PR.
+
 ## Before opening a PR for a new or edited page
 
 1. Before making any change, run `git status` and `git pull --ff-only` as
@@ -255,12 +293,13 @@ app (gooey-server), which should list this file.
 3. `python3 scripts/check_route_clashes.py`
 4. `python3 scripts/check_links.py --base origin/master`
 5. `python3 scripts/check_site_header.py` (if the page has the shared header)
+   `python3 scripts/check_tokens.py` (any change to CSS under `src/`)
    `python3 scripts/check_language_pages.py` and `python3 scripts/test_language_faq.py`
    (for `/language/<name>` pages, or any change to `language/_src/` or `scripts/language_faq.py`)
    `python3 scripts/build_static_seo.py --check`, `python3 scripts/check_og_images.py` and
    `python3 scripts/build_sitemap.py --check` (every page)
-   `python3 scripts/compare_tree.py` and `node scripts/compare_pages.mjs --check-only` (CI runs both during the
-   migration; see `docs/astro-migration.md`, section 5)
+   `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
+   section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
 6. Actually load the page in a browser and check it — these scripts catch
    drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
    gooey.ai does.

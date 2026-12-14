@@ -152,18 +152,18 @@ STYLE = """
         font-display: swap;
       }
       :root {
-        --gy-ink: rgb(10, 16, 33);
-        --gy-ink-muted: rgb(75, 88, 122);
-        --gy-ink-meta: rgb(99, 99, 99);
-        --gy-white: rgb(255, 255, 255);
-        --gy-surface-100: rgb(247, 245, 242);
-        --gy-line: rgb(217, 217, 217);
-        --gy-line-soft: rgb(230, 230, 230);
-        --gy-teal-700: #00998a;
-        --gy-font-sans:
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: rgb(255, 255, 255);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-teal-700: #00998a;
+        --gooey-font-ui:
           "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
           sans-serif;
-        --gy-font-serif:
+        --gooey-font-heading:
           "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
       }
       *,
@@ -180,9 +180,9 @@ STYLE = """
         padding: 0;
       }
       body {
-        background: var(--gy-white);
-        color: var(--gy-ink);
-        font-family: var(--gy-font-serif);
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font-family: var(--gooey-font-heading);
         font-weight: 400;
         -webkit-font-smoothing: antialiased;
       }
@@ -191,7 +191,7 @@ STYLE = """
         display: block;
       }
       a {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
         text-decoration: none;
       }
       a:hover {
@@ -200,8 +200,8 @@ STYLE = """
 
       /* ---------- top bar ---------- */
       .topbar {
-        border-bottom: 1px solid var(--gy-line-soft);
-        background: var(--gy-white);
+        border-bottom: 1px solid var(--gooey-line-soft);
+        background: var(--gooey-white);
         position: sticky;
         top: 0;
         z-index: 5;
@@ -214,7 +214,7 @@ STYLE = """
         align-items: center;
         justify-content: space-between;
         gap: 16px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 14px;
       }
       .back {
@@ -224,12 +224,12 @@ STYLE = """
         padding: 7px 12px;
         margin-left: -12px;
         border-radius: 8px;
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         font-weight: 500;
         background: transparent;
       }
       .back:hover {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
       .back i {
@@ -239,10 +239,10 @@ STYLE = """
         display: flex;
         align-items: center;
         gap: 8px;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       .topbar-right .sep {
-        color: var(--gy-line);
+        color: var(--gooey-line-default);
       }
       .topbar-right .pdf {
         display: inline-flex;
@@ -253,10 +253,10 @@ STYLE = """
         border-radius: 8px;
         font-size: 13px;
         font-weight: 500;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       .topbar-right .pdf:hover {
-        background: var(--gy-surface-100);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
 
@@ -276,10 +276,10 @@ STYLE = """
         display: flex;
         flex-direction: column;
         gap: 12px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         line-height: 140%;
-        border-right: 1px solid var(--gy-line-soft);
+        border-right: 1px solid var(--gooey-line-soft);
         padding-right: 20px;
       }
       nav.toc .toc-label {
@@ -287,14 +287,14 @@ STYLE = """
         font-weight: 500;
         letter-spacing: 0.06em;
         text-transform: uppercase;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
       nav.toc a {
-        color: var(--gy-ink);
+        color: var(--gooey-ink);
         text-wrap: pretty;
       }
       nav.toc a.active {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
       article {
         max-width: 760px;
@@ -321,7 +321,7 @@ STYLE = """
         display: flex;
         flex-wrap: wrap;
         gap: 8px 28px;
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 14px;
         line-height: 150%;
       }
@@ -330,13 +330,13 @@ STYLE = """
         flex-direction: column;
       }
       .authors .affil {
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
 
       /* ---------- abstract ---------- */
       .abstract {
-        background: var(--gy-surface-100);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-surface-100);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
         padding: clamp(20px, 3vw, 28px);
         display: flex;
@@ -345,12 +345,12 @@ STYLE = """
         margin-bottom: clamp(28px, 4vw, 40px);
       }
       .abstract h2 {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 11px;
         font-weight: 500;
         letter-spacing: 0.08em;
         text-transform: uppercase;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         margin: 0;
       }
       .abstract p {
@@ -364,21 +364,21 @@ STYLE = """
         flex-direction: column;
         gap: 10px;
         padding-top: 14px;
-        border-top: 1px solid var(--gy-line-soft);
-        font-family: var(--gy-font-sans);
+        border-top: 1px solid var(--gooey-line-soft);
+        font-family: var(--gooey-font-ui);
         font-size: 14px;
         line-height: 160%;
       }
       .abstract-meta .k {
         text-transform: uppercase;
         letter-spacing: 0.04em;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
         font-size: 12px;
         font-weight: 500;
         margin-right: 6px;
       }
       .abstract-meta .v {
-        color: var(--gy-teal-700);
+        color: var(--gooey-teal-700);
       }
 
       /* ---------- body ---------- */
@@ -397,8 +397,8 @@ STYLE = """
         text-wrap: pretty;
       }
       article section h2 .secnum {
-        color: var(--gy-ink-meta);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink-meta);
+        font-family: var(--gooey-font-ui);
         font-size: 18px;
         margin-right: 12px;
       }
@@ -433,21 +433,21 @@ STYLE = """
         width: 100%;
         height: auto;
         border-radius: 12px;
-        border: 1px solid var(--gy-line-soft);
+        border: 1px solid var(--gooey-line-soft);
       }
       figcaption {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         line-height: 150%;
-        color: var(--gy-ink-muted);
+        color: var(--gooey-ink-muted);
       }
       blockquote {
         margin: 0;
         display: flex;
         flex-direction: column;
         gap: 12px;
-        background: var(--gy-surface-100);
-        border: 1px solid var(--gy-line-soft);
+        background: var(--gooey-surface-100);
+        border: 1px solid var(--gooey-line-soft);
         border-radius: 16px;
         padding: clamp(20px, 3vw, 24px);
       }
@@ -455,10 +455,10 @@ STYLE = """
         margin: 0;
       }
       blockquote cite {
-        font-family: var(--gy-font-sans);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         font-style: normal;
-        color: var(--gy-ink-meta);
+        color: var(--gooey-ink-meta);
       }
 
       /* sections that close the paper */
@@ -471,7 +471,7 @@ STYLE = """
       }
       article section.ruled {
         padding-top: clamp(24px, 3vw, 32px);
-        border-top: 1px solid var(--gy-line-soft);
+        border-top: 1px solid var(--gooey-line-soft);
       }
       article section.ruled ol {
         margin: 0;
@@ -488,8 +488,8 @@ STYLE = """
         gap: 10px;
       }
       article section.ruled ol li .n {
-        color: var(--gy-ink-meta);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink-meta);
+        font-family: var(--gooey-font-ui);
         font-size: 13px;
         flex: none;
         min-width: 22px;
@@ -502,7 +502,7 @@ STYLE = """
         nav.toc {
           position: static;
           border-right: 0;
-          border-bottom: 1px solid var(--gy-line-soft);
+          border-bottom: 1px solid var(--gooey-line-soft);
           padding-right: 0;
           padding-bottom: 20px;
         }

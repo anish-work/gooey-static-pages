@@ -14,7 +14,7 @@
 }
 .model h1,
 .model h2 {
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-weight: 400;
   letter-spacing: 0;
 }
@@ -129,7 +129,7 @@ img.md-art {
 .md-stat b {
   display: block;
   margin-top: 8px;
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-size: 48px;
   font-weight: 400;
   letter-spacing: -0.96px;
@@ -822,7 +822,7 @@ img.md-art {
 }
 .md-eco-big b {
   color: var(--md-green);
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-size: 48px;
   font-weight: 400;
   letter-spacing: -0.96px;

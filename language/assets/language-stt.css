@@ -16,7 +16,7 @@
    for .agent; these come later in the cascade and win. */
 .stt h1,
 .stt h2 {
-  font-family: var(--gy-font-serif);
+  font-family: var(--gooey-font-heading);
   font-weight: 400;
 }
 .stt h1 {
@@ -169,8 +169,8 @@
   border-color: var(--line-strong);
 }
 .sp-clip[aria-pressed="true"] {
-  border-color: var(--gy-blue);
-  box-shadow: 0 0 0 1px var(--gy-blue);
+  border-color: var(--gooey-blue);
+  box-shadow: 0 0 0 1px var(--gooey-blue);
 }
 .sp-models {
   display: flex;
@@ -178,7 +178,7 @@
   margin-bottom: 8px;
   padding: 4px;
   border-radius: 12px;
-  background: var(--gy-surface-200);
+  background: var(--gooey-surface-200);
 }
 .sp-model {
   display: flex;
@@ -199,8 +199,8 @@
 .sp-model em {
   padding: 2px 6px;
   border-radius: 999px;
-  background: var(--gy-mint);
-  color: var(--gy-teal);
+  background: var(--gooey-mint);
+  color: var(--gooey-teal);
   font-size: 11px;
   font-style: normal;
   font-weight: 600;
@@ -212,7 +212,7 @@
 }
 .sp-clip:focus-visible,
 .sp-model:focus-visible {
-  outline: 2px solid var(--gy-blue);
+  outline: 2px solid var(--gooey-blue);
   outline-offset: 2px;
 }
 .sp-stage {
@@ -252,7 +252,7 @@
   color: var(--text-tertiary);
 }
 .sp-score.perfect {
-  color: var(--gy-teal);
+  color: var(--gooey-teal);
 }
 .stt .sp-text {
   position: relative;
@@ -271,7 +271,7 @@
 }
 .sp-text span.miss.on {
   text-decoration: underline;
-  text-decoration-color: var(--gy-yellow);
+  text-decoration-color: var(--gooey-yellow);
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
 }
@@ -303,7 +303,7 @@
   font-size: 15px;
 }
 .sp-run {
-  color: var(--gy-blue);
+  color: var(--gooey-blue);
   font-size: 13px;
 }
 
