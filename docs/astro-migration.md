@@ -78,8 +78,10 @@ phase, re-read `routers/static_pages.py` and update this section and `scripts/pr
 4. Every asset URL resolves under that `<base>`: paths relative to the page's folder, or root-absolute paths (such as
    Astro's `/_astro/…` or shared `/fonts/…`), which resolve against the `pages.dev` origin of the injected base. Prove
    each kind through the proxy imitation (section 5) rather than assuming.
-5. Pages with the shared header keep its behaviour: `#siteHeader` gets `.scrolled` on scroll, and pages define
-   `--pad-x` and `--site-header-h` (see `scripts/site_header.py`).
+5. Pages with `scripts/site_header.py`'s header keep its behaviour: `#siteHeader` gets `.scrolled` on scroll, and
+   pages define `--pad-x` and `--site-header-h`. Pages built with Astro carry the MegaMenu instead
+   (`src/components/Header.astro`), whose Login button must be the first `>Login<` in the page: the proxy swaps it
+   for "Hi, <name>", as on the older header.
 
 ### The pages
 
@@ -272,6 +274,8 @@ their body markup unchanged. One commit per page.
 
 - Each page becomes `src/pages/<route>/index.astro`; its assets stay in `public/<route>/`.
 - Page CSS keeps only the rules that the tokens, global CSS, Header and Footer don't already provide.
+- Each page takes the MegaMenu header from `BaseLayout` (decided 2026-12-14: every page built with Astro has it; the
+  rest keep `site_header.py`'s header until they move) and leaves `PAGES` in `scripts/site_header.py`.
 - `research`: `sync_research.py` writes `src/data/research.json` and `build_papers.py` writes
   `src/data/paper-pages.json`, instead of editing HTML. The page renders the same `research-data` JSON block and
   `PAPER_PAGES` object, so its client JS is unchanged.

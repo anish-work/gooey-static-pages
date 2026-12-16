@@ -96,28 +96,30 @@ been chosen. Never infer that a route is free merely because its raw
 
 This runs in CI on every PR (`.github/workflows/checks.yml`).
 
-## 4. The header (logo + title + Login button) must look identical on every page
+## 4. Every page carries one of two headers, each kept in one place
 
-It didn't, until this file existed: sovereignty, research, and ecocost each
-had their own slightly different header CSS (different position, button
-shape, button color). `scripts/site_header.py` is now the single canonical
-copy of that header's HTML and CSS. Every page still embeds its own literal
-copy — there's no shared include, because each page is served standalone
-through the gooey.ai proxy — but the copies must be byte-identical (aside
-from each page's own `<span class="h-title">` text). Pages built with Astro
-get it from `src/components/Header.astro` (through `BaseLayout`), whose
-markup and CSS must equal `site_header.py`'s.
+Pages built with Astro carry the **MegaMenu** (the Figma file "MegaMenu"): `src/components/Header.astro`, through
+`BaseLayout`, with its content in `src/data/mega-menu.ts`. Every other page (the hand-written pages in `public/` and the
+generated language and model pages) carries the older header: logo, page title and Login button. That one's canonical
+HTML and CSS are in `scripts/site_header.py`, and each page embeds a byte-identical copy (aside from its own
+`<span class="h-title">` text). There's no shared include, because each page is served standalone through the gooey.ai
+proxy; the copies drifted apart before this rule existed. A page switches to the MegaMenu when it moves to Astro.
 
-**Adding a new top-level page:** create `src/pages/<name>/index.astro` on
-`BaseLayout` (see `src/pages/digital-public-good/index.astro`): it brings the
-header, its scroll listener, the footer, the tokens and the SEO tags. Put the
-page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`,
-which the header and footer load relative to the page. Add the page to `PAGES` in
-`scripts/site_header.py`.
+The gooey.ai proxy replaces the first `>Login<` in a page with `>Hi, <first name><`. On the MegaMenu that is the Login
+button in the bar, shown at every width, so a signed-in visitor sees "Hi, <name>" there. Nothing before `<Header />` may
+contain `>Login<`, and the button stays on one line (`<!-- prettier-ignore -->`): Prettier would split its text.
 
-**Changing the header design on purpose:** edit `HEADER_CSS`/`HEADER_HTML`
-in `scripts/site_header.py` and in `src/components/Header.astro`, then paste
-the result into every other page listed in `PAGES`.
+**Adding a new top-level page:** create `src/pages/<name>/index.astro` on `BaseLayout` (see
+`src/pages/digital-public-good/index.astro`): it brings the MegaMenu, the footer, the tokens and the SEO tags. Put the
+page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`, which the footer loads relative to the
+page. Don't add it to `PAGES` in `scripts/site_header.py`: that list is for pages with the older header.
+
+**Changing the MegaMenu:** edit `src/data/mega-menu.ts` (links and copy) or `src/components/Header.astro` (layout and
+behaviour). Its icons are Figma's exports in `public/mega-menu/`, unedited; its photos are in
+`src/assets/mega-menu/` and resized at build time. Every link must resolve (section 2).
+
+**Changing the older header on purpose:** edit `HEADER_CSS`/`HEADER_HTML` in `scripts/site_header.py`, then paste the
+result into every page listed in `PAGES` and the generated pages' template.
 
 Either way, verify with:
 
@@ -126,7 +128,8 @@ npm run build
 python3 scripts/check_site_header.py
 ```
 
-This also runs in CI on every PR.
+It fails if an Astro page lacks the MegaMenu or its Login button isn't the first `>Login<`, or if another page's header
+drifted from `site_header.py`. This also runs in CI on every PR.
 
 ## 5. `/language/<name>` pages are generated — don't edit their HTML
 
@@ -280,8 +283,8 @@ python3 scripts/check_tokens.py
 ```
 
 It checks every `<style>` block and `style=""` in `src/` (no build needed), and fails on a raw value or on a
-`var(--gooey-*)` that `tokens.css` doesn't define. It skips `Header.astro`, whose CSS must equal `site_header.py`'s
-(section 4). The hand-written and generated pages aren't on tokens yet and aren't checked: when you edit one, use
+`var(--gooey-*)` that `tokens.css` doesn't define; that includes the MegaMenu (`Header.astro`). The hand-written and
+generated pages, and `site_header.py`'s older header, aren't on tokens yet and aren't checked: when you edit one, use
 the tokens its own `:root` already defines and add no new raw values. A value with no token goes in the script's
 `EXCEPTIONS`, with its reason, only after the team has decided it. This runs in CI on every PR.
 
@@ -292,7 +295,7 @@ the tokens its own `:root` already defines and add no new raw values. A value wi
 2. `npm ci` (once) and `npm run build`: the checks below that read pages read `dist/`
 3. `python3 scripts/check_route_clashes.py`
 4. `python3 scripts/check_links.py --base origin/master`
-5. `python3 scripts/check_site_header.py` (if the page has the shared header)
+5. `python3 scripts/check_site_header.py` (every page has a header, except the research papers)
    `python3 scripts/check_tokens.py` (any change to CSS under `src/`)
    `python3 scripts/check_language_pages.py` and `python3 scripts/test_language_faq.py`
    (for `/language/<name>` pages, or any change to `language/_src/` or `scripts/language_faq.py`)
@@ -300,6 +303,10 @@ the tokens its own `:root` already defines and add no new raw values. A value wi
    `python3 scripts/build_sitemap.py --check` (every page)
    `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
    section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
+   `npx prettier --write <files>` for each file you changed in `src/` or `scripts/*.mjs`: Prettier's defaults, as
+   `.prettierrc.json` and `.prettierignore` set them up (the rest of the repo isn't formatted). Not
+   `npm run format` yet: it would also reformat files you didn't touch, until the one-off reformat of `src/` after
+   Phase 3 of `docs/astro-migration.md` merges. After that, CI can run `npm run format:check`.
 6. Actually load the page in a browser and check it — these scripts catch
    drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
    gooey.ai does.

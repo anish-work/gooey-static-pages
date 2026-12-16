@@ -15,9 +15,8 @@ A page's own custom properties may only alias tokens (--text-primary: var(--gooe
 LAYOUT, which the server has no tokens for. Widths, heights, border widths and breakpoints aren't checked. Every
 var(--gooey-*) must name a token tokens.css defines.
 
-Not checked: src/styles/tokens.css (it defines the values), and Header.astro, whose CSS is scripts/site_header.py's
-HEADER_CSS verbatim, embedded in pages that don't load tokens.css (check_site_header.py owns it). A raw value with no
-token yet goes in EXCEPTIONS with its reason; an exception that no longer occurs fails too, so the list stays true.
+Not checked: src/styles/tokens.css (it defines the values). A raw value with no token yet goes in EXCEPTIONS with its
+reason; an exception that no longer occurs fails too, so the list stays true.
 """
 
 from __future__ import annotations
@@ -30,7 +29,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import site_paths  # noqa: E402
 
 TOKENS = site_paths.SRC / "styles" / "tokens.css"
-SKIP = {TOKENS, site_paths.SRC / "components" / "Header.astro"}
+SKIP = {TOKENS}
 
 # Page layout values: column widths and fluid section spacing. The server's set has nothing for them.
 LAYOUT = {"--maxw", "--pad-x", "--pad-y", "--site-header-h", "--section-space", "--column-gap"}
@@ -45,8 +44,6 @@ EXCEPTIONS: list[tuple[str, str, str]] = [
     ("pages/digital-public-good/index.astro", "font-size: 2.5rem", "the h1, past the server's largest step (2rem)"),
     ("pages/digital-public-good/index.astro", "background: rgb(0 0 0 / 75%)", "image viewer backdrop; the scrim is 30%"),
     ("pages/digital-public-good/index.astro", "gap: 32px", "stacked columns on tablets, past the 24px top of the scale"),
-    ("pages/digital-public-good/index.astro", "padding: 0 18px", "phone header padding: the shared-header question"),
-    ("pages/digital-public-good/index.astro", "padding: 8px 15px", "phone Login button padding: the shared-header question"),
 ]
 
 COLOUR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?)\(")
