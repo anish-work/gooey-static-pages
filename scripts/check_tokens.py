@@ -34,6 +34,9 @@ SKIP = {TOKENS}
 # Page layout values: column widths and fluid section spacing. The server's set has nothing for them.
 LAYOUT = {"--maxw", "--pad-x", "--pad-y", "--site-header-h", "--section-space", "--column-gap"}
 
+# Decided 2026-12-16: every Phase 3 page's hero starts 80px from the top of the page, under the fixed MegaMenu.
+HERO_TOP = "hero top, 80px from the page top on every Phase 3 page (decided 2026-12-16); past the 24px top of the scale"
+
 # (file relative to src/, declaration as written, why it isn't a token yet). Each waits on a decision listed in
 # docs/design-tokens.md; when one is decided, change the CSS and delete its line here.
 EXCEPTIONS: list[tuple[str, str, str]] = [
@@ -44,6 +47,7 @@ EXCEPTIONS: list[tuple[str, str, str]] = [
     ("pages/digital-public-good/index.astro", "font-size: 2.5rem", "the h1, past the server's largest step (2rem)"),
     ("pages/digital-public-good/index.astro", "background: rgb(0 0 0 / 75%)", "image viewer backdrop; the scrim is 30%"),
     ("pages/digital-public-good/index.astro", "gap: 32px", "stacked columns on tablets, past the 24px top of the scale"),
+    ("pages/lokalibrary/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
 ]
 
 COLOUR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?)\(")
