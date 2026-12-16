@@ -3,7 +3,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 <BaseLayout
   route="digital-public-good"
-  title="Gooey.AI is a Digital Public Good!"
   footerNote="Recognised as a Digital Public Good in the Open Software category."
 >
   <script slot="head" is:inline src="https://kit.fontawesome.com/8af9787bd5.js" crossorigin="anonymous"></script>
@@ -170,8 +169,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         .section-grid > div, .founder-letter > div { min-width: 0; }
       }
       @media (max-width: 520px) {
-        .site-header { padding: 0 18px; }
-        .site-header .login-btn { padding: 8px 15px; }
         .actions { flex-direction: column; }
         .btn { width: 100%; }
         .case-study-row { grid-template-columns: 1fr; }

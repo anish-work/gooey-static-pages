@@ -97,7 +97,10 @@
   --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
   --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
 
-  /* The shared header (scripts/site_header.py) reads these two; page content columns use --pad-x. */
-  --site-header-h: 60px;
+  /* The MegaMenu header's height (Header.astro; 56px on phones, below); page content columns use --pad-x. */
+  --site-header-h: 64px;
   --pad-x: clamp(20px, 4vw, 60px);
+}
+@media (max-width: 1079px) {
+  :root { --site-header-h: 56px; }
 }

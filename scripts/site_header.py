@@ -8,17 +8,18 @@ exactly what happened before this file existed: sovereignty, research and
 ecocost each ended up with a different header position, button shape and
 button color.
 
-So this file is the source of truth instead. Pages built with Astro
-(src/pages/) get the header from src/components/Header.astro, through
-src/layouts/BaseLayout.astro; the generated pages and the pages not yet moved
-to Astro still carry a pasted copy. When the header design changes, edit
-HEADER_CSS/HEADER_HTML here and in Header.astro, then paste the result into
-every other page in PAGES. `python3 scripts/check_site_header.py` verifies
-they haven't drifted — run it (or let CI run it) before opening a PR that
-touches a page's header.
+So this file is the source of truth instead, for every page not built with
+Astro: the hand-written pages in public/ and the generated language and model
+pages carry a pasted copy. Pages built with Astro (src/pages/) don't use this
+header: they get the MegaMenu from src/components/Header.astro, through
+src/layouts/BaseLayout.astro, and aren't listed in PAGES. When this header's
+design changes, edit HEADER_CSS/HEADER_HTML here, then paste the result into
+every page in PAGES. `python3 scripts/check_site_header.py` verifies they
+haven't drifted — run it (or let CI run it) before opening a PR that touches
+a page's header.
 
-Adding a new top-level page? Build it on BaseLayout and add it to PAGES with
-its title.
+A page that moves to Astro leaves PAGES; a new top-level page is built on
+BaseLayout, so it isn't added here.
 """
 
 from __future__ import annotations
@@ -29,7 +30,6 @@ PAGES = {
     "research/index.html": "Gooey.AI Research",
     "ecocost/index.html": "EcoCost",
     "lokalibrary/index.html": "LokaLibrary",
-    "digital-public-good/index.html": "Gooey.AI is a Digital Public Good!",
     "language-evaluation/index.html": "Low-Resource Language Evaluations",
     "language/kinyarwanda/index.html": "Best AI for Kinyarwanda",
     "language/swahili/index.html": "Best AI for Swahili",

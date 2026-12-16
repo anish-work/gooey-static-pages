@@ -1,0 +1,97 @@
+---
+// One leaf in a MegaMenu panel or the phone drawer (Figma: Mega/Link). kind=icon has a 36px tile with a 16px icon;
+// kind=plain is the title and description alone, its title cut to two lines. A link without href (the offices) is
+// plain text with no hover.
+import type { MenuLink } from '../data/mega-menu';
+
+interface Props {
+  link: MenuLink;
+  /** Use the phone drawer's shorter description, where there is one. */
+  phone?: boolean;
+}
+const { link, phone = false } = Astro.props;
+const Tag = link.href ? 'a' : 'div';
+const description = phone && link.phoneDescription ? link.phoneDescription : link.description;
+---
+<Tag class:list={['mega-link', link.icon ? 'mega-link-icon' : 'mega-link-plain']} href={link.href}>
+  {link.icon && (
+    <span class="mega-tile">
+      <img src={`/mega-menu/${link.icon}.svg`} width="16" height="16" alt="" loading="lazy" />
+    </span>
+  )}
+  <span class="mega-link-text">
+    <span class="mega-link-title-row">
+      <span class="mega-link-title">{link.title}</span>
+      {link.external && <img src="/mega-menu/external-tile.svg" width="12" height="12" alt="(another site)" loading="lazy" />}
+      {link.isNew && <span class="mega-tag">New</span>}
+    </span>
+    <span class="mega-link-desc">{description}</span>
+  </span>
+</Tag>
+<style is:global>
+  .mega-link {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--gooey-space-3);
+    padding: var(--gooey-space-2);
+    border-radius: var(--gooey-radius-xs);
+    color: var(--gooey-ink);
+    text-decoration: none;
+  }
+  a.mega-link:hover { background: var(--gooey-surface-200); }
+  .mega-tile {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    background: var(--gooey-bg-page);
+    border: 1px solid var(--gooey-line-soft);
+    border-radius: var(--gooey-radius-xs);
+  }
+  .mega-tile img, .mega-link-title-row img { display: block; }
+  .mega-link-text {
+    flex: 1 1 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--gooey-space-1);
+  }
+  .mega-link-title-row {
+    display: flex;
+    align-items: center;
+    gap: var(--gooey-space-1);
+  }
+  .mega-link-title {
+    font-size: var(--gooey-text-md);
+    font-weight: var(--gooey-weight-semibold);
+    line-height: var(--gooey-leading-tight);
+    color: var(--gooey-ink);
+    white-space: nowrap;
+  }
+  .mega-link-plain .mega-link-title {
+    min-width: 0;
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .mega-tag {
+    flex: none;
+    padding: var(--gooey-space-1) var(--gooey-space-3) var(--gooey-space-1) var(--gooey-space-2);
+    border: 1px solid var(--gooey-line-default);
+    border-radius: var(--gooey-radius-xs);
+    font-size: var(--gooey-text-xs);
+    font-weight: var(--gooey-weight-medium);
+    line-height: var(--gooey-leading-tight);
+    color: var(--gooey-ink-muted);
+    white-space: nowrap;
+  }
+  .mega-link-desc {
+    font-size: var(--gooey-text-xs);
+    font-weight: var(--gooey-weight-regular);
+    line-height: var(--gooey-leading-normal);
+    color: var(--gooey-ink-muted);
+  }
+</style>

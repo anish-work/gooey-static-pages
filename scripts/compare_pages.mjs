@@ -10,7 +10,8 @@
 // as a logged-in user. A load has a problem when the page throws an uncaught exception, or logs a console error or
 // makes a request that fails or answers 4xx/5xx on the site itself (the proxy or the CDN); when the proxy found no
 // <!-- GOOEY-BASE-HREF --> to replace; or when, in the HTML it served, the name it swapped in for >Login< is not in the
-// header.
+// header: inside #siteHeader (scripts/site_header.py's header), or in the MegaMenu's #megaAuth marker, which must then
+// have switched the MegaMenu to its signed-in state.
 // Problems fail the run. The same failures from other hosts (Google Fonts, Font Awesome) are printed as notes: they
 // explain a screenshot difference, but a third party's outage shouldn't fail the check.
 //
@@ -90,12 +91,18 @@ async function load(context, server, route, slash) {
   // The HTML as the proxy served it, before page scripts ran (sovereignty removes the swapped-in name on purpose).
   const html = await response.text();
   if (!html.includes('window.__gtagCalls')) problems.push('the proxy found no <!-- GOOEY-BASE-HREF --> to replace');
-  const header = await page.evaluate((html) =>
-    new DOMParser().parseFromString(html, 'text/html').getElementById('siteHeader')?.textContent ?? null, html);
-  if (header === null) {
-    if (!NO_HEADER.test(route)) problems.push('no #siteHeader');
-  } else if (!header.includes(`Hi, ${USER}`)) {
-    problems.push('the proxy swapped >Login< somewhere other than the header');
+  const [oldHeader, marker] = await page.evaluate((html) => {
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    return [doc.getElementById('siteHeader')?.textContent ?? null, doc.getElementById('megaAuth')?.textContent ?? null];
+  }, html);
+  if (oldHeader !== null) {
+    if (!oldHeader.includes(`Hi, ${USER}`)) problems.push('the proxy swapped >Login< somewhere other than the header');
+  } else if (marker !== null) {
+    if (marker !== `Hi, ${USER}`) problems.push('the proxy swapped >Login< somewhere other than the MegaMenu marker');
+    const auth = await page.evaluate(() => document.getElementById('megaHeader')?.dataset.auth);
+    if (auth !== 'in') problems.push('the MegaMenu did not switch to its signed-in state');
+  } else if (!NO_HEADER.test(route)) {
+    problems.push('no header (#siteHeader or the MegaMenu)');
   }
   return { page, problems, notes };
 }
