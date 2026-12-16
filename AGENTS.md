@@ -106,8 +106,9 @@ HTML and CSS are in `scripts/site_header.py`, and each page embeds a byte-identi
 `<span class="h-title">` text). There's no shared include, because each page is served standalone through the gooey.ai
 proxy; the copies drifted apart before this rule existed. A page switches to the MegaMenu when it moves to Astro.
 
-The gooey.ai proxy replaces the first `>Login<` in a page with `>Hi, <first name><`. On the MegaMenu that is a hidden
-marker (`#megaAuth`) the header reads to show its signed-in state, so nothing before `<Header />` may contain `>Login<`.
+The gooey.ai proxy replaces the first `>Login<` in a page with `>Hi, <first name><`. On the MegaMenu that is the Login
+button in the bar, shown at every width, so a signed-in visitor sees "Hi, <name>" there. Nothing before `<Header />` may
+contain `>Login<`, and the button stays on one line (`<!-- prettier-ignore -->`): Prettier would split its text.
 
 **Adding a new top-level page:** create `src/pages/<name>/index.astro` on `BaseLayout` (see
 `src/pages/digital-public-good/index.astro`): it brings the MegaMenu, the footer, the tokens and the SEO tags. Put the
@@ -130,7 +131,7 @@ npm run build
 python3 scripts/check_site_header.py
 ```
 
-It fails if an Astro page lacks the MegaMenu or its marker isn't the first `>Login<`, or if another page's header
+It fails if an Astro page lacks the MegaMenu or its Login button isn't the first `>Login<`, or if another page's header
 drifted from `site_header.py`. This also runs in CI on every PR.
 
 ## 5. `/language/<name>` pages are generated — don't edit their HTML
@@ -305,6 +306,10 @@ the tokens its own `:root` already defines and add no new raw values. A value wi
    `python3 scripts/build_sitemap.py --check` (every page)
    `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
    section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
+   `npx prettier --write <files>` for each file you changed in `src/` or `scripts/*.mjs`: Prettier's defaults, as
+   `.prettierrc.json` and `.prettierignore` set them up (the rest of the repo isn't formatted). Not
+   `npm run format` yet: it would also reformat files you didn't touch, until the one-off reformat of `src/` after
+   Phase 3 of `docs/astro-migration.md` merges. After that, CI can run `npm run format:check`.
 6. Actually load the page in a browser and check it — these scripts catch
    drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
    gooey.ai does.

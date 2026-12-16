@@ -116,31 +116,29 @@ listed so the designer can settle it. "Exact" means the token has Figma's value.
 | text/tertiary (eyebrows) | `#717580` | `--gooey-ink-soft` `#5a6275` | rounded, darker |
 | line/soft | `#e0e1e5` | `--gooey-line-soft` `#e6e6e6` | **conflict**: same name, lighter here |
 | line/default | `#d1d3d9` | `--gooey-line-default` `#d9d9d9` | **conflict**: same name, lighter here |
-| line/strong (sheet handle, button hover) | `#8c8f99` | `--gooey-line-strong` `#b9b9b9` | **conflict**: same name, lighter here |
 | brand/blue (CTA links) | `#2f2db5` | `--gooey-blue` `#789ed6` | rounded; **fails contrast** (2.7:1 on white) until `--gooey-blue` is settled (section C). The CTA arrows are Figma's exported icons and stay `#2f2db5` |
 | bg/scrim at 35% (dimmed page) | `#0a1021` at about 17.5% | `--gooey-scrim` (30%) | rounded, darker |
-| Elevation/3 Overlay (panels, menus) | `0 1px 5px` at 10% | `--gooey-shadow-sm` (`0 0 16px` at 10%) | rounded, softer and wider |
-| radius-sm "regular" (cards, menus) | 12px | `--gooey-radius-md` | exact (Figma's radius-sm is 12; here radius-sm is 10) |
-| radius-md (phone sheet top) | 16px | `--gooey-radius-lg` | exact (Figma's radius-md is 16; here radius-md is 12) |
+| Elevation/3 Overlay (panels) | `0 1px 5px` at 10% | `--gooey-shadow-sm` (`0 0 16px` at 10%) | rounded, softer and wider |
+| radius-sm "regular" (cards) | 12px | `--gooey-radius-md` | exact (Figma's radius-sm is 12; here radius-sm is 10) |
 | Heading/H3 (phone group labels) | 18px | `--gooey-text-lg` (20px) | rounded: 16 and 20 are equally near; the larger was taken |
 | eyebrow letter-spacing | 0.72px (0.06em) | `--gooey-tracking-caps` (0.04em) | rounded |
 | gap after the logo | 32px | `--gooey-space-6` (24px) | rounded: the scale stops at 24 |
 | panel padding, top and bottom | 32px | `--gooey-space-6` (24px) | rounded: panels are 16px shorter |
 | gap between links, and title to description | 2px | `--gooey-space-1` (4px) | rounded: 0 and 4 are equally near; the larger was taken |
-| account menu below the trigger | 10px | `--gooey-space-3` (12px) | rounded |
 
 Also different from the Figma frames, and why:
 
 - **Phone layout below 1080px**, not Figma's 992: the desktop bar needs about 1052px, and Figma draws only 1440 and 390.
-- **Left out**: "Model pages" and "Model leaderboards" (no live page yet); the account menu's and sheet's workspace row,
-  and the phone card's workspace name (the proxy sends only the user's first name). "Language pages" links to
+- **Signed in**, the Login button shows "Hi, <name>", as on the older header: the proxy swaps the button's exact text
+  "Login" (so not Figma's "Log in"). Figma's account menu, phone account sheet and signed-in drawer card are left out
+  (decided 2026-12-16). The button is in the phone bar too, since the proxy swaps only one "Login" per page, so the
+  phone drawer ends with Book a demo alone. Book a demo stays visible when signed in.
+- **Left out**: "Model pages" and "Model leaderboards" (no live page yet). "Language pages" links to
   `/language-evaluation/` until its page exists.
 - **Links**: Agent Builder goes to `gooey.ai/agent/`, where Figma's `/copilot` redirects. Community is gooey.ai's
   Discord invite, "Talk to the research team" is the contact page; Figma gives no URL for either. The offices are
   addresses, not links.
-- **The account menu** sits right-aligned under "Hi, <name>"; the Figma frame draws it 164px further left.
-- **Figma's own inconsistencies**, followed as drawn: phone group rows are 60px (the component note says 56), and the
-  logged-in header has no "Create an agent" button (the component note says it has one; the designer's notes say not).
+- **Figma's own inconsistency**, followed as drawn: phone group rows are 60px (the component note says 56).
 - **The phone menu alternatives** on the "Mobile options" page (drill-in, in place) are undecided; this is the
   accordion from the "Mega menu" page.
 

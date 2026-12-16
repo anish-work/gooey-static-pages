@@ -7,9 +7,9 @@
 Run this before opening a PR that touches a page's header, or that adds a new page. It reads every page in dist/:
 
   * a page built with Astro (its source is src/pages/<name>/index.astro) must carry the MegaMenu from
-    src/components/Header.astro and not the old header. Its #megaAuth marker must be the first ">Login<" in the page:
-    the gooey.ai proxy turns the first one into "Hi, <name>", and the header reads the marker to show the signed-in
-    state;
+    src/components/Header.astro and not the old header. Its Login button must hold the first ">Login<" in the page:
+    the gooey.ai proxy turns the first one into "Hi, <name>". (Prettier can split that text over lines; Header.astro
+    keeps the button on one line with <!-- prettier-ignore -->.)
   * every other page must be in PAGES and contain site_header.py's HEADER_HTML with its title (compared with
     whitespace normalised) and HEADER_CSS verbatim;
   * a page that is neither built with Astro nor in PAGES nor in NO_HEADER fails, so a page that loses its header by
@@ -35,7 +35,7 @@ ROOT = site_paths.built()
 NO_HEADER = ("research/papers/",)
 OLD_HEADER = 'id="siteHeader"'
 MEGA_HEADER = 'id="megaHeader"'
-MARKER = '<span id="megaAuth" hidden>Login</span>'
+LOGIN_BUTTON = '<span class="mega-login-text">Login</span>'
 
 
 def normalise(html: str) -> str:
@@ -52,10 +52,10 @@ def check_astro_page(rel: str, text: str) -> list[str]:
         problems.append(f"{rel}: built with Astro but still carries scripts/site_header.py's header")
     if rel in PAGES:
         problems.append(f"{rel}: built with Astro, so it carries the MegaMenu; remove it from PAGES in site_header.py")
-    marker_at = text.find(MARKER)
-    if marker_at == -1 or text.find(">Login<") != marker_at + MARKER.index(">Login<"):
-        problems.append(f"{rel}: the first \">Login<\" must be the MegaMenu's {MARKER}: the gooey.ai proxy swaps the "
-                        "first one for the user's name")
+    button_at = text.find(LOGIN_BUTTON)
+    if button_at == -1 or text.find(">Login<") != button_at + LOGIN_BUTTON.index(">Login<"):
+        problems.append(f"{rel}: the first \">Login<\" must be the MegaMenu's Login button ({LOGIN_BUTTON}): the "
+                        "gooey.ai proxy swaps the first one for the user's name")
     return problems
 
 

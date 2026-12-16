@@ -2,36 +2,67 @@
 // The MegaMenu header every page built with Astro carries (Figma "MegaMenu", page "Mega menu"); the hand-written and
 // generated pages keep scripts/site_header.py's header until they move to Astro. Content is src/data/mega-menu.ts.
 //
-// Signed in: the gooey.ai proxy replaces the first ">Login<" in the page with ">Hi, <first name><" and sends nothing
-// else about the user. #megaAuth is that first ">Login<" (BaseLayout puts nothing with one before the header); the
-// script below reads it and, when it says "Hi, …", switches the header to its signed-in state. The visible button
-// says Figma's "Log in", which the proxy leaves alone.
+// Signed in: the gooey.ai proxy replaces the first ">Login<" in the page with ">Hi, <first name><". The Login button
+// in the bar is that first one (BaseLayout puts nothing with one before the header), shown at every width, so a
+// signed-in visitor sees "Hi, <name>" there, as on the older header. Figma's account menu and phone account sheet are
+// left out: the proxy sends nothing else about the user.
 //
 // Icons are root-absolute (/mega-menu/…) and resolve against the <base href> origin, like /fonts/ and /_astro/.
-import { Image } from 'astro:assets';
-import MegaLink from './MegaLink.astro';
-import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '../data/mega-menu';
+import { Image } from "astro:assets";
+import MegaLink from "./MegaLink.astro";
+import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
 ---
-<span id="megaAuth" hidden>Login</span>
-<header class="mega" id="megaHeader" data-auth="out">
+
+<header class="mega" id="megaHeader">
   <div class="mega-bar">
     <div class="mega-inner">
       <div class="mega-left">
-        <a class="mega-logo" href={HOME} aria-label="Gooey.AI home" data-close-panels>
+        <a
+          class="mega-logo"
+          href={HOME}
+          aria-label="Gooey.AI home"
+          data-close-panels
+        >
           <img src="/mega-menu/brand-bot.svg" width="28" height="28" alt="" />
-          <img src="/mega-menu/brand-wordmark.svg" width="97" height="16" alt="" />
+          <img
+            src="/mega-menu/brand-wordmark.svg"
+            width="97"
+            height="16"
+            alt=""
+          />
         </a>
         <nav class="mega-nav mega-desktop" aria-label="Main">
           <ul>
             {PANELS.map((panel) => (
               <li>
-                <button class="mega-trigger" type="button" aria-expanded="false"
-                  aria-controls={`mega-panel-${panel.id}`} data-panel={panel.id}>
+                <button
+                  class="mega-trigger"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls={`mega-panel-${panel.id}`}
+                  data-panel={panel.id}
+                >
                   {panel.label}
-                  <img class="mega-chevron" src="/mega-menu/nav-chevron.svg" width="12" height="12" alt="" />
-                  <img class="mega-chevron-on" src="/mega-menu/nav-chevron-hover.svg" width="12" height="12" alt="" />
+                  <img
+                    class="mega-chevron"
+                    src="/mega-menu/nav-chevron.svg"
+                    width="12"
+                    height="12"
+                    alt=""
+                  />
+                  <img
+                    class="mega-chevron-on"
+                    src="/mega-menu/nav-chevron-hover.svg"
+                    width="12"
+                    height="12"
+                    alt=""
+                  />
                 </button>
-                <div class="mega-panel mega-desktop" id={`mega-panel-${panel.id}`} hidden>
+                <div
+                  class="mega-panel mega-desktop"
+                  id={`mega-panel-${panel.id}`}
+                  hidden
+                >
                   <div class="mega-inner mega-panel-body">
                     {panel.sectors && (
                       <div class="mega-col mega-col-sectors">
@@ -40,15 +71,31 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
                           {panel.sectors.cards.map((card) => (
                             <a class="mega-card" href={card.href}>
                               <span class="mega-card-img">
-                                <Image src={card.image} width={360} widths={[180, 360]} sizes="160px" alt="" />
+                                <Image
+                                  src={card.image}
+                                  width={360}
+                                  widths={[180, 360]}
+                                  sizes="160px"
+                                  alt=""
+                                />
                               </span>
                               <span class="mega-card-text">
                                 <span class="mega-link-title-row">
-                                  <span class="mega-link-title">{card.title}</span>
-                                  <img class="mega-card-arrow" src="/mega-menu/card-arrow-hover.svg" width="12" height="12"
-                                    alt="" loading="lazy" />
+                                  <span class="mega-link-title">
+                                    {card.title}
+                                  </span>
+                                  <img
+                                    class="mega-card-arrow"
+                                    src="/mega-menu/card-arrow-hover.svg"
+                                    width="12"
+                                    height="12"
+                                    alt=""
+                                    loading="lazy"
+                                  />
                                 </span>
-                                <span class="mega-link-desc">{card.description}</span>
+                                <span class="mega-link-desc">
+                                  {card.description}
+                                </span>
                               </span>
                             </a>
                           ))}
@@ -56,24 +103,53 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
                       </div>
                     )}
                     {panel.columns.map((column) => (
-                      <div class:list={['mega-col', { 'mega-col-plain': panel.sectors }]}>
+                      <div
+                        class:list={[
+                          "mega-col",
+                          { "mega-col-plain": panel.sectors },
+                        ]}
+                      >
                         <p class="mega-eyebrow">{column.eyebrow}</p>
                         <ul class="mega-links">
-                          {column.links.map((link) => <li><MegaLink link={link} /></li>)}
+                          {column.links.map((link) => (
+                            <li>
+                              <MegaLink link={link} />
+                            </li>
+                          ))}
                         </ul>
                       </div>
                     ))}
                     {panel.feature && (
                       <a class="mega-feature" href={panel.feature.href}>
-                        {panel.feature.image && <Image src={panel.feature.image} width={592} widths={[296, 592]} sizes="296px" alt="" />}
+                        {panel.feature.image && (
+                          <Image
+                            src={panel.feature.image}
+                            width={592}
+                            widths={[296, 592]}
+                            sizes="296px"
+                            alt=""
+                          />
+                        )}
                         <span class="mega-feature-text">
-                          <span class="mega-eyebrow">{panel.feature.eyebrow}</span>
-                          <span class="mega-feature-title">{panel.feature.title}</span>
-                          <span class="mega-link-desc">{panel.feature.description}</span>
+                          <span class="mega-eyebrow">
+                            {panel.feature.eyebrow}
+                          </span>
+                          <span class="mega-feature-title">
+                            {panel.feature.title}
+                          </span>
+                          <span class="mega-link-desc">
+                            {panel.feature.description}
+                          </span>
                         </span>
                         <span class="mega-cta">
                           {panel.feature.cta}
-                          <img src="/mega-menu/arrow-right.svg" width="12" height="12" alt="" loading="lazy" />
+                          <img
+                            src="/mega-menu/arrow-right.svg"
+                            width="12"
+                            height="12"
+                            alt=""
+                            loading="lazy"
+                          />
                         </span>
                       </a>
                     )}
@@ -83,47 +159,56 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
                       <p>{panel.footer.text}</p>
                       <a class="mega-cta" href={panel.footer.href}>
                         {panel.footer.label}
-                        <img src="/mega-menu/arrow-right.svg" width="12" height="12" alt="" loading="lazy" />
+                        <img
+                          src="/mega-menu/arrow-right.svg"
+                          width="12"
+                          height="12"
+                          alt=""
+                          loading="lazy"
+                        />
                       </a>
                     </div>
                   </div>
                 </div>
               </li>
             ))}
-            <li><a class="mega-trigger" href={PRICING} data-close-panels>Pricing</a></li>
+            <li>
+              <a class="mega-trigger" href={PRICING} data-close-panels>
+                Pricing
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
       <div class="mega-actions" data-close-panels>
-        <a class="mega-btn mega-btn-ghost mega-desktop" href={LOGIN} data-when="out">Log in</a>
-        <a class="mega-btn mega-btn-primary mega-desktop" href={BOOK_DEMO} data-when="out">Book a demo</a>
-        <div class="mega-account-wrap mega-desktop" data-when="in">
-          <button class="mega-account" id="megaAccountBtn" type="button" aria-expanded="false"
-            aria-controls="megaAccountMenu">
-            <span class="mega-avatar" data-initial></span>
-            <span class="mega-hi" data-greeting></span>
-            <img src="/mega-menu/nav-chevron-hover.svg" width="12" height="12" alt="" />
-          </button>
-          <div class="mega-account-menu" id="megaAccountMenu" hidden>
-            {ACCOUNT_LINKS.map((item) => (
-              <a class="mega-menu-row" href={item.href}>
-                <img src={`/mega-menu/acct-${item.icon}.svg`} width="16" height="16" alt="" loading="lazy" />
-                {item.label}
-              </a>
-            ))}
-            <hr class="mega-rule" />
-            <a class="mega-menu-row" href={LOGOUT.href}>
-              <img src={`/mega-menu/acct-${LOGOUT.icon}.svg`} width="16" height="16" alt="" loading="lazy" />
-              {LOGOUT.label}
-            </a>
-          </div>
-        </div>
-        <button class="mega-avatar mega-avatar-btn mega-phone" type="button" aria-label="Account" data-when="in"
-          data-sheet-open data-initial></button>
-        <button class="mega-icon-btn mega-phone" id="megaMenuBtn" type="button" aria-expanded="false"
-          aria-controls="megaDrawer" aria-label="Open menu">
-          <img class="mega-icon-closed" src="/mega-menu/phone-bars.svg" width="16" height="16" alt="" />
-          <img class="mega-icon-open" src="/mega-menu/phone-xmark.svg" width="16" height="16" alt="" />
+        {/* Kept on one line: the gooey.ai proxy swaps the exact text ">Login<". */}
+        <!-- prettier-ignore -->
+        <a class="mega-btn mega-btn-ghost mega-login" href={LOGIN}><span class="mega-login-text">Login</span></a>
+        <a class="mega-btn mega-btn-primary mega-desktop" href={BOOK_DEMO}>
+          Book a demo
+        </a>
+        <button
+          class="mega-icon-btn mega-phone"
+          id="megaMenuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="megaDrawer"
+          aria-label="Open menu"
+        >
+          <img
+            class="mega-icon-closed"
+            src="/mega-menu/phone-bars.svg"
+            width="16"
+            height="16"
+            alt=""
+          />
+          <img
+            class="mega-icon-open"
+            src="/mega-menu/phone-xmark.svg"
+            width="16"
+            height="16"
+            alt=""
+          />
         </button>
       </div>
     </div>
@@ -133,10 +218,20 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     <ul class="mega-groups">
       {PANELS.map((panel) => (
         <li>
-          <button class="mega-group" type="button" aria-expanded="false" aria-controls={`mega-group-${panel.id}`}
-            data-group>
+          <button
+            class="mega-group"
+            type="button"
+            aria-expanded="false"
+            aria-controls={`mega-group-${panel.id}`}
+            data-group
+          >
             {panel.label}
-            <img src="/mega-menu/group-chevron.svg" width="16" height="16" alt="" />
+            <img
+              src="/mega-menu/group-chevron.svg"
+              width="16"
+              height="16"
+              alt=""
+            />
           </button>
           <div class="mega-group-body" id={`mega-group-${panel.id}`} hidden>
             {panel.sectors && (
@@ -146,99 +241,74 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
                   {panel.sectors.cards.map((card) => (
                     <a class="mega-card" href={card.href}>
                       <span class="mega-card-img">
-                        <Image src={card.image} width={360} widths={[180, 360]} sizes="136px" alt="" />
+                        <Image
+                          src={card.image}
+                          width={360}
+                          widths={[180, 360]}
+                          sizes="136px"
+                          alt=""
+                        />
                       </span>
                       <span class="mega-card-text">
                         <span class="mega-link-title-row">
                           <span class="mega-link-title">{card.title}</span>
                         </span>
-                        <span class="mega-link-desc">{card.phoneDescription}</span>
+                        <span class="mega-link-desc">
+                          {card.phoneDescription}
+                        </span>
                       </span>
                     </a>
                   ))}
                 </div>
               </div>
             )}
-            {panel.columns.filter((column) => !column.desktopOnly).map((column) => (
-              <div class="mega-block">
-                <p class="mega-eyebrow">{column.eyebrow}</p>
-                <ul class="mega-links">
-                  {column.links.map((link) => <li><MegaLink link={link} phone /></li>)}
-                </ul>
-              </div>
-            ))}
+            {panel.columns
+              .filter((column) => !column.desktopOnly)
+              .map((column) => (
+                <div class="mega-block">
+                  <p class="mega-eyebrow">{column.eyebrow}</p>
+                  <ul class="mega-links">
+                    {column.links.map((link) => (
+                      <li>
+                        <MegaLink link={link} phone />
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
             {panel.phoneMore && (
               <a class="mega-cta mega-more" href={panel.phoneMore.href}>
                 {panel.phoneMore.label}
-                <img src="/mega-menu/arrow-right.svg" width="12" height="12" alt="" loading="lazy" />
+                <img
+                  src="/mega-menu/arrow-right.svg"
+                  width="12"
+                  height="12"
+                  alt=""
+                  loading="lazy"
+                />
               </a>
             )}
           </div>
         </li>
       ))}
-      <li><a class="mega-group" href={PRICING}>Pricing</a></li>
+      <li>
+        <a class="mega-group" href={PRICING}>
+          Pricing
+        </a>
+      </li>
     </ul>
-    <div class="mega-drawer-foot" data-when="out">
-      <a class="mega-btn mega-btn-primary" href={BOOK_DEMO}>Book a demo</a>
-      <a class="mega-btn mega-btn-secondary" href={LOGIN}>Log in</a>
-    </div>
-    <div class="mega-drawer-foot" data-when="in">
-      <p class="mega-eyebrow">SIGNED IN</p>
-      <button class="mega-signed-in" type="button" data-sheet-open>
-        <span class="mega-avatar" data-initial></span>
-        <span class="mega-who">
-          <span class="mega-who-name" data-name></span>
-          <span class="mega-link-desc">Account and settings</span>
-        </span>
-        <img src="/mega-menu/phone-acct-chevron-right.svg" width="16" height="16" alt="" loading="lazy" />
-      </button>
+    <div class="mega-drawer-foot">
+      <a class="mega-btn mega-btn-primary" href={BOOK_DEMO}>
+        Book a demo
+      </a>
     </div>
   </nav>
-
-  <div class="mega-sheet mega-phone" id="megaSheet" role="dialog" aria-modal="true" aria-label="Account" hidden>
-    <div class="mega-sheet-panel">
-      <div class="mega-grabber"><span></span></div>
-      <div class="mega-sheet-head">
-        <span class="mega-sheet-title">Account</span>
-        <button class="mega-icon-btn" type="button" aria-label="Close" data-sheet-close>
-          <img src="/mega-menu/phone-xmark.svg" width="16" height="16" alt="" />
-        </button>
-      </div>
-      <div class="mega-sheet-list">
-        <div class="mega-sheet-group">
-          {ACCOUNT_LINKS.map((item) => (
-            <a class="mega-sheet-row" href={item.href}>
-              <img src={`/mega-menu/sheet-${item.icon}.svg`} width="20" height="20" alt="" loading="lazy" />
-              {item.label}
-            </a>
-          ))}
-        </div>
-        <div class="mega-sheet-rule"><hr class="mega-rule" /></div>
-        <div class="mega-sheet-group">
-          <a class="mega-sheet-row" href={LOGOUT.href}>
-            <img src={`/mega-menu/sheet-${LOGOUT.icon}.svg`} width="20" height="20" alt="" loading="lazy" />
-            {LOGOUT.label}
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
 </header>
 <div class="mega-scrim mega-desktop" id="megaScrim" hidden></div>
 <script is:inline>
   (function () {
     var header = document.getElementById("megaHeader");
     var html = document.documentElement;
-
-    // Signed in: the proxy has turned #megaAuth's "Login" into "Hi, <name>".
-    var said = document.getElementById("megaAuth").textContent.trim();
-    if (said.indexOf("Hi, ") === 0 && said.length > 4) {
-      var name = said.slice(4);
-      header.setAttribute("data-auth", "in");
-      header.querySelectorAll("[data-greeting]").forEach(function (el) { el.textContent = said; });
-      header.querySelectorAll("[data-name]").forEach(function (el) { el.textContent = name; });
-      header.querySelectorAll("[data-initial]").forEach(function (el) { el.textContent = name.charAt(0).toUpperCase(); });
-    }
 
     // Desktop: hover or click a trigger to open its panel; the dimmed page, the logo, Pricing and the actions close it.
     var scrim = document.getElementById("megaScrim");
@@ -253,77 +323,73 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
         document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
       });
       scrim.hidden = !id;
-      if (id) setAccount(false);
     }
     triggers.forEach(function (t) {
       var id = t.getAttribute("data-panel");
-      t.addEventListener("mouseenter", function () { if (canHover.matches) setPanel(id); });
-      t.addEventListener("click", function () { setPanel(openPanel === id ? null : id); });
+      t.addEventListener("mouseenter", function () {
+        if (canHover.matches) setPanel(id);
+      });
+      t.addEventListener("click", function () {
+        setPanel(openPanel === id ? null : id);
+      });
     });
-    var closers = [scrim].concat(Array.prototype.slice.call(header.querySelectorAll("[data-close-panels]")));
+    var closers = [scrim].concat(
+      Array.prototype.slice.call(
+        header.querySelectorAll("[data-close-panels]"),
+      ),
+    );
     closers.forEach(function (el) {
-      el.addEventListener("mouseenter", function () { if (canHover.matches) setPanel(null); });
+      el.addEventListener("mouseenter", function () {
+        if (canHover.matches) setPanel(null);
+      });
     });
-    scrim.addEventListener("click", function () { setPanel(null); });
+    scrim.addEventListener("click", function () {
+      setPanel(null);
+    });
 
-    // Desktop account menu: hover or click "Hi, <name>".
-    var accountWrap = header.querySelector(".mega-account-wrap");
-    var accountBtn = document.getElementById("megaAccountBtn");
-    var accountMenu = document.getElementById("megaAccountMenu");
-    function setAccount(open) {
-      accountBtn.setAttribute("aria-expanded", String(open));
-      accountMenu.hidden = !open;
-    }
-    accountWrap.addEventListener("mouseenter", function () { if (canHover.matches) setAccount(true); });
-    accountWrap.addEventListener("mouseleave", function () { if (canHover.matches) setAccount(false); });
-    accountBtn.addEventListener("click", function () { setAccount(accountMenu.hidden); });
-    accountWrap.addEventListener("focusout", function (e) { if (!accountWrap.contains(e.relatedTarget)) setAccount(false); });
-
-    // Phone: the menu button opens the drawer, one group open at a time; the account sheet opens from the avatar
-    // or the signed-in card.
+    // Phone: the menu button opens the drawer, one group open at a time.
     var menuBtn = document.getElementById("megaMenuBtn");
     var drawer = document.getElementById("megaDrawer");
-    var sheet = document.getElementById("megaSheet");
     var groups = header.querySelectorAll("[data-group]");
-    function lock() { html.classList.toggle("mega-locked", !drawer.hidden || !sheet.hidden); }
     function setDrawer(open) {
       drawer.hidden = !open;
       menuBtn.setAttribute("aria-expanded", String(open));
       menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      lock();
+      html.classList.toggle("mega-locked", open);
     }
-    function setSheet(open) { sheet.hidden = !open; lock(); }
-    menuBtn.addEventListener("click", function () { setDrawer(drawer.hidden); });
+    menuBtn.addEventListener("click", function () {
+      setDrawer(drawer.hidden);
+    });
     groups.forEach(function (g) {
       g.addEventListener("click", function () {
         var open = g.getAttribute("aria-expanded") !== "true";
         groups.forEach(function (other) {
           var on = open && other === g;
           other.setAttribute("aria-expanded", String(on));
-          document.getElementById(other.getAttribute("aria-controls")).hidden = !on;
+          document.getElementById(other.getAttribute("aria-controls")).hidden =
+            !on;
         });
       });
     });
-    header.querySelectorAll("[data-sheet-open]").forEach(function (el) {
-      el.addEventListener("click", function () { setSheet(true); });
-    });
-    header.querySelector("[data-sheet-close]").addEventListener("click", function () { setSheet(false); });
-    sheet.addEventListener("click", function (e) { if (e.target === sheet) setSheet(false); });
 
     function closeAll() {
       setPanel(null);
-      setAccount(false);
-      setSheet(false);
       setDrawer(false);
     }
     document.addEventListener("keydown", function (e) {
       if (e.key !== "Escape") return;
-      var panel = openPanel && document.getElementById("mega-panel-" + openPanel);
-      var trigger = panel && panel.contains(document.activeElement) && header.querySelector('[data-panel="' + openPanel + '"]');
+      var panel =
+        openPanel && document.getElementById("mega-panel-" + openPanel);
+      var trigger =
+        panel &&
+        panel.contains(document.activeElement) &&
+        header.querySelector('[data-panel="' + openPanel + '"]');
       closeAll();
       if (trigger) trigger.focus();
     });
-    window.matchMedia("(min-width: 1080px)").addEventListener("change", closeAll);
+    window
+      .matchMedia("(min-width: 1080px)")
+      .addEventListener("change", closeAll);
   })();
 </script>
 <style is:global>
@@ -336,17 +402,30 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     font-family: var(--gooey-font-ui);
     color: var(--gooey-ink);
   }
-  .mega[data-auth="out"] [data-when="in"],
-  .mega[data-auth="in"] [data-when="out"] { display: none !important; }
-  :where(.mega) img { display: block; }
-  .mega ul { margin: 0; padding: 0; list-style: none; }
-  .mega p { margin: 0; }
+  :where(.mega) img {
+    display: block;
+  }
+  .mega ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .mega p {
+    margin: 0;
+  }
   /* No link in the menu is underlined, even on a page whose own CSS underlines a:hover. */
-  .mega a:hover { text-decoration: none; }
-  html.mega-locked { overflow: hidden; }
+  .mega a:hover {
+    text-decoration: none;
+  }
+  html.mega-locked {
+    overflow: hidden;
+  }
 
   /* The 1200px content column: Figma's 120px gutters at 1440; --pad-x on narrower screens. */
-  .mega-inner { width: min(100% - 2 * var(--pad-x), 1200px); margin-inline: auto; }
+  .mega-inner {
+    width: min(100% - 2 * var(--pad-x), 1200px);
+    margin-inline: auto;
+  }
 
   /* The bottom line is a shadow, not a border, so the panels (positioned against the bar) start right under it. */
   .mega-bar {
@@ -397,14 +476,26 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     white-space: nowrap;
     cursor: pointer;
   }
-  .mega-trigger:hover { background: var(--gooey-surface-200); color: var(--gooey-ink); }
-  .mega-trigger[aria-expanded="true"] { background: var(--gooey-row-selected); color: var(--gooey-ink); }
+  .mega-trigger:hover {
+    background: var(--gooey-surface-200);
+    color: var(--gooey-ink);
+  }
+  .mega-trigger[aria-expanded="true"] {
+    background: var(--gooey-row-selected);
+    color: var(--gooey-ink);
+  }
   .mega-chevron-on,
   .mega-trigger:hover .mega-chevron,
-  .mega-trigger[aria-expanded="true"] .mega-chevron { display: none; }
+  .mega-trigger[aria-expanded="true"] .mega-chevron {
+    display: none;
+  }
   .mega-trigger:hover .mega-chevron-on,
-  .mega-trigger[aria-expanded="true"] .mega-chevron-on { display: block; }
-  .mega-trigger[aria-expanded="true"] .mega-chevron-on { transform: rotate(180deg); }
+  .mega-trigger[aria-expanded="true"] .mega-chevron-on {
+    display: block;
+  }
+  .mega-trigger[aria-expanded="true"] .mega-chevron-on {
+    transform: rotate(180deg);
+  }
 
   /* Shrinks before the nav does: a long signed-in name ends in "…". */
   .mega-actions {
@@ -428,80 +519,30 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     text-decoration: none;
     white-space: nowrap;
   }
-  .mega-btn-ghost { color: var(--gooey-ink); }
-  .mega-btn-ghost:hover { background: var(--gooey-surface-100); }
-  .mega-btn-primary { background: var(--gooey-ink); color: var(--gooey-bg-page); }
-  /* Figma: a 20% white wash over action/primary. */
-  .mega-btn-primary:hover { background: color-mix(in srgb, var(--gooey-ink), var(--gooey-white) 20%); }
-  .mega-btn-secondary { background: var(--gooey-bg-page); border-color: var(--gooey-line-default); color: var(--gooey-ink); }
-  .mega-btn-secondary:hover { background: var(--gooey-surface-50); border-color: var(--gooey-line-strong); }
-
-  .mega-avatar {
-    flex: none;
-    display: grid;
-    place-items: center;
-    width: 28px;
-    height: 28px;
-    padding: 0;
-    border: 0;
-    border-radius: var(--gooey-radius-full);
-    background: var(--gooey-surface-100);
-    font-family: inherit;
-    font-size: var(--gooey-text-xs);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-none);
-    color: var(--gooey-ink-muted);
+  .mega-btn-ghost {
+    color: var(--gooey-ink);
   }
-  .mega-avatar-btn { cursor: pointer; }
-  .mega-account-wrap { position: relative; display: flex; min-width: 0; }
-  .mega-account {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
+  /* The proxy swaps this button's "Login" for "Hi, <name>"; a long name ends in "…". */
+  .mega-login {
     min-width: 0;
     max-width: 260px;
-    padding: var(--gooey-space-1) var(--gooey-space-3) var(--gooey-space-1) var(--gooey-space-1);
-    border: 0;
-    border-radius: var(--gooey-radius-xs);
-    background: none;
-    font-family: inherit;
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    cursor: pointer;
   }
-  .mega-account:hover, .mega-account[aria-expanded="true"] { background: var(--gooey-surface-200); }
-  .mega-hi { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .mega-account-menu {
-    position: absolute;
-    top: calc(100% + var(--gooey-space-3));
-    right: 0;
-    width: 260px;
-    display: flex;
-    flex-direction: column;
-    gap: var(--gooey-space-1);
-    padding: var(--gooey-space-1);
-    background: var(--gooey-bg-page);
-    border: 1px solid var(--gooey-line-soft);
-    border-radius: var(--gooey-radius-md);
-    box-shadow: var(--gooey-shadow-sm);
+  .mega-login-text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  .mega-account-menu[hidden] { display: none; }
-  .mega-menu-row {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
-    padding: var(--gooey-space-2) var(--gooey-space-3);
-    border-radius: var(--gooey-radius-xs);
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    text-decoration: none;
+  .mega-btn-ghost:hover {
+    background: var(--gooey-surface-100);
   }
-  .mega-menu-row:hover { background: var(--gooey-surface-100); }
-  .mega-rule { width: 100%; height: 1px; margin: 0; border: 0; background: var(--gooey-line-soft); }
+  .mega-btn-primary {
+    background: var(--gooey-ink);
+    color: var(--gooey-bg-page);
+  }
+  /* Figma: a 20% white wash over action/primary. */
+  .mega-btn-primary:hover {
+    background: color-mix(in srgb, var(--gooey-ink), var(--gooey-white) 20%);
+  }
 
   .mega-eyebrow {
     font-size: var(--gooey-text-xs);
@@ -524,8 +565,14 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     box-shadow: var(--gooey-shadow-sm);
     transition: opacity 150ms ease-out;
   }
-  @starting-style { .mega-panel { opacity: 0; } }
-  .mega-panel[hidden] { display: none; }
+  @starting-style {
+    .mega-panel {
+      opacity: 0;
+    }
+  }
+  .mega-panel[hidden] {
+    display: none;
+  }
   .mega-panel-body {
     display: flex;
     align-items: flex-start;
@@ -539,10 +586,21 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     flex-direction: column;
     gap: var(--gooey-space-2);
   }
-  .mega-col-plain { flex-basis: 256px; }
-  .mega-col-sectors { flex: 0 1 912px; }
-  .mega-links { display: flex; flex-direction: column; gap: var(--gooey-space-1); }
-  .mega-cards { display: flex; gap: var(--gooey-space-2); }
+  .mega-col-plain {
+    flex-basis: 256px;
+  }
+  .mega-col-sectors {
+    flex: 0 1 912px;
+  }
+  .mega-links {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gooey-space-1);
+  }
+  .mega-cards {
+    display: flex;
+    gap: var(--gooey-space-2);
+  }
   .mega-card {
     flex: 0 1 176px;
     min-width: 0;
@@ -554,7 +612,9 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     color: var(--gooey-ink);
     text-decoration: none;
   }
-  .mega-card:hover { background: var(--gooey-surface-200); }
+  .mega-card:hover {
+    background: var(--gooey-surface-200);
+  }
   .mega-card-img {
     display: block;
     height: 135px;
@@ -562,10 +622,24 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     border: 1px solid var(--gooey-line-soft);
     border-radius: var(--gooey-radius-xs);
   }
-  .mega-card-img img, .mega-feature > img { width: 100%; height: 100%; object-fit: cover; }
-  .mega-card-text { display: flex; flex-direction: column; gap: var(--gooey-space-1); }
-  .mega-card-arrow { opacity: 0; transition: opacity 150ms ease-out; }
-  .mega-card:hover .mega-card-arrow { opacity: 1; }
+  .mega-card-img img,
+  .mega-feature > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .mega-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gooey-space-1);
+  }
+  .mega-card-arrow {
+    opacity: 0;
+    transition: opacity 150ms ease-out;
+  }
+  .mega-card:hover .mega-card-arrow {
+    opacity: 1;
+  }
   .mega-feature {
     flex: 0 0 312px;
     display: flex;
@@ -579,9 +653,18 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     color: var(--gooey-ink);
     text-decoration: none;
   }
-  .mega-feature:hover { background: var(--gooey-surface-200); }
-  .mega-feature > img { height: 222px; border-radius: var(--gooey-radius-xs); }
-  .mega-feature-text { display: flex; flex-direction: column; gap: var(--gooey-space-1); }
+  .mega-feature:hover {
+    background: var(--gooey-surface-200);
+  }
+  .mega-feature > img {
+    height: 222px;
+    border-radius: var(--gooey-radius-xs);
+  }
+  .mega-feature-text {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gooey-space-1);
+  }
   .mega-feature-title {
     font-size: var(--gooey-text-md);
     font-weight: var(--gooey-weight-medium);
@@ -598,9 +681,17 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     text-decoration: none;
     white-space: nowrap;
   }
-  .mega-cta img { transition: transform 150ms ease-out; }
-  .mega-feature:hover .mega-cta img, a.mega-cta:hover img { transform: translateX(4px); }
-  .mega-strip { background: var(--gooey-surface-100); border-top: 1px solid var(--gooey-line-soft); }
+  .mega-cta img {
+    transition: transform 150ms ease-out;
+  }
+  .mega-feature:hover .mega-cta img,
+  a.mega-cta:hover img {
+    transform: translateX(4px);
+  }
+  .mega-strip {
+    background: var(--gooey-surface-100);
+    border-top: 1px solid var(--gooey-line-soft);
+  }
   .mega-strip-body {
     display: flex;
     align-items: center;
@@ -616,14 +707,20 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     z-index: 99;
     background: var(--gooey-scrim);
   }
-  .mega-scrim[hidden] { display: none; }
+  .mega-scrim[hidden] {
+    display: none;
+  }
 
   /* Phone below 1080px. Figma says 992 (the app's single-pane break), but the desktop bar needs about 1052px. */
   @media (min-width: 1080px) {
-    .mega-phone { display: none !important; }
+    .mega-phone {
+      display: none !important;
+    }
   }
   @media (max-width: 1079px) {
-    .mega-desktop { display: none !important; }
+    .mega-desktop {
+      display: none !important;
+    }
     .mega-bar > .mega-inner {
       width: 100%;
       padding: 0 var(--gooey-space-2) 0 var(--gooey-space-4);
@@ -641,9 +738,16 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     background: none;
     cursor: pointer;
   }
-  .mega-icon-btn:hover { background: var(--gooey-surface-100); }
-  .mega-icon-open, .mega-icon-btn[aria-expanded="true"] .mega-icon-closed { display: none; }
-  .mega-icon-btn[aria-expanded="true"] .mega-icon-open { display: block; }
+  .mega-icon-btn:hover {
+    background: var(--gooey-surface-100);
+  }
+  .mega-icon-open,
+  .mega-icon-btn[aria-expanded="true"] .mega-icon-closed {
+    display: none;
+  }
+  .mega-icon-btn[aria-expanded="true"] .mega-icon-open {
+    display: block;
+  }
 
   .mega-drawer {
     position: fixed;
@@ -655,7 +759,9 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     padding: var(--gooey-space-2) var(--gooey-space-4) var(--gooey-space-6);
     background: var(--gooey-bg-page);
   }
-  .mega-drawer[hidden] { display: none; }
+  .mega-drawer[hidden] {
+    display: none;
+  }
   .mega-group {
     display: flex;
     align-items: center;
@@ -675,8 +781,12 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     text-decoration: none;
     cursor: pointer;
   }
-  .mega-group[aria-expanded="true"] { border-bottom-color: transparent; }
-  .mega-group[aria-expanded="true"] img { transform: rotate(180deg); }
+  .mega-group[aria-expanded="true"] {
+    border-bottom-color: transparent;
+  }
+  .mega-group[aria-expanded="true"] img {
+    transform: rotate(180deg);
+  }
   .mega-group-body {
     display: flex;
     flex-direction: column;
@@ -686,102 +796,43 @@ import { ACCOUNT_LINKS, BOOK_DEMO, HOME, LOGIN, LOGOUT, PANELS, PRICING } from '
     background: var(--gooey-surface-50);
     border-radius: var(--gooey-radius-md);
   }
-  .mega-group-body[hidden] { display: none; }
-  .mega-block { display: flex; flex-direction: column; gap: var(--gooey-space-1); }
-  .mega-block-sectors { gap: var(--gooey-space-2); }
-  .mega-cards-scroll { overflow-x: auto; scrollbar-width: none; }
-  .mega-cards-scroll .mega-card { flex: 0 0 152px; }
-  .mega-more { align-self: flex-start; padding: var(--gooey-space-2) 0 var(--gooey-space-2) var(--gooey-space-2); }
+  .mega-group-body[hidden] {
+    display: none;
+  }
+  .mega-block {
+    display: flex;
+    flex-direction: column;
+    gap: var(--gooey-space-1);
+  }
+  .mega-block-sectors {
+    gap: var(--gooey-space-2);
+  }
+  .mega-cards-scroll {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .mega-cards-scroll .mega-card {
+    flex: 0 0 152px;
+  }
+  .mega-more {
+    align-self: flex-start;
+    padding: var(--gooey-space-2) 0 var(--gooey-space-2) var(--gooey-space-2);
+  }
   .mega-drawer-foot {
     display: flex;
     flex-direction: column;
     gap: var(--gooey-space-2);
     padding-top: var(--gooey-space-6);
   }
-  .mega-drawer-foot .mega-btn { width: 100%; }
-  .mega-signed-in {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-3);
+  .mega-drawer-foot .mega-btn {
     width: 100%;
-    padding: var(--gooey-space-3);
-    background: var(--gooey-bg-page);
-    border: 1px solid var(--gooey-line-default);
-    border-radius: var(--gooey-radius-md);
-    font-family: inherit;
-    text-align: left;
-    cursor: pointer;
   }
-  .mega-who { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: var(--gooey-space-1); }
-  .mega-who-name {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-semibold);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-  }
-
-  .mega-sheet {
-    position: fixed;
-    inset: 0;
-    z-index: 101;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    background: var(--gooey-scrim);
-  }
-  .mega-sheet[hidden] { display: none; }
-  .mega-sheet-panel {
-    background: var(--gooey-bg-page);
-    border-radius: var(--gooey-radius-lg) var(--gooey-radius-lg) 0 0;
-    box-shadow: var(--gooey-shadow-sm);
-    padding-bottom: env(safe-area-inset-bottom);
-  }
-  .mega-grabber { display: flex; justify-content: center; padding: var(--gooey-space-2) 0 var(--gooey-space-1); }
-  .mega-grabber span {
-    width: 36px;
-    height: 5px;
-    border-radius: var(--gooey-radius-full);
-    background: var(--gooey-line-strong);
-  }
-  .mega-sheet-head {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
-    padding: var(--gooey-space-1) var(--gooey-space-3) var(--gooey-space-2) var(--gooey-space-4);
-  }
-  .mega-sheet-title {
-    flex: 1 1 0;
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-semibold);
-    line-height: var(--gooey-leading-tight);
-  }
-  .mega-sheet-list {
-    display: flex;
-    flex-direction: column;
-    gap: var(--gooey-space-1);
-    padding: var(--gooey-space-1) var(--gooey-space-2);
-  }
-  .mega-sheet-group { display: flex; flex-direction: column; padding: var(--gooey-space-1); }
-  .mega-sheet-row {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-3);
-    min-height: 48px;
-    padding: var(--gooey-space-3);
-    border-radius: var(--gooey-radius-xs);
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    text-decoration: none;
-  }
-  .mega-sheet-row:hover { background: var(--gooey-surface-100); }
-  .mega-sheet-rule { padding-block: var(--gooey-space-1); }
 
   @media (prefers-reduced-motion: reduce) {
-    .mega-panel, .mega-card-arrow, .mega-cta img { transition: none; }
+    .mega-panel,
+    .mega-card-arrow,
+    .mega-cta img {
+      transition: none;
+    }
   }
 </style>
