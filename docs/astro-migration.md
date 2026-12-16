@@ -80,8 +80,8 @@ phase, re-read `routers/static_pages.py` and update this section and `scripts/pr
    each kind through the proxy imitation (section 5) rather than assuming.
 5. Pages with `scripts/site_header.py`'s header keep its behaviour: `#siteHeader` gets `.scrolled` on scroll, and
    pages define `--pad-x` and `--site-header-h`. Pages built with Astro carry the MegaMenu instead
-   (`src/components/Header.astro`), whose hidden `#megaAuth` marker must be the first `>Login<` in the page: the
-   proxy swaps it for the user's name, and the header reads it to show the signed-in state.
+   (`src/components/Header.astro`), whose Login button must be the first `>Login<` in the page: the proxy swaps it
+   for "Hi, <name>", as on the older header.
 
 ### The pages
 

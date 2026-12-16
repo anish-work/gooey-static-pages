@@ -2,29 +2,18 @@
 // The MegaMenu header every page built with Astro carries (Figma "MegaMenu", page "Mega menu"); the hand-written and
 // generated pages keep scripts/site_header.py's header until they move to Astro. Content is src/data/mega-menu.ts.
 //
-// Signed in: the gooey.ai proxy replaces the first ">Login<" in the page with ">Hi, <first name><" and sends nothing
-// else about the user. #megaAuth is that first ">Login<" (BaseLayout puts nothing with one before the header); the
-// script below reads it and, when it says "Hi, …", switches the header to its signed-in state. The visible button
-// says Figma's "Log in", which the proxy leaves alone.
+// Signed in: the gooey.ai proxy replaces the first ">Login<" in the page with ">Hi, <first name><". The Login button
+// in the bar is that first one (BaseLayout puts nothing with one before the header), shown at every width, so a
+// signed-in visitor sees "Hi, <name>" there, as on the older header. Figma's account menu and phone account sheet are
+// left out: the proxy sends nothing else about the user.
 //
 // Icons are root-absolute (/mega-menu/…) and resolve against the <base href> origin, like /fonts/ and /_astro/.
 import { Image } from "astro:assets";
 import MegaLink from "./MegaLink.astro";
-import {
-  ACCOUNT_LINKS,
-  BOOK_DEMO,
-  HOME,
-  LOGIN,
-  LOGOUT,
-  PANELS,
-  PRICING,
-} from "../data/mega-menu";
+import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
 ---
 
-{/* Kept on one line: the gooey.ai proxy swaps the exact text ">Login<". */}
-<!-- prettier-ignore -->
-<span id="megaAuth" hidden>Login</span>
-<header class="mega" id="megaHeader" data-auth="out">
+<header class="mega" id="megaHeader">
   <div class="mega-bar">
     <div class="mega-inner">
       <div class="mega-left">
@@ -192,71 +181,12 @@ import {
         </nav>
       </div>
       <div class="mega-actions" data-close-panels>
-        <a
-          class="mega-btn mega-btn-ghost mega-desktop"
-          href={LOGIN}
-          data-when="out"
-        >
-          Log in
-        </a>
-        <a
-          class="mega-btn mega-btn-primary mega-desktop"
-          href={BOOK_DEMO}
-          data-when="out"
-        >
+        {/* Kept on one line: the gooey.ai proxy swaps the exact text ">Login<". */}
+        <!-- prettier-ignore -->
+        <a class="mega-btn mega-btn-ghost mega-login" href={LOGIN}><span class="mega-login-text">Login</span></a>
+        <a class="mega-btn mega-btn-primary mega-desktop" href={BOOK_DEMO}>
           Book a demo
         </a>
-        <div class="mega-account-wrap mega-desktop" data-when="in">
-          <button
-            class="mega-account"
-            id="megaAccountBtn"
-            type="button"
-            aria-expanded="false"
-            aria-controls="megaAccountMenu"
-          >
-            <span class="mega-avatar" data-initial></span>
-            <span class="mega-hi" data-greeting></span>
-            <img
-              src="/mega-menu/nav-chevron-hover.svg"
-              width="12"
-              height="12"
-              alt=""
-            />
-          </button>
-          <div class="mega-account-menu" id="megaAccountMenu" hidden>
-            {ACCOUNT_LINKS.map((item) => (
-              <a class="mega-menu-row" href={item.href}>
-                <img
-                  src={`/mega-menu/acct-${item.icon}.svg`}
-                  width="16"
-                  height="16"
-                  alt=""
-                  loading="lazy"
-                />
-                {item.label}
-              </a>
-            ))}
-            <hr class="mega-rule" />
-            <a class="mega-menu-row" href={LOGOUT.href}>
-              <img
-                src={`/mega-menu/acct-${LOGOUT.icon}.svg`}
-                width="16"
-                height="16"
-                alt=""
-                loading="lazy"
-              />
-              {LOGOUT.label}
-            </a>
-          </div>
-        </div>
-        <button
-          class="mega-avatar mega-avatar-btn mega-phone"
-          type="button"
-          aria-label="Account"
-          data-when="in"
-          data-sheet-open
-          data-initial
-        ></button>
         <button
           class="mega-icon-btn mega-phone"
           id="megaMenuBtn"
@@ -367,111 +297,18 @@ import {
         </a>
       </li>
     </ul>
-    <div class="mega-drawer-foot" data-when="out">
+    <div class="mega-drawer-foot">
       <a class="mega-btn mega-btn-primary" href={BOOK_DEMO}>
         Book a demo
       </a>
-      <a class="mega-btn mega-btn-secondary" href={LOGIN}>
-        Log in
-      </a>
-    </div>
-    <div class="mega-drawer-foot" data-when="in">
-      <p class="mega-eyebrow">SIGNED IN</p>
-      <button class="mega-signed-in" type="button" data-sheet-open>
-        <span class="mega-avatar" data-initial></span>
-        <span class="mega-who">
-          <span class="mega-who-name" data-name></span>
-          <span class="mega-link-desc">Account and settings</span>
-        </span>
-        <img
-          src="/mega-menu/phone-acct-chevron-right.svg"
-          width="16"
-          height="16"
-          alt=""
-          loading="lazy"
-        />
-      </button>
     </div>
   </nav>
-
-  <div
-    class="mega-sheet mega-phone"
-    id="megaSheet"
-    role="dialog"
-    aria-modal="true"
-    aria-label="Account"
-    hidden
-  >
-    <div class="mega-sheet-panel">
-      <div class="mega-grabber">
-        <span></span>
-      </div>
-      <div class="mega-sheet-head">
-        <span class="mega-sheet-title">Account</span>
-        <button
-          class="mega-icon-btn"
-          type="button"
-          aria-label="Close"
-          data-sheet-close
-        >
-          <img src="/mega-menu/phone-xmark.svg" width="16" height="16" alt="" />
-        </button>
-      </div>
-      <div class="mega-sheet-list">
-        <div class="mega-sheet-group">
-          {ACCOUNT_LINKS.map((item) => (
-            <a class="mega-sheet-row" href={item.href}>
-              <img
-                src={`/mega-menu/sheet-${item.icon}.svg`}
-                width="20"
-                height="20"
-                alt=""
-                loading="lazy"
-              />
-              {item.label}
-            </a>
-          ))}
-        </div>
-        <div class="mega-sheet-rule">
-          <hr class="mega-rule" />
-        </div>
-        <div class="mega-sheet-group">
-          <a class="mega-sheet-row" href={LOGOUT.href}>
-            <img
-              src={`/mega-menu/sheet-${LOGOUT.icon}.svg`}
-              width="20"
-              height="20"
-              alt=""
-              loading="lazy"
-            />
-            {LOGOUT.label}
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
 </header>
 <div class="mega-scrim mega-desktop" id="megaScrim" hidden></div>
 <script is:inline>
   (function () {
     var header = document.getElementById("megaHeader");
     var html = document.documentElement;
-
-    // Signed in: the proxy has turned #megaAuth's "Login" into "Hi, <name>".
-    var said = document.getElementById("megaAuth").textContent.trim();
-    if (said.indexOf("Hi, ") === 0 && said.length > 4) {
-      var name = said.slice(4);
-      header.setAttribute("data-auth", "in");
-      header.querySelectorAll("[data-greeting]").forEach(function (el) {
-        el.textContent = said;
-      });
-      header.querySelectorAll("[data-name]").forEach(function (el) {
-        el.textContent = name;
-      });
-      header.querySelectorAll("[data-initial]").forEach(function (el) {
-        el.textContent = name.charAt(0).toUpperCase();
-      });
-    }
 
     // Desktop: hover or click a trigger to open its panel; the dimmed page, the logo, Pricing and the actions close it.
     var scrim = document.getElementById("megaScrim");
@@ -486,7 +323,6 @@ import {
         document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
       });
       scrim.hidden = !id;
-      if (id) setAccount(false);
     }
     triggers.forEach(function (t) {
       var id = t.getAttribute("data-panel");
@@ -511,45 +347,15 @@ import {
       setPanel(null);
     });
 
-    // Desktop account menu: hover or click "Hi, <name>".
-    var accountWrap = header.querySelector(".mega-account-wrap");
-    var accountBtn = document.getElementById("megaAccountBtn");
-    var accountMenu = document.getElementById("megaAccountMenu");
-    function setAccount(open) {
-      accountBtn.setAttribute("aria-expanded", String(open));
-      accountMenu.hidden = !open;
-    }
-    accountWrap.addEventListener("mouseenter", function () {
-      if (canHover.matches) setAccount(true);
-    });
-    accountWrap.addEventListener("mouseleave", function () {
-      if (canHover.matches) setAccount(false);
-    });
-    accountBtn.addEventListener("click", function () {
-      setAccount(accountMenu.hidden);
-    });
-    accountWrap.addEventListener("focusout", function (e) {
-      if (!accountWrap.contains(e.relatedTarget)) setAccount(false);
-    });
-
-    // Phone: the menu button opens the drawer, one group open at a time; the account sheet opens from the avatar
-    // or the signed-in card.
+    // Phone: the menu button opens the drawer, one group open at a time.
     var menuBtn = document.getElementById("megaMenuBtn");
     var drawer = document.getElementById("megaDrawer");
-    var sheet = document.getElementById("megaSheet");
     var groups = header.querySelectorAll("[data-group]");
-    function lock() {
-      html.classList.toggle("mega-locked", !drawer.hidden || !sheet.hidden);
-    }
     function setDrawer(open) {
       drawer.hidden = !open;
       menuBtn.setAttribute("aria-expanded", String(open));
       menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-      lock();
-    }
-    function setSheet(open) {
-      sheet.hidden = !open;
-      lock();
+      html.classList.toggle("mega-locked", open);
     }
     menuBtn.addEventListener("click", function () {
       setDrawer(drawer.hidden);
@@ -565,24 +371,9 @@ import {
         });
       });
     });
-    header.querySelectorAll("[data-sheet-open]").forEach(function (el) {
-      el.addEventListener("click", function () {
-        setSheet(true);
-      });
-    });
-    header
-      .querySelector("[data-sheet-close]")
-      .addEventListener("click", function () {
-        setSheet(false);
-      });
-    sheet.addEventListener("click", function (e) {
-      if (e.target === sheet) setSheet(false);
-    });
 
     function closeAll() {
       setPanel(null);
-      setAccount(false);
-      setSheet(false);
       setDrawer(false);
     }
     document.addEventListener("keydown", function (e) {
@@ -610,10 +401,6 @@ import {
     z-index: 100;
     font-family: var(--gooey-font-ui);
     color: var(--gooey-ink);
-  }
-  .mega[data-auth="out"] [data-when="in"],
-  .mega[data-auth="in"] [data-when="out"] {
-    display: none !important;
   }
   :where(.mega) img {
     display: block;
@@ -731,6 +518,16 @@ import {
   .mega-btn-ghost {
     color: var(--gooey-ink);
   }
+  /* The proxy swaps this button's "Login" for "Hi, <name>"; a long name ends in "…". */
+  .mega-login {
+    min-width: 0;
+    max-width: 260px;
+  }
+  .mega-login-text {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   .mega-btn-ghost:hover {
     background: var(--gooey-surface-100);
   }
@@ -741,107 +538,6 @@ import {
   /* Figma: a 20% white wash over action/primary. */
   .mega-btn-primary:hover {
     background: color-mix(in srgb, var(--gooey-ink), var(--gooey-white) 20%);
-  }
-  .mega-btn-secondary {
-    background: var(--gooey-bg-page);
-    border-color: var(--gooey-line-default);
-    color: var(--gooey-ink);
-  }
-  .mega-btn-secondary:hover {
-    background: var(--gooey-surface-50);
-    border-color: var(--gooey-line-strong);
-  }
-
-  .mega-avatar {
-    flex: none;
-    display: grid;
-    place-items: center;
-    width: 28px;
-    height: 28px;
-    padding: 0;
-    border: 0;
-    border-radius: var(--gooey-radius-full);
-    background: var(--gooey-surface-100);
-    font-family: inherit;
-    font-size: var(--gooey-text-xs);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-none);
-    color: var(--gooey-ink-muted);
-  }
-  .mega-avatar-btn {
-    cursor: pointer;
-  }
-  .mega-account-wrap {
-    position: relative;
-    display: flex;
-    min-width: 0;
-  }
-  .mega-account {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
-    min-width: 0;
-    max-width: 260px;
-    padding: var(--gooey-space-1) var(--gooey-space-3) var(--gooey-space-1)
-      var(--gooey-space-1);
-    border: 0;
-    border-radius: var(--gooey-radius-xs);
-    background: none;
-    font-family: inherit;
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    cursor: pointer;
-  }
-  .mega-account:hover,
-  .mega-account[aria-expanded="true"] {
-    background: var(--gooey-surface-200);
-  }
-  .mega-hi {
-    min-width: 0;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-  }
-  .mega-account-menu {
-    position: absolute;
-    top: calc(100% + var(--gooey-space-3));
-    right: 0;
-    width: 260px;
-    display: flex;
-    flex-direction: column;
-    gap: var(--gooey-space-1);
-    padding: var(--gooey-space-1);
-    background: var(--gooey-bg-page);
-    border: 1px solid var(--gooey-line-soft);
-    border-radius: var(--gooey-radius-md);
-    box-shadow: var(--gooey-shadow-sm);
-  }
-  .mega-account-menu[hidden] {
-    display: none;
-  }
-  .mega-menu-row {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
-    padding: var(--gooey-space-2) var(--gooey-space-3);
-    border-radius: var(--gooey-radius-xs);
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    text-decoration: none;
-  }
-  .mega-menu-row:hover {
-    background: var(--gooey-surface-100);
-  }
-  .mega-rule {
-    width: 100%;
-    height: 1px;
-    margin: 0;
-    border: 0;
-    background: var(--gooey-line-soft);
   }
 
   .mega-eyebrow {
@@ -1126,108 +822,6 @@ import {
   }
   .mega-drawer-foot .mega-btn {
     width: 100%;
-  }
-  .mega-signed-in {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-3);
-    width: 100%;
-    padding: var(--gooey-space-3);
-    background: var(--gooey-bg-page);
-    border: 1px solid var(--gooey-line-default);
-    border-radius: var(--gooey-radius-md);
-    font-family: inherit;
-    text-align: left;
-    cursor: pointer;
-  }
-  .mega-who {
-    flex: 1 1 0;
-    min-width: 0;
-    display: flex;
-    flex-direction: column;
-    gap: var(--gooey-space-1);
-  }
-  .mega-who-name {
-    overflow: hidden;
-    text-overflow: ellipsis;
-    white-space: nowrap;
-    font-size: var(--gooey-text-md);
-    font-weight: var(--gooey-weight-semibold);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-  }
-
-  .mega-sheet {
-    position: fixed;
-    inset: 0;
-    z-index: 101;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    background: var(--gooey-scrim);
-  }
-  .mega-sheet[hidden] {
-    display: none;
-  }
-  .mega-sheet-panel {
-    background: var(--gooey-bg-page);
-    border-radius: var(--gooey-radius-lg) var(--gooey-radius-lg) 0 0;
-    box-shadow: var(--gooey-shadow-sm);
-    padding-bottom: env(safe-area-inset-bottom);
-  }
-  .mega-grabber {
-    display: flex;
-    justify-content: center;
-    padding: var(--gooey-space-2) 0 var(--gooey-space-1);
-  }
-  .mega-grabber span {
-    width: 36px;
-    height: 5px;
-    border-radius: var(--gooey-radius-full);
-    background: var(--gooey-line-strong);
-  }
-  .mega-sheet-head {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-2);
-    padding: var(--gooey-space-1) var(--gooey-space-3) var(--gooey-space-2)
-      var(--gooey-space-4);
-  }
-  .mega-sheet-title {
-    flex: 1 1 0;
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-semibold);
-    line-height: var(--gooey-leading-tight);
-  }
-  .mega-sheet-list {
-    display: flex;
-    flex-direction: column;
-    gap: var(--gooey-space-1);
-    padding: var(--gooey-space-1) var(--gooey-space-2);
-  }
-  .mega-sheet-group {
-    display: flex;
-    flex-direction: column;
-    padding: var(--gooey-space-1);
-  }
-  .mega-sheet-row {
-    display: flex;
-    align-items: center;
-    gap: var(--gooey-space-3);
-    min-height: 48px;
-    padding: var(--gooey-space-3);
-    border-radius: var(--gooey-radius-xs);
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-medium);
-    line-height: var(--gooey-leading-tight);
-    color: var(--gooey-ink);
-    text-decoration: none;
-  }
-  .mega-sheet-row:hover {
-    background: var(--gooey-surface-100);
-  }
-  .mega-sheet-rule {
-    padding-block: var(--gooey-space-1);
   }
 
   @media (prefers-reduced-motion: reduce) {

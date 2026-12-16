@@ -4,7 +4,8 @@
 // src/assets/mega-menu/ and are resized at build time.
 //
 // Left out on purpose (see docs/design-tokens.md, "MegaMenu"): "Model pages" and "Model leaderboards" (planned pages
-// with no live URL yet), and the account menu's workspace row (the gooey.ai proxy only sends the user's name).
+// with no live URL yet), and the account menu and phone account sheet (the gooey.ai proxy only sends the user's
+// name, so the Login button shows "Hi, <name>" instead).
 import type { ImageMetadata } from "astro";
 import featurePlatform from "../assets/mega-menu/feature-platform.jpg";
 import featureResearch from "../assets/mega-menu/feature-research.jpg";
@@ -93,13 +94,6 @@ export interface Panel {
   footer: { text: string } & CtaLink;
   /** The link at the end of the group in the phone drawer, where Figma draws one. */
   phoneMore?: CtaLink;
-}
-
-export interface AccountLink {
-  label: string;
-  href: string;
-  /** public/mega-menu/acct-<icon>.svg (16px, desktop menu) and sheet-<icon>.svg (20px, phone sheet). */
-  icon: "members" | "api" | "billing" | "docs" | "blog" | "contact" | "logout";
 }
 
 const GOOEY = "https://gooey.ai";
@@ -516,18 +510,3 @@ export const PANELS: Panel[] = [
     },
   },
 ];
-
-/** The account menu (desktop) and account sheet (phone), in Figma's order; a rule goes before Log out. */
-export const ACCOUNT_LINKS: AccountLink[] = [
-  { label: "Members", href: `${GOOEY}/workspaces/members/`, icon: "members" },
-  { label: "API", href: `${GOOEY}/account/api-keys/`, icon: "api" },
-  { label: "Billing", href: `${GOOEY}/account/billing`, icon: "billing" },
-  { label: "Docs", href: DOCS, icon: "docs" },
-  { label: "Blog", href: BLOG, icon: "blog" },
-  { label: "Contact", href: CONTACT, icon: "contact" },
-];
-export const LOGOUT: AccountLink = {
-  label: "Log out",
-  href: `${GOOEY}/logout/`,
-  icon: "logout",
-};
