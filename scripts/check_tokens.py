@@ -37,7 +37,7 @@ LAYOUT = {"--maxw", "--pad-x", "--pad-y", "--site-header-h", "--section-space", 
 # (file relative to src/, declaration as written, why it isn't a token yet). Each waits on a decision listed in
 # docs/design-tokens.md; when one is decided, change the CSS and delete its line here.
 EXCEPTIONS: list[tuple[str, str, str]] = [
-    ("components/Footer.astro", "padding: 54px 0 64px", "sovereignty's footer spacing, past the 24px top of the scale"),
+    ("components/Footer.astro", "padding: 54px var(--pad-x) 64px", "sovereignty's footer spacing, past the 24px top of the scale"),
     ("components/Footer.astro", "margin-top: 32px", "sovereignty's footer spacing, past the 24px top of the scale"),
     ("components/Footer.astro", "padding-top: 22px", "sovereignty's footer spacing, off the 4px step"),
     ("pages/digital-public-good/index.astro", "--control-height: 36px", "the server's control height is 40px"),

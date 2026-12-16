@@ -8,7 +8,6 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
   <script slot="head" is:inline src="https://kit.fontawesome.com/8af9787bd5.js" crossorigin="anonymous"></script>
   <style is:global>
       :root {
-        --maxw: 1120px;
         /* GAIDS roles, each an alias of a --gooey-* token (src/styles/tokens.css), which also holds the scale.
            Editorial widths, media ratios and section spacing >24px are page layout values. */
         --text-primary: var(--gooey-ink);
@@ -37,7 +36,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
       .skip-link:focus { top: var(--gooey-space-2); }
       .progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 60; }
       .progress i { display: block; height: 100%; width: 0; background: var(--gooey-ink); }
-      .wrap { width: min(var(--maxw), calc(100% - 2 * var(--pad-x))); margin: 0 auto; }
+      .wrap { max-width: var(--maxw); margin: 0 auto; padding-inline: var(--pad-x); }
       .hero { padding: calc(var(--site-header-h) + var(--section-space)) 0 var(--section-space); border-bottom: 1px solid var(--line-soft); }
       .hero-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: var(--column-gap); align-items: center; }
       .eyebrow { margin: 0 0 var(--gooey-space-3); color: var(--text-secondary); font-weight: var(--gooey-weight-medium); font-size: var(--gooey-text-xs); line-height: var(--gooey-leading-normal); }

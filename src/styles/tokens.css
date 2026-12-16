@@ -2,7 +2,7 @@
    The first block is gooey-server's design system (the main app's tokens): its names, in its order, and its values
    written as it writes them. Where this repo's value differs, the token keeps this repo's value and says "open";
    docs/design-tokens.md lists those for a decision. Tokens the server doesn't have come after, in their own block.
-   Page layout values that differ between pages (--maxw, --pad-y) stay in the page's own :root. */
+   The content column (--maxw, --pad-x) is shared, at the end; other page layout values stay in the page's own :root. */
 :root {
   /* ---- gooey-server's set ---- */
 
@@ -97,10 +97,19 @@
   --gooey-shadow-sm: 0 0 16px 0 rgba(0, 0, 0, 0.1);
   --gooey-shadow-md: 0 0 16px 0 rgba(0, 0, 0, 0.12);
 
-  /* The MegaMenu header's height (Header.astro; 56px on phones, below); page content columns use --pad-x. */
+  /* The MegaMenu header's height (Header.astro; 56px on phones, below). */
   --site-header-h: 64px;
-  --pad-x: clamp(20px, 4vw, 60px);
+  /* Every page's content column, as Bootstrap's .container: the full width less a 12px gutter each side (--pad-x),
+     up to a max-width (--maxw, gutters included) that steps at Bootstrap's breakpoints. A column is
+     max-width: var(--maxw); margin-inline: auto; padding-inline: var(--pad-x). Nothing scales with the viewport. */
+  --pad-x: var(--gooey-space-3);
+  --maxw: 100%;
 }
 @media (max-width: 1079px) {
   :root { --site-header-h: 56px; }
 }
+@media (min-width: 576px) { :root { --maxw: 540px; } }
+@media (min-width: 768px) { :root { --maxw: 720px; } }
+@media (min-width: 992px) { :root { --maxw: 960px; } }
+@media (min-width: 1200px) { :root { --maxw: 1140px; } }
+@media (min-width: 1400px) { :root { --maxw: 1320px; } }
