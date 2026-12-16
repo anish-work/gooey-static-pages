@@ -28,7 +28,6 @@ from __future__ import annotations
 PAGES = {
     "sovereignty/index.html": "How Middle Powers Cooperate for AI Sovereignty",
     "research/index.html": "Gooey.AI Research",
-    "ecocost/index.html": "EcoCost",
     "rural-journalism/index.html": "AI Journalism Fellowship",
     "language/kinyarwanda/index.html": "Best AI for Kinyarwanda",
     "language/swahili/index.html": "Best AI for Swahili",

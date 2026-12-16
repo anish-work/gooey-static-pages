@@ -49,6 +49,7 @@ EXCEPTIONS: list[tuple[str, str, str]] = [
     ("pages/digital-public-good/index.astro", "font-size: 2.5rem", "the h1, past the server's largest step (2rem)"),
     ("pages/digital-public-good/index.astro", "background: rgb(0 0 0 / 75%)", "image viewer backdrop; the scrim is 30%"),
     ("pages/digital-public-good/index.astro", "gap: 32px", "stacked columns on tablets, past the 24px top of the scale"),
+    ("pages/ecocost/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
     ("pages/lokalibrary/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
     ("pages/language-evaluation/index.astro", "padding: 80px 0 var(--gooey-space-6)", HERO_TOP),
     ("pages/language-evaluation/index.astro", "padding-left: 64px", TIMELINE),
