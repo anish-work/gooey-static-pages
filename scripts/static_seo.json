@@ -8,10 +8,19 @@
     "published": "2026-06-22",
     "updated": "2026-07-08",
     "authors": [
-      ["Sean Blagsvedt", "https://www.linkedin.com/in/sean-blagsvedt"],
-      ["Archana Prasad", "https://www.linkedin.com/in/arcnoid"]
+      [
+        "Sean Blagsvedt",
+        "https://www.linkedin.com/in/sean-blagsvedt"
+      ],
+      [
+        "Archana Prasad",
+        "https://www.linkedin.com/in/arcnoid"
+      ]
     ],
-    "parent": ["Research", "research"],
+    "parent": [
+      "Research",
+      "research"
+    ],
     "card": {
       "eyebrow": "Position paper · Research",
       "title": "How Middle Powers Cooperate for AI Sovereignty",
@@ -85,5 +94,18 @@
       "position": "center"
     },
     "image_alt": "Gooey.AI's Digital Public Good badge, recognising its open AI orchestration software."
+  },
+  "rural-journalism": {
+    "name": "AI Journalism Fellowship",
+    "title": "AI Journalism Fellowship: From Literacy to Agency",
+    "description": "Rural women journalists shape multilingual AI tools through participatory design, critical practice and situated knowledge in the AI Journalism Fellowship.",
+    "type": "WebPage",
+    "card": {
+      "eyebrow": "Participatory AI · Linguistic equity",
+      "title": "AI Journalism Fellowship",
+      "banner": "rural-journalism/assets/aijf/intro-group.png",
+      "position": "center 35%"
+    },
+    "image_alt": "Rural women journalists participating together in the AI Journalism Fellowship."
   }
 }

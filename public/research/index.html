@@ -369,6 +369,9 @@
         text-align: right;
       }
       .paper-type {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
         font-size: 12px;
         font-weight: 500;
         letter-spacing: 0.06em;
@@ -393,6 +396,7 @@
         font-size: 14px;
         line-height: 140%;
         color: var(--gooey-ink-muted);
+        white-space: pre-line;
       }
       .paper-body {
         display: flex;
@@ -920,26 +924,11 @@
 {
 "papers": [
 {
-"type": "Upcoming",
-"title": "Rural Journalists as Co-Designers: A Case Study of the AI Journalism Fellowship",
+"type": "Runner-up",
+"title": "The Case for Eco-cost Labelling of AI Inference",
 "venue": "NeurIPS 2026",
 "date": "December 2026",
-"note": "GlobalSouthAI Workshop",
-"note_url": "",
-"logo": "images/venues/neurips-2026.png",
-"blurb": "A three-month participatory program with ten rural women journalists in India built four Hindi-first, voice-enabled WhatsApp bots, showing how co-design surfaces needs conventional research misses.",
-"authors": "Archana Prasad, Isha Singh, Sean Blagsvedt, Dev Aggarwal",
-"pdf_url": "https://drive.google.com/file/d/1Olwes8_-8t3qNcPMj1bTymMqrHml8Lls/view?usp=sharing",
-"tags": "Culture",
-"slug": "",
-"hidden": ""
-},
-{
-"type": "Upcoming",
-"title": "The Case for Eco-cost Labelling of AI inference",
-"venue": "NeurIPS 2026",
-"date": "December 2026",
-"note": "GlobalSouthAI Workshop",
+"note": "GlobalSouthAI Affinity Event\n3-Minute Presentation (3MT) Competition",
 "note_url": "",
 "logo": "images/venues/neurips-2026.png",
 "blurb": "An open-source repository and API to estimate the environmental costs of AI inference, helping consumers, governments and enterprises make informed choices and reduce emissions that disproportionately affect the Global South.",
@@ -949,6 +938,21 @@
 "slug": "",
 "hidden": "",
 "orgs": "gooey"
+},
+{
+"type": "Presentation",
+"title": "Rural Journalists as Co-Designers: A Case Study of the AI Journalism Fellowship",
+"venue": "NeurIPS 2026",
+"date": "December 2026",
+"note": "GlobalSouthAI Affinity Event",
+"note_url": "",
+"logo": "images/venues/neurips-2026.png",
+"blurb": "A three-month participatory program with ten rural women journalists in India built four Hindi-first, voice-enabled WhatsApp bots, showing how co-design surfaces needs conventional research misses.",
+"authors": "Archana Prasad, Isha Singh, Sean Blagsvedt, Dev Aggarwal",
+"pdf_url": "https://drive.google.com/file/d/1Olwes8_-8t3qNcPMj1bTymMqrHml8Lls/view?usp=sharing",
+"tags": "Culture",
+"slug": "",
+"hidden": ""
 },
 {
 "type": "Presentation",
@@ -1317,9 +1321,9 @@
          two NeurIPS papers currently expose the Cite interaction. */
       const PAPER_CITATIONS = {
         "Rural Journalists as Co-Designers: A Case Study of the AI Journalism Fellowship":
-          "Prasad, A., Singh, I., Blagsvedt, S., & Aggarwal, D. (2026). Rural journalists as co-designers: A case study of the AI Journalism Fellowship. GlobalSouthAI Workshop, NeurIPS 2026.",
-        "The Case for Eco-cost Labelling of AI inference":
-          "Blagsvedt, S., Aggarwal, D., Prasad, A., & Singh, I. (2026). The case for eco-cost labelling of AI inference. GlobalSouthAI Workshop, NeurIPS 2026.",
+          "Prasad, A., Singh, I., Blagsvedt, S., & Aggarwal, D. (2026). Rural journalists as co-designers: A case study of the AI Journalism Fellowship. GlobalSouthAI Affinity Event, NeurIPS 2026.",
+        "The Case for Eco-cost Labelling of AI Inference":
+          "Blagsvedt, S., Aggarwal, D., Prasad, A., & Singh, I. (2026). The case for eco-cost labelling of AI inference. GlobalSouthAI Affinity Event, NeurIPS 2026.",
         "Shaping AI: Ethics, Power and Responsibility":
           "Prasad, A., Singh, I., & Simmons, T. (2026). Shaping AI: Ethics, power and responsibility. Art of Research Conference 2026, Aalto University, Espoo, Finland.",
         "Beyond Bias: Participatory Design for Inclusive AI":
@@ -1332,6 +1336,10 @@
       /* A title can keep its established destination while the adjacent PDF
          button points to a newer, direct paper file. */
       const PAPER_TITLE_LINKS = {
+        "Rural Journalists as Co-Designers: A Case Study of the AI Journalism Fellowship":
+          "https://drive.google.com/file/d/1c91CzINAsiyGHIHWGvCHlbMO0_vBid4q/view?usp=sharing",
+        "The Case for Eco-cost Labelling of AI Inference":
+          "https://drive.google.com/file/d/1hqV-U01IhLOCdqCo9xA_6As35fEFUJYy/view?usp=sharing",
         "Chapter 17.3 in the State of AI Ethics Report, Volume 8":
           "https://montrealethics.ai/wp-content/uploads/2026/11/STATE-OF-AI-ETHICS-REPORT_VOLUME-8_2026_FINAL.pdf",
         "Beyond Bias: Participatory & Reflective Approaches to Cultural AI":
@@ -1430,7 +1438,15 @@
               : "";
             return `<li class="paper">
               <div class="paper-meta">
-                ${p.type ? `<span class="paper-type">${esc(p.type)}</span>` : ""}
+                 ${
+                   p.type
+                     ? `<span class="paper-type">${
+                         p.type.toLowerCase() === "runner-up"
+                           ? '<i class="fa-regular fa-trophy" aria-hidden="true"></i>'
+                           : ""
+                       }${esc(p.type)}</span>`
+                     : ""
+                 }
                 ${where ? `<span class="paper-where">${esc(where)}</span>` : ""}
                 ${
                   logo

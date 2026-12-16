@@ -293,6 +293,39 @@
         max-width: 68ch;
         text-wrap: pretty;
       }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 28px;
+      }
+      .hero-btn {
+        display: inline-flex;
+        height: 36px;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 0 12px;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.2;
+        text-decoration: none;
+        white-space: nowrap;
+      }
+      .hero-btn:hover {
+        text-decoration: none;
+        opacity: 0.88;
+      }
+      .hero-btn.primary {
+        background: var(--gy-ink);
+        color: var(--gy-white);
+      }
+      .hero-btn.secondary {
+        border: 1px solid var(--gy-line);
+        background: var(--gy-white);
+        color: var(--gy-ink);
+      }
 
       /* ---------- prose ---------- */
       .prose {
@@ -554,7 +587,7 @@
         grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
         gap: 20px;
         margin-top: 28px;
-        max-width: 840px;
+        max-width: 1260px;
       }
       .cta-card {
         display: flex;
@@ -585,7 +618,7 @@
         color: var(--gooey-white);
       }
       .cta-card p {
-        margin: 0;
+        margin: 0 0 10px;
         font-size: 14px;
         line-height: 155%;
         color: var(--gooey-ink-muted);
@@ -604,7 +637,11 @@
         border-radius: 32px;
         background: var(--gooey-ink);
         color: #fff;
-        margin-top: 6px;
+        margin-top: auto;
+      }
+      .cta-card.primary .cta-btn {
+        background: var(--gy-white);
+        color: var(--gy-ink);
       }
       .cta-btn:hover {
         text-decoration: none;
@@ -997,6 +1034,22 @@
         consumption of frontier AI models and the datacenters that run them, allowing any AI tool to display environmental costs
         alongside model price and performance. The open-source Python library, <a href="https://github.com/GooeyAI/ecocost">ecocost</a>, is available now.
       </p>
+      <div class="hero-actions">
+        <a
+          class="hero-btn primary"
+          href="https://github.com/GooeyAI/ecocost"
+          target="_blank"
+          rel="noopener"
+          ><i class="fa-regular fa-star" aria-hidden="true"></i> Star repo</a
+        >
+        <a
+          class="hero-btn secondary"
+          href="https://discord.com/channels/643360566970155029/1580251163327205497"
+          target="_blank"
+          rel="noopener"
+          ><i class="fa-brands fa-discord" aria-hidden="true"></i> Join Discord</a
+        >
+      </div>
     </header>
 
     <!-- the problem / theory of change / how it works -->
@@ -1397,7 +1450,7 @@
           <p>
             The ecocost library has one function, <code>estimate()</code>. It
             takes the details of a single request and returns eco-cost
-            estimates. The example values below come from ecocost 0.2.0
+            estimates. The example values below come from ecocost 0.2.14
             (method 0.3.0) for GPT-4o on OpenAI's API with 700 input and 300
             output tokens. To estimate a run that uses several models, call it
             once per model and add up the results. See the
@@ -1615,6 +1668,21 @@
               >github.com/GooeyAI/ecocost</a
             >
           </div>
+          <div class="cta-card primary">
+            <i class="ic fa-brands fa-discord" aria-hidden="true"></i>
+            <h3>Join the community</h3>
+            <p>
+              Talk to the maintainers and other contributors in the #ecocost
+              channel on the Gooey.AI Discord.
+            </p>
+            <a
+              class="cta-btn"
+              href="https://discord.com/channels/643360566970155029/1580251163327205497"
+              target="_blank"
+              rel="noopener"
+              >Join Discord</a
+            >
+          </div>
         </div>
       </div>
     </section>
@@ -1761,7 +1829,7 @@
       // ECOCOST_VERSION together with the example figures quoted on this page.
       (function () {
         var PYODIDE_URL = "https://cdn.jsdelivr.net/pyodide/v314.0.7/full/";
-        var ECOCOST_VERSION = "0.2.0";
+        var ECOCOST_VERSION = "0.2.14";
 
         var root = document.getElementById("playground");
         var form = document.getElementById("pgForm");
