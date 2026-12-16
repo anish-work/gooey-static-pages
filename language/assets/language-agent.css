@@ -17,7 +17,7 @@
 }
 .agent h1,
 .agent h2 {
-  font-family: var(--gy-font-sans);
+  font-family: var(--gooey-font-ui);
   font-weight: 500;
   letter-spacing: 0;
 }

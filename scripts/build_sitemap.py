@@ -11,6 +11,9 @@ evaluation snapshot or scripts/static_seo.json). A page with no such date gets
 no <lastmod> rather than a guessed one, since search engines stop trusting a
 sitemap whose dates are wrong.
 
+It reads the pages from the built site (dist/), so run `npm run build`
+first, and writes public/pages-sitemap.xml.
+
 A page fails the build if it has no canonical link, or if its canonical URL
 is not the gooey.ai URL of the folder it lives in. A page marked noindex is
 left out.
@@ -19,18 +22,18 @@ The gooey.ai sitemap (gooey.ai/sitemap.xml) belongs to the Gooey app
 (gooey-server). It should list this file in its sitemap index or robots.txt.
 
 Usage:
-  python3 scripts/build_sitemap.py          # rewrite pages-sitemap.xml
+  python3 scripts/build_sitemap.py          # rewrite public/pages-sitemap.xml
   python3 scripts/build_sitemap.py --check  # fail if it is missing or stale
 """
 from __future__ import annotations
 
 import re
 import sys
-from pathlib import Path
 from xml.sax.saxutils import escape
 
-ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "pages-sitemap.xml"
+import site_paths
+
+OUT = site_paths.source("pages-sitemap.xml")
 SITE = "https://gooey.ai/"
 SKIP = {"drafts", "node_modules", "_src", ".git", ".claude", ".github", "scripts"}
 
@@ -41,8 +44,9 @@ NOINDEX = re.compile(r'<meta name="robots" content="[^"]*noindex', re.I)
 
 def pages() -> list[tuple[str, str | None]]:
     found, errors = [], []
-    for f in sorted(ROOT.rglob("index.html")):
-        rel = f.relative_to(ROOT)
+    site = site_paths.built()
+    for f in sorted(site.rglob("index.html")):
+        rel = f.relative_to(site)
         if SKIP & set(rel.parts[:-1]):
             continue
         html = f.read_text(encoding="utf-8")

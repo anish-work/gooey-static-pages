@@ -12,9 +12,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0  # check_links.py --base needs history to find the PR's changed pages
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+      - name: Install dependencies
+        run: npm ci
+      # Checks of what the site serves (links, header, share images, sitemap, routes) read dist/.
+      - name: Build the site
+        run: npm run build
       - name: Check Gooey URL route clashes
         run: python3 scripts/check_route_clashes.py
       - name: Check links (no dummy/placeholder/dead links)
@@ -31,6 +40,8 @@ jobs:
           fi
       - name: Check header/button consistency across pages
         run: python3 scripts/check_site_header.py
+      - name: Check Astro pages use the --gooey-* design tokens
+        run: python3 scripts/check_tokens.py
       - name: Check language pages match their template
         run: python3 scripts/check_language_pages.py
       - name: Test shared language FAQ generation
@@ -41,3 +52,7 @@ jobs:
         run: python3 scripts/check_og_images.py
       - name: Check the sitemap lists every page
         run: python3 scripts/build_sitemap.py --check
+      - name: Install the browser for the proxy smoke test
+        run: npx playwright install --with-deps chromium
+      - name: Load every page through the gooey.ai proxy imitation
+        run: node scripts/compare_pages.mjs --check-only

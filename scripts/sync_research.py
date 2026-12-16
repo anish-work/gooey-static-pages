@@ -8,10 +8,10 @@ refresh: run it after editing the sheet, check the diff, commit, push.
     python3 scripts/sync_research.py --dry-run  # show what would change
 
 It writes two things, both committed to the repo:
-  * research/data/{Papers,Articles,Profiles}.csv  — readable snapshot, so the
+  * public/research/data/{Papers,Articles,Profiles}.csv  — readable snapshot, so the
     git diff shows exactly which content changed
   * the <script type="application/json" id="research-data"> block inside
-    research/index.html — what the page actually renders
+    public/research/index.html — what the page actually renders
 """
 
 from __future__ import annotations
@@ -29,6 +29,8 @@ import time
 import urllib.request
 from datetime import datetime
 from datetime import datetime, timezone
+
+import site_paths
 
 SHEET_ID = "1sk_HB3sJgYer0shLibe8MvNRmRmdPzWE48U_GxXmIxY"
 
@@ -61,9 +63,9 @@ FEEDS = {
     },
 }
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = ROOT / "research" / "index.html"
-DATA_DIR = ROOT / "research" / "data"
+ROOT = site_paths.REPO
+PAGE = site_paths.source("research/index.html")
+DATA_DIR = site_paths.source("research/data")
 
 # tab name -> (json key, required columns, optional columns)
 #

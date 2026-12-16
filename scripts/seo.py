@@ -28,7 +28,8 @@ import json
 import pathlib
 import re
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+import site_paths
+
 SITE = "https://gooey.ai/"
 ASSETS = "https://gooey-static-pages.pages.dev/"
 # gooey.ai's own icons (the marketing site's Webflow CDN), so a shared or bookmarked page looks like the rest of gooey.ai
@@ -378,7 +379,7 @@ def board_html(card: dict, root: str) -> str:
 
 
 def card_html(card: dict, root: str) -> str:
-    """The card as a standalone HTML page; root is the repo folder as a file:// URL ending in '/'."""
+    """The card as a standalone HTML page; root is a folder laid out like the served site, as a file:// URL ending in '/'."""
     if (card.get("visual") or {}).get("kind") in BOARD_KINDS:
         return board_html(card, root)
     v = card.get("visual")
@@ -436,7 +437,7 @@ def og_image(path: str, card: dict, alt: str) -> tuple[str, str]:
     if card.get("wall"):
         files += card["wall"]["logos"] + card["wall"]["marks"]
     for f in files:
-        h.update((ROOT / f).read_bytes())
+        h.update(site_paths.source(f).read_bytes())
     rel = f"{path.strip('/')}/og-{h.hexdigest()[:10]}.jpg"
-    CARDS[ROOT / rel] = card
+    CARDS[site_paths.source(rel)] = card
     return ASSETS + rel, alt

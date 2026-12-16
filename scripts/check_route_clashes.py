@@ -6,7 +6,8 @@ Run this before opening a PR that adds or renames a top-level page:
     python3 scripts/check_route_clashes.py
     python3 scripts/check_route_clashes.py lokalibrary
 
-For each top-level ``<slug>/index.html``, this requests ``https://gooey.ai/<slug>``.
+For each top-level ``<slug>/index.html`` in the built site (``npm run build``
+writes it to dist/), this requests ``https://gooey.ai/<slug>``.
 The route is safe when it is either:
 
 * a 404, meaning a new page has not been deployed yet and the slug is free; or
@@ -21,14 +22,14 @@ reported as a collision.
 from __future__ import annotations
 
 import argparse
-import pathlib
 import sys
 import urllib.error
 import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+import site_paths
+
 GOOEY_ORIGIN = "https://gooey.ai"
 PAGES_HOST = "gooey-static-pages.pages.dev"
 
@@ -54,7 +55,7 @@ def find_slugs(requested: list[str]) -> list[str]:
         return sorted({slug.strip("/") for slug in requested if slug.strip("/")})
     return sorted(
         path.name
-        for path in ROOT.iterdir()
+        for path in site_paths.built().iterdir()
         if path.is_dir() and (path / "index.html").is_file()
     )
 

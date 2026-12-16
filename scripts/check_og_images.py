@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
 """Fail if a page's share image (og:image) is missing, or isn't a 1200x630 JPEG.
 
+    npm run build
     python3 scripts/check_og_images.py
 
-A page's og:image is linked on the Cloudflare Pages host or on gooey.ai, so it maps straight to a file in this repo.
+A page's og:image is linked on the Cloudflare Pages host or on gooey.ai, so it maps straight to a file in the built
+site (dist/).
 Generated pages name the file after a hash of the card's content (scripts/seo.py), so this also catches a card that
 wasn't re-rendered after its page's numbers changed: run python3 scripts/build_og_images.py. Standard library only.
 """
 
 from __future__ import annotations
 
-import pathlib
 import re
 import struct
 import sys
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+import site_paths
+
+ROOT = site_paths.built()
 HOSTS = ("https://gooey-static-pages.pages.dev/", "https://gooey.ai/")
 SKIP = {"drafts", "node_modules", "_src", ".git", ".claude"}
 OG_RE = re.compile(r'<meta\s+property="og:image"\s+content="([^"]+)"', re.S)

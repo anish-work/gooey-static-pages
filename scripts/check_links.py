@@ -1,21 +1,23 @@
 #!/usr/bin/env python3
 """Check every link on every page for placeholder junk and dead targets.
 
-Run this before opening a PR that adds or edits a page:
+Run this before opening a PR that adds or edits a page. It reads the built
+site, so build it first:
 
+    npm run build
     python3 scripts/check_links.py            # full check, hits the network
     python3 scripts/check_links.py --offline  # skip live HTTP checks (CI-safe, no network flakiness)
-    python3 scripts/check_links.py sovereignty/index.html research/index.html
+    python3 scripts/check_links.py dist/sovereignty/index.html dist/research/index.html
     python3 scripts/check_links.py --base origin/master  # dead external links fail only on changed pages
 
-It scans every `href="..."` in the given files (default: every *.html in the
-repo) and fails if a link is:
+It scans every `href="..."` in the given files (default: every *.html in
+dist/) and fails if a link is:
 
   * a placeholder/dummy value — "#", "", "javascript:void(0)", an
     example.com / test.com / lorem-ipsum style stand-in domain, or a
     "TODO"/"FIXME" left in a URL
   * an internal link (relative path, or an absolute /path) that doesn't
-    resolve to a real file in the repo — resolved the same way the proxy
+    resolve to a real file in the built site — resolved the same way the proxy
     resolves it, honoring a page's own `<base href>` if it sets one
   * an external http(s) link that doesn't actually load (unless --offline)
 
@@ -44,7 +46,9 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
+import site_paths
+
+ROOT = site_paths.built()
 
 PLACEHOLDER_DOMAINS = {
     "example.com", "example.org", "example.net",
@@ -98,7 +102,7 @@ def classify(href: str) -> str | None:
 
 def resolve_internal(href: str, page: pathlib.Path, base_href: str | None) -> pathlib.Path:
     if base_href and base_href.startswith("/"):
-        base_dir = (ROOT / base_href.lstrip("/")).resolve()  # root-absolute: the repo root is the site root
+        base_dir = (ROOT / base_href.lstrip("/")).resolve()  # root-absolute: dist/ is the site root
     elif base_href:
         base_dir = (page.parent / base_href).resolve()
     else:
@@ -211,10 +215,10 @@ def check_url_live(url: str) -> tuple[bool, str | None]:
 
 
 def changed_files(base: str) -> set[pathlib.Path] | None:
-    """Files changed since the merge-base of `base` and HEAD (committed,
-    uncommitted or untracked). None if git can't work it out."""
+    """The built files of the pages changed since the merge-base of `base` and HEAD (committed, uncommitted or
+    untracked). None if git can't work it out."""
     def git(*args: str) -> str:
-        return subprocess.run(["git", *args], cwd=ROOT, check=True, capture_output=True, text=True).stdout
+        return subprocess.run(["git", *args], cwd=site_paths.REPO, check=True, capture_output=True, text=True).stdout
 
     try:
         merge_base = git("merge-base", base, "HEAD").strip()
@@ -224,7 +228,7 @@ def changed_files(base: str) -> set[pathlib.Path] | None:
         detail = getattr(e, "stderr", "") or str(e)
         print(f"warning: can't diff against {base!r} ({detail.strip()}); checking every page strictly", file=sys.stderr)
         return None
-    return {(ROOT / n).resolve() for n in names if n}
+    return {(ROOT / s).resolve() for n in names if n for s in site_paths.served(site_paths.REPO / n)}
 
 
 def _rel(path: pathlib.Path) -> pathlib.Path | str:

@@ -1,0 +1,554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="/research/" />
+    <!-- GOOEY-BASE-HREF -->
+    <title>Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation</title>
+    <meta name="description" content="Cultural AI needs more than harm avoidance. We propose three ways to evaluate it: cultural integrity, participation and agency, and interpretive capacity." />
+    <link rel="canonical" href="https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/" />
+    <meta name="robots" content="max-image-preview:large" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Gooey.AI" />
+    <meta property="og:url" content="https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/" />
+    <meta property="og:title" content="Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation" />
+    <meta property="og:description" content="Cultural AI needs more than harm avoidance. We propose three ways to evaluate it: cultural integrity, participation and agency, and interpretive capacity." />
+    <meta property="og:image" content="https://gooey-static-pages.pages.dev/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/og-3b85de6b07.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation, a Gooey.AI research paper by Archana Prasad, Isha Singh, Tom Simmons, Culture × AI Workshop, ICML 2026." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image:alt" content="Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation, a Gooey.AI research paper by Archana Prasad, Isha Singh, Tom Simmons, Culture × AI Workshop, ICML 2026." />
+    <link rel="icon" href="https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png" />
+    <link rel="apple-touch-icon" href="https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://gooey.ai/#organization", "name": "Gooey.AI", "url": "https://gooey.ai/", "logo": {"@type": "ImageObject", "url": "https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png"}}, {"@type": "ScholarlyArticle", "@id": "https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/#article", "headline": "Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation", "name": "Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation", "description": "Cultural AI needs more than harm avoidance. We propose three ways to evaluate it: cultural integrity, participation and agency, and interpretive capacity.", "abstract": "Generative AI systems are increasingly understood as cultural technologies that produce and circulate meaning, yet their evaluation remains largely focused on harm mitigation through bias, fairness, and safety frameworks (Bender et al., 2021; Buolamwini & Gebru, 2018). This paper presents Beyond Bias, a collaboration between Gooey.AI and Goethe-Institut India, as a participatory framework for evaluating cultural AI combining collaborative dataset creation, artist-led model fine-tuning, accessible tooling, and co-authored governance practices. Drawing from participatory design and interpretive approaches, we propose three ideas for evaluating cultural AI systems: cultural integrity, participation and agency, and interpretive capacity, while also examining tensions around authorship, ownership, and cultural extraction in generative systems.", "url": "https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/", "mainEntityOfPage": "https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/", "inLanguage": "en", "publisher": {"@id": "https://gooey.ai/#organization"}, "image": {"@type": "ImageObject", "url": "https://gooey-static-pages.pages.dev/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/og-3b85de6b07.jpg", "width": 1200, "height": 630}, "author": [{"@type": "Person", "name": "Archana Prasad", "affiliation": {"@type": "Organization", "name": "Royal College of Art"}}, {"@type": "Person", "name": "Isha Singh", "affiliation": {"@type": "Organization", "name": "Gooey.AI"}}, {"@type": "Person", "name": "Tom Simmons", "affiliation": {"@type": "Organization", "name": "Royal College of Art"}}], "publication": {"@type": "PublicationEvent", "name": "Culture × AI Workshop, ICML 2026", "location": {"@type": "Place", "name": "Seoul, South Korea"}, "startDate": "2026-07"}}, {"@type": "BreadcrumbList", "@id": "https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gooey.ai/"}, {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://gooey.ai/research/"}, {"@type": "ListItem", "position": 3, "name": "Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation", "item": "https://gooey.ai/research/papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/"}]}]}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    />
+    <script
+      src="https://kit.fontawesome.com/8af9787bd5.js"
+      crossorigin="anonymous"
+    ></script>
+    <style>
+      @font-face {
+        font-family: "Domine";
+        src:
+          url("assets/fonts/Domine-VariableFont_wght.ttf")
+            format("truetype-variations"),
+          url("assets/fonts/Domine-VariableFont_wght.ttf") format("truetype");
+        font-weight: 400 700;
+        font-style: normal;
+        font-display: swap;
+      }
+      :root {
+        --gooey-ink: rgb(10, 16, 33);
+        --gooey-ink-muted: rgb(75, 88, 122);
+        --gooey-ink-meta: rgb(99, 99, 99);
+        --gooey-white: rgb(255, 255, 255);
+        --gooey-surface-100: rgb(247, 245, 242);
+        --gooey-line-default: rgb(217, 217, 217);
+        --gooey-line-soft: rgb(230, 230, 230);
+        --gooey-teal-700: #00998a;
+        --gooey-font-ui:
+          "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Arial,
+          sans-serif;
+        --gooey-font-heading:
+          "Domine", "Source Serif Pro", Georgia, "Times New Roman", serif;
+      }
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      html,
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        background: var(--gooey-white);
+        color: var(--gooey-ink);
+        font-family: var(--gooey-font-heading);
+        font-weight: 400;
+        -webkit-font-smoothing: antialiased;
+      }
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        color: var(--gooey-teal-700);
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+
+      /* ---------- top bar ---------- */
+      .topbar {
+        border-bottom: 1px solid var(--gooey-line-soft);
+        background: var(--gooey-white);
+        position: sticky;
+        top: 0;
+        z-index: 5;
+      }
+      .topbar-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 14px clamp(20px, 4vw, 40px);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-family: var(--gooey-font-ui);
+        font-size: 14px;
+      }
+      .back {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 7px 12px;
+        margin-left: -12px;
+        border-radius: 8px;
+        color: var(--gooey-ink);
+        font-weight: 500;
+        background: transparent;
+      }
+      .back:hover {
+        background: var(--gooey-surface-100);
+        text-decoration: none;
+      }
+      .back i {
+        font-size: 12px;
+      }
+      .topbar-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--gooey-ink-meta);
+      }
+      .topbar-right .sep {
+        color: var(--gooey-line-default);
+      }
+      .topbar-right .pdf {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 12px;
+        margin-right: -12px;
+        border-radius: 8px;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--gooey-ink-muted);
+      }
+      .topbar-right .pdf:hover {
+        background: var(--gooey-surface-100);
+        text-decoration: none;
+      }
+
+      /* ---------- layout ---------- */
+      .shell {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: clamp(32px, 5vw, 60px) clamp(20px, 4vw, 40px) 120px;
+        display: grid;
+        grid-template-columns: 212px minmax(0, 1fr);
+        gap: clamp(28px, 4vw, 56px);
+        align-items: start;
+      }
+      nav.toc {
+        position: sticky;
+        top: 88px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        font-family: var(--gooey-font-ui);
+        font-size: 13px;
+        line-height: 140%;
+        border-right: 1px solid var(--gooey-line-soft);
+        padding-right: 20px;
+      }
+      nav.toc .toc-label {
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--gooey-ink-meta);
+      }
+      nav.toc a {
+        color: var(--gooey-ink);
+        text-wrap: pretty;
+      }
+      nav.toc a.active {
+        color: var(--gooey-teal-700);
+      }
+      article {
+        max-width: 760px;
+        font-size: 17px;
+        line-height: 172%;
+      }
+
+      /* ---------- header ---------- */
+      article > header {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-bottom: clamp(28px, 4vw, 40px);
+      }
+      article > header h1 {
+        font-size: clamp(32px, 4.4vw, 40px);
+        line-height: 122%;
+        font-weight: 600;
+        margin: 0;
+        letter-spacing: -0.01em;
+        text-wrap: pretty;
+      }
+      .authors {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 28px;
+        font-family: var(--gooey-font-ui);
+        font-size: 14px;
+        line-height: 150%;
+      }
+      .authors > div {
+        display: flex;
+        flex-direction: column;
+      }
+      .authors .affil {
+        color: var(--gooey-ink-meta);
+      }
+
+      /* ---------- abstract ---------- */
+      .abstract {
+        background: var(--gooey-surface-100);
+        border: 1px solid var(--gooey-line-soft);
+        border-radius: 16px;
+        padding: clamp(20px, 3vw, 28px);
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin-bottom: clamp(28px, 4vw, 40px);
+      }
+      .abstract h2 {
+        font-family: var(--gooey-font-ui);
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--gooey-ink-meta);
+        margin: 0;
+      }
+      .abstract p {
+        margin: 0;
+        font-size: 16px;
+        line-height: 170%;
+        text-wrap: pretty;
+      }
+      .abstract-meta {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        padding-top: 14px;
+        border-top: 1px solid var(--gooey-line-soft);
+        font-family: var(--gooey-font-ui);
+        font-size: 14px;
+        line-height: 160%;
+      }
+      .abstract-meta .k {
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        color: var(--gooey-ink-meta);
+        font-size: 12px;
+        font-weight: 500;
+        margin-right: 6px;
+      }
+      .abstract-meta .v {
+        color: var(--gooey-teal-700);
+      }
+
+      /* ---------- body ---------- */
+      article section {
+        scroll-margin-top: calc(var(--site-header-h, 60px) + 24px);
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+        margin-bottom: clamp(32px, 4vw, 44px);
+      }
+      article section h2 {
+        font-size: 24px;
+        line-height: 130%;
+        font-weight: 600;
+        margin: 0;
+        text-wrap: pretty;
+      }
+      article section h2 .secnum {
+        color: var(--gooey-ink-meta);
+        font-family: var(--gooey-font-ui);
+        font-size: 18px;
+        margin-right: 12px;
+      }
+      article section h3 {
+        font-size: 19px;
+        line-height: 135%;
+        font-weight: 600;
+        margin: 6px 0 -4px;
+        text-wrap: pretty;
+      }
+      article p {
+        margin: 0;
+        text-wrap: pretty;
+      }
+      article ul {
+        margin: 0;
+        padding-left: 22px;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+      }
+      article li {
+        text-wrap: pretty;
+      }
+      figure {
+        margin: 10px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      figure img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        border: 1px solid var(--gooey-line-soft);
+      }
+      figcaption {
+        font-family: var(--gooey-font-ui);
+        font-size: 13px;
+        line-height: 150%;
+        color: var(--gooey-ink-muted);
+      }
+      blockquote {
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        background: var(--gooey-surface-100);
+        border: 1px solid var(--gooey-line-soft);
+        border-radius: 16px;
+        padding: clamp(20px, 3vw, 24px);
+      }
+      blockquote p {
+        margin: 0;
+      }
+      blockquote cite {
+        font-family: var(--gooey-font-ui);
+        font-size: 13px;
+        font-style: normal;
+        color: var(--gooey-ink-meta);
+      }
+
+      /* sections that close the paper */
+      article section.tight {
+        gap: 14px;
+      }
+      article section.tight h2,
+      article section.ruled h2 {
+        font-size: 20px;
+      }
+      article section.ruled {
+        padding-top: clamp(24px, 3vw, 32px);
+        border-top: 1px solid var(--gooey-line-soft);
+      }
+      article section.ruled ol {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        font-size: 15px;
+        line-height: 165%;
+      }
+      article section.ruled ol li {
+        display: flex;
+        gap: 10px;
+      }
+      article section.ruled ol li .n {
+        color: var(--gooey-ink-meta);
+        font-family: var(--gooey-font-ui);
+        font-size: 13px;
+        flex: none;
+        min-width: 22px;
+      }
+
+      @media (max-width: 900px) {
+        .shell {
+          grid-template-columns: minmax(0, 1fr);
+        }
+        nav.toc {
+          position: static;
+          border-right: 0;
+          border-bottom: 1px solid var(--gooey-line-soft);
+          padding-right: 0;
+          padding-bottom: 20px;
+        }
+        article {
+          font-size: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="topbar">
+      <div class="topbar-inner">
+        <a class="back" href="index.html"
+          ><i class="fa-regular fa-arrow-left" aria-hidden="true"></i
+          ><span>Gooey.AI Research</span></a
+        >
+        <div class="topbar-right">
+          <span>Preprint</span>
+          <span class="sep">/</span>
+          <a class="pdf" href="papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/" target="_blank" rel="noopener"
+            ><i class="fa-regular fa-file-pdf" aria-hidden="true"></i
+            ><span>PDF</span></a
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="shell">
+      <nav class="toc">
+        <div class="toc-label">Contents</div>
+        <a href="#abstract">Abstract</a>
+        <a href="#introduction">1 Introduction</a>
+        <a href="#evaluating-cultural-ai">2 Evaluating Cultural AI</a>
+        <a href="#conclusion">3 Conclusion</a>
+        <a href="#impact-statement">Impact Statement</a>
+        <a href="#references">References</a>
+      </nav>
+
+      <article>
+        <header>
+          <h1>Beyond Bias: Evaluating Cultural AI Through Participation and Interpretation</h1>
+          <div class="authors">
+            <div><span>Archana Prasad</span><span class="affil">Royal College of Art</span><a href="mailto:archana.prasad@network.rca.ac.uk">archana.prasad@network.rca.ac.uk</a></div>
+            <div><span>Isha Singh</span><span class="affil">Gooey.AI</span><a href="mailto:isha@gooey.ai">isha@gooey.ai</a></div>
+            <div><span>Tom Simmons</span><span class="affil">Royal College of Art</span><a href="mailto:tom.simmons@rca.ac.uk">tom.simmons@rca.ac.uk</a></div>
+          </div>
+        </header>
+
+        <section class="abstract" id="abstract">
+          <h2>Abstract</h2>
+          <p>Generative AI systems are increasingly understood as cultural technologies that produce and circulate meaning, yet their evaluation remains largely focused on harm mitigation through bias, fairness, and safety frameworks (Bender et al., 2021; Buolamwini &amp; Gebru, 2018). This paper presents Beyond Bias, a collaboration between Gooey.AI and Goethe-Institut India, as a participatory framework for evaluating cultural AI combining collaborative dataset creation, artist-led model fine-tuning, accessible tooling, and co-authored governance practices. Drawing from participatory design and interpretive approaches, we propose three ideas for evaluating cultural AI systems: cultural integrity, participation and agency, and interpretive capacity, while also examining tensions around authorship, ownership, and cultural extraction in generative systems.</p>
+          <div class="abstract-meta">
+          <div><span class="k">Venue</span><span class="v">Culture × AI Workshop, ICML 2026, Seoul, South Korea</span></div>
+          </div>
+        </section>
+
+      <section id="introduction">
+        <h2><span class="secnum">1</span>Introduction</h2>
+        <p>Generative AI systems increasingly participate in the production of culture, shaping how communities are represented and which traditions receive visibility. As Crawford (2021) argues, AI must be understood in relation to the material resources and power structures that underpin its development. For example, image-generation models may reproduce stereotypical depictions of Indigenous communities or misrepresent regional clothing and cultural practices, influencing how these communities are perceived by wider audiences. When such images circulate through educational resources, digital archives, or public campaigns, they can reinforce inaccurate representations and obscure the diversity of lived cultural experiences. These concerns make it important to consider whose knowledge informs AI systems, whose interpretations they privilege, and how communities can participate in shaping the cultural representations these technologies produce. Evaluation of generative AI has largely centred on harm mitigation. Existing research has addressed issues such as bias, misinformation, toxicity, fairness, and alignment with human values (Bender et al., 2021; Buolamwini &amp; Gebru, 2018). These approaches remain essential, particularly given the structural inequalities embedded within large-scale datasets and machine learning pipelines. However, they define cultural success narrowly, as the absence of harmful output. The larger question here is how AI can be more meaningful in its cultural representation.</p>
+        <p>The limitations of existing approaches become especially visible in culturally situated contexts. Models tend to default to Western visual and linguistic conventions, collapsing local traditions, minority aesthetics, and situated knowledge into generic imagery (Birhane, 2021; Crawford, 2021). What survives is often a set of surface style cues, cut off from the practices and communities behind them.</p>
+        <p>Here we report on Beyond Bias, a joint project of Gooey.AI and Goethe-Institut India that tests participatory routes to cultural AI. Rather than treating culture as an external layer of evaluation, the project embeds cultural considerations directly within dataset creation, model training, interface design, and governance processes. Through collaborative workshops, artist-led fine-tuning, and co-authored manifestos, the initiative examines how AI systems might support culturally grounded forms of expression while preserving community agency and interpretive context.</p>
+        <p>A related paper by the same authors examines Beyond Bias through participatory workshops, reflective AI tools, and cultural practice (Prasad et al., 2026). The two papers draw on the same initiative, workshop data and figures, and share some descriptive background text and framework dimensions. The present paper contributes the evaluation framing and does not report the reflective-practice findings of that paper.</p>
+        <p>The paper makes three contributions:</p>
+        <ul><li>A brief account of the Beyond Bias initiative, whose participatory methodology and workshop findings are reported in full in Prasad et al. (2026).</li><li>An interpretive framing of AI systems that positions generative models as technologies involved in meaning-making rather than neutral systems of pattern reproduction (Hall, 1997).</li><li>A framework for evaluating cultural AI systems based on cultural integrity, participation and agency, and interpretive capacity.</li></ul>
+        <p>Ultimately, this work suggests that evaluating cultural AI requires looking beyond frameworks focused only on reducing harm, toward approaches that also consider cultural context, stewardship, interpretation, and what meaningful cultural outcomes might look like.</p>
+        <h3>1.1 From Bias Mitigation to Cultural AI</h3>
+        <p>Studies of generative AI systems have highlighted disparities across race, gender, geography, and language. For instance, image models have been shown to perform less accurately on darker skin tones, and they often default to Western cultural norms and English-language contexts. These concerns have led to the development of mitigation strategies such as dataset balancing, filtering systems, fairness constraints, and model alignment techniques. While these approaches address important harms, they are often focused more on avoiding mistakes than on supporting meaningful cultural participation. In many cases, “cultural inclusion” is treated simply as having diverse representation in datasets, without considering how culture is interpreted, understood in context, or shaped by the communities involved.</p>
+        <p>From this perspective, generative models do more than just repeat patterns from training data. They actively shape culture by creating images, stories, language, and visual styles that influence how people understand the world. For example, AI image generators can shape popular ideas of beauty, fashion, religion, or regional identity through the kinds of images they produce and circulate online. Their outputs resemble cultural artefacts traditionally studied within the humanities, requiring interpretive rather than purely statistical forms of evaluation (Hall, 1997).</p>
+        <p>This shift raises important questions about how AI systems should be evaluated. If AI increasingly helps interpret and shape culture, then evaluation cannot depend only on numerical benchmarks or accuracy scores. Cultural meaning depends on context, history, and lived experience. For example, an AI-generated image of a religious ritual may appear visually accurate but still misrepresent its cultural meaning or significance. Evaluating cultural performance therefore requires attention to interpretation, aesthetics, provenance, and community experience.</p>
+        <p>Participatory and human-centered approaches to AI development offer one possible response to these limitations. Participatory design traditions emphasize co-creation, contextual expertise, and stakeholder involvement within technical systems (Sanders &amp; Stappers, 2008). However, such methods have often remained peripheral within mainstream generative AI development, where datasets are typically extracted at scale with limited transparency or community governance (Couldry &amp; Mejias, 2019). Beyond Bias builds upon participatory design approaches by integrating collaborative cultural practices directly into dataset curation, model fine-tuning, and governance structures for generative AI systems.</p>
+        <h3>1.2 Beyond Bias: A Participatory Framework for Cultural AI</h3>
+        <p>Beyond Bias, begun in March 2025, is a partnership between Gooey.AI and Goethe-Institut India that tests participatory approaches to generative AI in different cultural settings. The project brought together artists, researchers, designers, and technologists from India, Germany, the United Kingdom, and the United States through workshops, roundtables, and collaborative experimentation. It featured over 200+ workshop participants and 24 member organisations in the stakeholders consortium.</p>
+        <figure><img src="papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/fig-1.jpg" alt="Figure 1: Participants at the Beyond Bias Promptathon in Pune, India" loading="lazy" /><figcaption>Figure 1: Participants at the Beyond Bias Promptathon in Pune, India</figcaption></figure>
+        <p>A central objective of the initiative was to examine how communities might participate more directly in shaping the datasets, tools, and governance structures underlying generative AI systems. The initiative was structured around three interconnected components:</p>
+        <ul><li><strong>Manifesto and Collective Governance:</strong> The initiative first convened a consortium of institutional stakeholders from the US, UK, EU and India. Two roundtables produced an open manifesto setting out principles for culturally grounded AI. The manifesto outlined principles addressing culturally grounded representation, transparent AI development, ecological responsibility, equitable compensation, and community stewardship. The manifesto set out ethical commitments and shaped the tools built for cultural practitioners. It was also a trial of shared governance, in which authorship and decisions were held collectively.</li><li><strong>Participatory Dataset Creation:</strong> One core component of the project involved the collaborative creation of culturally situated datasets. Participants contributed image collections reflecting specific artistic traditions, visual languages, and regional aesthetics frequently underrepresented within dominant generative AI models. Datasets were treated as curated, interpretive work, so choices about inclusion, categorisation and context became design decisions. Decisions about what to include, how to categorize materials, and how to provide context became an important part of the cultural design process. Participants created innovative images and videos that featured variations on Mughal miniature styles, Japanese print styles, German folk art and Lascaux cave paintings, or among unique aesthetic styles from their own practices. Datasets, ethically sourced, were used to fine-tune generative image models and train LoRAs on these styles. Across nine workshops, participants ran 1,640 generations that captured specific cultural aesthetics and visual traditions more closely.</li></ul>
+        <figure><img src="papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/fig-2.jpg" alt="Figure 2: AI Image Trainer Tool" loading="lazy" /><figcaption>Figure 2: AI Image Trainer Tool</figcaption></figure>
+        <ul><li><strong>Accessible Tooling and Model Fine-Tuning:</strong> The initiative also developed an AI Image Trainer tool and Video Generation Tool that enabled participants without extensive technical expertise to fine-tune generative models using curated datasets. To support under-resourced and marginalised creators working in different languages, we also developed a prompting tool that translated prompts from local languages like Hindi into English so they could be used with our existing visual tools. The tool lowered barriers to experimentation by simplifying model training workflows while also providing transparency regarding computational and environmental costs.</li><li>This approach redistributed aspects of technical agency toward artists and cultural practitioners typically excluded from model development processes and made them co-creators. Participants could actively shape how models interpreted visual forms rather than functioning solely as end-users of closed systems. Importantly, the project treated fine-tuning not just as a technical process, but as a way of negotiating between datasets, AI models, interfaces, and cultural context. Participants felt that the fine-tuned outputs reflected cultural details and visual aesthetics more accurately than the outputs generated by standard AI models by big tech.</li></ul>
+        <figure><img src="papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/fig-3.jpg" alt="Figure 3: Output Generated from the Beyond Bias Tool" loading="lazy" /><figcaption>Figure 3: Output Generated from the Beyond Bias Tool</figcaption></figure>
+        <p>Together, these practices positioned Beyond Bias as both a technical and cultural intervention into how generative AI systems are designed, evaluated, and governed.</p>
+      </section>
+
+      <section id="evaluating-cultural-ai">
+        <h2><span class="secnum">2</span>Evaluating Cultural AI</h2>
+        <p>Existing evaluation frameworks for generative AI systems primarily focus on accuracy, alignment, safety, and fairness. While these metrics remain necessary, they are insufficient for assessing systems that increasingly participate in cultural production. A model may avoid explicit bias while still flattening cultural specificity, reproducing dominant aesthetics, or excluding communities from participation in system design. Similarly, representational diversity alone does not guarantee contextual understanding or meaningful cultural engagement. Based on insights from Beyond Bias, we propose three dimensions for evaluating cultural AI systems:</p>
+        <ul><li><strong>Cultural Integrity:</strong> Cultural AI systems should preserve and support the specificity of cultural forms rather than collapsing them into generalized or aestheticized representations. This includes attention to provenance, contextual meaning, historical relationships, and community knowledge. Cultural integrity requires more than simply adding visual styles or symbols from a culture into AI systems. The systems also need to understand the context and meaning behind them. For example, an AI model may be able to generate clothing that looks like a traditional sari, but still fail to capture its regional history, social meaning, or the cultural practices connected to how it is worn.</li><li><strong>Participation and Agency:</strong> Communities should have meaningful influence over how datasets are created, how models are trained, and how outputs are deployed. Participation must extend beyond representation within datasets to include AI literacy, governance, authorship, and decision-making power. This dimension emphasizes AI development as a collaborative process rather than a purely extractive one.</li><li><strong>Interpretive Capacity:</strong> Generative AI systems increasingly shape how cultural meaning is interpreted, rather than simply repeating patterns from data. Evaluation should therefore consider whether these systems can support context-aware interpretations informed by curated datasets, human input, and cultural expertise. This approach recognises that cultural meaning is shaped through relationships, history, and context, and cannot be fully measured through statistical performance alone.</li></ul>
+        <figure><img src="papers/beyond-bias-evaluating-cultural-ai-through-participation-and-interpretation/fig-4.jpg" alt="Figure 4: Participants working with the AI Image Trainer" loading="lazy" /><figcaption>Figure 4: Participants working with the AI Image Trainer</figcaption></figure>
+        <p>Together, these dimensions propose a broader evaluative framework for cultural AI that incorporates qualitative, humanistic, and participatory criteria alongside technical performance.</p>
+        <h3>2.1 Tensions and Limitations</h3>
+        <p>While participatory approaches to cultural AI offer new possibilities for representation and agency, they also introduce significant tensions. Questions of authorship and ownership remain unresolved when models are trained on collaboratively curated cultural datasets. The generation of synthetic outputs derived from community knowledge raises concerns regarding consent, attribution, and intellectual property (Benjamin, 1935/2008). Participants frequently noted that mainstream image-generation systems reproduced Indian aesthetics through generalized visual stereotypes rather than regionally specific motifs and material traditions. Similarly, systems designed to preserve cultural forms may also enable new forms of extraction, replication, and appropriation (Couldry &amp; Mejias, 2019). Cultural participation within AI development does not automatically eliminate structural inequalities surrounding access, labor, or institutional power.</p>
+        <p>The project also raises larger questions about how generative AI may change creative industries and cultural work. While easier fine-tuning tools can help more artists and communities participate, they may also change how creative work is produced, shared, and valued. For example, independent artists may gain new ways to create culturally specific designs, but companies could also use AI-generated versions of these styles without properly crediting or compensating the original communities. These challenges show that participatory cultural AI cannot be addressed through technical solutions alone. Ongoing governance and community oversight are also needed. As a result, evaluation frameworks should look not only at representation and model performance, but also at questions of power, labor, ownership, and accountability.</p>
+      </section>
+
+      <section id="conclusion">
+        <h2><span class="secnum">3</span>Conclusion</h2>
+        <p>As generative AI systems become increasingly embedded within cultural production, evaluating these systems requires moving beyond frameworks centered exclusively on harm mitigation. This paper presented Beyond Bias as a participatory and interpretive approach to cultural AI that integrates community engagement, collaborative dataset creation, accessible tools, and collective governance into AI system design. Rather than adding culture as an afterthought, the project integrates cultural values into the design, development, and organizational processes from the beginning.</p>
+        <p>We proposed three dimensions for evaluating cultural AI systems — cultural integrity, participation and agency, and interpretive capacity — as a framework for assessing positive cultural outcomes alongside questions of fairness and safety.</p>
+        <p>Cultural AI that is also inclusive requires attention to interpretation, cultural context, stewardship, and how communities create and share meaning. For example, an AI system may generate visually accurate traditional clothing, but still fail to represent the cultural history or social meaning connected to it. Future work should continue building participatory methods and governance structures that involve communities more directly in how AI systems are designed, trained, and evaluated. This can help create AI systems that are more context-aware, responsible, and accountable to the people and cultures they represent.</p>
+      </section>
+
+      <section id="impact-statement" class="tight">
+        <h2>Impact Statement</h2>
+        <p>This work contributes to ongoing discussions around the cultural, social, and ethical implications of generative AI systems. By proposing participatory and interpretive approaches to cultural AI, the paper explores how communities, artists, and cultural practitioners might play a more active role in shaping datasets, model development, and governance processes. The framework aims to support more culturally situated and context-sensitive AI systems while encouraging greater transparency and agency in AI development.</p>
+        <p>At the same time, this work recognizes that generative AI systems introduce significant risks, including cultural appropriation, extraction of community knowledge, unclear ownership of generated outputs, and potential impacts on creative labor. Participatory approaches alone do not eliminate structural inequalities in access, representation, or institutional power.</p>
+        <p>We therefore emphasize the importance of continued governance, accountability, and critical engagement when developing cultural AI systems iteratively. Participatory AI frameworks can balance innovation with the protection of cultural knowledge, creative rights, and community stewardship. These findings are preliminary, and future work will focus on further developing the Beyond Bias initiative by collaborating with communities such as rural journalists and community librarians, equipping them with AI literacy and training to build a more grounded and inclusive participatory framework.</p>
+      </section>
+
+      <section id="references" class="ruled refs">
+        <h2>References</h2>
+        <ol><li><span class="n">[1]</span><span>Bender, E. M., Gebru, T., McMillan-Major, A., &amp; Shmitchell, S. (2021). On the dangers of stochastic parrots: Can language models be too big? <em>Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency</em>, 610–623. <a href="https://dl.acm.org/doi/10.1145/3442188.3445922" target="_blank" rel="noopener">dl.acm.org</a></span></li><li><span class="n">[2]</span><span>Benjamin, W. (2008). <em>The work of art in the age of mechanical reproduction</em> (J. A. Underwood, Trans.). Penguin Books. (Original work published 1935)</span></li><li><span class="n">[3]</span><span>Birhane, A. (2021). Algorithmic colonization of Africa. <em>SCRIPTed</em>, 17(2), 389–409. <a href="https://doi.org/10.2966/scrip.170220.389" target="_blank" rel="noopener">doi.org/10.2966/scrip.170220.389</a></span></li><li><span class="n">[4]</span><span>Buolamwini, J., &amp; Gebru, T. (2018). Gender shades: Intersectional accuracy disparities in commercial gender classification. <em>Proceedings of Machine Learning Research</em>, 81, 1–15. <a href="https://proceedings.mlr.press/v81/buolamwini18a.html" target="_blank" rel="noopener">proceedings.mlr.press</a></span></li><li><span class="n">[5]</span><span>Costanza-Chock, S. (2020). <em>Design justice: Community-led practices to build the worlds we need.</em> MIT Press. <a href="https://doi.org/10.7551/mitpress/12255.001.0001" target="_blank" rel="noopener">doi.org/10.7551/mitpress/12255.001.0001</a></span></li><li><span class="n">[6]</span><span>Couldry, N., &amp; Mejias, U. A. (2019). <em>The costs of connection: How data is colonizing human life and appropriating it for capitalism.</em> Stanford University Press. <a href="https://www.sup.org/books/sociology/costs-connection/excerpts" target="_blank" rel="noopener">sup.org</a></span></li><li><span class="n">[7]</span><span>Crawford, K. (2021). <em>Atlas of AI: Power, politics, and the planetary costs of artificial intelligence.</em> Yale University Press. <a href="https://yalebooks.yale.edu/book/9780300264630/atlas-of-ai/" target="_blank" rel="noopener">yalebooks.yale.edu</a></span></li><li><span class="n">[8]</span><span>Hall, S. (1997). <em>Representation: Cultural representations and signifying practices.</em> Sage Publications.</span></li><li><span class="n">[9]</span><span>Harrington, C., Erete, S., &amp; Piper, A. M. (2019). Deconstructing community-based collaborative design: Towards more equitable participatory design engagements. <em>Proceedings of the ACM on Human-Computer Interaction</em>, 3(CSCW), 1–25. <a href="https://dl.acm.org/doi/10.1145/3359318" target="_blank" rel="noopener">dl.acm.org</a></span></li><li><span class="n">[10]</span><span>Prasad, A., Singh, I., &amp; Simmons, T. (2026). Beyond Bias: Participatory and reflective approaches to cultural AI. In <em>Proceedings of the First Reflection in Creative Experience (RiCE) Workshop (RiCE W1), ACM Creativity &amp; Cognition 2026</em>, London, UK. <a href="https://arxiv.org/pdf/2609.05102" target="_blank" rel="noopener">arxiv.org</a></span></li><li><span class="n">[11]</span><span>Sanders, E. B.-N., &amp; Stappers, P. J. (2008). Co-creation and the new landscapes of design. <em>CoDesign</em>, 4(1), 5–18. <a href="https://doi.org/10.1080/15710880701875068" target="_blank" rel="noopener">doi.org/10.1080/15710880701875068</a></span></li></ol>
+      </section>
+      </article>
+    </div>
+
+    <script>
+      /* highlight the contents entry for the section in view */
+      const links = [...document.querySelectorAll("nav.toc a")];
+      const byId = new Map(
+        links.map((a) => [a.getAttribute("href").slice(1), a]),
+      );
+      const seen = new Set();
+      const io = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((e) => {
+            if (e.isIntersecting) seen.add(e.target.id);
+            else seen.delete(e.target.id);
+          });
+          links.forEach((a) =>
+            a.classList.toggle(
+              "active",
+              seen.has(a.getAttribute("href").slice(1)),
+            ),
+          );
+        },
+        { rootMargin: "-88px 0px -70% 0px" },
+      );
+      document
+        .querySelectorAll("article section[id]")
+        .forEach((s) => io.observe(s));
+
+      /* the <base> tag makes a bare "#id" resolve to research/#id, which
+         navigates away; scroll in place instead */
+      links.forEach((a) =>
+        a.addEventListener("click", (ev) => {
+          const t = document.getElementById(a.getAttribute("href").slice(1));
+          if (!t) return;
+          ev.preventDefault();
+          t.scrollIntoView();
+          history.replaceState(null, "", location.pathname + "#" + t.id);
+        }),
+      );
+    </script>
+  </body>
+</html>

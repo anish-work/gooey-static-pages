@@ -6,27 +6,40 @@ Adding or editing a page? See [AGENTS.md](AGENTS.md) — it covers the two
 repo-wide checks (link validity, header/button consistency) that CI runs on
 every PR.
 
-Each top-level folder maps to a URL path:
+Each folder in `public/` maps to a URL path. `npm run build` (Astro) copies `public/` into `dist/`, the site root,
+as it is, builds the pages already moved to Astro (`src/pages/`), and adds `language/` and `models/` (generated pages,
+kept at the repo root). The move to Astro is planned in
+[docs/astro-migration.md](docs/astro-migration.md); until its cutover, production still deploys `master` as described
+below.
 
 ```
-gooey-static-pages/        ← repo root = the site root that gets deployed
-├── sovereignty/           ← this folder name = the URL /sovereignty
-│   ├── index.html         ← the html page for /sovereignty
-│   ├── globe.js
-│   ├── globe-grid.bin
-│   ├── art.js
-│   ├── assets/ ...
-│   └── images/ ...
-└── research/              ← this folder name = the URL /research
-    ├── index.html         ← the html page for /research
-    ├── data/              ← content snapshot pulled from the Sheet
-    ├── pdf/               ← the hosted paper PDFs
-    ├── papers/            ← one folder per paper
-    │   └── <slug>/
-    │       ├── index.html ← /research/papers/<slug>/  (generated)
-    │       └── fig-N.jpg  ← figures extracted from that paper's PDF
-    ├── assets/ ...
-    └── images/ ...
+gooey-static-pages/
+├── public/
+│   ├── sovereignty/           ← this folder name = the URL /sovereignty
+│   │   ├── index.html         ← the html page for /sovereignty
+│   │   ├── globe.js
+│   │   ├── globe-grid.bin
+│   │   ├── art.js
+│   │   ├── assets/ ...
+│   │   └── images/ ...
+│   ├── research/              ← this folder name = the URL /research
+│   │   ├── index.html         ← the html page for /research
+│   │   ├── data/              ← content snapshot pulled from the Sheet
+│   │   ├── pdf/               ← the hosted paper PDFs
+│   │   ├── papers/            ← one folder per paper
+│   │   │   └── <slug>/
+│   │   │       ├── index.html ← /research/papers/<slug>/  (generated)
+│   │   │       └── fig-N.jpg  ← figures extracted from that paper's PDF
+│   │   ├── assets/ ...
+│   │   └── images/ ...
+│   └── pages-sitemap.xml
+├── src/
+│   ├── pages/digital-public-good/index.astro  ← /digital-public-good (its images stay in public/)
+│   ├── layouts/, components/, styles/         ← the shared page shell, header, footer and the
+│   │                                             gooey-server design tokens (docs/design-tokens.md)
+│   └── data/seo.json          ← search tags, written by scripts/build_static_seo.py
+├── language/, models/         ← generated pages, copied into dist/ by the build
+└── dist/                      ← the built site (npm run build; not committed)
 ```
 
 ## 📤 How to update the `/sovereignty` page
@@ -35,7 +48,7 @@ This repo is connected to **Cloudflare Pages**, so **pushing to GitHub deploys t
 
 ### 1. Edit the files
 
-Edit the files under `sovereignty/`. Keep these in mind so the page keeps working when served through gooey.ai (the current page already does this — don't break it):
+Edit the files under `public/sovereignty/`. Keep these in mind so the page keeps working when served through gooey.ai (the current page already does this — don't break it):
 
 - **Required:** keep the `<!-- GOOEY-BASE-HREF -->` comment in `<head>`. The proxy swaps it for the right CDN `<base>` tag — remove it and images/fonts/the globe break on gooey.ai.
 - **Required:** use **relative** asset paths (`assets/x.png`, `images/y.png`) — never `/static/...` or `/sovereignty/...`. The proxy rewrites relative paths to the right CDN base.
@@ -72,7 +85,7 @@ Or drag the **repo root** folder into **Create deployment** on the project's das
 
 The papers, featured articles and profiles live in a Google Sheet, but the page
 **does not read the sheet when a visitor loads it** — that cost is paid at build
-time instead. The content is baked into `research/index.html`, so the page makes
+time instead. The content is baked into `public/research/index.html`, so the page makes
 zero external calls for its own data.
 
 Updating content is therefore two steps: edit the sheet, then run the sync.
@@ -88,14 +101,14 @@ Three tabs — **Papers**, **Articles**, **Profiles**:
 | `Profiles` | `name, role, photo, link_label, link_url, hidden` |
 
 - **`slug`** is what joins a row to its paper page — it must match the folder name
-  under `research/papers/`. Leave it blank and the page falls back to deriving a slug
+  under `public/research/papers/`. Leave it blank and the page falls back to deriving a slug
   from the title, which is fine until someone rewords the title: the link then breaks
   silently. Fill it in for any paper that has a page.
 - **`tags`** drives the filter chips — comma-separated, e.g. `Culture, India`. A new tag
   automatically becomes a new chip (sorted alphabetically after `All`).
 - **`hidden`** — put `yes` to pull a row off the page without deleting it.
 - **`logo` / `photo`** take a repo-relative path (`images/venues/icml-2026.png`) or a full
-  `https://` URL. New image files go under `research/images/` and get committed.
+  `https://` URL. New image files go under `public/research/images/` and get committed.
 - **`pdf_url` / `note_url` / `url`** must be `http(s)`. Anything else is stripped at render
   time — the sheet is domain-editable, so the page does not trust it.
 - **Keep every column formatted as plain text** (select all → Format → Number → Plain
@@ -135,10 +148,10 @@ python3 scripts/sync_research.py
 
 It fetches the three tabs and rewrites:
 
-- `research/data/*.csv` — a readable snapshot, so `git diff` shows exactly what content
+- `public/research/data/*.csv` — a readable snapshot, so `git diff` shows exactly what content
   changed
 - the `<script type="application/json" id="research-data">` block in
-  `research/index.html` — what the page actually renders
+  `public/research/index.html` — what the page actually renders
 
 Use `--dry-run` to see what would change without writing. Then commit and push; Cloudflare
 Pages deploys as usual. **Sheet edits are not live until this runs** — that is the
@@ -159,15 +172,15 @@ python3 scripts/build_papers.py
 ```
 
 - The text lives in [`scripts/papers_content.py`](scripts/papers_content.py), one entry
-  per paper. Edit there and re-run — never edit `research/papers/<slug>/index.html` by hand, it is
+  per paper. Edit there and re-run — never edit `public/research/papers/<slug>/index.html` by hand, it is
   overwritten.
 - `listed_as` in each entry must match the paper's `title` in the Sheet **exactly**.
   That is the join between a row in the list and its page.
-- The build writes the `PAPER_PAGES` manifest into `research/index.html`. A paper in
+- The build writes the `PAPER_PAGES` manifest into `public/research/index.html`. A paper in
   that manifest gets a linked title and a PDF button; **a paper without a hosted PDF
   gets neither.** The Sheet's `pdf_url` column is no longer read by the page.
-- Add a paper by dropping `research/pdf/<slug>.pdf`, extracting its figures to
-  `research/papers/<slug>/fig-N.jpg`, adding an entry to `papers_content.py`, and
+- Add a paper by dropping `public/research/pdf/<slug>.pdf`, extracting its figures to
+  `public/research/papers/<slug>/fig-N.jpg`, adding an entry to `papers_content.py`, and
   re-running. The build fails loudly if a referenced figure is missing.
 
 #### Why paper pages carry a second `<base>` tag
@@ -192,7 +205,7 @@ PDF carries masks and repeated page furniture), then downscaled to 1600px wide.
 
 ### Editing the page itself
 
-Edit `research/index.html` for anything that isn't sheet content — the hero, "Our vision",
+Edit `public/research/index.html` for anything that isn't sheet content — the hero, "Our vision",
 "Focus areas", the card "All" links (`COLUMN_LINKS`) and the chip icons (`TAG_ICONS`).
 Don't hand-edit the JSON block; `sync_research.py` overwrites it.
 

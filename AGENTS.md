@@ -2,11 +2,21 @@
 
 This is a small set of static marketing/position pages (see README.md for
 the deploy model — Cloudflare Pages, served through gooey.ai via a proxy).
-Each top-level folder (`sovereignty/`, `research/`, `ecocost/`, ...) is one
-page, hand-written as a single self-contained `index.html`. There's no
-build step, no bundler, no JS framework — pages are edited directly.
+Each hand-written page is a folder in `public/` (`public/sovereignty/`,
+`public/research/`, `public/ecocost/`, ...) holding a single self-contained
+`index.html`, served at the folder's name (`/sovereignty`). There's no JS
+framework and pages are edited directly, but the site is built: `npm run build`
+(Astro; Node version in `.nvmrc`) copies `public/` into `dist/` as it is and adds
+the generated `language/` and `models/` folders, which stay at the repo root.
+The move to Astro is planned in `docs/astro-migration.md`. Pages already moved
+(so far `digital-public-good`) are `src/pages/<name>/index.astro`, built on
+`src/layouts/BaseLayout.astro`; their images and other assets stay in
+`public/<name>/`.
 
-Six things have already gone wrong once in this repo and are easy to get
+Checks of what the site serves read `dist/`, so run `npm ci` once, then
+`npm run build` before running them.
+
+Seven things have already gone wrong once in this repo and are easy to get
 wrong again, so they're enforced by scripts instead of just written down
 here:
 
@@ -33,6 +43,7 @@ external — must actually resolve.
 Before opening a PR that adds or edits a page, run:
 
 ```bash
+npm run build
 python3 scripts/check_links.py --base origin/master
 ```
 
@@ -62,7 +73,7 @@ yourself first, it's faster than waiting on CI.
 
 ## 3. A new page's Gooey URL must not clash with an existing route
 
-Creating a top-level folder does not guarantee that its matching Gooey URL is
+Creating a page folder in `public/` does not guarantee that its matching Gooey URL is
 available. Gooey application routes — including profiles, workflows, and other
 pages — take precedence over the static-page proxy. For example, a new
 `lokalibrary/` folder cannot appear at `gooey.ai/lokalibrary` if that URL is
@@ -71,6 +82,7 @@ already assigned to a profile.
 **Before opening a PR that adds or renames a top-level page**, run:
 
 ```bash
+npm run build
 python3 scripts/check_route_clashes.py
 ```
 
@@ -84,35 +96,40 @@ been chosen. Never infer that a route is free merely because its raw
 
 This runs in CI on every PR (`.github/workflows/checks.yml`).
 
-## 4. The header (logo + title + Login button) must look identical on every page
+## 4. Every page carries one of two headers, each kept in one place
 
-It didn't, until this file existed: sovereignty, research, and ecocost each
-had their own slightly different header CSS (different position, button
-shape, button color). `scripts/site_header.py` is now the single canonical
-copy of that header's HTML and CSS. Every page still embeds its own literal
-copy — there's no shared include, because each page is served standalone
-through the gooey.ai proxy — but the copies must be byte-identical (aside
-from each page's own `<span class="h-title">` text).
+Pages built with Astro carry the **MegaMenu** (the Figma file "MegaMenu"): `src/components/Header.astro`, through
+`BaseLayout`, with its content in `src/data/mega-menu.ts`. Every other page (the hand-written pages in `public/` and the
+generated language and model pages) carries the older header: logo, page title and Login button. That one's canonical
+HTML and CSS are in `scripts/site_header.py`, and each page embeds a byte-identical copy (aside from its own
+`<span class="h-title">` text). There's no shared include, because each page is served standalone through the gooey.ai
+proxy; the copies drifted apart before this rule existed. A page switches to the MegaMenu when it moves to Astro.
 
-**Adding a new top-level page:** copy `HEADER_HTML`/`HEADER_CSS` from
-`scripts/site_header.py` into the new page verbatim (substituting the
-page's title), give the page's `:root` a `--pad-x: clamp(20px, 4vw, 60px);`
-and `--site-header-h: 60px;`, wire up a scroll listener that toggles
-`.scrolled` on `#siteHeader` (see the comment at the bottom of
-`scripts/site_header.py` for the four-line version), and add the page to
-`PAGES` in that same file.
+The gooey.ai proxy replaces the first `>Login<` in a page with `>Hi, <first name><`. On the MegaMenu that is the Login
+button in the bar, shown at every width, so a signed-in visitor sees "Hi, <name>" there. Nothing before `<Header />` may
+contain `>Login<`, and the button stays on one line (`<!-- prettier-ignore -->`): Prettier would split its text.
 
-**Changing the header design on purpose:** edit `HEADER_CSS`/`HEADER_HTML`
-in `scripts/site_header.py` first, then paste the result into every page
-listed in `PAGES`.
+**Adding a new top-level page:** create `src/pages/<name>/index.astro` on `BaseLayout` (see
+`src/pages/digital-public-good/index.astro`): it brings the MegaMenu, the footer, the tokens and the SEO tags. Put the
+page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`, which the footer loads relative to the
+page. Don't add it to `PAGES` in `scripts/site_header.py`: that list is for pages with the older header.
+
+**Changing the MegaMenu:** edit `src/data/mega-menu.ts` (links and copy) or `src/components/Header.astro` (layout and
+behaviour). Its icons are Figma's exports in `public/mega-menu/`, unedited; its photos are in
+`src/assets/mega-menu/` and resized at build time. Every link must resolve (section 2).
+
+**Changing the older header on purpose:** edit `HEADER_CSS`/`HEADER_HTML` in `scripts/site_header.py`, then paste the
+result into every page listed in `PAGES` and the generated pages' template.
 
 Either way, verify with:
 
 ```bash
+npm run build
 python3 scripts/check_site_header.py
 ```
 
-This also runs in CI on every PR.
+It fails if an Astro page lacks the MegaMenu or its Login button isn't the first `>Login<`, or if another page's header
+drifted from `site_header.py`. This also runs in CI on every PR.
 
 ## 5. `/language/<name>` pages are generated — don't edit their HTML
 
@@ -164,7 +181,7 @@ Each model has a page per language (`models/<model-slug>/<language-slug>/`, e.g.
 `models/gpt-5-6-sol/kinyarwanda/`), generated from `language/_src/model.tmpl` and
 `language/_src/models.json` (maker, open weights, hosting regions, optional previous version) plus the
 language's data, with `language/assets/language-model.{css,js}`. `models/` is its own top-level route, so it needs
-`models/assets/gooey-logo.png` for the shared header, and gooey.ai must proxy it like `language`.
+`models/assets/gooey-logo-horizontal.png` for the shared header, and gooey.ai must proxy it like `language`.
 A model page's "What changed since <previous model>" section (`language/_src/model-changed.tmpl`) appears only when
 `models.json` lists the model it replaced (`replaces`) and an archived snapshot of the language (`page.json`
 `archive`) ran that model on the same questions; otherwise it is left out. See the docstring of
@@ -182,6 +199,7 @@ After any of those change:
 python3 scripts/build_language_pages.py     # rewrite the pages
 python3 scripts/build_og_images.py          # render any share image whose card changed
 python3 scripts/check_language_pages.py     # fail if a page is stale or off-template
+npm run build
 python3 scripts/check_og_images.py          # fail if a page's share image is missing
 ```
 
@@ -215,7 +233,9 @@ most 60 characters, descriptions of 120-155, and a share card rendered from the 
 - **Generated pages** (`/language`, `/models`, `/research/papers`) get them from their builders (see section 5).
 - **Hand-written pages** keep their HTML, but the block of tags at the top of `<head>`, between
   `<!-- SEO: generated ... -->` and `<!-- /SEO -->`, is written from `scripts/static_seo.json`. Edit the JSON, not
-  the block. **A new top-level page must get an entry there**; the check fails until it has one.
+  the block. **A new top-level page must get an entry there**; the check fails until it has one. A page built with
+  Astro has no block to edit: `build_static_seo.py` writes its tags to `src/data/seo.json`, and
+  `src/components/Seo.astro` renders them.
 
 After changing a page's entry, title, numbers or share picture:
 
@@ -223,27 +243,70 @@ After changing a page's entry, title, numbers or share picture:
 python3 scripts/build_static_seo.py         # rewrite the hand-written pages' tags
 python3 scripts/build_og_images.py          # render any share card that changed
 python3 scripts/build_static_seo.py --check # fail if a page's tags are stale or missing
+npm run build
 python3 scripts/check_og_images.py          # fail if a page's share image is missing
 ```
 
 Both checks run in CI.
 
-`pages-sitemap.xml` lists every page at its canonical gooey.ai URL, with the page's own `dateModified` as
+`public/pages-sitemap.xml` lists every page at its canonical gooey.ai URL, with the page's own `dateModified` as
 `<lastmod>` (no date is guessed). It is generated by `python3 scripts/build_sitemap.py`, which finds pages by
-walking the repo, so **re-run it after adding, removing or rebuilding a page**; CI fails (`--check`) if it is stale,
+walking the built site (`dist/`), so **run `npm run build` and then re-run it after adding, removing or rebuilding a
+page**; CI fails (`--check`) if it is stale,
 or if a page's canonical URL is missing or doesn't match its folder. gooey.ai's own sitemap belongs to the Gooey
 app (gooey-server), which should list this file.
+
+## 7. Every colour, font, size and space comes from a design token
+
+The design system is gooey-server's: the `--gooey-*` tokens of the main Gooey.AI app. `src/styles/tokens.css` holds the
+same set under the same names; `docs/design-tokens.md` says where the two still differ. Pages drifted apart when each
+wrote its own hex values and pixel sizes, so whenever you write or change CSS:
+
+- **Use a `--gooey-*` token for every colour, font family, font size, font weight, line height, letter spacing, border
+  radius and spacing** (margin, padding, gap, inset, top/right/bottom/left): `color: var(--gooey-ink)`,
+  `gap: var(--gooey-space-3)`, `font-size: var(--gooey-text-md)`, `font-weight: var(--gooey-weight-semibold)`,
+  `line-height: var(--gooey-leading-tight)`, `border-radius: var(--gooey-radius-xs)`. Never a hex, `rgb()`,
+  `hsl()`, colour name, or a px/rem/em value for any of those. `0`, `auto` and percentages are fine.
+- **If no token fits, stop and ask.** Don't write the raw value, don't round to the nearest token without saying so,
+  and don't add a token on your own. Say which token is closest and what the design asked for.
+- **Don't invent or redefine tokens.** A token is added to `tokens.css` only once the team agrees: with gooey-server's
+  exact name and value if the server has it, otherwise in the file's "only on these pages" block and in
+  `docs/design-tokens.md`. A page never redefines a token (`:root { --gooey-ink: ... }`) or keeps a scale of its own
+  (`--space-2: 8px`). It may alias a token for a role (`--text-primary: var(--gooey-ink)`) and keep layout values
+  the server has no token for (`--maxw`, `--section-space`; the list is `LAYOUT` in `scripts/check_tokens.py`).
+- **Don't resolve an "open" token yourself.** Where gooey-server and this repo disagree, `tokens.css` keeps this
+  repo's value and says "open"; the decision is the team's.
+- Widths, heights, border widths, breakpoints and durations aren't tokens.
+
+```bash
+python3 scripts/check_tokens.py
+```
+
+It checks every `<style>` block and `style=""` in `src/` (no build needed), and fails on a raw value or on a
+`var(--gooey-*)` that `tokens.css` doesn't define; that includes the MegaMenu (`Header.astro`). The hand-written and
+generated pages, and `site_header.py`'s older header, aren't on tokens yet and aren't checked: when you edit one, use
+the tokens its own `:root` already defines and add no new raw values. A value with no token goes in the script's
+`EXCEPTIONS`, with its reason, only after the team has decided it. This runs in CI on every PR.
 
 ## Before opening a PR for a new or edited page
 
 1. Before making any change, run `git status` and `git pull --ff-only` as
    described above.
-2. `python3 scripts/check_route_clashes.py`
-3. `python3 scripts/check_links.py --base origin/master`
-4. `python3 scripts/check_site_header.py` (if the page has the shared header)
+2. `npm ci` (once) and `npm run build`: the checks below that read pages read `dist/`
+3. `python3 scripts/check_route_clashes.py`
+4. `python3 scripts/check_links.py --base origin/master`
+5. `python3 scripts/check_site_header.py` (every page has a header, except the research papers)
+   `python3 scripts/check_tokens.py` (any change to CSS under `src/`)
    `python3 scripts/check_language_pages.py` and `python3 scripts/test_language_faq.py`
    (for `/language/<name>` pages, or any change to `language/_src/` or `scripts/language_faq.py`)
    `python3 scripts/build_static_seo.py --check`, `python3 scripts/check_og_images.py` and
    `python3 scripts/build_sitemap.py --check` (every page)
-5. Actually load the page in a browser and check it — these scripts catch
-   drift and dead links, not visual regressions.
+   `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
+   section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
+   `npx prettier --write <files>` for each file you changed in `src/` or `scripts/*.mjs`: Prettier's defaults, as
+   `.prettierrc.json` and `.prettierignore` set them up (the rest of the repo isn't formatted). Not
+   `npm run format` yet: it would also reformat files you didn't touch, until the one-off reformat of `src/` after
+   Phase 3 of `docs/astro-migration.md` merges. After that, CI can run `npm run format:check`.
+6. Actually load the page in a browser and check it — these scripts catch
+   drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
+   gooey.ai does.
