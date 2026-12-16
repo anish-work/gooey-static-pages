@@ -1,10 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
-<BaseLayout
-  route="digital-public-good"
-  footerNote="Recognised as a Digital Public Good in the Open Software category."
->
+<BaseLayout route="digital-public-good">
   <script slot="head" is:inline src="https://kit.fontawesome.com/8af9787bd5.js" crossorigin="anonymous"></script>
   <style is:global>
       :root {
@@ -351,6 +348,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
         </div>
       </section>
     </main>
+  <Fragment slot="footer-note">Recognised as a Digital Public Good in the Open Software category.</Fragment>
   <Fragment slot="after-footer">
     <dialog class="image-viewer" aria-label="Full image view" aria-describedby="image-viewer-caption">
       <button class="btn image-viewer-close" type="button" autofocus>Close ✕</button>
