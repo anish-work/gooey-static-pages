@@ -31,7 +31,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     @font-face { font-family: "Domine"; src: url("assets/fonts/Domine-VariableFont_wght.ttf") format("truetype-variations"); font-weight: 400 700; font-style: normal; font-display: swap; }
-    :root{--ink:#0a1021;--muted:#4b587a;--teal:#00998a;--white:#fff;--paper:#fffefd;--soft:#fbfaf8;--panel:#f7f5f2;--line:#e6e6e6;--sans:"Inter",system-ui,sans-serif;--serif:"Domine",Georgia,serif;--max:1200px;--pad:clamp(20px,5vw,64px);--section:clamp(64px,9vw,120px);--gy-ink:var(--ink);--gy-line:var(--line);--gy-line-soft:var(--line);--gy-line-strong:#b9b9b9;--gy-surface-100:var(--panel);--gy-font-sans:var(--sans);--gy-font-serif:var(--serif);--site-header-h:60px;--pad-x:clamp(20px,4vw,60px)}
+    :root{--ink:#0a1021;--muted:#4b587a;--teal:#00998a;--white:#fff;--paper:#fffefd;--soft:#fbfaf8;--panel:#f7f5f2;--line:#e6e6e6;--sans:"Inter",system-ui,sans-serif;--serif:"Domine",Georgia,serif;--max:1200px;--pad:clamp(20px,5vw,64px);--section:clamp(64px,9vw,120px);--gooey-ink:var(--ink);--gooey-line-default:var(--line);--gooey-line-soft:var(--line);--gooey-line-strong:#b9b9b9;--gooey-surface-100:var(--panel);--gooey-font-ui:var(--sans);--gooey-font-heading:var(--serif);--site-header-h:60px;--pad-x:clamp(20px,4vw,60px)}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}a{color:inherit;text-underline-offset:3px}img{max-width:100%}.wrap{width:min(var(--max),calc(100% - 2*var(--pad)));margin:auto}.progress{position:fixed;top:0;left:0;height:3px;background:var(--teal);z-index:100;width:0}
       .site-header {
         position: fixed;
@@ -46,9 +46,10 @@
         padding: 0 26px;
         background: rgba(255, 254, 253, 0.82);
         backdrop-filter: saturate(140%) blur(8px);
-        border-bottom: 1px solid var(--gy-line-soft);
+        border-bottom: 1px solid var(--gooey-line-soft);
       }
       .site-header .logo-link {
+        flex: none;
         display: flex;
         align-items: center;
       }
@@ -58,7 +59,7 @@
         display: block;
       }
       .site-header .h-title {
-        font-family: var(--gy-font-serif);
+        font-family: var(--gooey-font-heading);
         font-size: 14px;
         flex: 1;
         white-space: nowrap;
@@ -70,29 +71,31 @@
       .site-header.scrolled .h-title {
         opacity: 1;
       }
+      /* Block, not flex, so a long signed-in name ends in an ellipsis instead of squashing the logo. */
       .site-header .login-btn {
         margin-left: auto;
-        flex: none;
-        display: inline-flex;
-        align-items: center;
+        min-width: 0;
+        display: block;
         padding: 9px 22px;
         border-radius: 12px;
         background: transparent;
-        color: var(--gy-ink);
-        border: 1.5px solid var(--gy-line);
-        font-family: var(--gy-font-sans);
+        color: var(--gooey-ink);
+        border: 1.5px solid var(--gooey-line-default);
+        font-family: var(--gooey-font-ui);
         font-size: 15px;
         font-weight: 600;
         line-height: 1;
         text-decoration: none;
         white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
         transition:
           border-color 0.15s ease,
           background 0.15s ease;
       }
       .site-header .login-btn:hover {
-        border-color: var(--gy-line-strong);
-        background: var(--gy-surface-100);
+        border-color: var(--gooey-line-strong);
+        background: var(--gooey-surface-100);
         text-decoration: none;
       }
     h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.13;letter-spacing:-.015em;margin-top:0}h1{font-size:clamp(42px,6.5vw,76px);max-width:13ch;margin-bottom:20px}h2{font-size:clamp(30px,4vw,46px);margin-bottom:24px}h3{font-size:clamp(19px,2vw,24px);margin-bottom:12px}.eyebrow{text-transform:uppercase;letter-spacing:.08em;color:var(--teal);font-weight:700;font-size:12px;margin:0 0 18px}.lead{font-family:var(--serif);font-size:clamp(19px,2.3vw,26px);line-height:1.45;color:var(--muted);max-width:52ch}.body-large{font-size:clamp(17px,1.5vw,19px);max-width:72ch}.hero{padding:calc(64px + var(--section)) 0 var(--section)}.hero-grid{display:grid;grid-template-columns:1.18fr .82fr;gap:clamp(40px,7vw,100px);align-items:center}.topics{display:flex;flex-wrap:wrap;gap:8px;margin:28px 0}.chip{border:1px solid #d9d9d9;background:var(--soft);border-radius:100px;padding:7px 13px;font-size:13px;color:var(--muted)}
@@ -116,7 +119,7 @@
 <div class="progress" id="progress"></div>
     <header class="site-header" id="siteHeader">
       <a class="logo-link" href="https://gooey.ai/" aria-label="Gooey.AI home">
-        <img class="logo" src="assets/gooey-logo.png" alt="Gooey.AI" />
+        <img class="logo" src="assets/gooey-logo-horizontal.png" alt="Gooey.AI" />
       </a>
       <span class="h-title">AI Journalism Fellowship</span>
       <a class="login-btn" href="https://gooey.ai/login/">Login</a>
