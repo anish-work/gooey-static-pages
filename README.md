@@ -85,8 +85,8 @@ Or drag the **repo root** folder into **Create deployment** on the project's das
 
 The papers, featured articles and profiles live in a Google Sheet, but the page
 **does not read the sheet when a visitor loads it** — that cost is paid at build
-time instead. The content is baked into `public/research/index.html`, so the page makes
-zero external calls for its own data.
+time instead. The content is baked into the page at build time from `src/data/research.json`,
+so the page makes zero external calls for its own data.
 
 Updating content is therefore two steps: edit the sheet, then run the sync.
 
@@ -150,8 +150,8 @@ It fetches the three tabs and rewrites:
 
 - `public/research/data/*.csv` — a readable snapshot, so `git diff` shows exactly what content
   changed
-- the `<script type="application/json" id="research-data">` block in
-  `public/research/index.html` — what the page actually renders
+- `src/data/research.json` — what the page actually renders, into its
+  `<script type="application/json" id="research-data">` block
 
 Use `--dry-run` to see what would change without writing. Then commit and push; Cloudflare
 Pages deploys as usual. **Sheet edits are not live until this runs** — that is the
@@ -176,7 +176,8 @@ python3 scripts/build_papers.py
   overwritten.
 - `listed_as` in each entry must match the paper's `title` in the Sheet **exactly**.
   That is the join between a row in the list and its page.
-- The build writes the `PAPER_PAGES` manifest into `public/research/index.html`. A paper in
+- The build writes the `PAPER_PAGES` manifest to `src/data/paper-pages.json`, which the
+  research page renders. A paper in
   that manifest gets a linked title and a PDF button; **a paper without a hosted PDF
   gets neither.** The Sheet's `pdf_url` column is no longer read by the page.
 - Add a paper by dropping `public/research/pdf/<slug>.pdf`, extracting its figures to
@@ -205,15 +206,14 @@ PDF carries masks and repeated page furniture), then downscaled to 1600px wide.
 
 ### Editing the page itself
 
-Edit `public/research/index.html` for anything that isn't sheet content — the hero, "Our vision",
+Edit `src/pages/research/index.astro` for anything that isn't sheet content — the hero, "Our vision",
 "Focus areas", the card "All" links (`COLUMN_LINKS`) and the chip icons (`TAG_ICONS`).
-Don't hand-edit the JSON block; `sync_research.py` overwrites it.
+Don't hand-edit `src/data/research.json` or `src/data/paper-pages.json`; `sync_research.py` and
+`build_papers.py` overwrite them.
 
-Keep the same proxy requirements as sovereignty:
-
-- **Required:** keep the `<!-- GOOEY-BASE-HREF -->` comment in `<head>`.
-- **Required:** use **relative** asset paths (`assets/x.png`, `images/y.png`).
-- **Optional:** keep the `Login` button for logged-in user name substitution.
+`BaseLayout` supplies the `<!-- GOOEY-BASE-HREF -->` comment, the MegaMenu (with its Login button)
+and the footer. Keep asset paths **relative** (`assets/x.png`, `images/y.png`); the files stay in
+`public/research/`.
 
 ### Verify
 

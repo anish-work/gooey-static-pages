@@ -54,10 +54,13 @@ Add each to gooey-server's set, or replace it with one of the server's?
 
 | Where | Value | Why it has no token |
 |---|---|---|
-| Footer | `padding: 54px 0 64px`, `margin-top: 32px`, `padding-top: 22px` | sovereignty's footer spacing; the space scale stops at 24px, and 22px is off the 4px step |
+| Footer | `padding: 54px var(--pad-x) 64px`, `margin-top: 32px`, `padding-top: 22px` | sovereignty's footer spacing; the space scale stops at 24px, and 22px is off the 4px step |
 | digital-public-good h1 | `font-size: 2.5rem` | the server's largest type step is `--gooey-text-2xl`, 2rem |
 | digital-public-good | `gap: 32px` (stacked columns on tablets) | past the 24px top of the space scale |
 | digital-public-good | `--control-height: 36px`, image viewer backdrop | see B |
+| lokalibrary, language-evaluation, ecocost, research | hero top padding `80px` | the hero starts 80px from the page top on every ported page (decided 2026-12-16); past the 24px top of the scale |
+| language-evaluation | theory timeline: indent 64/48px, line at 19/15px, icons at -64/-48px | icon, line and indent must line up, so they stay exact (decided 2026-12-16) |
+| language-evaluation | lightbox close button at `-18px`/`-14px` | it sits on the image's corner; kept exact |
 
 Extending the scale on the server's own rule (4px a step: `--gooey-space-8` 32px, `--gooey-space-14` 56px,
 `--gooey-space-16` 64px; a `--gooey-text-3xl`) would be a change to the server's set too.
@@ -70,12 +73,29 @@ pages adopt the shared values (docs/astro-migration.md, Phase 2 decision 3).
 
 ### F. Not on tokens yet
 
-- **The hand-written pages and the generated language, model and paper pages** keep their own `:root` copy of the
-  tokens they use, and raw values beside them (sovereignty has about 70 raw colours, the language CSS about 100).
+- **The hand-written pages (sovereignty, rural-journalism) and the generated language, model and paper pages** keep
+  their own `:root` copy of the tokens they use, and raw values beside them (sovereignty has about 70 raw colours, the language CSS about 100).
   `check_tokens.py` covers them as each moves to Astro (Phases 3 to 7).
 - **The older header** (`scripts/site_header.py`): 26px padding, 14px and 15px text, a 12px radius, a translucent
   background. It is pasted into pages that don't load `tokens.css`; each page leaves it for the MegaMenu, which is on
   tokens, when it moves to Astro.
+
+### G. Colours rounded to the nearest token (Phase 3, decided 2026-12-16)
+
+The ported pages had colours with no token. Each now uses the nearest one:
+
+| Was | Now |
+|---|---|
+| `#7fe7db` | `--gooey-blue-soft` |
+| `#8a2d1c` | `--gooey-danger` |
+| `#f0c2b8` | `--gooey-line-default` |
+| `#fdf4f2` | `--gooey-surface-100` |
+| `#e6edf3` | `--gooey-blue-tint` |
+| `rgb(113, 117, 128)` | `--gooey-ink-meta` |
+| `rgb(35, 40, 55)` | `--gooey-ink` |
+| `rgb(42, 40, 186)` | `--gooey-ink-muted` |
+| ink, white or teal at an alpha; black at an alpha | `color-mix(in srgb, var(--gooey-*) N%, transparent)`, black as ink |
+| `0 0 16px 0 rgba(0, 0, 0, .12)` | `--gooey-shadow-md` |
 
 ## The MegaMenu (Figma "MegaMenu") against these tokens
 

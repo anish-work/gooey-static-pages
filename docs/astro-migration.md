@@ -95,8 +95,8 @@ Python that writes into hand-written pages or next to them today:
 | Script | Writes |
 |---|---|
 | `build_static_seo.py` | the block between `<!-- SEO: generated … -->` and `<!-- /SEO -->` in each hand-written page, from `scripts/static_seo.json` and the rules in `scripts/seo.py` (title ≤ 60 chars, description 120–155) |
-| `sync_research.py` | `<script type="application/json" id="research-data">` in `research/index.html`, and `research/data/*.csv`, from the Google Sheet |
-| `build_papers.py` | `research/papers/<slug>/index.html`, and the `PAPER_PAGES` manifest between `/* BEGIN PAPER PAGES` and `/* END PAPER PAGES */` in `research/index.html` |
+| `sync_research.py` | `<script type="application/json" id="research-data">` in `research/index.html`, and `research/data/*.csv`, from the Google Sheet (since Phase 3: `src/data/research.json`, which the page renders into that block) |
+| `build_papers.py` | `research/papers/<slug>/index.html`, and the `PAPER_PAGES` manifest between `/* BEGIN PAPER PAGES` and `/* END PAPER PAGES */` in `research/index.html` (since Phase 3: `src/data/paper-pages.json`) |
 | `build_og_images.py` | `og-<hash>.jpg` next to each page (needs Pillow and a Chromium browser) |
 | `build_sitemap.py` | `pages-sitemap.xml` at the root, read from every page's canonical link |
 
@@ -280,6 +280,24 @@ their body markup unchanged. One commit per page.
   `src/data/paper-pages.json`, instead of editing HTML. The page renders the same `research-data` JSON block and
   `PAPER_PAGES` object, so its client JS is unchanged.
 - `build_static_seo.py` stops writing into HTML once no page needs the block.
+
+**Decided in Phase 3 (2026-12-16):**
+
+1. **Raw values round to the nearest token**; a value halfway between two takes the larger. Colours with no token go to
+   the nearest one (`docs/design-tokens.md`, section G); alpha colours become `color-mix()` of a token.
+2. **Nothing viewport-fluid.** Each `clamp()` or `vw` size is sampled at Bootstrap's breakpoints (576, 768, 992, 1200,
+   1400px), rounded to a token, and stepped with `@media (min-width)` rules. So hero h1s are 32px
+   (`--gooey-text-2xl`) on every page, as large as section titles; research's lockup was up to 64px.
+3. **One content column, like Bootstrap's `.container`,** on every Astro page: `--pad-x` 12px, and `--maxw` 100% stepping
+   to 540, 720, 960, 1140 and 1320px, both in `tokens.css` (replaces Phase 2 decision 4). The MegaMenu keeps its own
+   1200px cap, since its desktop bar needs about 1052px.
+4. **Hero top:** 80px from the page top on every ported page, an exception in `check_tokens.py` (`HERO_TOP`).
+5. **Geometry that must line up is kept exact:** language-evaluation's timeline (icon, line, indent) and its lightbox
+   close button, as exceptions; skip links hide with `top: -100%`.
+6. **The footer note is a slot** (`footer-note` in `BaseLayout`), so it can carry links (replaces the prop of Phase 2
+   decision 1). Research gets the footer too, with "Gooey.AI Research".
+7. **Assets only the old header or `@font-face` used are removed** from each ported page's folder. Research keeps its
+   Domine copy: the paper pages load it through `<base href="/research/">`.
 
 **Done when:** all five pages pass the comparison (differences listed and explained) and the proxy smoke test.
 
