@@ -313,7 +313,7 @@ MegaMenu's CTA links fail for the same reason (they use `--gooey-blue` where Fig
 
 1. **`--gooey-blue` becomes the brand indigo `#2f2db5`** (Figma's `brand/blue`). Cheap: outside the language CSS,
    the light value is used only by the MegaMenu's CTA links (sovereignty defines it but never uses it), and those
-   links get Figma's colour and pass contrast. Recommended.
+   links get Figma's colour and pass contrast. **Decided 2026-12-16.**
 2. A new token for the indigo, keeping `--gooey-blue` light. Two "blue" tokens, and the MegaMenu keeps failing
    contrast unless it switches.
 3. Accept the light blue on these pages. Fails contrast on text.
@@ -403,8 +403,8 @@ file, and rewrite `AGENTS.md` section 5.
 
 ## 11. Decisions for the maintainer
 
-1. **`--gooey-blue`**: indigo `#2f2db5` (recommended), a second token, or the light blue; and what the language
-   pages' lilac `--gooey-blue-soft` maps to (section 8).
+1. **`--gooey-blue`**: decided 2026-12-16, the brand indigo `#2f2db5`. Still open: what the language pages' lilac
+   `--gooey-blue-soft` maps to (section 8).
 2. **When the Python data preparation runs**: at build time on Cloudflare (A1, recommended; needs Python there, to be
    proved on the review project) or committed JSON with a staleness check (A2) (section 5).
 3. **Paper pages**: MegaMenu and Footer with the paper's toolbar below (recommended), or kept chromeless (section 8).
