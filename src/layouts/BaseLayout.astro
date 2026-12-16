@@ -13,10 +13,8 @@ import Seo from "../components/Seo.astro";
 interface Props {
   /** The page's folder, as in scripts/static_seo.json. */
   route: string;
-  /** The text after "© 2026 Gooey.AI —" in the footer. */
-  footerNote: string;
 }
-const { route, footerNote } = Astro.props;
+const { route } = Astro.props;
 ---
 
 <!doctype html>
@@ -38,8 +36,9 @@ const { route, footerNote } = Astro.props;
     <slot name="before-header" />
     <Header />
     <slot />
-    <Footer note={footerNote}>
+    <Footer>
       <slot name="footer" />
+      <slot name="footer-note" slot="note" />
     </Footer>
     <slot name="after-footer" />
   </body>

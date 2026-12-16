@@ -15,9 +15,9 @@ Pages host.
 
     python3 scripts/build_papers.py
 
-It also rewrites the PAPER_PAGES manifest inside public/research/index.html, which is
-what makes a row in the papers list clickable. A paper with no hosted PDF gets
-no page and no link.
+It also writes the PAPER_PAGES manifest, src/data/paper-pages.json, which the research
+page renders: it is what makes a row in the papers list clickable. A paper with no
+hosted PDF gets no page and no link.
 
 Assets it expects (committed, not generated here):
     public/research/pdf/<slug>.pdf              the hosted paper
@@ -39,12 +39,7 @@ import seo  # noqa: E402
 import site_paths  # noqa: E402
 
 RESEARCH = site_paths.source("research")
-INDEX = RESEARCH / "index.html"
-
-MANIFEST_RE = re.compile(
-    r"(/\* BEGIN PAPER PAGES[^\n]*\n\s*const PAPER_PAGES = )(.*?)(;\n\s*/\* END PAPER PAGES \*/)",
-    re.S,
-)
+MANIFEST = site_paths.SRC / "data" / "paper-pages.json"
 
 
 def esc(s: str) -> str:
@@ -67,7 +62,7 @@ def slug_id(text: str) -> str:
 
 
 def slugify(title: str) -> str:
-    """Must stay in step with slugify() in research/index.html."""
+    """Must stay in step with slugify() in src/pages/research/index.astro."""
     return slug_id(title.replace("&", " and "))
 
 
@@ -749,9 +744,6 @@ def paper_seo(paper, desc: str) -> str:
 
 
 def main() -> int:
-    if not INDEX.exists():
-        raise SystemExit(f"ERROR: {INDEX} not found — run this from the repo.")
-
     manifest = {}
     written = []
     for paper in PAPERS:
@@ -789,12 +781,7 @@ def main() -> int:
                 "`slug` column for that row."
             )
 
-    page = INDEX.read_text()
-    if not MANIFEST_RE.search(page):
-        raise SystemExit('ERROR: could not find the PAPER_PAGES block in index.html')
-    blob = json.dumps(manifest, ensure_ascii=False, indent=8, sort_keys=True)
-    blob = blob.replace("<", "\\u003c")
-    INDEX.write_text(MANIFEST_RE.sub(lambda m: m.group(1) + blob + m.group(3), page, count=1))
+    MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2, sort_keys=True) + "\n")
 
     print("Built:\n  " + "\n  ".join(written))
     print(f"\nLinked {len(manifest)} paper(s) from the list; "

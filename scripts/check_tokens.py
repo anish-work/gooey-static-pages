@@ -34,16 +34,34 @@ SKIP = {TOKENS}
 # Page layout values: column widths and fluid section spacing. The server's set has nothing for them.
 LAYOUT = {"--maxw", "--pad-x", "--pad-y", "--site-header-h", "--section-space", "--column-gap"}
 
+# Decided 2026-12-16: every Phase 3 page's hero starts 80px from the top of the page, under the fixed MegaMenu.
+HERO_TOP = "hero top, 80px from the page top on every Phase 3 page (decided 2026-12-16); past the 24px top of the scale"
+# Kept exact (decided 2026-12-16): the theory timeline's icons sit on its line, in the list's indent.
+TIMELINE = "theory timeline geometry: icon, line and indent line up (kept exact, decided 2026-12-16)"
+
 # (file relative to src/, declaration as written, why it isn't a token yet). Each waits on a decision listed in
 # docs/design-tokens.md; when one is decided, change the CSS and delete its line here.
 EXCEPTIONS: list[tuple[str, str, str]] = [
-    ("components/Footer.astro", "padding: 54px 0 64px", "sovereignty's footer spacing, past the 24px top of the scale"),
+    ("components/Footer.astro", "padding: 54px var(--pad-x) 64px", "sovereignty's footer spacing, past the 24px top of the scale"),
     ("components/Footer.astro", "margin-top: 32px", "sovereignty's footer spacing, past the 24px top of the scale"),
     ("components/Footer.astro", "padding-top: 22px", "sovereignty's footer spacing, off the 4px step"),
     ("pages/digital-public-good/index.astro", "--control-height: 36px", "the server's control height is 40px"),
     ("pages/digital-public-good/index.astro", "font-size: 2.5rem", "the h1, past the server's largest step (2rem)"),
     ("pages/digital-public-good/index.astro", "background: rgb(0 0 0 / 75%)", "image viewer backdrop; the scrim is 30%"),
     ("pages/digital-public-good/index.astro", "gap: 32px", "stacked columns on tablets, past the 24px top of the scale"),
+    ("pages/ecocost/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
+    ("pages/lokalibrary/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
+    ("pages/research/index.astro", "padding: 80px var(--pad-x) var(--gooey-space-6)", HERO_TOP),
+    ("pages/language-evaluation/index.astro", "padding: 80px 0 var(--gooey-space-6)", HERO_TOP),
+    ("pages/language-evaluation/index.astro", "padding-left: 64px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "left: 19px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "left: -64px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "padding-left: 48px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "left: 15px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "left: -48px", TIMELINE),
+    ("pages/language-evaluation/index.astro", "top: -18px", "the lightbox close button straddles the image's corner (kept exact, decided 2026-12-16)"),
+    ("pages/language-evaluation/index.astro", "right: -18px", "the lightbox close button straddles the image's corner (kept exact, decided 2026-12-16)"),
+    ("pages/language-evaluation/index.astro", "top: -14px", "the lightbox close button straddles the image's corner (kept exact, decided 2026-12-16)"),
 ]
 
 COLOUR_LITERAL = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?)\(")

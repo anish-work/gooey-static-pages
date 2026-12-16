@@ -10,8 +10,8 @@ refresh: run it after editing the sheet, check the diff, commit, push.
 It writes two things, both committed to the repo:
   * public/research/data/{Papers,Articles,Profiles}.csv  — readable snapshot, so the
     git diff shows exactly which content changed
-  * the <script type="application/json" id="research-data"> block inside
-    public/research/index.html — what the page actually renders
+  * src/data/research.json — what the page actually renders, into its
+    <script type="application/json" id="research-data"> block
 """
 
 from __future__ import annotations
@@ -64,7 +64,7 @@ FEEDS = {
 }
 
 ROOT = site_paths.REPO
-PAGE = site_paths.source("research/index.html")
+DATA = site_paths.SRC / "data" / "research.json"
 DATA_DIR = site_paths.source("research/data")
 
 # tab name -> (json key, required columns, optional columns)
@@ -81,12 +81,6 @@ TABS = {
     "Profiles": ("profiles", ["name", "role", "photo", "link_label",
                               "link_url", "hidden"], []),
 }
-
-ISLAND_RE = re.compile(
-    r'(<script type="application/json" id="research-data">\n)(.*?)(\n\s*</script>)',
-    re.S,
-)
-
 
 def fetch_tab(tab: str) -> str:
     url = (
@@ -282,9 +276,6 @@ def main() -> int:
                     help="fetch and report, but write nothing")
     args = ap.parse_args()
 
-    if not PAGE.exists():
-        raise SystemExit(f"ERROR: {PAGE} not found — run this from the repo.")
-
     payload: dict[str, object] = {}
     csv_text: dict[str, str] = {}
     all_warnings: list[str] = []
@@ -324,29 +315,20 @@ def main() -> int:
 
     # Keep the old timestamp when the content is unchanged, so re-running the
     # sync on an unchanged sheet produces no diff at all.
-    page = PAGE.read_text()
-    previous = ISLAND_RE.search(page)
+    previous = DATA.read_text() if DATA.exists() else ""
     stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     if previous:
-        try:
-            old_payload = json.loads(previous.group(2))
-            old_stamp = old_payload.pop("_meta", {}).get("generatedAt")
-            if old_stamp and old_payload == payload:
-                stamp = old_stamp
-        except json.JSONDecodeError:
-            pass
+        old_payload = json.loads(previous)
+        old_stamp = old_payload.pop("_meta", {}).get("generatedAt")
+        if old_stamp and old_payload == payload:
+            stamp = old_stamp
 
     payload["_meta"] = {"generatedAt": stamp, "sheetId": SHEET_ID}
-
-    # '<' escaped so the JSON can never break out of the <script> block
-    blob = json.dumps(payload, ensure_ascii=False, indent=0).replace("<", "\\u003c")
-    if not previous:
-        raise SystemExit('ERROR: could not find the id="research-data" block in index.html')
-    new_page = ISLAND_RE.sub(lambda m: m.group(1) + blob + m.group(3), page, count=1)
+    blob = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
     changed = []
-    if new_page != page:
-        changed.append(str(PAGE.relative_to(ROOT)))
+    if blob != previous:
+        changed.append(str(DATA.relative_to(ROOT)))
     for tab in TABS:
         path = DATA_DIR / f"{tab}.csv"
         if not path.exists() or path.read_text() != csv_text[tab]:
@@ -361,7 +343,7 @@ def main() -> int:
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     for tab in TABS:
         (DATA_DIR / f"{tab}.csv").write_text(csv_text[tab])
-    PAGE.write_text(new_page)
+    DATA.write_text(blob)
 
     if changed:
         print("\nUpdated:\n  " + "\n  ".join(changed))

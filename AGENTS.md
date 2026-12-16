@@ -3,13 +3,14 @@
 This is a small set of static marketing/position pages (see README.md for
 the deploy model — Cloudflare Pages, served through gooey.ai via a proxy).
 Each hand-written page is a folder in `public/` (`public/sovereignty/`,
-`public/research/`, `public/ecocost/`, ...) holding a single self-contained
+`public/rural-journalism/`) holding a single self-contained
 `index.html`, served at the folder's name (`/sovereignty`). There's no JS
 framework and pages are edited directly, but the site is built: `npm run build`
 (Astro; Node version in `.nvmrc`) copies `public/` into `dist/` as it is and adds
 the generated `language/` and `models/` folders, which stay at the repo root.
 The move to Astro is planned in `docs/astro-migration.md`. Pages already moved
-(so far `digital-public-good`) are `src/pages/<name>/index.astro`, built on
+(`digital-public-good`, `lokalibrary`, `language-evaluation`, `ecocost` and the
+`research` index) are `src/pages/<name>/index.astro`, built on
 `src/layouts/BaseLayout.astro`; their images and other assets stay in
 `public/<name>/`.
 
@@ -112,7 +113,9 @@ contain `>Login<`, and the button stays on one line (`<!-- prettier-ignore -->`)
 **Adding a new top-level page:** create `src/pages/<name>/index.astro` on `BaseLayout` (see
 `src/pages/digital-public-good/index.astro`): it brings the MegaMenu, the footer, the tokens and the SEO tags. Put the
 page's assets in `public/<name>/`, including `assets/gooey-logo-horizontal.png`, which the footer loads relative to the
-page. Don't add it to `PAGES` in `scripts/site_header.py`: that list is for pages with the older header.
+page. Don't add it to `PAGES` in `scripts/site_header.py`: that list is for pages with the older header. Put each
+content column in `max-width: var(--maxw); margin: 0 auto; padding-inline: var(--pad-x)` (Bootstrap's `.container`
+steps, from `tokens.css`), and the text after "© 2026 Gooey.AI —" in the `footer-note` slot (it may hold links).
 
 **Changing the MegaMenu:** edit `src/data/mega-menu.ts` (links and copy) or `src/components/Header.astro` (layout and
 behaviour). Its icons are Figma's exports in `public/mega-menu/`, unedited; its photos are in

@@ -413,6 +413,10 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
   .mega p {
     margin: 0;
   }
+  /* No link in the menu is underlined, even on a page whose own CSS underlines a:hover. */
+  .mega a:hover {
+    text-decoration: none;
+  }
   html.mega-locked {
     overflow: hidden;
   }

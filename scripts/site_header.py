@@ -27,10 +27,7 @@ from __future__ import annotations
 # served path (dist/<path>; the repo keeps it in public/, language/ or models/) -> the page's <span class="h-title"> text
 PAGES = {
     "sovereignty/index.html": "How Middle Powers Cooperate for AI Sovereignty",
-    "research/index.html": "Gooey.AI Research",
-    "ecocost/index.html": "EcoCost",
-    "lokalibrary/index.html": "LokaLibrary",
-    "language-evaluation/index.html": "Low-Resource Language Evaluations",
+    "rural-journalism/index.html": "AI Journalism Fellowship",
     "language/kinyarwanda/index.html": "Best AI for Kinyarwanda",
     "language/swahili/index.html": "Best AI for Swahili",
     "language/kikuyu/index.html": "Best AI for Kikuyu",
@@ -142,7 +139,7 @@ HEADER_HTML = """    <header class="site-header" id="siteHeader">
 
 # A page also needs a `--site-header-h: 60px` custom property in its :root, and
 # a scroll listener toggling `.scrolled` on #siteHeader so the title fades in
-# — see the bottom of public/research/index.html for the simplest version:
+# — the simplest version:
 #
 #   const header = document.getElementById("siteHeader");
 #   const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 220);
@@ -152,9 +149,8 @@ HEADER_HTML = """    <header class="site-header" id="siteHeader">
 # The header is `position: fixed`, so it is out of flow and covers the top
 # `--site-header-h` of the page. Whatever comes first (the hero, normally) has
 # to carry that height itself in its own top padding, on top of whatever
-# spacing it wanted anyway — `80px` in research, `calc(var(--site-header-h) +
-# clamp(48px, 7vw, 80px))` in ecocost. Forget it and the first heading sits
-# under the header.
+# spacing it wanted anyway. Forget it and the first heading sits under the
+# header.
 #
 # `--pad-x: clamp(20px, 4vw, 60px)` is still worth defining: the header uses a
 # flat 26px gutter, but every page's content column uses --pad-x.
