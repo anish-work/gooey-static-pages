@@ -30,7 +30,6 @@ PAGES = {
     "research/index.html": "Gooey.AI Research",
     "ecocost/index.html": "EcoCost",
     "rural-journalism/index.html": "AI Journalism Fellowship",
-    "language-evaluation/index.html": "Low-Resource Language Evaluations",
     "language/kinyarwanda/index.html": "Best AI for Kinyarwanda",
     "language/swahili/index.html": "Best AI for Swahili",
     "language/kikuyu/index.html": "Best AI for Kikuyu",
