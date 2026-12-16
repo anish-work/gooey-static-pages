@@ -15,8 +15,9 @@
 // Problems fail the run. The same failures from other hosts (Google Fonts, Font Awesome) are printed as notes: they
 // explain a screenshot difference, but a third party's outage shouldn't fail the check.
 //
-// Comparing (without --check-only), each load also happens on master's version of the site (git archive of --base,
-// origin/master by default; master has no build step, so its tree is what it serves), at 1440x900 and 375x812. Each
+// Comparing (without --check-only), each load also happens on --base's version of the site (git archive of the ref,
+// origin/master by default): its tree as it is when it has no build step (master), or its Astro build when it has one
+// (a ref on the migration branch, such as the commit before a phase), at 1440x900 and 375x812. Each
 // pair is screenshotted with lazy images loaded eagerly, after scrolling through the page (so scroll-triggered reveals
 // have run) and waiting for its images to decode, with CSS animations stopped. review/<phase>/ gets a
 // base | branch | difference image per pair, and report.md with the share of pixels that differ. Canvas and WebGL
@@ -24,7 +25,7 @@
 // taller than 16000px are cut there.
 
 import { execFileSync, spawn } from 'node:child_process';
-import { mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
@@ -57,6 +58,19 @@ function allRoutes(site) {
     .filter((f) => f === 'index.html' || f.endsWith('/index.html'))
     .map((f) => dirname(f))
     .sort();
+}
+
+// What a checkout serves: its tree as it is before the move to Astro (master), or its build once it has one. The
+// archive has no node_modules, so the build uses this checkout's; a base whose package-lock.json differs from this
+// one's may build differently, so that is refused.
+function builtSite(tree) {
+  if (!existsSync(join(tree, 'astro.config.mjs'))) return tree;
+  if (readFileSync(join(tree, 'package-lock.json'), 'utf8') !== readFileSync(join(REPO, 'package-lock.json'), 'utf8')) {
+    throw new Error(`${opts.base} pins other dependencies than this checkout (package-lock.json); build it yourself`);
+  }
+  symlinkSync(join(REPO, 'node_modules'), join(tree, 'node_modules'), 'dir');
+  execFileSync(process.execPath, [join(tree, 'node_modules/astro/bin/astro.mjs'), 'build', '--silent'], { cwd: tree, stdio: 'inherit' });
+  return join(tree, 'dist');
 }
 
 // Start scripts/proxy_preview.py on free ports; resolves to its proxy and CDN origins.
@@ -216,7 +230,7 @@ async function main() {
     execFileSync('tar', ['-x', '-C', baseSite], {
       input: execFileSync('git', ['archive', opts.base], { cwd: REPO, maxBuffer: 2 ** 31 }),
     });
-    const base = await serve(baseSite);
+    const base = await serve(builtSite(baseSite));
     servers.push(base);
     const tasks = routes.flatMap((route) => Object.keys(VIEWPORTS).flatMap((viewport) =>
       [false, true].map((slash) => ({ route, viewport, slash }))));
