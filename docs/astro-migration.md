@@ -20,7 +20,8 @@ when the PR is open and wait for my review.
 - Page content kept in Markdown and data files wherever the page's shape allows, so editing copy doesn't mean editing
   a 2,000-line HTML file.
 - Built with Astro, still hosted on Cloudflare Pages, still served through the gooey.ai proxy.
-- Finally, the Python-generated language, model and paper pages move to Astro, and their Python templates are removed.
+- Before cutover, the Python-generated language, model and paper pages move to Astro on one template, so a new language
+  is a data run plus one content file, and their Python templates are removed.
 
 ## 2. Non-goals and anti-goals
 
@@ -70,11 +71,11 @@ phase, re-read `routers/static_pages.py` and update this section and `scripts/pr
 1. It is written to `<route>/index.html` (Astro `build.format: 'directory'`).
 2. Its `<head>` contains `<!-- GOOEY-BASE-HREF -->` **before** any stylesheet, script or asset reference. Hand-written
    pages have no `<base>` of their own. Generated pages put their own `<base href="/language/">` (or `/models/`,
-   `/research/`) **before** the placeholder; keep that until Phase 7. Astro's HTML compression must not strip the
+   `/research/`) **before** the placeholder; Phase 4 keeps that or replaces it. Astro's HTML compression must not strip the
    comment. Check the built HTML; if it is stripped, emit it with `<Fragment set:html="<!-- GOOEY-BASE-HREF -->" />`.
 3. The header's login link contains the literal text `>Login<`, and nothing earlier in the document does.
    Exception: the research paper pages (`research/papers/<slug>/`) have no Login link and no footer today. They stay
-   that way until Phase 7 decides otherwise, and checks must list them as exempt rather than fail on them.
+   that way until Phase 4 decides otherwise, and checks must list them as exempt rather than fail on them.
 4. Every asset URL resolves under that `<base>`: paths relative to the page's folder, or root-absolute paths (such as
    Astro's `/_astro/…` or shared `/fonts/…`), which resolve against the `pages.dev` origin of the injected base. Prove
    each kind through the proxy imitation (section 5) rather than assuming.
@@ -132,7 +133,7 @@ Phase 0 settles them.
 2. **Branches.** `astro-migration` is the integration branch. It was cut from `master` with this file as its first
    commit. Each phase is one branch,
    named `astro/phase-<N>-<short-name>`, and one PR into `astro-migration`. Never push to or merge into `master`
-   (until Phase 7, which works on `master` through PRs). Never merge a PR; the maintainer does.
+   (until Phase 7, after cutover, which works on `master` through PRs). Never merge a PR; the maintainer does.
 3. **Keep up with master.** Contributors keep editing pages on `master` during the migration. At the start of every
    phase, merge `master` into the **phase branch** as its own merge commit, so the maintainer reviews it in the phase
    PR. If a page that has already been ported changed on `master`, re-apply that change to the ported version in a
@@ -145,7 +146,7 @@ Phase 0 settles them.
    them or change how they run. Page `<style>` blocks get `is:global` unless a phase deliberately scopes them.
 6. **No silent visual change.** Every difference a screenshot comparison shows is either fixed or listed in the PR as
    intended, with the reason.
-7. **Don't touch generated pages** (`language/`, `models/`, `research/papers/`) or their builders until Phase 7,
+7. **Don't touch generated pages** (`language/`, `models/`, `research/papers/`) or their builders until Phase 4,
    except for path changes Phase 1 needs.
 8. **Stop and ask** when: a decision is marked as the maintainer's; parity can't be kept; or a step needs the
    Cloudflare dashboard, GitHub settings, or gooey-server. Write those steps as a runbook in the PR for the maintainer.
@@ -216,7 +217,7 @@ changes, and the CI diff.
 
 - `src/styles/tokens.css`: every `--gooey-*` token used by the six pages. Also take an inventory of the tokens in the
   generated pages' CSS (`language/assets/*.css`, the paper pages' inline CSS), so each conflict is decided once, not
-  again in Phase 7; generated pages don't switch to `tokens.css` until Phase 7. List every conflict for the
+  again in Phase 4; generated pages don't switch to `tokens.css` until Phase 4. List every conflict for the
   maintainer, with the pages on each side and a proposal (for example `--maxw` as a per-template setting, not a
   global).
 - `src/styles/global.css`: one `@font-face` for Domine from a single `public/fonts/` copy, plus only the base rules that
@@ -227,7 +228,7 @@ changes, and the CI diff.
   design, or one component with variants). **Maintainer decides; don't pick silently.**
 - `src/components/Seo.astro`: renders the same tags `build_static_seo.py` writes today. Default: `build_static_seo.py`
   writes the computed tags to `src/data/seo.json`, and the component renders them, so `seo.py` stays the single source
-  of the rules until Phase 7.
+  of the rules until Phase 4.
 - `src/layouts/BaseLayout.astro`: `<head>` (placeholder first, then SEO, fonts, global CSS), Header, `<slot />`, Footer.
 - Generated pages still get their header from `site_header.py`. Change `check_site_header.py` to compare the header
   markup in **every page in `dist/` that carries the shared header**, whitespace-normalised, so the Astro header and
@@ -246,9 +247,9 @@ changes, and the CI diff.
    `assets/gooey-logo-horizontal.png` next to each page (it was the stacked `gooey-logo.png`). Share cards keep the
    stacked logo, so no `og:image` URL changes.
 2. **Tokens:** every `--gooey-*` token is in `src/styles/tokens.css`, including those only one page uses. Open for the
-   designer, before Phase 7: `--gooey-blue` and `--gooey-blue-soft` are sovereignty's `#789ed6` and `#b8d4ee` there, but
+   designer, before Phase 4: `--gooey-blue` and `--gooey-blue-soft` are sovereignty's `#789ed6` and `#b8d4ee` there, but
    `language/assets/language-page.css` uses the same names for the brand indigo `#2f2db5` and `#f0efff`.
-3. **Greys on the generated pages:** in Phase 7 they adopt the shared values: `--gooey-ink-muted` `#4b587a` (was
+3. **Greys on the generated pages:** in Phase 4 they adopt the shared values: `--gooey-ink-muted` `#4b587a` (was
    `#565a66`), `--gooey-ink-soft` `#5a6275` (`#717580`), `--gooey-surface-50` `#fbfaf8` (`#fafafa`), `--gooey-surface-200`
    `#f1eeea` (`#ededed`), `--gooey-line-default` `#d9d9d9` (`#d1d3d9`), `--gooey-line-soft` `#e6e6e6` (`#e0e1e5`).
 4. **`--maxw`** stays in each page's own `:root` (1320px on most pages, 1120px on digital-public-good, 1032px on
@@ -303,9 +304,110 @@ their body markup unchanged. One commit per page.
 
 **Review focus:** one before/after screenshot pair per page (desktop and phone), and lines of CSS removed per page.
 
-### Phase 4: Templates and Markdown content
+### Phase 4: Language and model pages on one template
 
-**Step A, a written proposal only (review gate).** Classify the six hand-written pages into 3–4 templates. Starting
+**Goal:** every page Python generates today (language, ai-agent, speech-to-text, model, model EcoCost and research
+paper pages) is built by Astro from content and data files, on the shared chrome. Adding a language means running the
+data script and writing **one** content file: no HTML fragment, no registration in `site_header.py` or
+`languages.json`, no builder to re-run. This comes before cutover (decided 2026-12-16), so `master` merges into
+`astro-migration` as all-Astro.
+
+**Constraint from doing it before cutover:** contributors keep adding languages and models on `master` (#78–#81 added
+model EcoCost pages during Phase 3). So Astro reads **the same input files the Python builders read**
+(`language/_src/<slug>/*.json`, `language/_src/models*.json`, `language/data/<code>/`, `scripts/papers_content.py`'s
+data), and a language or model added on `master` ports itself when `master` is merged in (rule 3). Only changes to the
+`.tmpl`/`.frag` files and the language CSS/JS on `master` need re-applying by hand. Ask contributors to keep those
+small until this phase merges.
+
+**Step A, a written proposal only (review gate).**
+
+- **Content model.** The fields of one language (today `page.json`, `agent.json`, `faq.json`, `stt.json`, and the
+  HTML in `picks.frag`, `featured.frag`, `voice-note.frag`) and of one model (`models.json`, `models-ecocost.json`):
+  what each page kind reads, which fields are required, which are derived from `language/data/`. The `.frag` HTML
+  becomes structured fields where its shape repeats across languages; say plainly where it doesn't.
+- **Schemas** in `src/content.config.ts` (Astro content collections over those files), so a missing or misspelled
+  field fails the build with a clear message. Which of `check_language_pages.py`'s invariants become schema rules (a
+  generic Gooey.AI run link, missing `hero.bulk_url`, title and description lengths) and which stay checks on
+  `dist/` (every page linked from another, the required cross-links).
+- **Routes** from the collections with `getStaticPaths`: `language/[slug]/`, `language/[slug]/ai-agent/`,
+  `language/[slug]/speech-to-text/` (only for a language with speech-to-text data), `models/[model]/[language]/`,
+  `models/[model]/ecocost/`, `research/papers/[slug]/`. The footer's language list, the sitemap and the header checks
+  are derived from the same collections.
+- **Data preparation:** CSV and run data into numbers, FAQ answers, transcripts and workflows. Default: it stays in
+  Python and writes JSON that Astro reads, since its numbers are already checked. Moving it to TypeScript is the
+  alternative. Give the trade-offs.
+- **SEO and share images:** `seo.py`'s rules (titles to 60 characters, descriptions 120–155, JSON-LD) either stay in
+  Python and write per-page tags as `build_static_seo.py` does, or move to TypeScript. `build_og_images.py` stays in
+  Python unless there's a reason. Propose one, so the number of commands a new language needs is clear.
+- **Chrome** (decided 2026-12-16): the MegaMenu, the shared Footer and `tokens.css`, as on every Astro page. The
+  language list goes into the Footer's slot. The greys adopt the shared values (Phase 2 decision 3). **Maintainer
+  decision before Step B:** `--gooey-blue` and `--gooey-blue-soft` mean sovereignty's light blues in `tokens.css` but
+  the brand indigo on these pages (Phase 2 decision 2). Show screenshots of both. The paper pages have no header,
+  footer or Login link today. Propose whether they get the chrome.
+- **`<base>` and links:** generated pages carry `<base href="/language/">` (or `/models/`, `/research/`) before the
+  placeholder, their links between kinds are relative, and `language-links.js` rewrites them for gooey.ai. Keep that,
+  or move to root-absolute links. Prove the choice through the proxy imitation.
+- **CSS and JS:** ~7,000 lines of per-kind CSS and JS (`language/assets/language-*.{css,js}`, `model-*.{css,js}`)
+  onto the tokens, and which parts become components.
+- **The "add a language" flow**, step by step, as `AGENTS.md` section 5 will say it.
+
+**Step B, after approval: one page kind per PR, in this order:** language → ai-agent → speech-to-text → model →
+model EcoCost → paper. Shipping more language pages is the priority, so the language page goes first. Each PR:
+
+- renders its kind in Astro from the collections, and compares it against the Python output of the same commit
+  (`compare_pages.mjs`, and a DOM compare of `<main>`), listing every difference (the chrome is intended);
+- removes that kind's Python rendering, its `.tmpl`/`.frag` files, its `PAGES` entries in `site_header.py`, and the
+  template checks that no longer apply, and stops `astro.config.mjs` copying that kind's folder;
+- keeps CTA click tracking working: through the proxy imitation, `language-links.js` still calls `gtag`.
+
+**Step C: prove the flow.** Add a language, real or a fixture removed afterwards, using only the documented steps, and
+list what it took. Rewrite `AGENTS.md` section 5 to match.
+
+**Done when:**
+- no page is rendered from a Python string template;
+- each page kind matches its pre-port output except for listed differences;
+- every invariant `check_language_pages.py` enforced is still enforced;
+- adding a language takes the data script plus one content file;
+- every check passes.
+
+### Phase 5: Sovereignty and rural-journalism
+
+Port the last two hand-written pages onto `BaseLayout`, as in Phase 3:
+- `sovereignty`: 27 sections, `globe.js`, `art.js`, `world-110m.geojson`, `globe-grid.bin`. It gets its own phase
+  because of its size and interactivity.
+- `rural-journalism`: added on `master` during Phase 3.
+
+Same rules as Phase 3 (Phase 3 decisions 1–7). After this phase, every page is built by Astro, so `site_header.py`,
+`check_site_header.py`'s older-header path and `build_static_seo.py`'s HTML-writing path are removed.
+
+**Done when:** both pages pass the comparison (differences listed and explained) and the proxy smoke test, and no page
+carries the older header.
+
+### Phase 6: Cutover
+
+The agent writes the runbook and runs the checks; the maintainer and an admin do the dashboard steps. The switch
+happens on the **existing** project, so `gooey-static-pages.pages.dev` keeps serving. That keeps every `og:image`
+already shared working, and needs no change to gooey-server or `CLOUDFLARE_PAGES_URL`.
+
+1. Merge `master`, and re-apply page and template changes made on `master` since their port. Agree a short freeze on
+   hand-written pages with contributors.
+2. Check the review project's build of `astro-migration` end to end one last time.
+3. In one window, with no other merges: pause the existing project's automatic deploys; set its build command to
+   `npm run build`, output folder `dist`, and the Node version; merge `astro-migration` into `master`; resume deploys
+   so the merge builds. Without the settings change, the old project would publish `src/` and `public/` as they are,
+   and every page would stop working.
+4. Check every route on gooey.ai, with and without the trailing slash and logged in and out: styles, images, fonts,
+   Login swap, Google tag, share images, `pages-sitemap.xml`.
+5. Rollback, if needed: Cloudflare's "Rollback" to the last pre-merge deployment (instant), then revert the merge
+   and restore the old settings before the next push.
+6. Delete the review project. Update `README.md` and `AGENTS.md` for the new workflow (`npm install`,
+   `npm run dev`, where content lives).
+
+### Phase 7: Templates and Markdown content for the hand-written pages (after cutover)
+
+Works on `master` through PRs, once Astro is live.
+
+**Step A, a written proposal only (review gate).** Classify the seven hand-written pages (each an `.astro` file since Phases 3 and 5) into 3–4 templates; rural-journalism is still to place. Starting
 point to confirm or correct:
 
 | Template | Pages | Shape |
@@ -326,60 +428,11 @@ whether it should be a template at all.
 - Astro content collections: `src/content/pages/<route>.md`, one schema per template in `src/content.config.ts`, so a
   missing or misspelled field fails the build with a clear message.
 - Templates in `src/layouts/templates/`. Page-specific components in `src/components/<route>/`.
-- Rendered output must match Phase 3.
+- Rendered output must match the live pages.
 - `AGENTS.md`: how to edit a page's text, how to add a page from a template, and the proxy rules.
 
-**Done when:** the comparison against the Phase 3 output shows no unexplained difference, and a non-developer could
+**Done when:** the comparison against the live pages shows no unexplained difference, and a non-developer could
 edit any page's copy from its `.md` file.
-
-### Phase 5: Sovereignty
-
-Port `sovereignty` (27 sections, `globe.js`, `art.js`, `world-110m.geojson`, `globe-grid.bin`) onto `BaseLayout` and
-the Essay template, or as a bespoke page if Phase 4 recommended that. It gets its own phase because of its size and
-interactivity. Same done-when as Phase 4.
-
-### Phase 6: Cutover
-
-The agent writes the runbook and runs the checks; the maintainer and an admin do the dashboard steps. The switch
-happens on the **existing** project, so `gooey-static-pages.pages.dev` keeps serving. That keeps every `og:image`
-already shared working, and needs no change to gooey-server or `CLOUDFLARE_PAGES_URL`.
-
-1. Merge `master`, and re-apply hand-written page changes made on `master` since their port. Agree a short freeze on
-   hand-written pages with contributors.
-2. Check the review project's build of `astro-migration` end to end one last time.
-3. In one window, with no other merges: pause the existing project's automatic deploys; set its build command to
-   `npm run build`, output folder `dist`, and the Node version; merge `astro-migration` into `master`; resume deploys
-   so the merge builds. Without the settings change, the old project would publish `src/` and `public/` as they are,
-   and every page would stop working.
-4. Check every route on gooey.ai, with and without the trailing slash and logged in and out: styles, images, fonts,
-   Login swap, Google tag, share images, `pages-sitemap.xml`.
-5. Rollback, if needed: Cloudflare's "Rollback" to the last pre-merge deployment (instant), then revert the merge
-   and restore the old settings before the next push.
-6. Delete the review project. Update `README.md` and `AGENTS.md` for the new workflow (`npm install`,
-   `npm run dev`, where content lives).
-
-### Phase 7: Language, model and paper pages to Astro; remove the Python templates
-
-Work on `master` (Astro is live), one PR per page kind: language → ai-agent → speech-to-text → model → paper.
-
-- Port `language/_src/*.tmpl` and `*.frag` and the rendering in `build_language_pages.py`, `build_model_pages.py` and
-  `build_papers.py` to Astro templates and components.
-- Data preparation (CSV and run data into numbers, FAQ answers, transcripts, workflows) may stay in Python and write
-  JSON, or move to TypeScript. Propose which, with the trade-offs, before porting.
-- Share images (`build_og_images.py`) stay in Python unless there's a reason to move them.
-- **Maintainer decision before porting:** whether generated pages switch to the shared `tokens.css`, global CSS and
-  Footer. The tokens and global CSS are invisible where the values already match (the greys are decided, and
-  `--gooey-blue` is with the designer: Phase 2 decisions 2 and 3). The footer is a visible change:
-  language pages have a `page-footer` with the language list, and paper pages have no footer or Login link. Show
-  screenshots of the options.
-- CTA click tracking must survive: check through the proxy imitation that `language-links.js` still calls `gtag`.
-- Keep every invariant `check_language_pages.py` enforces today (no generic Gooey.AI run links, every page linked from
-  another, required cross-links, data consistency), as schema validation or checks on `dist/`.
-- Remove the rendering code, `site_header.py`, `check_site_header.py`, the `.tmpl` and `.frag` files, and the template
-  checks that no longer apply.
-
-**Done when:** each page kind matches its pre-port output in the comparison, all invariants are still enforced, and
-no Python template remains.
 
 ## 7. Review protocol (every phase)
 

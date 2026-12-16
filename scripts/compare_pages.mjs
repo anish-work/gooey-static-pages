@@ -41,7 +41,7 @@ import { chromium } from "playwright";
 const REPO = fileURLToPath(new URL("..", import.meta.url));
 const DIST = join(REPO, "dist");
 const USER = "Proxy Preview";
-// Pages with no Login link and no header, until Phase 7 of docs/astro-migration.md decides otherwise.
+// Pages with no Login link and no header, until Phase 4 of docs/astro-migration.md decides otherwise.
 const NO_HEADER = /^research\/papers\//;
 const VIEWPORTS = {
   desktop: { width: 1440, height: 900 },

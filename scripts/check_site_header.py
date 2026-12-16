@@ -31,7 +31,7 @@ import site_paths  # noqa: E402
 from site_header import HEADER_CSS, HEADER_HTML, PAGES  # noqa: E402
 
 ROOT = site_paths.built()
-# The research paper pages have no header (or Login link) until Phase 7 of docs/astro-migration.md decides otherwise.
+# The research paper pages have no header (or Login link) until Phase 4 of docs/astro-migration.md decides otherwise.
 NO_HEADER = ("research/papers/",)
 OLD_HEADER = 'id="siteHeader"'
 MEGA_HEADER = 'id="megaHeader"'
