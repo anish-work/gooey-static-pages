@@ -125,12 +125,14 @@ async function load(context, server, route, slash) {
 async function screenshot(page) {
   // A lazy image loads only once it is scrolled near, so one can still be empty when the screenshot is taken.
   await page.evaluate(() => document.querySelectorAll('img[loading="lazy"]').forEach((img) => { img.loading = 'eager'; }));
+  // Instant: pages with html { scroll-behavior: smooth } would otherwise animate each step, the next step would cancel
+  // it, and the page would never get far enough down for its scroll reveals to run.
   await page.evaluate(async () => {
     for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight / 2) {
-      scrollTo(0, y);
+      scrollTo({ top: y, behavior: 'instant' });
       await new Promise((r) => setTimeout(r, 40));
     }
-    scrollTo(0, 0);
+    scrollTo({ top: 0, behavior: 'instant' });
   });
   await page.waitForLoadState('networkidle', { timeout: 10_000 }).catch(() => {});
   // Wait for the images on screen to decode (hidden ones, such as other carousel slides, may never load).
