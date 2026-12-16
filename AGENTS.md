@@ -302,6 +302,10 @@ the tokens its own `:root` already defines and add no new raw values. A value wi
    `python3 scripts/build_sitemap.py --check` (every page)
    `node scripts/compare_pages.mjs --check-only` (CI runs it during the migration; see `docs/astro-migration.md`,
    section 5), and `python3 scripts/compare_tree.py` to see which served files your change touched (not in CI)
+   `npx prettier --write <files>` for each file you changed in `src/` or `scripts/*.mjs`: Prettier's defaults, as
+   `.prettierrc.json` and `.prettierignore` set them up (the rest of the repo isn't formatted). Not
+   `npm run format` yet: it would also reformat files you didn't touch, until the one-off reformat of `src/` after
+   Phase 3 of `docs/astro-migration.md` merges. After that, CI can run `npm run format:check`.
 6. Actually load the page in a browser and check it — these scripts catch
    drift and dead links, not visual regressions. `python3 scripts/proxy_preview.py dist` serves the build the way
    gooey.ai does.
