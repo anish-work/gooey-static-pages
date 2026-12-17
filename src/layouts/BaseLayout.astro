@@ -13,8 +13,14 @@ import Seo from "../components/Seo.astro";
 interface Props {
   /** The page's folder, as in scripts/static_seo.json. */
   route: string;
+  /** A generated page's own <base href> ("/language/"). It must come before the placeholder: only the first <base>
+   *  counts, so the page's links stay on gooey.ai (docs/phase-4-proposal.md, section 7). */
+  base?: string;
+  /** The page's SEO tags, already computed (scripts/prepare_pages.py), in place of src/data/seo.json's. */
+  seo?: string;
+  bodyClass?: string;
 }
-const { route } = Astro.props;
+const { route, base, seo, bodyClass } = Astro.props;
 ---
 
 <!doctype html>
@@ -22,8 +28,9 @@ const { route } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {base && <base href={base} />}
     <!-- GOOEY-BASE-HREF -->
-    <Seo route={route} />
+    {seo ? <Fragment set:html={seo} /> : <Seo route={route} />}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -32,7 +39,7 @@ const { route } = Astro.props;
     />
     <slot name="head" />
   </head>
-  <body>
+  <body class={bodyClass}>
     <slot name="before-header" />
     <Header />
     <slot />
