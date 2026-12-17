@@ -1,0 +1,540 @@
+---
+// /language/<slug>/ on the shared chrome. The markup is language/_src/body.tmpl's <main>; every value comes from
+// src/data/prepared/language/<slug>.json, written by scripts/prepare_pages.py with the same Python that computes the
+// generated pages, so numbers, units and chart positions can't drift. Text slots are inserted as the Python template
+// inserted them (set:html), to keep the HTML identical.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+
+interface Prepared {
+  slug: string;
+  layout: string;
+  seo: string;
+  config: unknown;
+  slots: Record<string, string>;
+}
+
+export function getStaticPaths() {
+  const files = import.meta.glob<Prepared>(
+    "../../../data/prepared/language/*.json",
+    { eager: true, import: "default" },
+  );
+  return Object.values(files).map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props as { p: Prepared };
+const s = p.slots;
+const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
+---
+
+<BaseLayout
+  route={`language/${p.slug}`}
+  base="/language/"
+  seo={p.seo}
+  bodyClass={`layout-${p.layout} hub`}
+>
+  <link slot="head" rel="stylesheet" href="assets/language-page.css" />
+  <a slot="before-header" class="skip-link" href="#main">
+    Skip to main content
+  </a>
+  <main id="main">
+    <section class="top-section" aria-labelledby="hero-title">
+      <div class="container top">
+        <div class="top-visual">
+          <div
+            class={`top-art map-${s.map_key}`}
+            role="img"
+            aria-label={s.map_alt}
+          >
+            <Fragment set:html={s.map_img} />
+          </div>
+          <Fragment set:html={s.voice_note} />
+        </div>
+        <div class="top-copy">
+          <div class="crumb-row">
+            <nav class="crumbs" aria-label="Breadcrumb">
+              <span>Language</span>
+              <img
+                src="assets/kinyarwanda/chevron-right.svg"
+                alt=""
+                width="12"
+                height="12"
+              />
+              <strong>
+                <Fragment set:html={s.lang} />
+              </strong>
+            </nav>
+            <span class="updated">
+              <img
+                src="assets/kinyarwanda/icon-calendar.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+              Last updated{" "}
+              <b>
+                <Fragment set:html={s.updated} />
+              </b>
+            </span>
+          </div>
+          <div class="top-hero">
+            <p class="country-line">
+              <i class={`flag-${s.flag}`} aria-hidden="true"></i>
+              <Fragment set:html={s.endonym} />
+              <span>·</span>
+              <Fragment set:html={s.country} />
+              <span>·</span>Updated <Fragment set:html={s.updated} />
+            </p>
+            <h1 id="hero-title">
+              Best AI for <Fragment set:html={s.lang} />
+            </h1>
+            <p class="lead">
+              <Fragment set:html={s.lead_html} />
+            </p>
+            <Fragment set:html={s.rec_card} />
+            <p class="hero-help">
+              Deploying <Fragment set:html={s.lang} /> AI for your organisation?{" "}
+              <a
+                href={s.contact_url}
+                data-cta="language-hero-contact"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Talk to us
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="section"
+      id="leaderboard"
+      aria-labelledby="leaderboard-title"
+    >
+      <div class="container board">
+        <div class="board-title-row">
+          <h2 id="leaderboard-title">
+            <Fragment set:html={s.lang} /> leaderboard
+          </h2>
+        </div>
+        <div class="charts" id="metricGrid">
+          <Fragment set:html={s.metric_charts} />
+        </div>
+        <div class="board-key">
+          <div class="legend">
+            <span data-g="sov" tabindex="0">
+              <i class="sw sov"></i>
+              <em>
+                <Fragment set:html={s.n_sov} />
+              </em>{" "}
+              Sovereign deployable
+            </span>
+            <span data-g="priv" tabindex="0">
+              <i class="sw"></i>
+              <em>
+                <Fragment set:html={s.n_priv} />
+              </em>{" "}
+              Private API
+            </span>
+          </div>
+          <div class="speech" aria-label="Speech recognition key">
+            <span class="speech-label">Speech recognition/ASR</span>
+            <Fragment set:html={s.speech_key} />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Fragment set:html={s.picks_section} />
+
+    <section class="section" id="tradeoff" aria-labelledby="tradeoff-title">
+      <div class="container explore">
+        <div class="sec-head">
+          <h2 id="tradeoff-title">
+            <Fragment set:html={s.lang} /> Index vs Latency
+          </h2>
+          <p>
+            Compare <Fragment set:html={s.lang} /> AI models by answer accuracy,
+            response time, ecocost and cost.
+          </p>
+        </div>
+        <div class="evaluation">
+          <div class="scatter-card">
+            <div class="yaxis">
+              <span id="yaxisLabel">Chart</span>
+              <div class="select select-chart">
+                <button
+                  type="button"
+                  class="select-btn"
+                  id="yselectBtn"
+                  role="combobox"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-controls="yselectMenu"
+                  aria-labelledby="yaxisLabel yselectBtn"
+                >
+                  <span>
+                    <Fragment set:html={s.lang} /> Index vs Latency
+                  </span>
+                </button>
+                <ul
+                  class="select-menu"
+                  id="yselectMenu"
+                  role="listbox"
+                  aria-labelledby="yaxisLabel"
+                  hidden
+                ></ul>
+              </div>
+              <div class="select select-eval">
+                <button
+                  type="button"
+                  class="select-btn"
+                  id="evalBtn"
+                  aria-haspopup="listbox"
+                  aria-expanded="false"
+                  aria-controls="evalMenu"
+                >
+                  <img
+                    src="assets/kinyarwanda/icon-calendar-tertiary.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  <span>
+                    <Fragment set:html={s.updated} />
+                  </span>
+                </button>
+                <ul
+                  class="select-menu"
+                  id="evalMenu"
+                  role="listbox"
+                  aria-label="Evaluation date"
+                  hidden
+                >
+                  <li role="option" aria-selected="true">
+                    <span>
+                      <Fragment set:html={s.updated} />
+                    </span>
+                    <svg
+                      viewBox="0 0 16 16"
+                      width="16"
+                      height="16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m3.5 8.5 3 3 6-7" />
+                    </svg>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div
+              class="scatter"
+              id="scatter"
+              role="img"
+              aria-label={`${s.lang} Index against response time for ${s.n} AI chains.${s.scatter_aria}`}
+            ></div>
+            <p class="scatter-foot">
+              <span class="trade-key">
+                <i></i>
+                <span id="tradeText">
+                  <Fragment set:html={s.score_front} />
+                </span>
+              </span>
+              <span class="scatter-hint" id="scatterHint">
+                Higher and faster is better
+              </span>
+            </p>
+            <p class="scatter-source" id="scatterSource">
+              <Fragment set:html={s.score_note} />
+            </p>
+          </div>
+          <aside class="panel" id="chainPanel" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="all-chains" aria-labelledby="chains-title">
+      <div class="container chains">
+        <div class="chains-head">
+          <div class="chains-title">
+            <h2 id="chains-title">
+              All <Fragment set:html={s.n} /> AI chains
+            </h2>
+            <a
+              class="hero-btn secondary"
+              href={s.eval_new_url}
+              data-cta="language-build-eval"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Build your own eval
+              <img
+                src="assets/kinyarwanda/icon-arrow-ur.svg"
+                alt=""
+                width="12"
+                height="12"
+              />
+            </a>
+          </div>
+          <div class="sort">
+            <span>Sort by</span>
+            <div class="segment" role="group" aria-label="Sort chains">
+              <button class="active" type="button" data-sort="accuracy">
+                Index
+              </button>
+              <button type="button" data-sort="speed">
+                Speed
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="chain-table"
+          role="table"
+          aria-label={`All ${s.n} AI chains`}
+        >
+          <div class="ct-row ct-head" role="row">
+            <span class="c-rank" role="columnheader">
+              #
+            </span>
+            <span class="c-chain">
+              <span class="c-model" role="columnheader">
+                Model
+              </span>
+              <span class="c-plus"></span>
+              <span class="c-speech" role="columnheader">
+                Speech recognition
+              </span>
+            </span>
+            <span class="c-score" role="columnheader">
+              Index
+            </span>
+            <span class="c-time" role="columnheader">
+              Response
+            </span>
+            <span class="c-run" role="columnheader">
+              Agent
+            </span>
+          </div>
+          <div id="chainRows" role="rowgroup"></div>
+        </div>
+        <Fragment set:html={s.model_nav} />
+      </div>
+    </section>
+
+    <Fragment set:html={s.featured_section} />
+
+    <section class="section" id="samples" aria-labelledby="samples-title">
+      <div class="container samples">
+        <div class="sec-head samples-head">
+          <h2 id="samples-title">Sample answers</h2>
+        </div>
+        <div class="sample-cards" id="sampleCards"></div>
+      </div>
+    </section>
+
+    <section class="section" id="more" aria-labelledby="more-title">
+      <div class="container more">
+        <h2 id="more-title">
+          More for <Fragment set:html={s.lang} />
+        </h2>
+        <div class="more-grid">
+          <Fragment set:html={s.speech_card} />
+          <a
+            class="more-card"
+            href={`${s.slug}/ai-agent/`}
+            data-cta="language-more-agent"
+          >
+            <img
+              class="more-art"
+              src="assets/more/ai-agent.png"
+              alt=""
+              width="800"
+              height="600"
+              loading="lazy"
+            />
+            <div class="more-body">
+              <div class="more-h">
+                <span class="more-title">
+                  <img
+                    src="assets/kinyarwanda/icon-bolt.svg"
+                    alt=""
+                    width="16"
+                    height="17"
+                  />
+                  AI agent
+                </span>
+                <img
+                  src="assets/kinyarwanda/icon-arrow-right.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+              </div>
+              <p>A WhatsApp bot or phone line</p>
+            </div>
+          </a>
+          <a
+            class="more-card"
+            href="https://gooey.ai/compare-text-to-speech-engines/"
+            data-cta="language-more-tts"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              class="more-art"
+              src="assets/more/text-to-speech.png"
+              alt=""
+              width="800"
+              height="600"
+              loading="lazy"
+            />
+            <div class="more-body">
+              <div class="more-h">
+                <span class="more-title">
+                  <img
+                    src="assets/kinyarwanda/icon-volume.svg"
+                    alt=""
+                    width="16"
+                    height="16"
+                  />
+                  Text to speech
+                </span>
+                <img
+                  src="assets/kinyarwanda/icon-arrow-right.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+              </div>
+              <p>Compare text-to-speech engines</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="section cta-band"
+      id="work-with-us"
+      aria-labelledby="cta-title"
+    >
+      <div class="container">
+        <h2 id="cta-title">Work with Gooey.AI</h2>
+        <div class="cta-grid cta-grid-3">
+          <div class="cta-card dark">
+            <span class="cta-eyebrow">Deploy</span>
+            <h3>
+              Launch <Fragment set:html={s.lang} /> AI
+            </h3>
+            <p>
+              We help NGOs, governments and companies turn the best-scoring
+              chain into a WhatsApp bot, phone line or app, hosted in your
+              country or on your own servers if you need it.
+            </p>
+            <a
+              class="hero-btn primary"
+              href={s.contact_url}
+              data-cta="language-cta-contact"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Contact us
+            </a>
+          </div>
+          <div class="cta-card">
+            <span class="cta-eyebrow">Evaluate</span>
+            <h3>Test it on your data</h3>
+            <p>
+              Use your users’ real questions and expert answers, and see how the
+              same <Fragment set:html={s.n} /> AI chains score on them. Add
+              other models to the comparison too.
+            </p>
+            <a
+              class="hero-btn secondary"
+              href={s.eval_new_url}
+              data-cta="language-cta-build-eval"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Build your own eval
+              <img
+                src="assets/kinyarwanda/icon-arrow-ur.svg"
+                alt=""
+                width="12"
+                height="12"
+              />
+            </a>
+          </div>
+          <div class="cta-card">
+            <span class="cta-eyebrow">New language</span>
+            <h3>Add your language</h3>
+            <p>
+              Send us questions and expert answers in your language and we’ll
+              build its evaluation with you. If you can share the data openly,
+              we’ll publish the results as a page like this one.
+            </p>
+            <a
+              class="hero-btn secondary"
+              href={s.new_language_url}
+              data-cta="language-cta-new-language"
+            >
+              Propose language
+              <img
+                src="assets/kinyarwanda/icon-arrow-ur.svg"
+                alt=""
+                width="12"
+                height="12"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <Fragment set:html={s.faq_section} />
+  </main>
+  <div slot="footer" class="lang-footer">
+    <h2>Other languages</h2>
+    <Fragment set:html={s.language_list} />
+  </div>
+  <Fragment slot="footer-note">
+    Gooey Language Index v1.0 · Source chart, {s.updated} ·
+    <a
+      href={s.contact_url}
+      data-cta="language-footer-contact"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Contact us
+    </a>{" "}
+    ·
+    <a href={s.partner_url} data-cta="language-footer-partner">
+      Partner with us
+    </a>
+  </Fragment>
+  <Fragment slot="after-footer">
+    <script is:inline set:html={config} />
+    <script is:inline src="assets/language-samples.js"></script>
+    <script is:inline src="assets/language-page.js"></script>
+    <script is:inline src="assets/language-links.js"></script>
+  </Fragment>
+</BaseLayout>
+
+<style is:global>
+  .lang-footer h2 {
+    margin: 0 0 var(--gooey-space-5);
+    font-family: var(--gooey-font-ui);
+    font-size: var(--gooey-text-base);
+    font-weight: var(--gooey-weight-semibold);
+  }
+</style>

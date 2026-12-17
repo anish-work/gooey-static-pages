@@ -14,8 +14,11 @@ const generatedPages = {
     /** @param {{ dir: URL }} options */
     'astro:build:done': ({ dir }) => {
       const sources = fileURLToPath(new URL('language/_src', repo));
+      // /language/<slug>/ itself is built by Astro (src/pages/language/[slug]/); the Python copy beside it is not served.
+      const languageHub = /\/language\/[^/]+\/index\.html$/;
+      const skip = (src) => src === sources || languageHub.test(src);
       for (const folder of ['language', 'models']) {
-        cpSync(new URL(folder, repo), new URL(folder, dir), { recursive: true, filter: (src) => src !== sources });
+        cpSync(new URL(folder, repo), new URL(folder, dir), { recursive: true, filter: (src) => !skip(src) });
       }
     },
   },

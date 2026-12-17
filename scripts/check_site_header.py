@@ -59,8 +59,15 @@ def check_astro_page(rel: str, text: str) -> list[str]:
     return problems
 
 
+# Astro routes with a [param] folder (src/pages/language/[slug]/index.astro) as patterns over served paths.
+DYNAMIC = [re.compile(re.sub(r"\\\[[^/]+?\\\]", "[^/]+", re.escape(p.relative_to(site_paths.ASTRO_PAGES).with_suffix(".html").as_posix())) + "$")
+           for p in site_paths.ASTRO_PAGES.rglob("*.astro") if "[" in p.as_posix()]
+
+
 def built_with_astro(rel: str) -> bool:
-    return not rel.startswith(NO_HEADER) and site_paths.source(rel).suffix == ".astro"
+    if rel.startswith(NO_HEADER):
+        return False
+    return site_paths.source(rel).suffix == ".astro" or any(d.match(rel) for d in DYNAMIC)
 
 
 def check_page(rel: str, text: str) -> list[str]:
