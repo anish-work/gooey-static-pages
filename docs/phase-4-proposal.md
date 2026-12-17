@@ -325,11 +325,12 @@ MegaMenu's CTA links fail for the same reason (they use `--gooey-blue` where Fig
    contrast unless it switches.
 3. Accept the light blue on these pages. Fails contrast on text.
 
-`--gooey-blue-soft` has the same clash, and it is used: the language pages mean a pale lilac (`#eeefff`, `#f0efff`,
-for tinted panels), while `tokens.css`'s `rgb(184, 212, 238)` is used on ecocost and lokalibrary (Phase 3's rounding
-of `#7fe7db`) and on sovereignty. So `-soft` can't just change value: the language pages' lilac either rounds to an
-existing surface token or needs a token of its own. Whichever is picked goes into `tokens.css` and
-`docs/design-tokens.md` by the team, not by this phase.
+`--gooey-blue-soft` looks like the same clash but isn't one. `language-page.css` defines it as a pale lilac
+(`#eeefff` at line 24, `#f0efff` at line 207), but no rule reads it: there is no `var(--gooey-blue-soft)` in
+`language/assets/` on this branch or on `master`, and neither hex value appears anywhere else (checked 2026-12-17).
+The same is true of `--gooey-lilac`. So the port deletes those definitions, the language pages need no new token,
+and `tokens.css`'s `rgb(184, 212, 238)` (used on ecocost, lokalibrary and sovereignty) is left alone. If a later design
+brings the lilac back, it gets a token of its own then.
 
 ### CSS: about 7,000 lines
 
@@ -416,8 +417,8 @@ file, and rewrite `AGENTS.md` section 5.
 
 ## 11. Decisions for the maintainer
 
-1. **`--gooey-blue`**: decided 2026-12-16, the brand indigo `#2f2db5`. Still open: what the language pages' lilac
-   `--gooey-blue-soft` maps to (section 8).
+1. **`--gooey-blue`**: decided 2026-12-16, the brand indigo `#2f2db5`. The language pages' `--gooey-blue-soft`
+   lilac turned out to be defined but never used, so it is deleted and needs no token (section 8).
 2. **When the Python data preparation runs**: decided 2026-12-17, run locally and committed, with a staleness check
    in CI (A2, section 5).
 3. **Paper pages**: decided 2026-12-17, MegaMenu and Footer, with the paper's toolbar below the header (section 8).
