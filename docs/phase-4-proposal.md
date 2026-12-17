@@ -220,8 +220,7 @@ I'd take **A**: it keeps the numbers that are already right, and it's the only o
 changes keep merging cleanly before cutover. A TypeScript port can follow after cutover, one function at a time, if
 the team wants a Node-only build.
 
-That leaves *when* the Python runs, which decides whether a new language needs a builder run (the Phase 4 goal says
-it shouldn't):
+That leaves *when* the Python runs. Two options were weighed:
 
 - **A1. At build time.** An Astro integration runs `python3 scripts/prepare_pages.py` in `astro:config:setup`, writing
   `src/data/prepared/*.json` (gitignored), which the `prepared` collection reads. Nothing to run by hand and nothing
@@ -231,7 +230,12 @@ it shouldn't):
   `build_language_pages.py --check` does today). No Python in the Cloudflare build, but one more command and one more
   stale-file failure mode.
 
-Recommendation: **A1**, falling back to A2 only if the Cloudflare build can't run Python. Either way, the expensive and
+**Decided 2026-12-17: A2.** A page is published only after someone has run the scripts locally, checked the page and
+opened a PR, so the prepared JSON is reviewed in that PR like any other change, and the Cloudflare build stays
+Node-only. `prepare_pages.py` writes `src/data/prepared/` (committed); `prepare_pages.py --check` runs in CI and fails
+when the JSON doesn't match its inputs, as `build_language_pages.py --check` does today. This keeps one command that
+the Phase 4 goal ("no builder to re-run") hoped to drop; the goal in `docs/astro-migration.md` is updated to match.
+Either way, the expensive and
 networked steps (`build_language_data.py`, `fetch_language_workflows.py`, `fetch_language_transcripts.py`,
 `fetch_model_ecocost.py`) stay manual, as today: they fetch run pages and the `ecocost` package.
 
@@ -368,11 +372,12 @@ unchanged. Changes: the registries move out (section 2) and arrive in the config
    `fetch_language_transcripts.py <slug>` if it will have a speech-to-text page).
 3. Write `language/_src/<slug>.json`: names, `code`, `snapshot`, `hero.bulk_url`, `hero.map`, the board wording,
    `picks`, `labs`, and optionally `agent`, `faq`, `stt`. Copy an existing one; the schema names any missing field.
-4. `npm run build`. Every page for the language, its model pages, the footer lists and the sitemap follow.
-5. `python3 scripts/build_og_images.py` to render its share cards; commit them.
-6. The usual checks.
+4. `python3 scripts/prepare_pages.py` writes the language's prepared JSON (numbers, FAQ, SEO tags); commit it.
+5. `npm run build`. Every page for the language, its model pages, the footer lists and the sitemap follow.
+6. `python3 scripts/build_og_images.py` to render its share cards; commit them.
+7. The usual checks, including `prepare_pages.py --check`.
 
-No HTML, no `site_header.py`, no `languages.json`, no builder to re-run. What it may still need, said plainly:
+No HTML, no `site_header.py`, no `languages.json`; one preparation command, checked in CI. What it may still need, said plainly:
 
 - **A new country's map SVG** (`hero.map.file`, the dotted LED map, made in Figma). Four exist (Rwanda, Kenya, Nigeria
   ×2). A language from a country that has one needs nothing.
@@ -388,7 +393,7 @@ intended), removes that kind's Python rendering, templates and `PAGES` entries, 
 HTML, and proves through the proxy imitation that `cta_click` still reaches `gtag`.
 
 1. **Language** (`language/[slug]/`). Also lays the ground the rest need: `content.config.ts` with `languages`,
-   `models`, `speech`, `labs`; `prepare_pages.py` and the build hook; the registries out of `language-page.js`;
+   `models`, `speech`, `labs`; `prepare_pages.py` with its `--check` in CI; the registries out of `language-page.js`;
    `frag_to_json.py` and the converted `picks`/`labs`; `BaseLayout`'s `base` prop; the shared components; the
    rewritten link check. The biggest PR; it ships the priority.
 2. **AI agent.**
@@ -405,8 +410,8 @@ file, and rewrite `AGENTS.md` section 5.
 
 1. **`--gooey-blue`**: decided 2026-12-16, the brand indigo `#2f2db5`. Still open: what the language pages' lilac
    `--gooey-blue-soft` maps to (section 8).
-2. **When the Python data preparation runs**: at build time on Cloudflare (A1, recommended; needs Python there, to be
-   proved on the review project) or committed JSON with a staleness check (A2) (section 5).
+2. **When the Python data preparation runs**: decided 2026-12-17, run locally and committed, with a staleness check
+   in CI (A2, section 5).
 3. **Paper pages**: MegaMenu and Footer with the paper's toolbar below (recommended), or kept chromeless (section 8).
 4. **One content file per language** at Step C, once `master` contributors are told (recommended), or keep the
    per-language folder of JSON files (section 2). And JSON or YAML for it: YAML reads better for the editorial text
@@ -419,7 +424,6 @@ committed, checked Python step (section 6).
 
 ## Not verified
 
-- Python 3 on the Cloudflare Pages build image (decision 2).
 - That `/mega-menu/…` and `/_astro/…` reach the static-page proxy on the real gooey.ai (section 7). Only the imitation
   was tested.
 - Master's model EcoCost pages were surveyed from `origin/master`'s source, not built or loaded.

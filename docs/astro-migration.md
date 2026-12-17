@@ -309,7 +309,8 @@ their body markup unchanged. One commit per page.
 **Goal:** every page Python generates today (language, ai-agent, speech-to-text, model, model EcoCost and research
 paper pages) is built by Astro from content and data files, on the shared chrome. Adding a language means running the
 data script and writing **one** content file: no HTML fragment, no registration in `site_header.py` or
-`languages.json`, no builder to re-run. This comes before cutover (decided 2026-12-16), so `master` merges into
+`languages.json`. Its numbers and SEO tags come from one preparation script, run locally and committed, which CI
+checks for staleness (decided 2026-12-17). This comes before cutover (decided 2026-12-16), so `master` merges into
 `astro-migration` as all-Astro.
 
 **Constraint from doing it before cutover:** contributors keep adding languages and models on `master` (#78–#81 added
