@@ -411,6 +411,15 @@ def hero_voice(page: dict) -> dict:
 
 
 def render(slug: str) -> str:
+    p = hub_parts(slug)
+    head = HEAD.format(layout=p["layout"], header_css=HEADER_CSS, seo=p["seo"])
+    cfg_json = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
+    return head + p["body"].rstrip("\n") + "\n" + TAIL.format(config=cfg_json)
+
+
+def hub_parts(slug: str) -> dict:
+    """Everything /language/<slug> computes: the template slots, the page script's config, the SEO tags and the filled
+    body. render() writes them as HTML; scripts/prepare_pages.py writes them as JSON for the Astro page."""
     d = SRC / slug
     page = json.loads((d / "page.json").read_text())
     eval_url(page)
@@ -481,10 +490,7 @@ def render(slug: str) -> str:
     left = re.findall(r"\{\{\w+\}\}", body)
     if left:
         raise SystemExit(f"{slug}: unfilled template slots {sorted(set(left))}")
-
-    head = HEAD.format(layout=page["layout"], header_css=HEADER_CSS, seo=hub_seo(page, csv_rows, body))
-    cfg_json = json.dumps(config, ensure_ascii=False, separators=(", ", ": "))
-    return head + body.rstrip("\n") + "\n" + TAIL.format(config=cfg_json)
+    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, body), "body": body}
 
 
 SOV_CLASS = ' class="sov"'
