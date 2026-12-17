@@ -298,7 +298,10 @@ chart, Aug 30, 2026"). The greys adopt the shared values (Phase 2 decision 3).
 I'd give them the MegaMenu and the Footer ("Gooey.AI Research" note, as on the research index), and keep the top bar
 below the header as the paper's own toolbar. Reasons: every other Astro page has them; the research index links into
 them, so the reader leaves the site's navigation behind today; and `check_site_header.py`'s exemption list goes away.
-The alternative is to keep them chromeless as a reading view. Maintainer's call (section 11).
+**Decided 2026-12-17: they get the chrome.** The paper PR puts them on `BaseLayout` with `<base href="/research/">`,
+so the MegaMenu's Login becomes their first `>Login<` and the exemption for them in `check_site_header.py` (and in
+section 3, rule 3 of the plan) goes. The toolbar's `position: sticky` top and the sections' `scroll-margin-top`
+(`var(--site-header-h, 60px)` today, a variable nothing defines) move below the MegaMenu's height.
 
 ### `--gooey-blue` (maintainer decision before Step B)
 
@@ -401,7 +404,7 @@ HTML, and proves through the proxy imitation that `cta_click` still reaches `gta
 4. **Model** (`models/[model]/[language]/`).
 5. **Model EcoCost.** Merges master's #78–#81, remaps `--gy-font-*`, reconciles master's `check_language_pages.py`
    with this branch's `site_paths` handling, adds `modelEcocost`.
-6. **Paper.** Content to Markdown (or the JSON export), chrome as decided.
+6. **Paper.** Content to Markdown (or the JSON export); MegaMenu and Footer, with the paper's toolbar below.
 
 Then Step C: add a language from the documented steps, list what it took, merge the per-language folders into one
 file, and rewrite `AGENTS.md` section 5.
@@ -412,7 +415,7 @@ file, and rewrite `AGENTS.md` section 5.
    `--gooey-blue-soft` maps to (section 8).
 2. **When the Python data preparation runs**: decided 2026-12-17, run locally and committed, with a staleness check
    in CI (A2, section 5).
-3. **Paper pages**: MegaMenu and Footer with the paper's toolbar below (recommended), or kept chromeless (section 8).
+3. **Paper pages**: decided 2026-12-17, MegaMenu and Footer, with the paper's toolbar below the header (section 8).
 4. **One content file per language** at Step C, once `master` contributors are told (recommended), or keep the
    per-language folder of JSON files (section 2). And JSON or YAML for it: YAML reads better for the editorial text
    and needs no new dependency (Astro's `file()` loader parses it), but the Python side would then need a parser it

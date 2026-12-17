@@ -344,7 +344,7 @@ small until this phase merges.
   language list goes into the Footer's slot. The greys adopt the shared values (Phase 2 decision 3). **Maintainer
   decision before Step B:** `--gooey-blue` and `--gooey-blue-soft` mean sovereignty's light blues in `tokens.css` but
   the brand indigo on these pages (Phase 2 decision 2). Show screenshots of both. The paper pages have no header,
-  footer or Login link today. Propose whether they get the chrome.
+  footer or Login link today; they get the MegaMenu and Footer too (decided 2026-12-17).
 - **`<base>` and links:** generated pages carry `<base href="/language/">` (or `/models/`, `/research/`) before the
   placeholder, their links between kinds are relative, and `language-links.js` rewrites them for gooey.ai. Keep that,
   or move to root-absolute links. Prove the choice through the proxy imitation.
