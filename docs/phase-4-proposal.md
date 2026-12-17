@@ -390,6 +390,11 @@ No HTML, no `site_header.py`, no `languages.json`; one preparation command, chec
 
 ## 10. Step B: PR sequence
 
+**Numbers can't move.** The content files hold only wording and settings; every number, unit and chart position
+comes from `language/data/` through the same Python functions as today (section 5). So each PR's DOM compare treats
+any difference in a number, unit, rank, bar height or chart position as a failure, not as a listed difference. Only
+the chrome, token rounding and markup structure may differ.
+
 Each PR merges `master` first (rule 3), compares its kind against the Python output of the same commit
 (`compare_pages.mjs` plus a DOM compare of `<main>`), lists every difference (the chrome and token rounding are
 intended), removes that kind's Python rendering, templates and `PAGES` entries, stops `astro.config.mjs` copying its
@@ -416,10 +421,10 @@ file, and rewrite `AGENTS.md` section 5.
 2. **When the Python data preparation runs**: decided 2026-12-17, run locally and committed, with a staleness check
    in CI (A2, section 5).
 3. **Paper pages**: decided 2026-12-17, MegaMenu and Footer, with the paper's toolbar below the header (section 8).
-4. **One content file per language** at Step C, once `master` contributors are told (recommended), or keep the
-   per-language folder of JSON files (section 2). And JSON or YAML for it: YAML reads better for the editorial text
-   and needs no new dependency (Astro's `file()` loader parses it), but the Python side would then need a parser it
-   doesn't have in the standard library; JSON keeps both sides stdlib.
+4. **One content file per language**: decided 2026-12-17, one JSON file per language at Step C (section 2). JSON, so
+   `prepare_pages.py` reads it with the standard library. The language, ai-agent, speech-to-text and model pages all
+   read their blocks from that one entry. The fields duplicated across today's files (`slug`, `lang`, `country`,
+   `code`, `snapshot`) agree in all four languages (checked 2026-12-17), so the merge loses nothing.
 
 Proposed without needing a decision unless the maintainer objects: keep the own `<base>` with root-absolute links
 (section 7, proved); Python stays the source of the numbers and the SEO rules (section 5); share images stay a
