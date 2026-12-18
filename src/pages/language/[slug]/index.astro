@@ -3,13 +3,18 @@
 // src/data/prepared/language/<slug>.json, written by scripts/prepare_pages.py with the same Python that computes the
 // generated pages, so numbers, units and chart positions can't drift. Text slots are inserted as the Python template
 // inserted them (set:html), to keep the HTML identical.
+import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Labs from "../../../components/language/Labs.astro";
+import Picks from "../../../components/language/Picks.astro";
 
 interface Prepared {
   slug: string;
   layout: string;
   seo: string;
   config: unknown;
+  picks: ComponentProps<typeof Picks>["columns"];
+  labs: ComponentProps<typeof Labs>["labs"];
   slots: Record<string, string>;
 }
 
@@ -149,7 +154,7 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <Fragment set:html={s.picks_section} />
+    <Picks lang={s.lang} columns={p.picks} />
 
     <section class="section" id="tradeoff" aria-labelledby="tradeoff-title">
       <div class="container explore">
@@ -331,7 +336,7 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <Fragment set:html={s.featured_section} />
+    <Labs lang={s.lang} partnerUrl={s.partner_url} labs={p.labs} />
 
     <section class="section" id="samples" aria-labelledby="samples-title">
       <div class="container samples">

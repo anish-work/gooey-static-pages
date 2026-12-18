@@ -135,5 +135,25 @@
     }
   },
   "samples_intro": "Three of the 30 questions, spoken in Hausa and chosen to show a range of scores. Answers are from Gemini 3.1 Pro listening to the audio directly, each graded against a reference answer.",
-  "labSpeech": "Intron"
+  "labSpeech": "Intron",
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "9 chains",
+      "voice": "GPT-5.6 Sol + Omnilingual",
+      "whatsapp": "Gemini 3.1 Pro"
+    },
+    {
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "voice": "Kimi K3 + Omnilingual",
+      "whatsapp": "Kimi K3 + Omnilingual",
+      "class": "sovereign"
+    }
+  ],
+  "labs": [
+    "intron"
+  ]
 }

@@ -130,5 +130,25 @@
   },
   "samples_intro": "Three of the 24 questions, spoken in Kikuyu. Answers are from Gemini 3.1 Pro with Kikuyu Whisper v2, the highest-scoring chain, and are graded against a reference answer.",
   "labSpeech": "Kikuyu Whisper v2",
-  "labSpeechShort": "Whisper"
+  "labSpeechShort": "Whisper",
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Fast, high-scoring pick",
+      "sub": "Under 10 seconds",
+      "voice": "Gemini 3.7 Flash + Kikuyu Whisper v2",
+      "whatsapp": "Gemini 3.7 Flash + Kikuyu Whisper v2"
+    },
+    {
+      "icon": "icon-bullseye",
+      "title": "Most accurate",
+      "sub": "Score 86",
+      "voice": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+      "whatsapp": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+      "class": "recommended"
+    }
+  ],
+  "labs": [
+    "kikuyu-whisper-v2"
+  ]
 }

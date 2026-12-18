@@ -139,5 +139,25 @@
       "score": { "min": 0, "max": 100, "ticks": [0, 20, 40, 60, 80, 100] },
       "note": "Archived Jan 12, 2026 results. Cost and CO₂e were not recorded."
     }
+  ],
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "7 chains",
+      "voice": "GPT-5.6 Sol + Omnilingual",
+      "whatsapp": "Gemini 3.1 Pro"
+    },
+    {
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "voice": "DeepSeek V4 + Omnilingual",
+      "whatsapp": "DeepSeek V4 + Omnilingual",
+      "class": "sovereign"
+    }
+  ],
+  "labs": [
+    "intron"
   ]
 }

@@ -12,10 +12,8 @@ in language/assets/language-page.css and language-page.js.
 What is specific to one language lives in language/_src/<slug>/:
 
     page.json      names, hero voice note, chart geometry (metric_charts), axis ranges, notes
-    picks.frag     "Which chain should you pick?" section (editorial); each card's link is href="{{run}}",
-                   filled with a gooey.ai/new/ build prompt for that chain by pick_runs()
-    featured.frag  featured lab carousel, one <article class="lab-slide"> per lab; {{labs_title}}
-                   becomes "Featured lab" or "Featured labs" from the slide count (editorial)
+                   "picks": the "Which chain should you pick?" columns (pick_columns); "labs": the featured
+                   labs, ids from labs.json (lab_slides)
     faq.json       verified dataset context for the shared, data-driven FAQ
 
 The numbers come straight from the data files in language/data/<code>/ (summary CSV, pricing JSON, EcoCost JSON),
@@ -154,23 +152,29 @@ def partner_url(lang: str) -> str:
     return "mailto:research@gooey.ai?subject=" + quote(f"{lang} evaluation — Partner with us")
 
 
-def featured_labs(frag: str, lang: str) -> str:
-    """Fill the featured section's {{labs_title}}: "Featured lab" for one slide, "Featured labs" for more, and add
-    the "Partner with us" strip for labs under the carousel."""
-    n = frag.count('<article class="lab-slide"')
-    end = "\n          </div>\n        </div>\n      </section>"
-    if "{{labs_title}}" not in frag or n == 0 or not frag.endswith(end):
-        raise SystemExit("featured.frag needs <h2 id=\"labs-title\">{{labs_title}}</h2>, at least one lab-slide, "
-                         "and to end with the carousel's closing tags")
-    strip = f"""
-          </div>
-          <div class="lab-partner">
-            <p><strong>Building speech or language models for {lang}?</strong>Get your lab evaluated and featured on this page.</p>
-            <a class="hero-btn secondary" href="{escape(partner_url(lang), quote=True)}" data-cta="language-labs-partner">Partner with us<img src="assets/kinyarwanda/icon-arrow-ur.svg" alt="" width="12" height="12" /></a>
-          </div>
-        </div>
-      </section>"""
-    return frag.replace("{{labs_title}}", "Featured lab" if n == 1 else "Featured labs")[: -len(end)] + strip
+LABS = json.loads((SRC / "labs.json").read_text(encoding="utf-8"))["labs"]
+
+
+def lab_slides(page: dict, csv_rows: list) -> dict:
+    """The featured-lab section (page.json "labs", ids in labs.json): "Featured lab" or "Featured labs", and each
+    slide with its button. The leaderboard count is the chains using page.json's labSpeech."""
+    lang, ids = page["lang"], page.get("labs") or []
+    if not ids:
+        raise SystemExit(f"{page['slug']}: page.json needs \"labs\", one or more ids from language/_src/labs.json")
+    slides = []
+    for lab_id in ids:
+        if lab_id not in LABS:
+            raise SystemExit(f"{page['slug']}: lab {lab_id!r} is not in language/_src/labs.json")
+        lab = LABS[lab_id]
+        if lab.get("button", "build") == "evaluation":
+            button = {"text": "Open evaluation", "href": eval_url(page), "cta": "language-lab-eval", "external": False}
+        else:
+            button = {"text": f"Build agent with {lab['name']}", "cta": f"language-{lab_id}-card", "external": True,
+                      "href": "https://gooey.ai/new/?text=" + quote_plus(f"Build {lang} WhatsApp bot with {lab['name']}")}
+        slides.append({**{k: v for k, v in lab.items() if k != "button"}, "button": button})
+    using = sum(1 for r in csv_rows if r[1] == page.get("labSpeech"))
+    return {"title": "Featured lab" if len(slides) == 1 else "Featured labs", "slides": slides,
+            "rank": f"{using} of {len(csv_rows)} chains"}
 
 
 def contact_faq(lang: str) -> tuple[str, str]:
@@ -192,37 +196,32 @@ def new_language_faq(lang: str) -> tuple[str, str]:
             f'<a href="{eval_new_url(lang)}" data-cta="language-faq-build-eval">build your own eval</a>.')
 
 
-def pick_runs(frag: str, page: dict, csv_rows: list) -> str:
-    """Fill each pick card's href="{{run}}" with a gooey.ai/new/ prompt for the chain the card names, read from the
-    card's own model and speech labels (which must match an evaluated chain). Each matrix column holds a "Voice calls"
-    card then a "WhatsApp" card, so even cards get a voice-agent prompt and odd ones a WhatsApp-bot prompt. Each link's
-    data-cta names its column and row, e.g. language-pick-private-api-voice; column titles differ between languages."""
-    runs = dict(zip(((norm(r[0]), r[1]) for r in csv_rows), workflow_urls(page, csv_rows)))
-    cols = [(c.start(), re.sub(r"[^a-z0-9]+", "-", c.group(1).lower()).strip("-"))
-            for c in re.finditer(r'class="col-title">.*?<strong>([^<]+)</strong>', frag, flags=re.S)]
-    seen = [0]
-
-    def card(m: re.Match) -> str:
-        names = re.findall(r"<span>([^<]+)</span>", m.group(1))
-        direct = 'class="dir"' in m.group(1)
-        model, speech = names[0], (DIRECT_AUDIO if direct else names[1])
-        hit = [u for (mo, sp), u in runs.items()
-               if mo == norm(model) and norm(SPEECH_ALIASES.get(sp, sp) if sp else DIRECT_AUDIO) == norm(speech)]
-        if len(hit) != 1:
-            raise SystemExit(f"{page['slug']}: picks.frag card '{model} + {speech}' matches {len(hit)} evaluated chains")
-        if 'href="{{run}}"' not in m.group(0):
-            raise SystemExit(f"{page['slug']}: picks.frag card '{model} + {speech}' must link href=\"{{{{run}}}}\"")
-        col = [slug for pos, slug in cols if pos < m.start()]
-        if not col:
-            raise SystemExit(f"{page['slug']}: picks.frag card '{model} + {speech}' has no column title before it")
-        kind = "voice agent" if seen[0] % 2 == 0 else "WhatsApp bot"
-        seen[0] += 1
-        cta = f'language-pick-{col[-1]}-{"voice" if kind == "voice agent" else "whatsapp"}'
-        return m.group(0).replace('href="{{run}}"', f'href="{new_url(page["lang"], {"model": model, "speech": speech}, kind)}" data-cta="{cta}"')
-
-    out = re.sub(r'<article class="pick-card">\s*(<div class="chain">.*?</div>).*?</article>', card, frag, flags=re.S)
-    if seen[0] % 2:
-        raise SystemExit(f"{page['slug']}: picks.frag has {seen[0]} cards; each column needs a Voice calls and a WhatsApp card")
+def pick_columns(page: dict, csv_rows: list) -> list[dict]:
+    """The "Which chain should you pick?" matrix (page.json "picks"). Each column names a Voice calls chain and a WhatsApp
+    chain ("<model> + <speech>", or "<model>" for direct audio), which must each be one evaluated chain; their Index,
+    response time and gooey.ai/new/ link come from the data. A link's data-cta names its column and row, e.g.
+    language-pick-private-api-voice."""
+    lang, cols = page["lang"], page.get("picks") or []
+    if not cols:
+        raise SystemExit(f"{page['slug']}: page.json needs \"picks\", the columns of \"Which chain should you pick?\"")
+    out = []
+    for col in cols:
+        slug = re.sub(r"[^a-z0-9]+", "-", col["title"].lower()).strip("-")
+        cards = []
+        for row, kind in (("voice", "voice agent"), ("whatsapp", "WhatsApp bot")):
+            model, _, speech = col[row].partition(" + ")
+            speech = speech or DIRECT_AUDIO
+            hit = [r for r in csv_rows if norm(r[0]) == norm(model) and norm(r[1]) == norm(SPEECH_ALIASES.get(speech, speech))]
+            if len(hit) != 1:
+                raise SystemExit(f"{page['slug']}: pick {col[row]!r} matches {len(hit)} evaluated chains")
+            acc, time = hit[0][2], hit[0][3]
+            direct = speech == DIRECT_AUDIO
+            cards.append({"model": model, "modelLogo": logo24(model), "speech": None if direct else speech,
+                          "speechLogo": None if direct else SPEECH_FILES[speech], "score": str(round(acc * 100 + 1e-9)),
+                          "time": f"{time:.1f}s", "href": new_url(lang, {"model": model, "speech": speech}, kind),
+                          "cta": f"language-pick-{slug}-{row}"})
+        out.append({"icon": col["icon"], "title": col["title"], "sub": col["sub"], "class": col.get("class", ""),
+                    "cards": cards})
     return out
 
 
@@ -428,8 +427,7 @@ def hub_parts(slug: str) -> dict:
         "voice_note": voice_note(page),
         "n": str(n), "n_sov": str(n_sov), "n_priv": str(n - n_sov), "questions": str(page["questions"]),
         "board_hint": page["board"]["hint"], "speech_key": speech_key,
-        "picks_section": pick_runs((d / "picks.frag").read_text().rstrip("\n"), page, csv_rows),
-        "featured_section": featured_labs((d / "featured.frag").read_text().rstrip("\n"), page["lang"]),
+        "picks": pick_columns(page, csv_rows), "labs": lab_slides(page, csv_rows),
         "faq_section": faq,
         "contact_url": CONTACT_URL, "partner_url": partner_url(page["lang"]),
         "eval_new_url": eval_new_url(page["lang"]),

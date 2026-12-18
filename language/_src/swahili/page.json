@@ -133,5 +133,25 @@
     }
   },
   "samples_intro": "Three of the 24 questions, spoken in Swahili. Answers are from GPT-5.6 Sol with Omnilingual, each graded against a reference answer.",
-  "labSpeech": "Intron"
+  "labSpeech": "Intron",
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "15 chains",
+      "voice": "Gemini 3.1 Pro",
+      "whatsapp": "Gemini 3.1 Pro"
+    },
+    {
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "voice": "DeepSeek V4 + Omnilingual",
+      "whatsapp": "DeepSeek V4 + Omnilingual",
+      "class": "sovereign"
+    }
+  ],
+  "labs": [
+    "intron"
+  ]
 }

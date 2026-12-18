@@ -23,7 +23,10 @@ OUT = build.ROOT / "src" / "data" / "prepared" / "language"
 
 def prepared(slug: str) -> dict:
     p = build.hub_parts(slug)
-    return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "slots": p["slots"]}
+    slots = dict(p["slots"])
+    picks, labs = slots.pop("picks"), slots.pop("labs")  # structured; every other slot is a string
+    return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "picks": picks, "labs": labs,
+            "slots": slots}
 
 
 def files() -> dict[pathlib.Path, str]:

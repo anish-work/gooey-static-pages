@@ -1,0 +1,113 @@
+---
+// "Which chain should you pick?": one column per page.json "picks" entry, each with a Voice calls card and a WhatsApp
+// card. Scores, times and links are computed by pick_columns() in scripts/build_language_pages.py.
+interface Card {
+  model: string;
+  modelLogo: string;
+  speech: string | null;
+  speechLogo: string | null;
+  score: string;
+  time: string;
+  href: string;
+  cta: string;
+}
+interface Column {
+  icon: string;
+  title: string;
+  sub: string;
+  class: string;
+  cards: Card[];
+}
+interface Props {
+  lang: string;
+  columns: Column[];
+}
+const { lang, columns } = Astro.props;
+const icon = (name: string) => `assets/kinyarwanda/${name}.svg`;
+---
+
+<section class="section" id="recommendations" aria-labelledby="pick-title">
+  <div class="container pick">
+    <div class="pick-head">
+      <h2 id="pick-title">Which chain should you pick?</h2>
+      <p>
+        Compare {lang} AI models for voice calls and WhatsApp by accuracy,
+        response time, cost, and sovereign deployment options.
+      </p>
+    </div>
+    <div class="matrix">
+      <div class="matrix-rows">
+        <div class="corner"></div>
+        <div class="row-head">
+          <span class="best-for">Best for</span>
+          <div class="row-title">
+            <img src={icon("icon-phone")} alt="" width="16" height="16" />
+            Voice calls
+          </div>
+        </div>
+        <div class="row-head">
+          <span class="best-for">Best for</span>
+          <div class="row-title">
+            <img src={icon("icon-whatsapp")} alt="" width="16" height="16" />
+            WhatsApp
+          </div>
+        </div>
+      </div>
+      {columns.map((col) => (
+        <div class={col.class ? `matrix-col ${col.class}` : "matrix-col"}>
+          <div class="col-head">
+            <div class="rule" />
+            <div class="col-title">
+              <img src={icon(col.icon)} alt="" width="16" height="16" />
+              <strong>{col.title}</strong>
+              <small>{col.sub}</small>
+            </div>
+          </div>
+          {col.cards.map((c) => (
+            <article class="pick-card">
+              <div class="chain">
+                <img src={icon(c.modelLogo)} alt="" width="24" height="24" />
+                <span>{c.model}</span>
+                {c.speech ? (
+                  <>
+                    <span class="plus">+</span>
+                    <img
+                      src={icon(c.speechLogo!)}
+                      alt=""
+                      width="16"
+                      height="16"
+                    />
+                    <span>{c.speech}</span>
+                  </>
+                ) : (
+                  <span class="dir">(direct audio)</span>
+                )}
+              </div>
+              <div class="stats">
+                <div class="stat big">
+                  <b>{c.score}</b>
+                  <span>{lang} Index</span>
+                </div>
+                <div class="stat">
+                  <b>{c.time}</b>
+                  <span>response time</span>
+                </div>
+              </div>
+              <hr />
+              <a
+                class="cta"
+                href={c.href}
+                data-cta={c.cta}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Build agent with this
+                <img src={icon("icon-arrow")} alt="" width="14" height="14" />
+              </a>
+            </article>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
