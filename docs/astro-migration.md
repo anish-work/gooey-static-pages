@@ -309,7 +309,8 @@ their body markup unchanged. One commit per page.
 **Goal:** every page Python generates today (language, ai-agent, speech-to-text, model, model EcoCost and research
 paper pages) is built by Astro from content and data files, on the shared chrome. Adding a language means running the
 data script and writing **one** content file: no HTML fragment, no registration in `site_header.py` or
-`languages.json`, no builder to re-run. This comes before cutover (decided 2026-12-16), so `master` merges into
+`languages.json`. Its numbers and SEO tags come from one preparation script, run locally and committed, which CI
+checks for staleness (decided 2026-12-17). This comes before cutover (decided 2026-12-16), so `master` merges into
 `astro-migration` as all-Astro.
 
 **Constraint from doing it before cutover:** contributors keep adding languages and models on `master` (#78–#81 added
@@ -343,7 +344,7 @@ small until this phase merges.
   language list goes into the Footer's slot. The greys adopt the shared values (Phase 2 decision 3). **Maintainer
   decision before Step B:** `--gooey-blue` and `--gooey-blue-soft` mean sovereignty's light blues in `tokens.css` but
   the brand indigo on these pages (Phase 2 decision 2). Show screenshots of both. The paper pages have no header,
-  footer or Login link today. Propose whether they get the chrome.
+  footer or Login link today; they get the MegaMenu and Footer too (decided 2026-12-17).
 - **`<base>` and links:** generated pages carry `<base href="/language/">` (or `/models/`, `/research/`) before the
   placeholder, their links between kinds are relative, and `language-links.js` rewrites them for gooey.ai. Keep that,
   or move to root-absolute links. Prove the choice through the proxy imitation.
