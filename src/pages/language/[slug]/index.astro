@@ -8,6 +8,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import Faq from "../../../components/language/Faq.astro";
 import Chains from "../../../components/language/hub/Chains.astro";
 import Hero from "../../../components/language/hub/Hero.astro";
+import Leaderboard from "../../../components/language/hub/Leaderboard.astro";
 import More from "../../../components/language/hub/More.astro";
 import Labs from "../../../components/language/Labs.astro";
 import LanguageFooter from "../../../components/language/LanguageFooter.astro";
@@ -24,6 +25,7 @@ interface Prepared {
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
   hero: Omit<ComponentProps<typeof Hero>, "lang" | "updated" | "contactUrl">;
+  charts: ComponentProps<typeof Leaderboard>["charts"];
   speechKey: [string, string][];
   models: ComponentProps<typeof Chains>["models"];
   more: { speechToText: string | null };
@@ -63,54 +65,13 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       {...p.hero}
     />
 
-    <section
-      class="section"
-      id="leaderboard"
-      aria-labelledby="leaderboard-title"
-    >
-      <div class="container board">
-        <div class="board-title-row">
-          <h2 id="leaderboard-title">
-            <Fragment set:html={s.lang} /> leaderboard
-          </h2>
-        </div>
-        <div class="charts" id="metricGrid">
-          <Fragment set:html={s.metric_charts} />
-        </div>
-        <div class="board-key">
-          <div class="legend">
-            <span data-g="sov" tabindex="0">
-              <i class="sw sov"></i>
-              <em>
-                <Fragment set:html={s.n_sov} />
-              </em>{" "}
-              Sovereign deployable
-            </span>
-            <span data-g="priv" tabindex="0">
-              <i class="sw"></i>
-              <em>
-                <Fragment set:html={s.n_priv} />
-              </em>{" "}
-              Private API
-            </span>
-          </div>
-          <div class="speech" aria-label="Speech recognition key">
-            <span class="speech-label">Speech recognition/ASR</span>
-            {p.speechKey.map(([name, icon]) => (
-              <span>
-                <img
-                  src={`assets/kinyarwanda/${icon}.svg`}
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-                {name}
-              </span>
-            ))}
-          </div>
-        </div>
-      </div>
-    </section>
+    <Leaderboard
+      lang={s.lang}
+      nSov={s.n_sov}
+      nPriv={s.n_priv}
+      charts={p.charts}
+      speechKey={p.speechKey}
+    />
 
     <Picks lang={s.lang} columns={p.picks} />
 

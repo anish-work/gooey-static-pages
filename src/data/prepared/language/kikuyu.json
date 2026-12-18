@@ -452,8 +452,7 @@
     "score_front": "Labelled: the best chain and the best sovereign-deployable one",
     "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026.",
     "samples_intro": "Three of the 24 questions, spoken in Kikuyu. Answers are from Gemini 3.1 Pro with Kikuyu Whisper v2, the highest-scoring chain, and are graded against a reference answer.",
-    "slug": "kikuyu",
-    "metric_charts": "<article class=\"chart-card\" data-metric=\"score\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-bullseye.svg\" alt=\"\" width=\"16\" height=\"16\" />Kikuyu Index</h3><p class=\"chart-sub\">Out of 100, averaged over 24 questions. Higher is better.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:82px\"><i class=\"gl\" style=\"top:117px\"></i><i class=\"gl\" style=\"top:22px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:1.9px\" aria-label=\"Kikuyu Index, best first\"><li class=\"priv\" style=\"left:10.213%;width:5.106%;--v:85.8333\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">86</span></li><li class=\"priv\" style=\"left:17.234%;width:5.106%;--v:82.5\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">83</span></li><li class=\"priv\" style=\"left:24.255%;width:5.106%;--v:81.6667\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">82</span></li><li class=\"priv\" style=\"left:31.277%;width:5.106%;--v:72.5\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">73</span></li><li class=\"priv\" style=\"left:38.298%;width:5.106%;--v:72.5\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">73</span></li><li class=\"priv\" style=\"left:45.319%;width:5.106%;--v:67.5\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">68</span></li><li class=\"priv\" style=\"left:52.340%;width:5.106%;--v:63.3333\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">63</span></li><li class=\"priv\" style=\"left:59.362%;width:5.106%;--v:61.6667\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">62</span></li><li class=\"sov\" style=\"left:66.383%;width:5.106%;--v:60\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">60</span></li><li class=\"sov\" style=\"left:73.404%;width:5.106%;--v:52.5\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">53</span></li><li class=\"priv\" style=\"left:80.426%;width:5.106%;--v:43.3333\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">43</span></li><li class=\"sov\" style=\"left:87.447%;width:5.106%;--v:40.8333\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">41</span></li><li class=\"sov\" style=\"left:94.468%;width:5.106%;--v:37.5\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">38</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><em>DeepSeek V4 + Kikuyu Whisper v2</em></a></span><b>60</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><em>Gemini 3.1 Pro + Kikuyu Whisper v2</em></a></span><b>86</b></div></div></div></article>\n            <article class=\"chart-card\" data-metric=\"time\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-stopwatch.svg\" alt=\"\" width=\"16\" height=\"16\" />Response time</h3><p class=\"chart-sub\">Median seconds, voice note to answer. Lower is better. Calls need under 10 s.</p></div><div class=\"chart-body\"><div class=\"plot tight\" style=\"--ly:82px\"><div class=\"zone\"></div><span class=\"zone-label\">Async only</span><i class=\"dash\" style=\"left:26px\"></i><i class=\"dash\" style=\"left:33px\"></i><i class=\"dash\" style=\"left:40px\"></i><i class=\"dash\" style=\"left:47px\"></i><i class=\"dash\" style=\"left:54px\"></i><i class=\"dash\" style=\"left:61px\"></i><i class=\"dash\" style=\"left:68px\"></i><i class=\"dash\" style=\"left:75px\"></i><i class=\"dash\" style=\"left:82px\"></i><i class=\"dash\" style=\"left:89px\"></i><i class=\"dash\" style=\"left:96px\"></i><i class=\"dash\" style=\"left:103px\"></i><i class=\"dash\" style=\"left:110px\"></i><i class=\"dash\" style=\"left:117px\"></i><i class=\"dash\" style=\"left:124px\"></i><i class=\"dash\" style=\"left:131px\"></i><i class=\"dash\" style=\"left:138px\"></i><i class=\"dash\" style=\"left:145px\"></i><i class=\"dash\" style=\"left:152px\"></i><i class=\"dash\" style=\"left:159px\"></i><i class=\"dash\" style=\"left:166px\"></i><i class=\"dash\" style=\"left:173px\"></i><i class=\"dash\" style=\"left:180px\"></i><i class=\"dash\" style=\"left:187px\"></i><i class=\"dash\" style=\"left:194px\"></i><i class=\"dash\" style=\"left:201px\"></i><i class=\"dash\" style=\"left:208px\"></i><i class=\"dash\" style=\"left:215px\"></i><i class=\"dash\" style=\"left:222px\"></i><i class=\"dash\" style=\"left:229px\"></i><i class=\"dash\" style=\"left:236px\"></i><i class=\"dash\" style=\"left:243px\"></i><i class=\"dash\" style=\"left:250px\"></i><i class=\"dash\" style=\"left:257px\"></i><i class=\"dash\" style=\"left:264px\"></i><i class=\"dash\" style=\"left:271px\"></i><i class=\"dash\" style=\"left:278px\"></i><i class=\"dash\" style=\"left:285px\"></i><i class=\"dash\" style=\"left:292px\"></i><i class=\"dash\" style=\"left:299px\"></i><i class=\"dash\" style=\"left:306px\"></i><i class=\"dash\" style=\"left:432px\"></i><i class=\"dash\" style=\"left:439px\"></i><i class=\"dash\" style=\"left:446px\"></i><i class=\"dash\" style=\"left:453px\"></i><i class=\"dash\" style=\"left:460px\"></i><i class=\"dash\" style=\"left:467px\"></i><span class=\"limit\"><img src=\"assets/kinyarwanda/icon-phone.svg\" alt=\"\" width=\"12\" height=\"12\" />10 s limit for calls</span><i class=\"gl\" style=\"top:147px\"></i><i class=\"gl\" style=\"top:82px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:13px\" aria-label=\"Response time, best first\"><li class=\"priv\" style=\"left:10.213%;width:5.106%;--v:6.285\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.3<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:17.234%;width:5.106%;--v:7.06\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.1<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:24.255%;width:5.106%;--v:7.43\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.4<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:31.277%;width:5.106%;--v:7.68\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.7<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:38.298%;width:5.106%;--v:7.765\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">7.8<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:45.319%;width:5.106%;--v:7.865\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">7.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:52.340%;width:5.106%;--v:8.16\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.2<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:59.362%;width:5.106%;--v:8.2\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">8.2<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:66.383%;width:5.106%;--v:8.43\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.4<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:73.404%;width:5.106%;--v:8.9\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">8.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:80.426%;width:5.106%;--v:9.455\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">9.5<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:87.447%;width:5.106%;--v:11.78\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">11.8<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:94.468%;width:5.106%;--v:15.11\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">15.1<span class=\"u\"> s</span></span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><em>DeepSeek V4 + Kikuyu Whisper v2</em></a></span><b>7.8 s</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><em>Claude Sonnet 5 + Kikuyu Whisper v2</em></a></span><b>6.3 s</b></div></div></div></article>\n            <article class=\"chart-card pricing-pending\" data-metric=\"cost\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-dollar.svg\" alt=\"\" width=\"16\" height=\"16\" />Cost per 1,000 questions</h3><p class=\"chart-sub\">Pricing comparisons are coming soon.</p></div><div class=\"chart-body\" inert aria-hidden=\"true\"><div class=\"plot tight\" style=\"--ly:82px\"><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:72px;--b:-2774px\" aria-label=\"Cost per 1,000 questions, best first\"><li class=\"priv\" style=\"left:10.213%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:17.234%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:24.255%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:31.277%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:38.298%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:45.319%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:52.340%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"sov\" style=\"left:59.362%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"priv\" style=\"left:66.383%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:73.404%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"sov\" style=\"left:80.426%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"priv\" style=\"left:87.447%;width:5.106%;--v:40.4167\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:94.468%;width:5.106%;--v:40.4167\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\" inert aria-hidden=\"true\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI\"><em>Kimi K3 + Omnilingual</em></a></span><b>—</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>—</b></div></div></div><p class=\"coming-soon-label\">Coming soon</p></article>\n            <article class=\"chart-card\" data-metric=\"carbon\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-leaf.svg\" alt=\"\" width=\"16\" height=\"16\" />CO₂e per 1,000 questions</h3><p class=\"chart-sub\">Grams, LLM step only (EcoCost estimate). Lower is better.</p></div><div class=\"chart-body\"><div class=\"plot tight\" style=\"--ly:82px\"><i class=\"gl\" style=\"top:170px\"></i><i class=\"gl\" style=\"top:127px\"></i><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl\" style=\"top:42px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:2px\" aria-label=\"CO₂e per 1,000 questions, best first\"><li class=\"priv\" style=\"left:10.213%;width:5.106%;--v:5.2054\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">5.2<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:17.234%;width:5.106%;--v:5.6333\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">5.6<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:24.255%;width:5.106%;--v:19.7333\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">19.7<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:31.277%;width:5.106%;--v:20.1908\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">20.2<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:38.298%;width:5.106%;--v:20.5958\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">20.6<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:45.319%;width:5.106%;--v:28.9625\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">29.0<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:52.340%;width:5.106%;--v:44.3125\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">44.3<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:59.362%;width:5.106%;--v:54.9917\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">55.0<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:66.383%;width:5.106%;--v:71.8042\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">71.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:73.404%;width:5.106%;--v:84.7458\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">84.7<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:80.426%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">N/A</span></li><li class=\"sov\" style=\"left:87.447%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li><li class=\"sov\" style=\"left:94.468%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Kikuyu Whisper v2</span></a></div><img src=\"assets/kinyarwanda/icon-mic-legend.svg\" alt=\"Kikuyu Whisper v2\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI\"><em>DeepSeek V4 + Kikuyu Whisper v2</em></a></span><b>20.2 g</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI\"><em>Claude Sonnet 5 + Omnilingual</em></a></span><b>5.2 g</b></div></div></div></article>"
+    "slug": "kikuyu"
   },
   "hero": {
     "endonym": "Gĩkũyũ",
@@ -519,6 +518,1560 @@
       "evalUrl": "https://gooey.ai/bulk/25qs-kikuyu-audio-to-text-benchmark-claude-sonnet-5-gpt-56-sol-deepseek-v4-gemini-31-pro-kimi-k3-gemini-37-flash-w-omnilingual-kikuyu-whisper-v2-g10xcrobgrvl/"
     }
   },
+  "charts": [
+    {
+      "key": "score",
+      "icon": "icon-bullseye",
+      "title": "Kikuyu Index",
+      "sub": "Out of 100, averaged over 24 questions. Higher is better.",
+      "pending": false,
+      "tight": false,
+      "limitY": 82,
+      "limit": null,
+      "lines": [
+        117,
+        22
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:1.9px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "85.8333",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/",
+            "label": "Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "86",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "17.234%",
+          "width": "5.106%",
+          "v": "82.5",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/",
+            "label": "Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "83",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "24.255%",
+          "width": "5.106%",
+          "v": "81.6667",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/",
+            "label": "Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "82",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "31.277%",
+          "width": "5.106%",
+          "v": "72.5",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "73",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "38.298%",
+          "width": "5.106%",
+          "v": "72.5",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/",
+            "label": "Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "73",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "45.319%",
+          "width": "5.106%",
+          "v": "67.5",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "68",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "52.340%",
+          "width": "5.106%",
+          "v": "63.3333",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/",
+            "label": "Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "63",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 11,
+          "left": "59.362%",
+          "width": "5.106%",
+          "v": "61.6667",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "62",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "66.383%",
+          "width": "5.106%",
+          "v": "60",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "60",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "73.404%",
+          "width": "5.106%",
+          "v": "52.5",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/",
+            "label": "Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "53",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "80.426%",
+          "width": "5.106%",
+          "v": "43.3333",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "43",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "87.447%",
+          "width": "5.106%",
+          "v": "40.8333",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "41",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "94.468%",
+          "width": "5.106%",
+          "v": "37.5",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/",
+            "label": "Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "38",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "shown": "60"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/",
+            "label": "Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "shown": "86"
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "icon": "icon-stopwatch",
+      "title": "Response time",
+      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+      "pending": false,
+      "tight": true,
+      "limitY": 82,
+      "limit": {
+        "top": false,
+        "dashes": [
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          68,
+          75,
+          82,
+          89,
+          96,
+          103,
+          110,
+          117,
+          124,
+          131,
+          138,
+          145,
+          152,
+          159,
+          166,
+          173,
+          180,
+          187,
+          194,
+          201,
+          208,
+          215,
+          222,
+          229,
+          236,
+          243,
+          250,
+          257,
+          264,
+          271,
+          278,
+          285,
+          292,
+          299,
+          306,
+          432,
+          439,
+          446,
+          453,
+          460,
+          467
+        ]
+      },
+      "lines": [
+        147,
+        82
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:13px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "6.285",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/",
+            "label": "Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "6.3",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "17.234%",
+          "width": "5.106%",
+          "v": "7.06",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/",
+            "label": "Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "7.1",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "24.255%",
+          "width": "5.106%",
+          "v": "7.43",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "7.4",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "31.277%",
+          "width": "5.106%",
+          "v": "7.68",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/",
+            "label": "Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "7.7",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "38.298%",
+          "width": "5.106%",
+          "v": "7.765",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "7.8",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "45.319%",
+          "width": "5.106%",
+          "v": "7.865",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/",
+            "label": "Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "7.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 11,
+          "left": "52.340%",
+          "width": "5.106%",
+          "v": "8.16",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "8.2",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "59.362%",
+          "width": "5.106%",
+          "v": "8.2",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "8.2",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "66.383%",
+          "width": "5.106%",
+          "v": "8.43",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "8.4",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "73.404%",
+          "width": "5.106%",
+          "v": "8.9",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/",
+            "label": "Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "8.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "80.426%",
+          "width": "5.106%",
+          "v": "9.455",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/",
+            "label": "Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "9.5",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "87.447%",
+          "width": "5.106%",
+          "v": "11.78",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "11.8",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "94.468%",
+          "width": "5.106%",
+          "v": "15.11",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/",
+            "label": "Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "15.1",
+          "unit": "s"
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "shown": "7.8 s"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Claude Sonnet 5 + Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/",
+            "label": "Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "shown": "6.3 s"
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "icon": "icon-dollar",
+      "title": "Cost per 1,000 questions",
+      "sub": "Pricing comparisons are coming soon.",
+      "pending": true,
+      "tight": true,
+      "limitY": 82,
+      "limit": null,
+      "lines": [
+        85
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:72px;--b:-2774px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/",
+            "label": "Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "17.234%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/",
+            "label": "Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "24.255%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/",
+            "label": "Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "31.277%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "38.298%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/",
+            "label": "Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 11,
+          "left": "45.319%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "52.340%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "59.362%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/",
+            "label": "Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "66.383%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "73.404%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "80.426%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/",
+            "label": "Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "87.447%",
+          "width": "5.106%",
+          "v": "40.4167",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/",
+            "label": "Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "94.468%",
+          "width": "5.106%",
+          "v": "40.4167",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "Kimi K3 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/",
+            "label": "Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "shown": "—"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/",
+            "label": "Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI"
+          },
+          "shown": "—"
+        }
+      ]
+    },
+    {
+      "key": "carbon",
+      "icon": "icon-leaf",
+      "title": "CO₂e per 1,000 questions",
+      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+      "pending": false,
+      "tight": true,
+      "limitY": 82,
+      "limit": null,
+      "lines": [
+        170,
+        127,
+        85,
+        42
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:2px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "5.2054",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "5.2",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "17.234%",
+          "width": "5.106%",
+          "v": "5.6333",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/6-claude-sonnet-5-kikuyu-whisper-v2-kikuyu-jspuigdda84c/",
+            "label": "Open the Claude Sonnet 5 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "5.6",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "24.255%",
+          "width": "5.106%",
+          "v": "19.7333",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-kikuyu-e9ciqiark5sf/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "19.7",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "31.277%",
+          "width": "5.106%",
+          "v": "20.1908",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "20.2",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "38.298%",
+          "width": "5.106%",
+          "v": "20.5958",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-kikuyu-whisper-v2-kikuyu-dyfyu53k3viv/",
+            "label": "Open the Gemini 3.1 Pro + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "20.6",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "45.319%",
+          "width": "5.106%",
+          "v": "28.9625",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kikuyu-vb6426mqik4m/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "29.0",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "52.340%",
+          "width": "5.106%",
+          "v": "44.3125",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-kikuyu-whisper-v2-kikuyu-6r190o21qt59/",
+            "label": "Open the GPT-5.6 Sol + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "44.3",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "59.362%",
+          "width": "5.106%",
+          "v": "54.9917",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-kikuyu-fi682gqx6z0o/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "55.0",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "66.383%",
+          "width": "5.106%",
+          "v": "71.8042",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/12-gemini-37-flash-kikuyu-whisper-v2-kikuyu-dxak95ahtghp/",
+            "label": "Open the Gemini 3.7 Flash + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "71.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 11,
+          "left": "73.404%",
+          "width": "5.106%",
+          "v": "84.7458",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-kikuyu-qclak9028uty/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "84.7",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "80.426%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kikuyu-hhu5nsure9hi/",
+            "label": "Open the Gemini 3.1 Pro Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "87.447%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-kimi-k3-omni-kikuyu-i9do987gb3p9/",
+            "label": "Open the Kimi K3 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "94.468%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/8-kimi-k3-kikuyu-whisper-v2-kikuyu-tbcyr9qh2o6m/",
+            "label": "Open the Kimi K3 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic-legend",
+            "alt": "Kikuyu Whisper v2"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Kikuyu Whisper v2",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-kikuyu-whisper-v2-kikuyu-p5vioovmma85/",
+            "label": "Open the DeepSeek V4 + Kikuyu Whisper v2 Kikuyu run on Gooey.AI"
+          },
+          "shown": "20.2 g"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Claude Sonnet 5 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-kikuyu-1yaa3f68caeh/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kikuyu run on Gooey.AI"
+          },
+          "shown": "5.2 g"
+        }
+      ]
+    }
+  ],
   "speechKey": [
     [
       "Omnilingual",

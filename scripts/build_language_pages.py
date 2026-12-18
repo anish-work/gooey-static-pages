@@ -405,7 +405,6 @@ def hub_parts(slug: str) -> dict:
         "score_front": metrics["score"]["front"], "score_note": metrics["score"]["note"],
         "samples_intro": page["samples_intro"],
         "slug": slug,
-        "metric_charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
     }
     return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq),
             "faq": faq_list(faq), "footer": language_list(page["lang"], lambda s: f"{s}/"),
@@ -415,6 +414,7 @@ def hub_parts(slug: str) -> dict:
                      "voice": voice_note(page), "top": hero_top(page, csv_rows, pricing, ecocost)},
             # the speech-recognition key under the leaderboard: [name, icon]
             "speechKey": page["board"]["speech_key"],
+            "charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
             # the chains table's links to each model's page, best model first
             "models": [{"name": m, "href": f"../models/{models_meta[m]['slug']}/{slug}/"} for m in ranked_models],
             "more": {"speechToText": f"{slug}/speech-to-text/" if "stt" in page else None}}
@@ -424,9 +424,6 @@ def faq_list(items: list[tuple[str, str]], open_first: int | None = None) -> lis
     """The FAQ (src/components/language/Faq.astro): question and answer HTML, as language_faq.py writes them (answers
     carry links), and whether the question starts open (all of them, or the first `open_first`)."""
     return [{"q": q, "a": a, "open": open_first is None or i < open_first} for i, (q, a) in enumerate(items)]
-
-
-SOV_CLASS = ' class="sov"'
 
 
 def js_round(x: float) -> int:
@@ -444,13 +441,21 @@ def js_num(x: float) -> str:
     return str(int(x)) if float(x).is_integer() else repr(float(x))
 
 
-def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, workflows: list) -> str:
-    """The leaderboard's four bar charts (Index, response time, cost, CO2e), written into the page so the scores,
-    chain names and logos are in the HTML that search engines and AI crawlers read, not drawn later by script.
+# The charts' plot: the y (px) of the zero line, which the gridlines in the content file's "geometry" are measured
+# against, and of the ASR and LLM logo rows' labels beside the plot.
+PLOT_BASE = 212
+AXIS_TAGS = [["ASR", 5.5], ["LLM", 29.5]]
+
+
+def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, workflows: list) -> list[dict]:
+    """The leaderboard's four bar charts (Index, response time, cost, CO2e), drawn by
+    src/components/language/hub/Chart.astro into the page so the scores, chain names and logos are in the HTML that
+    search engines and AI crawlers read, not drawn later by script.
 
     Each chart's columns are an <ol>, best first. A column's value is its --v (the Index, seconds, dollars or grams),
     scaled to pixels by the list's --k (and --b for the cost chart, whose axis does not start at zero). Positions
-    follow the content file's "geometry". language-page.js only adds the hover cards."""
+    follow the content file's "geometry"; this function computes all of them. language-page.js only adds the hover
+    cards."""
     lang, g, q = page["lang"], page["geometry"], page["questions"]
     wide = page["layout"] == "wide"
     logos, speech_files, makers, boxes = LOGO_FILES, SPEECH_FILES, MAKERS, LABEL_BOX
@@ -496,13 +501,11 @@ def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, work
          "best": best("carbon", False, has_carbon), "show": lambda c: js_fixed(c["carbon"], 1) + " g"},
     ]
     pitch = g["pitch"]
-    limit_y = js_round(212 - 10 * g["time"])
+    limit_y = js_round(PLOT_BASE - 10 * g["time"])
     at = (lambda x: f"{js_num(x)}px") if wide else (lambda x: js_fixed(x / 470 * 100, 3) + "%")
     # Figma leaves gaps in the dashed line under the value labels; wide layouts just skip colliding dashes.
     dashes = [i * 7 for i in range(138)] if wide else [i * 7 for i in range(41)] + [364, 406, 413, 420, 427, 434, 441]
-    icon = lambda name: f'<img src="assets/kinyarwanda/{name}.svg" alt="" width="16" height="16" />'
-    run_link = lambda c, text: (f'<a href="{escape(c["workflow"], quote=True)}" target="_blank" rel="noopener noreferrer" '
-                                f'aria-label="Open the {escape(full(c))} {escape(lang)} run on Gooey.AI">{text}</a>')
+    run = lambda c: {"href": c["workflow"], "label": f"Open the {full(c)} {lang} run on Gooey.AI"}
 
     out = []
     for ch in charts:
@@ -511,60 +514,38 @@ def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, work
         pending = PRICING_COMING_SOON and ch["key"] == "cost"
         # Smaller value labels when neighbours would touch; the 10 s label goes to the top when bars already cross it.
         tight = max(len(ch["value"](c)) for c in cols) * 6.6 > pitch + 2
-        plot = []
+        limit = None
         if ch.get("limit"):
-            limit_top = 212 - height(cols[0]) < limit_y + 24
             label_boxes = []
             for i, c in enumerate(cols):
                 h, center, n = js_round(height(c)), 60 + i * pitch, len(ch["value"](c))
-                label_boxes.append((center - n * 3.4, center + n * 3.4, 212 - h - 18, 212 - h - 4))
-            plot.append('<div class="zone"></div><span class="zone-label">Async only</span>')
-            for x in dashes:
-                left = 26 + x
-                if not any(left + 4 > x1 and left < x2 and y1 <= limit_y + 1 and y2 >= limit_y for x1, x2, y1, y2 in label_boxes):
-                    plot.append(f'<i class="dash" style="left:{left}px"></i>')
-            plot.append(f'<span class="limit{" top" if limit_top else ""}"><img src="assets/kinyarwanda/icon-phone.svg" alt="" '
-                        'width="12" height="12" />10 s limit for calls</span>')
-        plot += [f'<i class="gl" style="top:{top}px"></i>' for top in g["lines"][ch["key"]]]
-        plot.append('<i class="gl base" style="top:212px"></i>')
-
-        scale = f"--k:{js_num(ch['k'])}px" + (f";--b:{js_num(ch['b'])}px" if ch["b"] else "")
-        items = []
+                label_boxes.append((center - n * 3.4, center + n * 3.4, PLOT_BASE - h - 18, PLOT_BASE - h - 4))
+            limit = {"top": PLOT_BASE - height(cols[0]) < limit_y + 24, "dashes": [
+                26 + x for x in dashes
+                if not any(26 + x + 4 > x1 and 26 + x < x2 and y1 <= limit_y + 1 and y2 >= limit_y
+                           for x1, x2, y1, y2 in label_boxes)]}
+        columns = []
         for i, c in enumerate(cols):
             size, offset = boxes[c["model"]]
-            grp = "sov" if c["sov"] else "priv"
-            value = "—" if pending else re.sub(r"\s+([a-z]+)$", r'<span class="u"> \1</span>', ch["value"](c), flags=re.I)
-            speech = "" if c["speech"] == DIRECT_AUDIO else f'<span class="sr-only"> + {escape(c["speech"])}</span>'
-            items.append(
-                f'<li class="{grp}" style="left:{at(48 + i * pitch)};width:{at(24)};--v:{js_num(round(ch["v"](c), 4))}">'
-                f'<div class="name" style="left:calc(50% + {js_fixed(offset - size, 2)}px);width:{js_num(size)}px;height:{js_num(size)}px">'
-                f'{run_link(c, "<span>" + escape(c["model"]) + "</span>" + speech)}</div>'
-                f'<img src="assets/kinyarwanda/{speech_files[c["speech"]]}.svg" alt="{escape(c["speech"], quote=True)}" width="16" height="16" class="asr" />'
-                f'<img src="assets/kinyarwanda/{logos[c["model"]]}.svg" alt="{escape(makers[c["model"]], quote=True)}" width="20" height="20" class="llm" />'
-                f'<i class="col" data-g="{grp}" data-i="{c["i"]}" aria-hidden="true"></i>'
-                f'<span class="val" data-g="{grp}">{value}</span></li>')
-        plot.append(f'<ol class="bars" style="{scale}" aria-label="{escape(ch["title"], quote=True)}, best first">{"".join(items)}</ol>')
-        labels = '<span class="axis-tag" style="top:5.5px">ASR</span><span class="axis-tag" style="top:29.5px">LLM</span>'
-
-        def best_line(c, label, cls):
-            if not c:
-                return ""
-            shown = "—" if pending else ch["show"](c)
-            em = "<em>" + escape(c["model"]) + " + " + escape(c["speech"]) + "</em>"
-            return (f'<div><i{cls}></i><span>{label} · {run_link(c, em)}'
-                    f'</span><b>{shown}</b></div>')
-
-        hidden = ' inert aria-hidden="true"' if pending else ""
-        sub = "Pricing comparisons are coming soon." if pending else ch["sub"]
-        out.append(
-            f'<article class="chart-card{" pricing-pending" if pending else ""}" data-metric="{ch["key"]}">'
-            f'<div class="chart-head"><h3 class="chart-title">{icon(ch["icon"])}{ch["title"]}</h3><p class="chart-sub">{sub}</p></div>'
-            f'<div class="chart-body"{hidden}><div class="plot{" tight" if tight else ""}" style="--ly:{limit_y}px">{"".join(plot)}</div>'
-            f'<div class="labels">{labels}</div></div>'
-            f'<div class="chart-foot"{hidden}><hr /><div class="best">{best_line(ch["best"][0], "Best sovereign", SOV_CLASS)}'
-            f'{best_line(ch["best"][1], "Private", "")}</div></div>'
-            + ('<p class="coming-soon-label">Coming soon</p>' if pending else "") + "</article>")
-    return "\n            ".join(out)
+            text = "—" if pending else ch["value"](c)
+            unit = re.match(r"(.*?)\s+([a-z]+)$", text, flags=re.I)  # "7.1 s": the unit is drawn smaller
+            num, unit = (unit.group(1), unit.group(2)) if unit else (text, None)
+            columns.append({
+                "group": "sov" if c["sov"] else "priv", "i": c["i"], "left": at(48 + i * pitch), "width": at(24),
+                "v": js_num(round(ch["v"](c), 4)), "nameShift": js_fixed(offset - size, 2), "nameSize": js_num(size),
+                "model": c["model"], "speech": None if c["speech"] == DIRECT_AUDIO else c["speech"], "run": run(c),
+                "asr": {"logo": speech_files[c["speech"]], "alt": c["speech"]},
+                "llm": {"logo": logos[c["model"]], "alt": makers[c["model"]]}, "value": num, "unit": unit})
+        best = [{"sov": sov, "label": label, "chain": f"{c['model']} + {c['speech']}", "run": run(c),
+                 "shown": "—" if pending else ch["show"](c)}
+                for c, sov, label in ((ch["best"][0], True, "Best sovereign"), (ch["best"][1], False, "Private")) if c]
+        out.append({"key": ch["key"], "icon": ch["icon"], "title": ch["title"],
+                    "sub": "Pricing comparisons are coming soon." if pending else ch["sub"], "pending": pending,
+                    "tight": tight, "limitY": limit_y, "limit": limit, "lines": g["lines"][ch["key"]], "base": PLOT_BASE,
+                    "axisTags": AXIS_TAGS,
+                    "scale": f"--k:{js_num(ch['k'])}px" + (f";--b:{js_num(ch['b'])}px" if ch["b"] else ""),
+                    "columns": columns, "best": best})
+    return out
 
 
 def eco_tile(eco: dict, ecos: list) -> list | None:

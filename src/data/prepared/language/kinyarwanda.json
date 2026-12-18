@@ -529,8 +529,7 @@
     "score_front": "Labelled best trade-offs: none is both faster and higher on the Index",
     "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI and CLEAR Global, Aug 30, 2026.",
     "samples_intro": "Three of the 24 questions, sent as WhatsApp voice notes. GPT-5.6 Sol with Omnilingual answers in English, graded against an expert’s answer.",
-    "slug": "kinyarwanda",
-    "metric_charts": "<article class=\"chart-card\" data-metric=\"score\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-bullseye.svg\" alt=\"\" width=\"16\" height=\"16\" />Kinyarwanda Index</h3><p class=\"chart-sub\">Out of 100, averaged over 24 questions. Higher is better.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:117px\"></i><i class=\"gl\" style=\"top:22px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:1.9px\" aria-label=\"Kinyarwanda Index, best first\"><li class=\"sov\" style=\"left:10.213%;width:5.106%;--v:92\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">92</span></li><li class=\"priv\" style=\"left:18.511%;width:5.106%;--v:90\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">90</span></li><li class=\"priv\" style=\"left:26.809%;width:5.106%;--v:87\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=8czj7im5fp9j&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">87</span></li><li class=\"priv\" style=\"left:35.106%;width:5.106%;--v:86\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=c12lxt3qzcvl&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">86</span></li><li class=\"priv\" style=\"left:43.404%;width:5.106%;--v:86\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=8ulgdinonahw&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">86</span></li><li class=\"priv\" style=\"left:51.702%;width:5.106%;--v:85\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=ygbvsard49h2&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">85</span></li><li class=\"sov\" style=\"left:60.000%;width:5.106%;--v:85\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">85</span></li><li class=\"priv\" style=\"left:68.298%;width:5.106%;--v:82\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=6uyetnpbsa7q&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">82</span></li><li class=\"priv\" style=\"left:76.596%;width:5.106%;--v:81\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=8cukzu7ls87v&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">81</span></li><li class=\"sov\" style=\"left:84.894%;width:5.106%;--v:78\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">78</span></li><li class=\"sov\" style=\"left:93.191%;width:5.106%;--v:68\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=ly42l83jx9i8&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">68</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><em>DeepSeek V4 + Omnilingual</em></a></span><b>92</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>90</b></div></div></div></article>\n            <article class=\"chart-card\" data-metric=\"time\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-stopwatch.svg\" alt=\"\" width=\"16\" height=\"16\" />Response time</h3><p class=\"chart-sub\">Median seconds, voice note to answer. Lower is better. Calls need under 10 s.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><div class=\"zone\"></div><span class=\"zone-label\">Async only</span><i class=\"dash\" style=\"left:26px\"></i><i class=\"dash\" style=\"left:33px\"></i><i class=\"dash\" style=\"left:40px\"></i><i class=\"dash\" style=\"left:47px\"></i><i class=\"dash\" style=\"left:54px\"></i><i class=\"dash\" style=\"left:61px\"></i><i class=\"dash\" style=\"left:68px\"></i><i class=\"dash\" style=\"left:75px\"></i><i class=\"dash\" style=\"left:82px\"></i><i class=\"dash\" style=\"left:89px\"></i><i class=\"dash\" style=\"left:96px\"></i><i class=\"dash\" style=\"left:103px\"></i><i class=\"dash\" style=\"left:110px\"></i><i class=\"dash\" style=\"left:117px\"></i><i class=\"dash\" style=\"left:124px\"></i><i class=\"dash\" style=\"left:131px\"></i><i class=\"dash\" style=\"left:138px\"></i><i class=\"dash\" style=\"left:145px\"></i><i class=\"dash\" style=\"left:152px\"></i><i class=\"dash\" style=\"left:159px\"></i><i class=\"dash\" style=\"left:166px\"></i><i class=\"dash\" style=\"left:173px\"></i><i class=\"dash\" style=\"left:180px\"></i><i class=\"dash\" style=\"left:187px\"></i><i class=\"dash\" style=\"left:194px\"></i><i class=\"dash\" style=\"left:201px\"></i><i class=\"dash\" style=\"left:208px\"></i><i class=\"dash\" style=\"left:215px\"></i><i class=\"dash\" style=\"left:222px\"></i><i class=\"dash\" style=\"left:229px\"></i><i class=\"dash\" style=\"left:236px\"></i><i class=\"dash\" style=\"left:243px\"></i><i class=\"dash\" style=\"left:250px\"></i><i class=\"dash\" style=\"left:257px\"></i><i class=\"dash\" style=\"left:264px\"></i><i class=\"dash\" style=\"left:271px\"></i><i class=\"dash\" style=\"left:278px\"></i><i class=\"dash\" style=\"left:285px\"></i><i class=\"dash\" style=\"left:292px\"></i><i class=\"dash\" style=\"left:299px\"></i><i class=\"dash\" style=\"left:306px\"></i><i class=\"dash\" style=\"left:390px\"></i><i class=\"dash\" style=\"left:432px\"></i><i class=\"dash\" style=\"left:439px\"></i><i class=\"dash\" style=\"left:446px\"></i><i class=\"dash\" style=\"left:453px\"></i><i class=\"dash\" style=\"left:460px\"></i><i class=\"dash\" style=\"left:467px\"></i><span class=\"limit\"><img src=\"assets/kinyarwanda/icon-phone.svg\" alt=\"\" width=\"12\" height=\"12\" />10 s limit for calls</span><i class=\"gl\" style=\"top:149px\"></i><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:15.82px\" aria-label=\"Response time, best first\"><li class=\"sov\" style=\"left:10.213%;width:5.106%;--v:6.71\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">6.7<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:18.511%;width:5.106%;--v:6.94\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=ygbvsard49h2&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:26.809%;width:5.106%;--v:7.11\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=6uyetnpbsa7q&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.1<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:35.106%;width:5.106%;--v:7.14\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">7.1<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:43.404%;width:5.106%;--v:8.47\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=ly42l83jx9i8&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">8.5<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:51.702%;width:5.106%;--v:8.53\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">8.5<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:60.000%;width:5.106%;--v:8.65\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=8cukzu7ls87v&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.7<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:68.298%;width:5.106%;--v:8.85\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=8czj7im5fp9j&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.8<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:76.596%;width:5.106%;--v:8.88\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:84.894%;width:5.106%;--v:9.48\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=c12lxt3qzcvl&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">9.5<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:93.191%;width:5.106%;--v:10.7\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=8ulgdinonahw&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">10.7<span class=\"u\"> s</span></span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><em>Kimi K3 + Omnilingual</em></a></span><b>6.7 s</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/?run_id=ygbvsard49h2&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI\"><em>GPT-5.6 Sol + Omnilingual</em></a></span><b>6.9 s</b></div></div></div></article>\n            <article class=\"chart-card pricing-pending\" data-metric=\"cost\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-dollar.svg\" alt=\"\" width=\"16\" height=\"16\" />Cost per 1,000 questions</h3><p class=\"chart-sub\">Pricing comparisons are coming soon.</p></div><div class=\"chart-body\" inert aria-hidden=\"true\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:72px;--b:-2774px\" aria-label=\"Cost per 1,000 questions, best first\"><li class=\"sov\" style=\"left:10.213%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"priv\" style=\"left:18.511%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:26.809%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=8czj7im5fp9j&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:35.106%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=c12lxt3qzcvl&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:43.404%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=8ulgdinonahw&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:51.702%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=ygbvsard49h2&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:60.000%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"priv\" style=\"left:68.298%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=6uyetnpbsa7q&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:76.596%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=8cukzu7ls87v&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:84.894%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"sov\" style=\"left:93.191%;width:5.106%;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=ly42l83jx9i8&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\" inert aria-hidden=\"true\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><em>Kimi K3 + Omnilingual</em></a></span><b>—</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>—</b></div></div></div><p class=\"coming-soon-label\">Coming soon</p></article>\n            <article class=\"chart-card\" data-metric=\"carbon\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-leaf.svg\" alt=\"\" width=\"16\" height=\"16\" />CO₂e per 1,000 questions</h3><p class=\"chart-sub\">Grams, LLM step only (EcoCost estimate). Lower is better.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:170px\"></i><i class=\"gl\" style=\"top:127px\"></i><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl\" style=\"top:42px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:7px\" aria-label=\"CO₂e per 1,000 questions, best first\"><li class=\"priv\" style=\"left:10.213%;width:5.106%;--v:4.8171\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=6uyetnpbsa7q&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">4.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:18.511%;width:5.106%;--v:4.9008\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/?run_id=8czj7im5fp9j&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">4.9<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:26.809%;width:5.106%;--v:12.325\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">12.3<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:35.106%;width:5.106%;--v:13.7554\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">13.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:43.404%;width:5.106%;--v:18.9\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=8ulgdinonahw&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">18.9<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:51.702%;width:5.106%;--v:19.2042\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/?run_id=c12lxt3qzcvl&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">19.2<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:60.000%;width:5.106%;--v:22.8125\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=8cukzu7ls87v&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">22.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:68.298%;width:5.106%;--v:23.7208\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/?run_id=ygbvsard49h2&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">23.7<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:76.596%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">N/A</span></li><li class=\"sov\" style=\"left:84.894%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=cok14kjus2wk&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li><li class=\"sov\" style=\"left:93.191%;width:5.106%;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/?run_id=ly42l83jx9i8&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI\"><em>DeepSeek V4 + Omnilingual</em></a></span><b>12.3 g</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/?run_id=6uyetnpbsa7q&amp;uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI\"><em>Claude Sonnet 5 + Omnilingual</em></a></span><b>4.8 g</b></div></div></div></article>"
+    "slug": "kinyarwanda"
   },
   "hero": {
     "endonym": "Ikinyarwanda",
@@ -596,6 +595,1361 @@
       "evalUrl": "https://gooey.ai/bulk/25qs-kinyarwanda-audio-to-text-benchmark-kimi-k3-gemini-31-pro-gpt-56-sol-claude-sonnet-5-deepseek-v4-w-omnilingual-intron-7j0hktpptk0f/"
     }
   },
+  "charts": [
+    {
+      "key": "score",
+      "icon": "icon-bullseye",
+      "title": "Kinyarwanda Index",
+      "sub": "Out of 100, averaged over 24 questions. Higher is better.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        117,
+        22
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:1.9px",
+      "columns": [
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "92",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "92",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "18.511%",
+          "width": "5.106%",
+          "v": "90",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "90",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "26.809%",
+          "width": "5.106%",
+          "v": "87",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "87",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "35.106%",
+          "width": "5.106%",
+          "v": "86",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "86",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "43.404%",
+          "width": "5.106%",
+          "v": "86",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "86",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "51.702%",
+          "width": "5.106%",
+          "v": "85",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "85",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "60.000%",
+          "width": "5.106%",
+          "v": "85",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "85",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "68.298%",
+          "width": "5.106%",
+          "v": "82",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "82",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "76.596%",
+          "width": "5.106%",
+          "v": "81",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "81",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "84.894%",
+          "width": "5.106%",
+          "v": "78",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "78",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "93.191%",
+          "width": "5.106%",
+          "v": "68",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "68",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "92"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "90"
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "icon": "icon-stopwatch",
+      "title": "Response time",
+      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": {
+        "top": false,
+        "dashes": [
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          68,
+          75,
+          82,
+          89,
+          96,
+          103,
+          110,
+          117,
+          124,
+          131,
+          138,
+          145,
+          152,
+          159,
+          166,
+          173,
+          180,
+          187,
+          194,
+          201,
+          208,
+          215,
+          222,
+          229,
+          236,
+          243,
+          250,
+          257,
+          264,
+          271,
+          278,
+          285,
+          292,
+          299,
+          306,
+          390,
+          432,
+          439,
+          446,
+          453,
+          460,
+          467
+        ]
+      },
+      "lines": [
+        149,
+        85
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:15.82px",
+      "columns": [
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "6.71",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "6.7",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "18.511%",
+          "width": "5.106%",
+          "v": "6.94",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "6.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "26.809%",
+          "width": "5.106%",
+          "v": "7.11",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "7.1",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "35.106%",
+          "width": "5.106%",
+          "v": "7.14",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "7.1",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "43.404%",
+          "width": "5.106%",
+          "v": "8.47",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "8.5",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "51.702%",
+          "width": "5.106%",
+          "v": "8.53",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "8.5",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "60.000%",
+          "width": "5.106%",
+          "v": "8.65",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "8.7",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "68.298%",
+          "width": "5.106%",
+          "v": "8.85",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "8.8",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "76.596%",
+          "width": "5.106%",
+          "v": "8.88",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "8.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "84.894%",
+          "width": "5.106%",
+          "v": "9.48",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "9.5",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "93.191%",
+          "width": "5.106%",
+          "v": "10.7",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "10.7",
+          "unit": "s"
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "Kimi K3 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "6.7 s"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "GPT-5.6 Sol + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "6.9 s"
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "icon": "icon-dollar",
+      "title": "Cost per 1,000 questions",
+      "sub": "Pricing comparisons are coming soon.",
+      "pending": true,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        85
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:72px;--b:-2774px",
+      "columns": [
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "18.511%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "26.809%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "35.106%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "43.404%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "51.702%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "60.000%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "68.298%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "76.596%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "84.894%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "93.191%",
+          "width": "5.106%",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "Kimi K3 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "—"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "—"
+        }
+      ]
+    },
+    {
+      "key": "carbon",
+      "icon": "icon-leaf",
+      "title": "CO₂e per 1,000 questions",
+      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        170,
+        127,
+        85,
+        42
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:7px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "10.213%",
+          "width": "5.106%",
+          "v": "4.8171",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "4.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "18.511%",
+          "width": "5.106%",
+          "v": "4.9008",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "4.9",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 9,
+          "left": "26.809%",
+          "width": "5.106%",
+          "v": "12.325",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "12.3",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "35.106%",
+          "width": "5.106%",
+          "v": "13.7554",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "13.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "43.404%",
+          "width": "5.106%",
+          "v": "18.9",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "18.9",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "51.702%",
+          "width": "5.106%",
+          "v": "19.2042",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "19.2",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "60.000%",
+          "width": "5.106%",
+          "v": "22.8125",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "22.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "68.298%",
+          "width": "5.106%",
+          "v": "23.7208",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "23.7",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "76.596%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 7,
+          "left": "84.894%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 8,
+          "left": "93.191%",
+          "width": "5.106%",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "12.3 g"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Claude Sonnet 5 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+          },
+          "shown": "4.8 g"
+        }
+      ]
+    }
+  ],
   "speechKey": [
     [
       "Omnilingual",

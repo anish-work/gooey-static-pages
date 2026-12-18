@@ -27,7 +27,7 @@ def hub(slug: str) -> dict:
     slots = dict(p["slots"])
     picks, labs = slots.pop("picks"), slots.pop("labs")  # structured; every other slot is a string
     return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "picks": picks, "labs": labs,
-            "slots": slots, **{k: p[k] for k in ("hero", "speechKey", "models", "more", "faq", "footer")}}
+            "slots": slots, **{k: p[k] for k in ("hero", "charts", "speechKey", "models", "more", "faq", "footer")}}
 
 
 def sub(parts):

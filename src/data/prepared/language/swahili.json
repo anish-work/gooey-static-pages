@@ -534,8 +534,7 @@
     "score_front": "Labelled: the best chain and the best sovereign-deployable one",
     "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026.",
     "samples_intro": "Three of the 24 questions, spoken in Swahili. Answers are from GPT-5.6 Sol with Omnilingual, each graded against a reference answer.",
-    "slug": "swahili",
-    "metric_charts": "<article class=\"chart-card\" data-metric=\"score\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-bullseye.svg\" alt=\"\" width=\"16\" height=\"16\" />Swahili Index</h3><p class=\"chart-sub\">Out of 100, averaged over 24 questions. Higher is better.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:117px\"></i><i class=\"gl\" style=\"top:22px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:1.9px\" aria-label=\"Swahili Index, best first\"><li class=\"priv\" style=\"left:48px;width:24px;--v:95\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">95</span></li><li class=\"sov\" style=\"left:98px;width:24px;--v:93\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"13\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">93</span></li><li class=\"priv\" style=\"left:148px;width:24px;--v:93\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">93</span></li><li class=\"sov\" style=\"left:198px;width:24px;--v:93\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"14\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">93</span></li><li class=\"priv\" style=\"left:248px;width:24px;--v:91\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">91</span></li><li class=\"priv\" style=\"left:298px;width:24px;--v:91\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">91</span></li><li class=\"priv\" style=\"left:348px;width:24px;--v:91\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">91</span></li><li class=\"priv\" style=\"left:398px;width:24px;--v:90\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">90</span></li><li class=\"priv\" style=\"left:448px;width:24px;--v:89\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">89</span></li><li class=\"priv\" style=\"left:498px;width:24px;--v:88\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"18\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">88</span></li><li class=\"priv\" style=\"left:548px;width:24px;--v:88\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">88</span></li><li class=\"priv\" style=\"left:598px;width:24px;--v:87\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"15\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">87</span></li><li class=\"priv\" style=\"left:648px;width:24px;--v:87\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">87</span></li><li class=\"priv\" style=\"left:698px;width:24px;--v:85\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"17\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">85</span></li><li class=\"priv\" style=\"left:748px;width:24px;--v:84\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">84</span></li><li class=\"priv\" style=\"left:798px;width:24px;--v:84\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"16\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">84</span></li><li class=\"priv\" style=\"left:848px;width:24px;--v:70\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">70</span></li><li class=\"sov\" style=\"left:898px;width:24px;--v:68\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">68</span></li><li class=\"sov\" style=\"left:948px;width:24px;--v:65\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">65</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI\"><em>DeepSeek V4 + Omnilingual</em></a></span><b>93</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>95</b></div></div></div></article>\n            <article class=\"chart-card\" data-metric=\"time\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-stopwatch.svg\" alt=\"\" width=\"16\" height=\"16\" />Response time</h3><p class=\"chart-sub\">Median seconds, voice note to answer. Lower is better. Calls need under 10 s.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><div class=\"zone\"></div><span class=\"zone-label\">Async only</span><i class=\"dash\" style=\"left:26px\"></i><i class=\"dash\" style=\"left:33px\"></i><i class=\"dash\" style=\"left:40px\"></i><i class=\"dash\" style=\"left:47px\"></i><i class=\"dash\" style=\"left:54px\"></i><i class=\"dash\" style=\"left:61px\"></i><i class=\"dash\" style=\"left:68px\"></i><i class=\"dash\" style=\"left:75px\"></i><i class=\"dash\" style=\"left:82px\"></i><i class=\"dash\" style=\"left:89px\"></i><i class=\"dash\" style=\"left:96px\"></i><i class=\"dash\" style=\"left:103px\"></i><i class=\"dash\" style=\"left:110px\"></i><i class=\"dash\" style=\"left:117px\"></i><i class=\"dash\" style=\"left:124px\"></i><i class=\"dash\" style=\"left:131px\"></i><i class=\"dash\" style=\"left:138px\"></i><i class=\"dash\" style=\"left:145px\"></i><i class=\"dash\" style=\"left:152px\"></i><i class=\"dash\" style=\"left:159px\"></i><i class=\"dash\" style=\"left:166px\"></i><i class=\"dash\" style=\"left:173px\"></i><i class=\"dash\" style=\"left:180px\"></i><i class=\"dash\" style=\"left:187px\"></i><i class=\"dash\" style=\"left:194px\"></i><i class=\"dash\" style=\"left:201px\"></i><i class=\"dash\" style=\"left:208px\"></i><i class=\"dash\" style=\"left:215px\"></i><i class=\"dash\" style=\"left:222px\"></i><i class=\"dash\" style=\"left:229px\"></i><i class=\"dash\" style=\"left:236px\"></i><i class=\"dash\" style=\"left:243px\"></i><i class=\"dash\" style=\"left:250px\"></i><i class=\"dash\" style=\"left:257px\"></i><i class=\"dash\" style=\"left:264px\"></i><i class=\"dash\" style=\"left:271px\"></i><i class=\"dash\" style=\"left:278px\"></i><i class=\"dash\" style=\"left:285px\"></i><i class=\"dash\" style=\"left:292px\"></i><i class=\"dash\" style=\"left:299px\"></i><i class=\"dash\" style=\"left:306px\"></i><i class=\"dash\" style=\"left:313px\"></i><i class=\"dash\" style=\"left:320px\"></i><i class=\"dash\" style=\"left:327px\"></i><i class=\"dash\" style=\"left:334px\"></i><i class=\"dash\" style=\"left:341px\"></i><i class=\"dash\" style=\"left:348px\"></i><i class=\"dash\" style=\"left:355px\"></i><i class=\"dash\" style=\"left:362px\"></i><i class=\"dash\" style=\"left:369px\"></i><i class=\"dash\" style=\"left:376px\"></i><i class=\"dash\" style=\"left:383px\"></i><i class=\"dash\" style=\"left:390px\"></i><i class=\"dash\" style=\"left:397px\"></i><i class=\"dash\" style=\"left:404px\"></i><i class=\"dash\" style=\"left:411px\"></i><i class=\"dash\" style=\"left:418px\"></i><i class=\"dash\" style=\"left:425px\"></i><i class=\"dash\" style=\"left:432px\"></i><i class=\"dash\" style=\"left:439px\"></i><i class=\"dash\" style=\"left:446px\"></i><i class=\"dash\" style=\"left:453px\"></i><i class=\"dash\" style=\"left:460px\"></i><i class=\"dash\" style=\"left:467px\"></i><i class=\"dash\" style=\"left:474px\"></i><i class=\"dash\" style=\"left:481px\"></i><i class=\"dash\" style=\"left:488px\"></i><i class=\"dash\" style=\"left:495px\"></i><i class=\"dash\" style=\"left:502px\"></i><i class=\"dash\" style=\"left:509px\"></i><i class=\"dash\" style=\"left:516px\"></i><i class=\"dash\" style=\"left:523px\"></i><i class=\"dash\" style=\"left:530px\"></i><i class=\"dash\" style=\"left:537px\"></i><i class=\"dash\" style=\"left:544px\"></i><i class=\"dash\" style=\"left:551px\"></i><i class=\"dash\" style=\"left:558px\"></i><i class=\"dash\" style=\"left:565px\"></i><i class=\"dash\" style=\"left:572px\"></i><i class=\"dash\" style=\"left:579px\"></i><i class=\"dash\" style=\"left:586px\"></i><i class=\"dash\" style=\"left:593px\"></i><i class=\"dash\" style=\"left:600px\"></i><i class=\"dash\" style=\"left:607px\"></i><i class=\"dash\" style=\"left:614px\"></i><i class=\"dash\" style=\"left:621px\"></i><i class=\"dash\" style=\"left:628px\"></i><i class=\"dash\" style=\"left:635px\"></i><i class=\"dash\" style=\"left:642px\"></i><i class=\"dash\" style=\"left:649px\"></i><i class=\"dash\" style=\"left:656px\"></i><i class=\"dash\" style=\"left:663px\"></i><i class=\"dash\" style=\"left:670px\"></i><i class=\"dash\" style=\"left:677px\"></i><i class=\"dash\" style=\"left:684px\"></i><i class=\"dash\" style=\"left:733px\"></i><i class=\"dash\" style=\"left:782px\"></i><i class=\"dash\" style=\"left:789px\"></i><i class=\"dash\" style=\"left:831px\"></i><i class=\"dash\" style=\"left:838px\"></i><i class=\"dash\" style=\"left:845px\"></i><i class=\"dash\" style=\"left:852px\"></i><i class=\"dash\" style=\"left:859px\"></i><i class=\"dash\" style=\"left:866px\"></i><i class=\"dash\" style=\"left:873px\"></i><i class=\"dash\" style=\"left:880px\"></i><i class=\"dash\" style=\"left:887px\"></i><i class=\"dash\" style=\"left:894px\"></i><i class=\"dash\" style=\"left:901px\"></i><i class=\"dash\" style=\"left:908px\"></i><i class=\"dash\" style=\"left:915px\"></i><i class=\"dash\" style=\"left:922px\"></i><i class=\"dash\" style=\"left:929px\"></i><i class=\"dash\" style=\"left:936px\"></i><i class=\"dash\" style=\"left:943px\"></i><i class=\"dash\" style=\"left:950px\"></i><i class=\"dash\" style=\"left:957px\"></i><i class=\"dash\" style=\"left:964px\"></i><i class=\"dash\" style=\"left:971px\"></i><i class=\"dash\" style=\"left:978px\"></i><i class=\"dash\" style=\"left:985px\"></i><span class=\"limit\"><img src=\"assets/kinyarwanda/icon-phone.svg\" alt=\"\" width=\"12\" height=\"12\" />10 s limit for calls</span><i class=\"gl\" style=\"top:149px\"></i><i class=\"gl\" style=\"top:85px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:15.82px\" aria-label=\"Response time, best first\"><li class=\"priv\" style=\"left:48px;width:24px;--v:5.79\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">5.8<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:98px;width:24px;--v:5.85\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">5.8<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:148px;width:24px;--v:5.89\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"15\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">5.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:198px;width:24px;--v:6.39\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.4<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:248px;width:24px;--v:6.71\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.7<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:298px;width:24px;--v:6.72\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.7<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:348px;width:24px;--v:7\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.0<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:398px;width:24px;--v:7.08\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"18\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.1<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:448px;width:24px;--v:7.12\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">7.1<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:498px;width:24px;--v:7.55\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"13\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">7.5<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:548px;width:24px;--v:7.61\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"16\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.6<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:598px;width:24px;--v:8.23\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.2<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:648px;width:24px;--v:8.36\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">8.4<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:698px;width:24px;--v:9.29\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">9.3<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:748px;width:24px;--v:9.33\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">9.3<span class=\"u\"> s</span></span></li><li class=\"sov\" style=\"left:798px;width:24px;--v:9.7\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"14\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">9.7<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:848px;width:24px;--v:9.89\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">9.9<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:898px;width:24px;--v:10.02\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"17\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">10.0<span class=\"u\"> s</span></span></li><li class=\"priv\" style=\"left:948px;width:24px;--v:10.73\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">10.7<span class=\"u\"> s</span></span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><em>Kimi K3 + Omnilingual</em></a></span><b>7.1 s</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>5.8 s</b></div></div></div></article>\n            <article class=\"chart-card pricing-pending\" data-metric=\"cost\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-dollar.svg\" alt=\"\" width=\"16\" height=\"16\" />Cost per 1,000 questions</h3><p class=\"chart-sub\">Pricing comparisons are coming soon.</p></div><div class=\"chart-body\" inert aria-hidden=\"true\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:92px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:0px;--b:120px\" aria-label=\"Cost per 1,000 questions, best first\"><li class=\"priv\" style=\"left:48px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:98px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:148px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"13\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"sov\" style=\"left:198px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"14\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"priv\" style=\"left:248px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:298px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:348px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:398px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:448px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:498px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:548px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"18\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:598px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:648px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"15\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:698px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"17\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:748px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:798px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"16\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"priv\" style=\"left:848px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">—</span></li><li class=\"sov\" style=\"left:898px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li><li class=\"sov\" style=\"left:948px;width:24px;--v:40\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">—</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\" inert aria-hidden=\"true\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><em>Kimi K3 + Omnilingual</em></a></span><b>—</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><em>Gemini 3.1 Pro + Built-in audio</em></a></span><b>—</b></div></div></div><p class=\"coming-soon-label\">Coming soon</p></article>\n            <article class=\"chart-card\" data-metric=\"carbon\"><div class=\"chart-head\"><h3 class=\"chart-title\"><img src=\"assets/kinyarwanda/icon-leaf.svg\" alt=\"\" width=\"16\" height=\"16\" />CO₂e per 1,000 questions</h3><p class=\"chart-sub\">Grams, LLM step only (EcoCost estimate). Lower is better.</p></div><div class=\"chart-body\"><div class=\"plot\" style=\"--ly:54px\"><i class=\"gl\" style=\"top:167px\"></i><i class=\"gl\" style=\"top:122px\"></i><i class=\"gl\" style=\"top:77px\"></i><i class=\"gl\" style=\"top:32px\"></i><i class=\"gl base\" style=\"top:212px\"></i><ol class=\"bars\" style=\"--k:3px\" aria-label=\"CO₂e per 1,000 questions, best first\"><li class=\"priv\" style=\"left:48px;width:24px;--v:6.4212\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"8\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.4<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:98px;width:24px;--v:6.9088\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"9\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">6.9<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:148px;width:24px;--v:6.9763\"><div class=\"name\" style=\"left:calc(50% + -72.40px);width:77.075px;height:77.075px\"><a href=\"https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI\"><span>Claude Sonnet 5</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"Anthropic\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"7\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">7.0<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:198px;width:24px;--v:11.4771\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"14\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">11.5<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:248px;width:24px;--v:11.9021\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"15\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">11.9<span class=\"u\"> g</span></span></li><li class=\"sov\" style=\"left:298px;width:24px;--v:15.1825\"><div class=\"name\" style=\"left:calc(50% + -60.56px);width:65.054px;height:65.054px\"><a href=\"https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI\"><span>DeepSeek V4</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-deepseek.svg\" alt=\"DeepSeek\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"13\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">15.2<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:348px;width:24px;--v:20.1333\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"2\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">20.1<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:398px;width:24px;--v:20.1917\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"3\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">20.2<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:448px;width:24px;--v:20.8583\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"1\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">20.9<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:498px;width:24px;--v:22.5875\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"5\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">22.6<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:548px;width:24px;--v:23.3375\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"4\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">23.3<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:598px;width:24px;--v:25.7583\"><div class=\"name\" style=\"left:calc(50% + -53.74px);width:58.69px;height:58.69px\"><a href=\"https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI\"><span>GPT-5.6 Sol</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"OpenAI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"6\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">25.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:648px;width:24px;--v:49.8333\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"16\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">49.8<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:698px;width:24px;--v:53.9083\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"18\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">53.9<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:748px;width:24px;--v:55.0167\"><div class=\"name\" style=\"left:calc(50% + -70.50px);width:75.2px;height:75.2px\"><a href=\"https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI\"><span>Gemini 3.7 Flash</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"17\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">55.0<span class=\"u\"> g</span></span></li><li class=\"priv\" style=\"left:798px;width:24px;--v:0\"><div class=\"name\" style=\"left:calc(50% + -62.58px);width:67.175px;height:67.175px\"><a href=\"https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Gemini 3.1 Pro Swahili run on Gooey.AI\"><span>Gemini 3.1 Pro</span></a></div><img src=\"assets/kinyarwanda/icon-mic.svg\" alt=\"Built-in audio\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-gemini.svg\" alt=\"Google\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"0\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">N/A</span></li><li class=\"sov\" style=\"left:848px;width:24px;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Omnilingual</span></a></div><img src=\"assets/kinyarwanda/logo-meta.svg\" alt=\"Omnilingual\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"10\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li><li class=\"sov\" style=\"left:898px;width:24px;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + Intron Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + Intron</span></a></div><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"Intron\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"sov\" data-i=\"11\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"sov\">N/A</span></li><li class=\"priv\" style=\"left:948px;width:24px;--v:0\"><div class=\"name\" style=\"left:calc(50% + -35.70px);width:41.012px;height:41.012px\"><a href=\"https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI\"><span>Kimi K3</span><span class=\"sr-only\"> + GPT Transcribe</span></a></div><img src=\"assets/kinyarwanda/logo-openai.svg\" alt=\"GPT Transcribe\" width=\"16\" height=\"16\" class=\"asr\" /><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"Moonshot AI\" width=\"20\" height=\"20\" class=\"llm\" /><i class=\"col\" data-g=\"priv\" data-i=\"12\" aria-hidden=\"true\"></i><span class=\"val\" data-g=\"priv\">N/A</span></li></ol></div><div class=\"labels\"><span class=\"axis-tag\" style=\"top:5.5px\">ASR</span><span class=\"axis-tag\" style=\"top:29.5px\">LLM</span></div></div><div class=\"chart-foot\"><hr /><div class=\"best\"><div><i class=\"sov\"></i><span>Best sovereign · <a href=\"https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the DeepSeek V4 + Intron Swahili run on Gooey.AI\"><em>DeepSeek V4 + Intron</em></a></span><b>11.5 g</b></div><div><i></i><span>Private · <a href=\"https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI\"><em>Claude Sonnet 5 + Intron</em></a></span><b>6.4 g</b></div></div></div></article>"
+    "slug": "swahili"
   },
   "hero": {
     "endonym": "Kiswahili",
@@ -597,6 +596,2234 @@
       "evalUrl": "https://gooey.ai/bulk/24qs-swahili-audio-to-text-benchmark-deepseek-v4-gemini-37-flash-gpt-56-sol-claude-sonnet-5-kimi-k3-gemini-31-pro-w-omnilingual-intron-gpt-transcribe-rm8ch4x5217y/"
     }
   },
+  "charts": [
+    {
+      "key": "score",
+      "icon": "icon-bullseye",
+      "title": "Swahili Index",
+      "sub": "Out of 100, averaged over 24 questions. Higher is better.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        117,
+        22
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:1.9px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "48px",
+          "width": "24px",
+          "v": "95",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "95",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 13,
+          "left": "98px",
+          "width": "24px",
+          "v": "93",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "93",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "148px",
+          "width": "24px",
+          "v": "93",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "93",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 14,
+          "left": "198px",
+          "width": "24px",
+          "v": "93",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "93",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 7,
+          "left": "248px",
+          "width": "24px",
+          "v": "91",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "91",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "298px",
+          "width": "24px",
+          "v": "91",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "91",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "348px",
+          "width": "24px",
+          "v": "91",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "91",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "398px",
+          "width": "24px",
+          "v": "90",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "90",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 8,
+          "left": "448px",
+          "width": "24px",
+          "v": "89",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "89",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 18,
+          "left": "498px",
+          "width": "24px",
+          "v": "88",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "88",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "548px",
+          "width": "24px",
+          "v": "88",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "88",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 15,
+          "left": "598px",
+          "width": "24px",
+          "v": "87",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "87",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "648px",
+          "width": "24px",
+          "v": "87",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "87",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 17,
+          "left": "698px",
+          "width": "24px",
+          "v": "85",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "85",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 9,
+          "left": "748px",
+          "width": "24px",
+          "v": "84",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "84",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 16,
+          "left": "798px",
+          "width": "24px",
+          "v": "84",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "84",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "848px",
+          "width": "24px",
+          "v": "70",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "70",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "898px",
+          "width": "24px",
+          "v": "68",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "68",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 11,
+          "left": "948px",
+          "width": "24px",
+          "v": "65",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "65",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "shown": "93"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "shown": "95"
+        }
+      ]
+    },
+    {
+      "key": "time",
+      "icon": "icon-stopwatch",
+      "title": "Response time",
+      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": {
+        "top": false,
+        "dashes": [
+          26,
+          33,
+          40,
+          47,
+          54,
+          61,
+          68,
+          75,
+          82,
+          89,
+          96,
+          103,
+          110,
+          117,
+          124,
+          131,
+          138,
+          145,
+          152,
+          159,
+          166,
+          173,
+          180,
+          187,
+          194,
+          201,
+          208,
+          215,
+          222,
+          229,
+          236,
+          243,
+          250,
+          257,
+          264,
+          271,
+          278,
+          285,
+          292,
+          299,
+          306,
+          313,
+          320,
+          327,
+          334,
+          341,
+          348,
+          355,
+          362,
+          369,
+          376,
+          383,
+          390,
+          397,
+          404,
+          411,
+          418,
+          425,
+          432,
+          439,
+          446,
+          453,
+          460,
+          467,
+          474,
+          481,
+          488,
+          495,
+          502,
+          509,
+          516,
+          523,
+          530,
+          537,
+          544,
+          551,
+          558,
+          565,
+          572,
+          579,
+          586,
+          593,
+          600,
+          607,
+          614,
+          621,
+          628,
+          635,
+          642,
+          649,
+          656,
+          663,
+          670,
+          677,
+          684,
+          733,
+          782,
+          789,
+          831,
+          838,
+          845,
+          852,
+          859,
+          866,
+          873,
+          880,
+          887,
+          894,
+          901,
+          908,
+          915,
+          922,
+          929,
+          936,
+          943,
+          950,
+          957,
+          964,
+          971,
+          978,
+          985
+        ]
+      },
+      "lines": [
+        149,
+        85
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:15.82px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "48px",
+          "width": "24px",
+          "v": "5.79",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "5.8",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 9,
+          "left": "98px",
+          "width": "24px",
+          "v": "5.85",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "5.8",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 15,
+          "left": "148px",
+          "width": "24px",
+          "v": "5.89",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "5.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "198px",
+          "width": "24px",
+          "v": "6.39",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "6.4",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "248px",
+          "width": "24px",
+          "v": "6.71",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "6.7",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 7,
+          "left": "298px",
+          "width": "24px",
+          "v": "6.72",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "6.7",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "348px",
+          "width": "24px",
+          "v": "7",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "7.0",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 18,
+          "left": "398px",
+          "width": "24px",
+          "v": "7.08",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "7.1",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "448px",
+          "width": "24px",
+          "v": "7.12",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "7.1",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 13,
+          "left": "498px",
+          "width": "24px",
+          "v": "7.55",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "7.5",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 16,
+          "left": "548px",
+          "width": "24px",
+          "v": "7.61",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "7.6",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "598px",
+          "width": "24px",
+          "v": "8.23",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "8.2",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 8,
+          "left": "648px",
+          "width": "24px",
+          "v": "8.36",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "8.4",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 11,
+          "left": "698px",
+          "width": "24px",
+          "v": "9.29",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "9.3",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "748px",
+          "width": "24px",
+          "v": "9.33",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "9.3",
+          "unit": "s"
+        },
+        {
+          "group": "sov",
+          "i": 14,
+          "left": "798px",
+          "width": "24px",
+          "v": "9.7",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "9.7",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "848px",
+          "width": "24px",
+          "v": "9.89",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "9.9",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 17,
+          "left": "898px",
+          "width": "24px",
+          "v": "10.02",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "10.0",
+          "unit": "s"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "948px",
+          "width": "24px",
+          "v": "10.73",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "10.7",
+          "unit": "s"
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "Kimi K3 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "shown": "7.1 s"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "shown": "5.8 s"
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "icon": "icon-dollar",
+      "title": "Cost per 1,000 questions",
+      "sub": "Pricing comparisons are coming soon.",
+      "pending": true,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        92
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:0px;--b:120px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "48px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "98px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 13,
+          "left": "148px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 14,
+          "left": "198px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "248px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "298px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 7,
+          "left": "348px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "398px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 8,
+          "left": "448px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "498px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 18,
+          "left": "548px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "598px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 15,
+          "left": "648px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 17,
+          "left": "698px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 9,
+          "left": "748px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 16,
+          "left": "798px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "848px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "898px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 11,
+          "left": "948px",
+          "width": "24px",
+          "v": "40",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "—",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "Kimi K3 + Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "shown": "—"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Gemini 3.1 Pro + Built-in audio",
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "shown": "—"
+        }
+      ]
+    },
+    {
+      "key": "carbon",
+      "icon": "icon-leaf",
+      "title": "CO₂e per 1,000 questions",
+      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+      "pending": false,
+      "tight": false,
+      "limitY": 54,
+      "limit": null,
+      "lines": [
+        167,
+        122,
+        77,
+        32
+      ],
+      "base": 212,
+      "axisTags": [
+        [
+          "ASR",
+          5.5
+        ],
+        [
+          "LLM",
+          29.5
+        ]
+      ],
+      "scale": "--k:3px",
+      "columns": [
+        {
+          "group": "priv",
+          "i": 8,
+          "left": "48px",
+          "width": "24px",
+          "v": "6.4212",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "6.4",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 9,
+          "left": "98px",
+          "width": "24px",
+          "v": "6.9088",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "6.9",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 7,
+          "left": "148px",
+          "width": "24px",
+          "v": "6.9763",
+          "nameShift": "-72.40",
+          "nameSize": "77.075",
+          "model": "Claude Sonnet 5",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-claude",
+            "alt": "Anthropic"
+          },
+          "value": "7.0",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 14,
+          "left": "198px",
+          "width": "24px",
+          "v": "11.4771",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "11.5",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 15,
+          "left": "248px",
+          "width": "24px",
+          "v": "11.9021",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "11.9",
+          "unit": "g"
+        },
+        {
+          "group": "sov",
+          "i": 13,
+          "left": "298px",
+          "width": "24px",
+          "v": "15.1825",
+          "nameShift": "-60.56",
+          "nameSize": "65.054",
+          "model": "DeepSeek V4",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-deepseek",
+            "alt": "DeepSeek"
+          },
+          "value": "15.2",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 2,
+          "left": "348px",
+          "width": "24px",
+          "v": "20.1333",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "20.1",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 3,
+          "left": "398px",
+          "width": "24px",
+          "v": "20.1917",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "20.2",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 1,
+          "left": "448px",
+          "width": "24px",
+          "v": "20.8583",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "20.9",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 5,
+          "left": "498px",
+          "width": "24px",
+          "v": "22.5875",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "22.6",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 4,
+          "left": "548px",
+          "width": "24px",
+          "v": "23.3375",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "23.3",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 6,
+          "left": "598px",
+          "width": "24px",
+          "v": "25.7583",
+          "nameShift": "-53.74",
+          "nameSize": "58.69",
+          "model": "GPT-5.6 Sol",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-openai",
+            "alt": "OpenAI"
+          },
+          "value": "25.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 16,
+          "left": "648px",
+          "width": "24px",
+          "v": "49.8333",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "49.8",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 18,
+          "left": "698px",
+          "width": "24px",
+          "v": "53.9083",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "53.9",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 17,
+          "left": "748px",
+          "width": "24px",
+          "v": "55.0167",
+          "nameShift": "-70.50",
+          "nameSize": "75.2",
+          "model": "Gemini 3.7 Flash",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "55.0",
+          "unit": "g"
+        },
+        {
+          "group": "priv",
+          "i": 0,
+          "left": "798px",
+          "width": "24px",
+          "v": "0",
+          "nameShift": "-62.58",
+          "nameSize": "67.175",
+          "model": "Gemini 3.1 Pro",
+          "speech": null,
+          "run": {
+            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "icon-mic",
+            "alt": "Built-in audio"
+          },
+          "llm": {
+            "logo": "logo-gemini",
+            "alt": "Google"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 10,
+          "left": "848px",
+          "width": "24px",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Omnilingual",
+          "run": {
+            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-meta",
+            "alt": "Omnilingual"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "sov",
+          "i": 11,
+          "left": "898px",
+          "width": "24px",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-intron",
+            "alt": "Intron"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        },
+        {
+          "group": "priv",
+          "i": 12,
+          "left": "948px",
+          "width": "24px",
+          "v": "0",
+          "nameShift": "-35.70",
+          "nameSize": "41.012",
+          "model": "Kimi K3",
+          "speech": "GPT Transcribe",
+          "run": {
+            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+          },
+          "asr": {
+            "logo": "logo-openai",
+            "alt": "GPT Transcribe"
+          },
+          "llm": {
+            "logo": "logo-kimi",
+            "alt": "Moonshot AI"
+          },
+          "value": "N/A",
+          "unit": null
+        }
+      ],
+      "best": [
+        {
+          "sov": true,
+          "label": "Best sovereign",
+          "chain": "DeepSeek V4 + Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          },
+          "shown": "11.5 g"
+        },
+        {
+          "sov": false,
+          "label": "Private",
+          "chain": "Claude Sonnet 5 + Intron",
+          "run": {
+            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+          },
+          "shown": "6.4 g"
+        }
+      ]
+    }
+  ],
   "speechKey": [
     [
       "Omnilingual",
