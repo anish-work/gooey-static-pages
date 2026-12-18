@@ -6,6 +6,9 @@
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import Faq from "../../../components/language/Faq.astro";
+import Chains from "../../../components/language/hub/Chains.astro";
+import Hero from "../../../components/language/hub/Hero.astro";
+import More from "../../../components/language/hub/More.astro";
 import Labs from "../../../components/language/Labs.astro";
 import LanguageFooter from "../../../components/language/LanguageFooter.astro";
 import Picks from "../../../components/language/Picks.astro";
@@ -20,6 +23,10 @@ interface Prepared {
   slots: Record<string, string>;
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
+  hero: Omit<ComponentProps<typeof Hero>, "lang" | "updated" | "contactUrl">;
+  speechKey: [string, string][];
+  models: ComponentProps<typeof Chains>["models"];
+  more: { speechToText: string | null };
 }
 
 export function getStaticPaths() {
@@ -49,75 +56,12 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
     Skip to main content
   </a>
   <main id="main">
-    <section class="top-section" aria-labelledby="hero-title">
-      <div class="container top">
-        <div class="top-visual">
-          <div
-            class={`top-art map-${s.map_key}`}
-            role="img"
-            aria-label={s.map_alt}
-          >
-            <Fragment set:html={s.map_img} />
-          </div>
-          <Fragment set:html={s.voice_note} />
-        </div>
-        <div class="top-copy">
-          <div class="crumb-row">
-            <nav class="crumbs" aria-label="Breadcrumb">
-              <span>Language</span>
-              <img
-                src="assets/kinyarwanda/chevron-right.svg"
-                alt=""
-                width="12"
-                height="12"
-              />
-              <strong>
-                <Fragment set:html={s.lang} />
-              </strong>
-            </nav>
-            <span class="updated">
-              <img
-                src="assets/kinyarwanda/icon-calendar.svg"
-                alt=""
-                width="16"
-                height="16"
-              />
-              Last updated{" "}
-              <b>
-                <Fragment set:html={s.updated} />
-              </b>
-            </span>
-          </div>
-          <div class="top-hero">
-            <p class="country-line">
-              <i class={`flag-${s.flag}`} aria-hidden="true"></i>
-              <Fragment set:html={s.endonym} />
-              <span>·</span>
-              <Fragment set:html={s.country} />
-              <span>·</span>Updated <Fragment set:html={s.updated} />
-            </p>
-            <h1 id="hero-title">
-              Best AI for <Fragment set:html={s.lang} />
-            </h1>
-            <p class="lead">
-              <Fragment set:html={s.lead_html} />
-            </p>
-            <Fragment set:html={s.rec_card} />
-            <p class="hero-help">
-              Deploying <Fragment set:html={s.lang} /> AI for your organisation?{" "}
-              <a
-                href={s.contact_url}
-                data-cta="language-hero-contact"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Talk to us
-              </a>
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <Hero
+      lang={s.lang}
+      updated={s.updated}
+      contactUrl={s.contact_url}
+      {...p.hero}
+    />
 
     <section
       class="section"
@@ -152,7 +96,17 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
           </div>
           <div class="speech" aria-label="Speech recognition key">
             <span class="speech-label">Speech recognition/ASR</span>
-            <Fragment set:html={s.speech_key} />
+            {p.speechKey.map(([name, icon]) => (
+              <span>
+                <img
+                  src={`assets/kinyarwanda/${icon}.svg`}
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                {name}
+              </span>
+            ))}
           </div>
         </div>
       </div>
@@ -271,74 +225,12 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <section class="section" id="all-chains" aria-labelledby="chains-title">
-      <div class="container chains">
-        <div class="chains-head">
-          <div class="chains-title">
-            <h2 id="chains-title">
-              All <Fragment set:html={s.n} /> AI chains
-            </h2>
-            <a
-              class="hero-btn secondary"
-              href={s.eval_new_url}
-              data-cta="language-build-eval"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Build your own eval
-              <img
-                src="assets/kinyarwanda/icon-arrow-ur.svg"
-                alt=""
-                width="12"
-                height="12"
-              />
-            </a>
-          </div>
-          <div class="sort">
-            <span>Sort by</span>
-            <div class="segment" role="group" aria-label="Sort chains">
-              <button class="active" type="button" data-sort="accuracy">
-                Index
-              </button>
-              <button type="button" data-sort="speed">
-                Speed
-              </button>
-            </div>
-          </div>
-        </div>
-        <div
-          class="chain-table"
-          role="table"
-          aria-label={`All ${s.n} AI chains`}
-        >
-          <div class="ct-row ct-head" role="row">
-            <span class="c-rank" role="columnheader">
-              #
-            </span>
-            <span class="c-chain">
-              <span class="c-model" role="columnheader">
-                Model
-              </span>
-              <span class="c-plus"></span>
-              <span class="c-speech" role="columnheader">
-                Speech recognition
-              </span>
-            </span>
-            <span class="c-score" role="columnheader">
-              Index
-            </span>
-            <span class="c-time" role="columnheader">
-              Response
-            </span>
-            <span class="c-run" role="columnheader">
-              Agent
-            </span>
-          </div>
-          <div id="chainRows" role="rowgroup"></div>
-        </div>
-        <Fragment set:html={s.model_nav} />
-      </div>
-    </section>
+    <Chains
+      lang={s.lang}
+      n={s.n}
+      evalNewUrl={s.eval_new_url}
+      models={p.models}
+    />
 
     <Labs lang={s.lang} partnerUrl={s.partner_url} labs={p.labs} />
 
@@ -351,86 +243,7 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <section class="section" id="more" aria-labelledby="more-title">
-      <div class="container more">
-        <h2 id="more-title">
-          More for <Fragment set:html={s.lang} />
-        </h2>
-        <div class="more-grid">
-          <Fragment set:html={s.speech_card} />
-          <a
-            class="more-card"
-            href={`${s.slug}/ai-agent/`}
-            data-cta="language-more-agent"
-          >
-            <img
-              class="more-art"
-              src="assets/more/ai-agent.png"
-              alt=""
-              width="800"
-              height="600"
-              loading="lazy"
-            />
-            <div class="more-body">
-              <div class="more-h">
-                <span class="more-title">
-                  <img
-                    src="assets/kinyarwanda/icon-bolt.svg"
-                    alt=""
-                    width="16"
-                    height="17"
-                  />
-                  AI agent
-                </span>
-                <img
-                  src="assets/kinyarwanda/icon-arrow-right.svg"
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-              </div>
-              <p>A WhatsApp bot or phone line</p>
-            </div>
-          </a>
-          <a
-            class="more-card"
-            href="https://gooey.ai/compare-text-to-speech-engines/"
-            data-cta="language-more-tts"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <img
-              class="more-art"
-              src="assets/more/text-to-speech.png"
-              alt=""
-              width="800"
-              height="600"
-              loading="lazy"
-            />
-            <div class="more-body">
-              <div class="more-h">
-                <span class="more-title">
-                  <img
-                    src="assets/kinyarwanda/icon-volume.svg"
-                    alt=""
-                    width="16"
-                    height="16"
-                  />
-                  Text to speech
-                </span>
-                <img
-                  src="assets/kinyarwanda/icon-arrow-right.svg"
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-              </div>
-              <p>Compare text-to-speech engines</p>
-            </div>
-          </a>
-        </div>
-      </div>
-    </section>
+    <More lang={s.lang} slug={s.slug} speechToText={p.more.speechToText} />
 
     <section
       class="section cta-band"

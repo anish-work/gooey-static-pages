@@ -1,0 +1,48 @@
+---
+// The hero voice note on the language and speech-to-text pages: a real question from the evaluation, played by
+// initVoiceNote in language/assets/language-samples.js. voice_note() in scripts/build_language_pages.py picks it and
+// gives the waveform's bar heights (WAVE there, shared with the model pages); bars after the first `played` are dim.
+interface Props {
+  lang: string;
+  audio: string;
+  text: string;
+  sub: string;
+  time: string;
+  wave: number[];
+  played: number;
+}
+const { lang, audio, text, sub, time, wave, played } = Astro.props;
+---
+
+<div class="voice-note" id="heroVoice">
+  <div class="player">
+    <button type="button" class="play" aria-label={`Play the ${lang} question`}>
+      <img
+        class="vp-play"
+        src="assets/kinyarwanda/icon-play.svg"
+        alt=""
+        width="10"
+        height="10"
+      />
+      <svg
+        class="vp-pause"
+        width="10"
+        height="10"
+        viewBox="0 0 10 10"
+        aria-hidden="true"
+      >
+        <rect x="1.5" y="1" width="2.5" height="8" rx="1"></rect>
+        <rect x="6" y="1" width="2.5" height="8" rx="1"></rect>
+      </svg>
+    </button>
+    <span class="wave" aria-hidden="true">
+      {wave.map((h, i) => (
+        <i class={i >= played ? "dim" : undefined} style={`height:${h}px`} />
+      ))}
+    </span>
+    <time>{time}</time>
+  </div>
+  <p class="vn-text">{text}</p>
+  <p class="vn-sub">“{sub}”</p>
+  <audio preload="metadata" src={audio}></audio>
+</div>

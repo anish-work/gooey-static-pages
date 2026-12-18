@@ -1,0 +1,145 @@
+---
+// "More for <language>": the speech-to-text page (a muted card until the language has one), its ai-agent page and the
+// text-to-speech comparison.
+interface Props {
+  lang: string;
+  slug: string;
+  speechToText: string | null;
+}
+const { lang, slug, speechToText } = Astro.props;
+---
+
+<section class="section" id="more" aria-labelledby="more-title">
+  <div class="container more">
+    <h2 id="more-title">More for {lang}</h2>
+    <div class="more-grid">
+      {speechToText ? (
+        <a class="more-card" href={speechToText} data-cta="language-more-stt">
+          <img
+            class="more-art"
+            src="assets/more/speech-to-text.png"
+            alt=""
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+          <div class="more-body">
+            <div class="more-h">
+              <span class="more-title">
+                <img
+                  src="assets/kinyarwanda/icon-microphone.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                Speech to text
+              </span>
+              <img
+                src="assets/kinyarwanda/icon-arrow-right.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </div>
+            <p>Transcribe {lang} audio</p>
+          </div>
+        </a>
+      ) : (
+        <article class="more-card disabled">
+          <img
+            class="more-art"
+            src="assets/more/speech-to-text.png"
+            alt=""
+            width="800"
+            height="600"
+            loading="lazy"
+          />
+          <div class="more-body">
+            <div class="more-h">
+              <span class="more-title">
+                <img
+                  src="assets/kinyarwanda/icon-microphone.svg"
+                  alt=""
+                  width="16"
+                  height="16"
+                />
+                Speech to text
+              </span>
+            </div>
+            <p>Results coming soon</p>
+          </div>
+        </article>
+      )}
+      <a
+        class="more-card"
+        href={`${slug}/ai-agent/`}
+        data-cta="language-more-agent"
+      >
+        <img
+          class="more-art"
+          src="assets/more/ai-agent.png"
+          alt=""
+          width="800"
+          height="600"
+          loading="lazy"
+        />
+        <div class="more-body">
+          <div class="more-h">
+            <span class="more-title">
+              <img
+                src="assets/kinyarwanda/icon-bolt.svg"
+                alt=""
+                width="16"
+                height="17"
+              />
+              AI agent
+            </span>
+            <img
+              src="assets/kinyarwanda/icon-arrow-right.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+          </div>
+          <p>A WhatsApp bot or phone line</p>
+        </div>
+      </a>
+      <a
+        class="more-card"
+        href="https://gooey.ai/compare-text-to-speech-engines/"
+        data-cta="language-more-tts"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <img
+          class="more-art"
+          src="assets/more/text-to-speech.png"
+          alt=""
+          width="800"
+          height="600"
+          loading="lazy"
+        />
+        <div class="more-body">
+          <div class="more-h">
+            <span class="more-title">
+              <img
+                src="assets/kinyarwanda/icon-volume.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+              Text to speech
+            </span>
+            <img
+              src="assets/kinyarwanda/icon-arrow-right.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+          </div>
+          <p>Compare text-to-speech engines</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>

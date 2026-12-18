@@ -284,51 +284,28 @@ def ordinal_date(snapshot: str) -> str:
     return f"{d}{suffix} {month}, {y}"
 
 
-def hero_top(page: dict, csv_rows: list, pricing: list, ecocost: list) -> tuple[str, str]:
-    """The hero sentence and the recommended-chain card, both about the chain with the highest Index. The card's
-    "Build" button opens gooey.ai/new/ with a WhatsApp-bot prompt for that chain."""
-    lang, slug = page["lang"], page["slug"]
+def hero_top(page: dict, csv_rows: list, pricing: list, ecocost: list) -> dict:
+    """The chain with the highest Index, for the hero sentence and the recommended-chain card
+    (src/components/language/hub/Hero.astro). The card's "Build" button opens gooey.ai/new/ with a WhatsApp-bot prompt
+    for that chain."""
     i = min(range(len(csv_rows)), key=lambda k: (-csv_rows[k][2], csv_rows[k][3]))
     model, speech, acc, time, sov = csv_rows[i]
     model = model.replace("GPT 5.6 Sol", "GPT-5.6 Sol")
     direct = speech == DIRECT_AUDIO
-    pairing = ", listening to the audio directly," if direct else f" language model paired with <strong>{speech}</strong> ASR"
-    lead = (f"Our latest {lang} Index eval conducted on <strong>{ordinal_date(page['snapshot'])}</strong> found that "
-            f"{'' if direct else 'the '}<strong>{model}</strong>{pairing} scored the <strong>highest Index</strong> "
-            "on answers to questions asked by native speakers.")
-
-    icon = lambda name, size: f'<img src="assets/kinyarwanda/{name}.svg" alt="" width="{size}" height="{size}" />'
-    logos = icon(logo24(model), 24)
+    logos = [logo24(model)]
     if not direct:
         stem = SPEECH_FILES[speech]
-        stem = f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem
-        logos += icon(stem, 24)
-    name = f"{model} (direct audio)" if direct else f"{model} + {speech}"
+        logos.append(f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem)
     eco = ecocost[i]
-    eco_metric = ""
+    co2e = None
     if "value" in eco:
-        lowest = eco["value"] <= min(e["value"] for e in ecocost if "value" in e)
-        eco_metric = (f'<div class="rec-metric">{icon("icon-leaf", 16)}<b>{eco["value"]:.1f} g</b><span>CO₂e</span>'
-                      f'<small class="good">per 1,000 questions{", lowest" if lowest else ""}</small></div>')
-    card = f"""<div class="rec-card">
-                <div class="rec-chain">
-                  <span class="rec-logos">{logos}</span>
-                  <div class="rec-name"><strong>{name}</strong><span>{"Most accurate · Sovereign" if sov else "Most accurate · Private API"}</span></div>
-                </div>
-                <div class="rec-metrics">
-                  <div class="rec-metric">{icon("icon-bullseye", 16)}<b>{round(acc * 100 + 1e-9)}</b><span>/ 100</span><small>{lang} Index</small></div>
-                  {eco_metric}
-                  <i class="rec-divider" aria-hidden="true"></i>
-                  <div class="rec-more">
-                    <span>{icon("icon-stopwatch", 14)}<b>{time:.1f} s</b> median reply</span>
-{"" if PRICING_COMING_SOON else f'                    <span>{icon("icon-dollar", 14)}<b>{money(pricing[i])} / 1,000</b> questions</span>' + chr(10)}                  </div>
-                </div>
-                <div class="top-actions">
-                  <a class="hero-btn primary" href="{new_url(lang, {"model": model, "speech": SPEECH_ALIASES.get(speech, speech)})}" data-cta="language-top-card" target="_blank" rel="noopener noreferrer">Build {lang} agent</a>
-                  <a class="hero-btn secondary" href="{page["hero"]["bulk_url"]}" data-cta="language-top-eval" target="_blank" rel="noopener noreferrer">View {lang} AI evaluation<img src="assets/kinyarwanda/icon-arrow-ur.svg" alt="" width="12" height="12" /></a>
-                </div>
-              </div>"""
-    return lead, card
+        co2e = {"grams": f"{eco['value']:.1f}", "lowest": eco["value"] <= min(e["value"] for e in ecocost if "value" in e)}
+    return {"date": ordinal_date(page["snapshot"]), "model": model, "speech": None if direct else speech,
+            "name": f"{model} (direct audio)" if direct else f"{model} + {speech}", "logos": logos, "sovereign": sov,
+            "score": round(acc * 100 + 1e-9), "co2e": co2e, "time": f"{time:.1f}",
+            "cost": None if PRICING_COMING_SOON else money(pricing[i]),
+            "buildUrl": new_url(page["lang"], {"model": model, "speech": SPEECH_ALIASES.get(speech, speech)}),
+            "evalUrl": page["hero"]["bulk_url"]}
 
 
 AUDIO_RE = re.compile(r"\.(wav|mp3|m4a|opus|ogg)(\?|$)", re.I)
@@ -356,29 +333,26 @@ def hero_question(page: dict) -> int:
     return json.loads((DATA / page["code"] / "samples.json").read_text())["samples"][0]["questionNumber"]
 
 
-def voice_note(page: dict) -> str:
-    """The hero voice note (language/_src/voice-note.frag), shared by the language and speech-to-text pages."""
-    html = (SRC / "voice-note.frag").read_text().rstrip("\n")
-    for key, value in {"lang": page["lang"], **{f"vn_{k}": v for k, v in hero_voice(page).items()}}.items():
-        html = html.replace("{{%s}}" % key, value)
-    return html
+# The voice note's waveform: bar heights in px; bars after the first WAVE_PLAYED are dimmed. VoiceNote.astro and the
+# model pages (build_model_pages.py) draw it from here.
+WAVE = [4, 8, 14, 10, 18, 12, 8, 16, 20, 14, 9, 6, 12, 18, 14, 8, 5, 10, 15, 9, 6, 4, 8, 12]
+WAVE_PLAYED = 9
 
 
-def hero_voice(page: dict) -> dict:
-    """The hero voice note plays a real question from the evaluation: the hero row (see hero_row) when its
-    recording is a direct audio file, otherwise the first sample card (whose audio is stored with the data)."""
-    d = DATA / page["code"]
-    esc = lambda t: t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+def voice_note(page: dict) -> dict:
+    """The hero voice note (src/components/language/VoiceNote.astro, on the language and speech-to-text pages). It plays
+    a real question from the evaluation: the hero row (see hero_row) when its recording is a direct audio file,
+    otherwise the first sample card (whose audio is stored with the data)."""
     _, row = hero_row(page)
     audio = row.get("input_audio", "")
     target = row.get("Prompt_Target") or row.get("Question_Target") or ""
     source = row.get("question") or row.get("Prompt_Source") or row.get("Question_Source") or ""
     if AUDIO_RE.search(audio) and target and source:
-        return {"audio": esc(audio), "text": esc(target.strip()), "sub": esc(source.strip()), "time": ""}
-    first = json.loads((d / "samples.json").read_text())["samples"][0]
+        return {"audio": audio, "text": target.strip(), "sub": source.strip(), "time": "", "wave": WAVE, "played": WAVE_PLAYED}
+    first = json.loads((DATA / page["code"] / "samples.json").read_text())["samples"][0]
     secs = round(first["audioDurationSeconds"])
-    return {"audio": esc(first["audioUrl"]), "text": esc(first["transcript"]), "sub": esc(first["questionEnglish"]),
-            "time": f"{secs // 60}:{secs % 60:02d}"}
+    return {"audio": first["audioUrl"], "text": first["transcript"], "sub": first["questionEnglish"],
+            "time": f"{secs // 60}:{secs % 60:02d}", "wave": WAVE, "played": WAVE_PLAYED}
 
 
 def hub_parts(slug: str) -> dict:
@@ -404,21 +378,12 @@ def hub_parts(slug: str) -> dict:
     }
 
     hero = page["hero"]
-    pin = '\n            <i class="map-pin" aria-hidden="true"></i>' if hero["map"].get("pin") else ""
-    map_img = f'<img src="assets/kinyarwanda/{hero["map"]["file"]}" alt="" width="273" height="252" />{pin}'
-    speech_key = "\n              ".join(
-        f'<span><img src="assets/kinyarwanda/{icon}.svg" alt="" width="16" height="16" />{name}</span>'
-        for name, icon in page["board"]["speech_key"]
-    )
     models_meta = json.loads((SRC / "models.json").read_text())
     ranked_models = []
     for row in sorted(csv_rows, key=lambda r: (-r[2], r[3])):
         name = row[0].replace("GPT 5.6 Sol", "GPT-5.6 Sol")
         if name not in ranked_models:
             ranked_models.append(name)
-    model_nav = ('<nav class="sr-only" aria-label="Results by model">' + " ".join(
-        f'<a href="../models/{models_meta[m]["slug"]}/{slug}/">{m} in {page["lang"]}</a>' for m in ranked_models) + "</nav>")
-    lead_html, rec_card = hero_top(page, csv_rows, pricing, ecocost)
     faq_context = page.get("faq", {})
     data_dir = DATA / page["code"]
     faq = faq_items(
@@ -429,25 +394,30 @@ def hub_parts(slug: str) -> dict:
     ) + [contact_faq(page["lang"]), new_language_faq(page["lang"])]
 
     slots = {
-        "lang": page["lang"], "flag": page["flag"], "endonym": page["endonym"], "country": page["country"],
-        "updated": page["updated"], "lead_html": lead_html, "rec_card": rec_card, "bulk_url": hero["bulk_url"],
-        "map_alt": hero["map"]["alt"], "map_img": map_img, "map_key": hero["map"]["file"].rsplit(".", 1)[0].removeprefix("map-"),
-        "voice_note": voice_note(page),
+        "lang": page["lang"], "updated": page["updated"],
         "n": str(n), "n_sov": str(n_sov), "n_priv": str(n - n_sov), "questions": str(page["questions"]),
-        "board_hint": page["board"]["hint"], "speech_key": speech_key,
+        "board_hint": page["board"]["hint"],
         "picks": pick_columns(page, csv_rows), "labs": lab_slides(page, csv_rows),
         "contact_url": CONTACT_URL, "partner_url": partner_url(page["lang"]),
         "eval_new_url": eval_new_url(page["lang"]),
         "new_language_url": NEW_LANGUAGE_URL,
         "scatter_aria": " " + page["scatter"]["aria"],
         "score_front": metrics["score"]["front"], "score_note": metrics["score"]["note"],
-        "model_nav": model_nav, "samples_intro": page["samples_intro"],
+        "samples_intro": page["samples_intro"],
         "slug": slug,
-        "speech_card": speech_card(slug, page["lang"]),
         "metric_charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
     }
     return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq),
-            "faq": faq_list(faq), "footer": language_list(page["lang"], lambda s: f"{s}/")}
+            "faq": faq_list(faq), "footer": language_list(page["lang"], lambda s: f"{s}/"),
+            "hero": {"endonym": page["endonym"], "country": page["country"], "flag": page["flag"],
+                     "map": {"file": hero["map"]["file"], "alt": hero["map"]["alt"], "pin": bool(hero["map"].get("pin")),
+                             "key": hero["map"]["file"].rsplit(".", 1)[0].removeprefix("map-")},
+                     "voice": voice_note(page), "top": hero_top(page, csv_rows, pricing, ecocost)},
+            # the speech-recognition key under the leaderboard: [name, icon]
+            "speechKey": page["board"]["speech_key"],
+            # the chains table's links to each model's page, best model first
+            "models": [{"name": m, "href": f"../models/{models_meta[m]['slug']}/{slug}/"} for m in ranked_models],
+            "more": {"speechToText": f"{slug}/speech-to-text/" if "stt" in page else None}}
 
 
 def faq_list(items: list[tuple[str, str]], open_first: int | None = None) -> list[dict]:
@@ -667,18 +637,6 @@ def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], c
              *seo.faq_page(path, faq)]
     return seo.head(path=path, title=title, description=description, og_title=title.removesuffix(seo.BRAND),
                     image=image, graph=graph)
-
-
-def speech_card(slug: str, lang: str) -> str:
-    """The "More for <language>" Speech to text card: a link once the language has a speech-to-text page."""
-    inner = ('<img class="more-art" src="assets/more/speech-to-text.png" alt="" width="800" height="600" loading="lazy" />\n'
-             '              <div class="more-body"><div class="more-h"><span class="more-title"><img src="assets/kinyarwanda/icon-microphone.svg" alt="" width="16" height="16" />Speech to text</span>{arrow}</div><p>{sub}</p></div>')
-    if "stt" in content(slug):
-        arrow = '<img src="assets/kinyarwanda/icon-arrow-right.svg" alt="" width="16" height="16" />'
-        return (f'<a class="more-card" href="{slug}/speech-to-text/" data-cta="language-more-stt">\n              '
-                + inner.format(arrow=arrow, sub=f"Transcribe {lang} audio") + "\n            </a>")
-    return ('<article class="more-card disabled">\n              ' + inner.format(arrow="", sub="Results coming soon")
-            + "\n            </article>")
 
 
 def slugs() -> list[str]:
@@ -1140,7 +1098,7 @@ def stt_parts(slug: str) -> dict:
 
     slots = {
         "slug": slug, "lang": lang, "lang_code": st.get("lang_code", ""),
-        "voice_note": voice_note(page), "heard_label": shown["label"], "heard_logo": shown["logo"],
+        "heard_label": shown["label"], "heard_logo": shown["logo"],
         "heard_text": esc(heard_by(hero_q, shown)),
         "copy_svg": COPY_SVG,
         "model_cards": "\n".join(cards),
@@ -1171,7 +1129,7 @@ def stt_parts(slug: str) -> dict:
     alt = (f"{title}: {len(recs)} recognizers compared on {page['questions']} spoken questions; the top chain, {name(top)}, "
            f"scored {top['score']} out of 100.")
     seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, faq, "Speech to text")
-    return {"slots": slots, "config": stt_config, "seo": seo_tags, "faq": faq_list(faq),
+    return {"slots": slots, "config": stt_config, "seo": seo_tags, "faq": faq_list(faq), "voice": voice_note(page),
             "footer": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None)}
 
 

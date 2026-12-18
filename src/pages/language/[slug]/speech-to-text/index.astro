@@ -6,6 +6,7 @@ import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import Faq from "../../../../components/language/Faq.astro";
 import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
+import VoiceNote from "../../../../components/language/VoiceNote.astro";
 
 interface Prepared {
   slug: string;
@@ -14,6 +15,7 @@ interface Prepared {
   slots: Record<string, string>;
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
+  voice: Omit<ComponentProps<typeof VoiceNote>, "lang">;
 }
 
 export function getStaticPaths() {
@@ -67,7 +69,7 @@ const config = `window.STT_PAGE = ${JSON.stringify(p.config)};`;
         </nav>
         <div class="st-hero">
           <div class="st-visual">
-            <Fragment set:html={s.voice_note} />
+            <VoiceNote lang={s.lang} {...p.voice} />
             <div class="st-heard">
               <span>
                 <img

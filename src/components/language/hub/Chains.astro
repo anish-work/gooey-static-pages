@@ -1,0 +1,77 @@
+---
+// "All <n> AI chains": the table's rows are drawn by language-page.js from the page config; the hidden nav links each
+// model's page (hub_parts() in scripts/build_language_pages.py lists them, best model first).
+interface Props {
+  lang: string;
+  n: string;
+  evalNewUrl: string;
+  models: { name: string; href: string }[];
+}
+const { lang, n, evalNewUrl, models } = Astro.props;
+---
+
+<section class="section" id="all-chains" aria-labelledby="chains-title">
+  <div class="container chains">
+    <div class="chains-head">
+      <div class="chains-title">
+        <h2 id="chains-title">All {n} AI chains</h2>
+        <a
+          class="hero-btn secondary"
+          href={evalNewUrl}
+          data-cta="language-build-eval"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Build your own eval
+          <img
+            src="assets/kinyarwanda/icon-arrow-ur.svg"
+            alt=""
+            width="12"
+            height="12"
+          />
+        </a>
+      </div>
+      <div class="sort">
+        <span>Sort by</span>
+        <div class="segment" role="group" aria-label="Sort chains">
+          <button class="active" type="button" data-sort="accuracy">
+            Index
+          </button>
+          <button type="button" data-sort="speed">
+            Speed
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="chain-table" role="table" aria-label={`All ${n} AI chains`}>
+      <div class="ct-row ct-head" role="row">
+        <span class="c-rank" role="columnheader">
+          #
+        </span>
+        <span class="c-chain">
+          <span class="c-model" role="columnheader">
+            Model
+          </span>
+          <span class="c-plus"></span>
+          <span class="c-speech" role="columnheader">
+            Speech recognition
+          </span>
+        </span>
+        <span class="c-score" role="columnheader">
+          Index
+        </span>
+        <span class="c-time" role="columnheader">
+          Response
+        </span>
+        <span class="c-run" role="columnheader">
+          Agent
+        </span>
+      </div>
+      <div id="chainRows" role="rowgroup"></div>
+    </div>
+    <nav class="sr-only" aria-label="Results by model">
+      <!-- prettier-ignore -->
+      {models.map((m, i) => <Fragment>{i > 0 && " "}<a href={m.href}>{m.name} in {lang}</a></Fragment>)}
+    </nav>
+  </div>
+</section>

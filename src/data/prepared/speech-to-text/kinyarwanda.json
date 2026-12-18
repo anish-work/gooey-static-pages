@@ -4,7 +4,6 @@
     "slug": "kinyarwanda",
     "lang": "Kinyarwanda",
     "lang_code": "rw",
-    "voice_note": "<div class=\"voice-note\" id=\"heroVoice\">\n              <div class=\"player\">\n                <button type=\"button\" class=\"play\" aria-label=\"Play the Kinyarwanda question\"><img class=\"vp-play\" src=\"assets/kinyarwanda/icon-play.svg\" alt=\"\" width=\"10\" height=\"10\" /><svg class=\"vp-pause\" width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" aria-hidden=\"true\"><rect x=\"1.5\" y=\"1\" width=\"2.5\" height=\"8\" rx=\"1\" /><rect x=\"6\" y=\"1\" width=\"2.5\" height=\"8\" rx=\"1\" /></svg></button>\n                <span class=\"wave\" aria-hidden=\"true\"><i style=\"height:4px\"></i><i style=\"height:8px\"></i><i style=\"height:14px\"></i><i style=\"height:10px\"></i><i style=\"height:18px\"></i><i style=\"height:12px\"></i><i style=\"height:8px\"></i><i style=\"height:16px\"></i><i style=\"height:20px\"></i><i class=\"dim\" style=\"height:14px\"></i><i class=\"dim\" style=\"height:9px\"></i><i class=\"dim\" style=\"height:6px\"></i><i class=\"dim\" style=\"height:12px\"></i><i class=\"dim\" style=\"height:18px\"></i><i class=\"dim\" style=\"height:14px\"></i><i class=\"dim\" style=\"height:8px\"></i><i class=\"dim\" style=\"height:5px\"></i><i class=\"dim\" style=\"height:10px\"></i><i class=\"dim\" style=\"height:15px\"></i><i class=\"dim\" style=\"height:9px\"></i><i class=\"dim\" style=\"height:6px\"></i><i class=\"dim\" style=\"height:4px\"></i><i class=\"dim\" style=\"height:8px\"></i><i class=\"dim\" style=\"height:12px\"></i></span>\n                <time></time>\n              </div>\n              <p class=\"vn-text\">Ni gute imiti igabanya ububabare (aspirine) igira uruhare mu kuvura kw’amaraso?</p>\n              <p class=\"vn-sub\">“How does aspirin affect the coagulation process?”</p>\n              <audio preload=\"metadata\" src=\"https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/a6ebafb8-db32-11f0-86f2-02420a0001e9/Health_Q18_RW_B09.wav.wav\"></audio>\n            </div>",
     "heard_label": "Omnilingual",
     "heard_logo": "logo-meta",
     "heard_text": "nigute imiti igabanya ububabare aspirine igira uruhare mu kuvura kw&#x27;amaraso",
@@ -386,6 +385,39 @@
       "open": true
     }
   ],
+  "voice": {
+    "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/a6ebafb8-db32-11f0-86f2-02420a0001e9/Health_Q18_RW_B09.wav.wav",
+    "text": "Ni gute imiti igabanya ububabare (aspirine) igira uruhare mu kuvura kw’amaraso?",
+    "sub": "How does aspirin affect the coagulation process?",
+    "time": "",
+    "wave": [
+      4,
+      8,
+      14,
+      10,
+      18,
+      12,
+      8,
+      16,
+      20,
+      14,
+      9,
+      6,
+      12,
+      18,
+      14,
+      8,
+      5,
+      10,
+      15,
+      9,
+      6,
+      4,
+      8,
+      12
+    ],
+    "played": 9
+  },
   "footer": {
     "languages": [
       {

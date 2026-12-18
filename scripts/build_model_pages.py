@@ -385,7 +385,9 @@ def render_model(model: str, lslug: str) -> str:
 
     # ---- hero
     voice = L["voice"]
-    wave = re.search(r'<span class="wave".*?</span>', (SRC / "voice-note.frag").read_text(), re.S).group(0)
+    dim = lambda i: ' class="dim"' if i >= b.WAVE_PLAYED else ""
+    wave = ('<span class="wave" aria-hidden="true">'
+            + "".join(f'<i{dim(i)} style="height:{h}px"></i>' for i, h in enumerate(b.WAVE)) + "</span>")
     stats = [
         (f"{lang} answer score" if False else "Answer score", str(c["score"]), f"#{rank} of {N} · out of 100"),
         ("Response time", f"{c['time']:.1f} s", f"{rank_phrase(t_rank, [round(t, 1) for t in times], round(c['time'], 1))} · median per answer"),

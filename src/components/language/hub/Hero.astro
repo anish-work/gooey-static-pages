@@ -1,0 +1,169 @@
+---
+// The language page's hero: country map, voice note, the hero sentence and the card for the chain with the highest
+// Index. Every value is computed by hub_parts() and hero_top() in scripts/build_language_pages.py.
+import VoiceNote from "../VoiceNote.astro";
+import type { ComponentProps } from "astro/types";
+
+interface Top {
+  date: string;
+  model: string;
+  speech: string | null;
+  name: string;
+  logos: string[];
+  sovereign: boolean;
+  score: number;
+  co2e: { grams: string; lowest: boolean } | null;
+  time: string;
+  cost: string | null;
+  buildUrl: string;
+  evalUrl: string;
+}
+interface Props {
+  lang: string;
+  updated: string;
+  contactUrl: string;
+  endonym: string;
+  country: string;
+  flag: string;
+  map: { file: string; alt: string; pin: boolean; key: string };
+  voice: Omit<ComponentProps<typeof VoiceNote>, "lang">;
+  top: Top;
+}
+const { lang, updated, contactUrl, endonym, country, flag, map, voice, top } =
+  Astro.props;
+const icon = (name: string) => `assets/kinyarwanda/${name}.svg`;
+---
+
+<section class="top-section" aria-labelledby="hero-title">
+  <div class="container top">
+    <div class="top-visual">
+      <div class={`top-art map-${map.key}`} role="img" aria-label={map.alt}>
+        <img
+          src={`assets/kinyarwanda/${map.file}`}
+          alt=""
+          width="273"
+          height="252"
+        />
+        {map.pin && <i class="map-pin" aria-hidden="true" />}
+      </div>
+      <VoiceNote lang={lang} {...voice} />
+    </div>
+    <div class="top-copy">
+      <div class="crumb-row">
+        <nav class="crumbs" aria-label="Breadcrumb">
+          <span>Language</span>
+          <img src={icon("chevron-right")} alt="" width="12" height="12" />
+          <strong>{lang}</strong>
+        </nav>
+        <span class="updated">
+          <img src={icon("icon-calendar")} alt="" width="16" height="16" />
+          Last updated <b>{updated}</b>
+        </span>
+      </div>
+      <div class="top-hero">
+        <p class="country-line">
+          <i class={`flag-${flag}`} aria-hidden="true"></i>
+          {endonym}
+          <span>·</span>
+          {country}
+          <span>·</span>Updated {updated}
+        </p>
+        <h1 id="hero-title">Best AI for {lang}</h1>
+        <!-- prettier-ignore -->
+        <p class="lead">
+          Our latest {lang} Index eval conducted on <strong>{top.date}</strong> found that {top.speech && "the "}<strong>{top.model}</strong>{top.speech ? <Fragment> language model paired with <strong>{top.speech}</strong> ASR</Fragment> : ", listening to the audio directly,"} scored the <strong>highest Index</strong> on answers to questions asked by native speakers.
+        </p>
+        <div class="rec-card">
+          <div class="rec-chain">
+            <span class="rec-logos">
+              {top.logos.map((logo) => (
+                <img src={icon(logo)} alt="" width="24" height="24" />
+              ))}
+            </span>
+            <div class="rec-name">
+              <strong>{top.name}</strong>
+              <span>
+                {top.sovereign
+                  ? "Most accurate · Sovereign"
+                  : "Most accurate · Private API"}
+              </span>
+            </div>
+          </div>
+          <div class="rec-metrics">
+            <div class="rec-metric">
+              <img src={icon("icon-bullseye")} alt="" width="16" height="16" />
+              <b>{top.score}</b>
+              <span>/ 100</span>
+              <small>{lang} Index</small>
+            </div>
+            {top.co2e && (
+              <div class="rec-metric">
+                <img src={icon("icon-leaf")} alt="" width="16" height="16" />
+                <b>{top.co2e.grams} g</b>
+                <span>CO₂e</span>
+                <small class="good">
+                  per 1,000 questions{top.co2e.lowest && ", lowest"}
+                </small>
+              </div>
+            )}
+            <i class="rec-divider" aria-hidden="true"></i>
+            <div class="rec-more">
+              <span>
+                <img
+                  src={icon("icon-stopwatch")}
+                  alt=""
+                  width="14"
+                  height="14"
+                />
+                <b>{top.time} s</b> median reply
+              </span>
+              {top.cost && (
+                <span>
+                  <img
+                    src={icon("icon-dollar")}
+                    alt=""
+                    width="14"
+                    height="14"
+                  />
+                  <b>{top.cost} / 1,000</b> questions
+                </span>
+              )}
+            </div>
+          </div>
+          <div class="top-actions">
+            <a
+              class="hero-btn primary"
+              href={top.buildUrl}
+              data-cta="language-top-card"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Build {lang} agent
+            </a>
+            <a
+              class="hero-btn secondary"
+              href={top.evalUrl}
+              data-cta="language-top-eval"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View {lang} AI evaluation
+              <img src={icon("icon-arrow-ur")} alt="" width="12" height="12" />
+            </a>
+          </div>
+        </div>
+        <p class="hero-help">
+          Deploying {lang} AI for your organisation?{" "}
+          <a
+            href={contactUrl}
+            data-cta="language-hero-contact"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Talk to us
+          </a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
