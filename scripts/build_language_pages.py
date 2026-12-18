@@ -844,21 +844,13 @@ def agent_slugs() -> list[str]:
     return [s for s in slugs() if "agent" in content(s)]
 
 
-COPY_SVG = ('<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" '
-            'stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/>'
-            '<path d="M10.5 3.5V3A1.5 1.5 0 0 0 9 1.5H3A1.5 1.5 0 0 0 1.5 3v6A1.5 1.5 0 0 0 3 10.5h.5"/></svg>')
-CHECK_12 = ('<svg viewBox="0 0 12 12" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.4" '
-            'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.5 6.5 2.2 2.2 4.8-5.4"/></svg>')
 # The step-1 illustration: language/assets/speech-to-text/step1.{webp,jpg,png}, 1024 x 768 (4:3, the Figma slot's shape).
 STT_ART = ("step1", "A hand holding a phone that turns a spoken voice note into text, outside a health clinic", (1024, 768))
 
 
-def stt_art() -> str:
+def stt_art() -> dict:
     stem, alt, size = STT_ART
-    for ext in ("webp", "jpg", "png"):
-        if (LANG / "assets" / "speech-to-text" / f"{stem}.{ext}").exists():
-            return f'<img class="ag-art" src="assets/speech-to-text/{stem}.{ext}" alt="{alt}" width="{size[0]}" height="{size[1]}" />'
-    return f'<div class="ag-art ag-art-placeholder" role="img" aria-label="{alt}">Illustration to come</div>'
+    return art_file("speech-to-text", stem, alt, size)
 
 
 def stt_art_file() -> str:
@@ -894,8 +886,6 @@ def stt_slugs() -> list[str]:
 def stt_parts(slug: str) -> dict:
     """/language/<slug>/speech-to-text. Wording comes from the content file's "stt" block; every score, time, average and
     link is computed from the language's evaluation data, so this page can't disagree with the language page."""
-    import html as _html
-    esc = lambda t: _html.escape(str(t), quote=True)
     page = content(slug)
     st = page["stt"]
     lang, bulk = page["lang"], eval_url(page)
@@ -926,14 +916,11 @@ def stt_parts(slug: str) -> dict:
         raise SystemExit(f"{slug} speech-to-text: no recognizer in the 'stt' block has an 'api' preset")
     separate = [r for r in recs if not r["direct"]]
 
-    index = lambda c: f'<strong>{c["score"]} / 100</strong> {lang} Index'
-
-    def card_text(r: dict) -> str:
+    def card_facts(r: dict) -> dict:
+        """What a recognizer's card says after its "about" (worded in speech-to-text/Models.astro)."""
         if r["direct"]:
-            b = r["best"]
-            return (f'{r["about"]} It listens to the question and answers in one step: {index(b)}, '
-                    f'{b["time"]:.1f} s median reply.')
-        parts = [r["about"]]
+            return {"score": r["best"]["score"], "time": f'{r["best"]["time"]:.1f}'}
+        faster = []
         for o in separate:
             if o is r:
                 continue
@@ -941,13 +928,10 @@ def stt_parts(slug: str) -> dict:
             mine = {c["model"]: c["time"] for c in r["chains"]}
             theirs = {c["model"]: c["time"] for c in o["chains"]}
             if shared and all(mine[m] < theirs[m] for m in shared):
-                parts.append(f'Faster than {o["label"]} with every language model we paired it with.')
+                faster.append(o["label"])
         if r is rec:
-            parts.append(f'Powers the top chain, {name(top)}: {index(top)}.')
-        else:
-            b = r["best"]
-            parts.append(f'Best paired with {b["model"]}: {index(b)}.')
-        return " ".join(parts)
+            return {"fasterThan": faster, "topChain": name(top), "score": top["score"]}
+        return {"fasterThan": faster, "pairedWith": r["best"]["model"], "score": r["best"]["score"]}
 
     # Hosting, worded as on the language page: a recognizer is sovereign-deployable when its speech step is
     # (direct audio: when the model is).
@@ -956,17 +940,14 @@ def stt_parts(slug: str) -> dict:
     hosting = lambda r: ("Sovereign" if (r["best"]["model"] in sov_models if r["direct"] else r["speech"] in sov_speech)
                          else "Private API")
 
-    def logo(stem: str, size: int) -> str:
-        big = f"{stem}-24"
-        use = big if size == 24 and (LANG / "assets" / "kinyarwanda" / f"{big}.svg").exists() else stem
-        return f'<img src="assets/kinyarwanda/{use}.svg" alt="" width="{size}" height="{size}" />'
+    def logo24_of(stem: str) -> str:
+        return f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem
 
     cards = []
     for r in recs:
         kind = "Recommended" if r is rec else DIRECT_AUDIO if r["direct"] else r.get("tag", "")
-        tag = (CHECK_12 if r is rec else "") + " · ".join(x for x in (kind, hosting(r)) if x)
-        cards.append(f'            <article class="st-card{" rec" if r is rec else ""}"><span class="st-tag">{tag}</span>'
-                     f'<h3>{logo(r["logo"], 24)}{r["label"]}</h3><p>{card_text(r)}</p></article>')
+        cards.append({"recommended": r is rec, "tag": " · ".join(x for x in (kind, hosting(r)) if x),
+                      "logo": logo24_of(r["logo"]), "label": r["label"], "about": r["about"], **card_facts(r)})
 
     samples = json.loads((DATA / page["code"] / "samples.json").read_text())
     sample = samples["samples"][0]
@@ -1053,29 +1034,14 @@ def stt_parts(slug: str) -> dict:
     if index_q in hub_faq:
         faq.append((index_q, hub_faq[index_q]))
 
-    if rec["direct"]:
-        found = f"<strong>{rec['label']}</strong>, listening to the audio directly,"
-    else:
-        found = f"<strong>{rec['label']}</strong> ASR, paired with the <strong>{top['model']}</strong> language model,"
-    lead_html = (f"Turn spoken {lang} into text. Our latest {lang} Index eval conducted on "
-                 f"<strong>{ordinal_date(page['snapshot'])}</strong> found that {found} scored the "
-                 f"<strong>highest Index</strong> on answers to questions asked by native speakers.")
-
-    slots = {
-        "slug": slug, "lang": lang, "lang_code": st.get("lang_code", ""),
-        "heard_label": shown["label"], "heard_logo": shown["logo"],
-        "heard_text": esc(heard_by(hero_q, shown)),
-        "copy_svg": COPY_SVG,
-        "model_cards": "\n".join(cards),
-        "art_step1": stt_art(), "rec_label": api["label"], "rec_logo": api["logo"],
-        "sample_english": esc(sample["questionEnglish"]),
-        "sample_transcript": esc(sample["transcript"]), "sample_answer": esc(sample["answer"]),
-        "sample_speech": sample_speech, "sample_model": sample_model,
-        "api_curl": esc(curl), "api_prompt": prompt,  # api_prompt is an attribute: Astro escapes it
-        "lead_html": lead_html,
-        "cta_text": f"Start from {name(top)}, the chain with the highest {lang} Index.",
-        "build_url": new_url(lang, top), "voice_build_url": new_url(lang, top, "voice agent"),
-    }
+    hero = {"voice": voice_note(page),
+             "heard": {"label": shown["label"], "logo": shown["logo"], "text": heard_by(hero_q, shown)},
+             "lead": {"date": ordinal_date(page["snapshot"]), "recognizer": rec["label"],
+                      "model": None if rec["direct"] else top["model"]}}
+    steps = {"art": stt_art(), "recognizer": {"label": api["label"], "logo": api["logo"]},
+             "buildUrl": new_url(lang, top),
+             "sample": {"speech": sample_speech, "model": sample_model, "transcript": sample["transcript"],
+                        "english": sample["questionEnglish"], "answer": sample["answer"]}}
     labels = f"{', '.join(r['label'] for r in recs[:-1])} and {recs[-1]['label']}"
     q, best = page["questions"], f"Best result: {top['score']}/100 with {rec['label']}."
     descriptions = [f"Turn spoken {lang} into text. {labels} compared on {q} real spoken questions; {name(top)} scored {top['score']}/100.",
@@ -1094,7 +1060,9 @@ def stt_parts(slug: str) -> dict:
     alt = (f"{title}: {len(recs)} recognizers compared on {page['questions']} spoken questions; the top chain, {name(top)}, "
            f"scored {top['score']} out of 100.")
     seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, faq, "Speech to text")
-    return {"slots": slots, "config": stt_config, "seo": seo_tags, "faq": faq_list(faq), "voice": voice_note(page),
+    return {"lang": lang, "langCode": st.get("lang_code", ""), "seo": seo_tags, "config": stt_config, "hero": hero,
+            "models": cards, "steps": steps, "api": {"recognizer": api["label"], "prompt": prompt, "curl": curl},
+            "faq": faq_list(faq), "cta": {"chain": name(top), "buildUrl": new_url(lang, top, "voice agent")},
             "footer": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None)}
 
 

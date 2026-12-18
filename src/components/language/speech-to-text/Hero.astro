@@ -1,0 +1,62 @@
+---
+// The speech-to-text page's hero: the voice note with what the recognizer heard, and the hero sentence about the
+// recognizer in the chain with the highest Index (stt_parts() in scripts/build_language_pages.py).
+import type { ComponentProps } from "astro/types";
+import VoiceNote from "../VoiceNote.astro";
+
+interface Props {
+  slug: string;
+  lang: string;
+  langCode: string;
+  voice: Omit<ComponentProps<typeof VoiceNote>, "lang">;
+  heard: { label: string; logo: string; text: string };
+  lead: { date: string; recognizer: string; model: string | null };
+}
+const { slug, lang, langCode, voice, heard, lead } = Astro.props;
+---
+
+<section class="st-top" aria-labelledby="st-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <span>Language</span>
+      <img
+        src="assets/kinyarwanda/chevron-right.svg"
+        alt=""
+        width="12"
+        height="12"
+      />
+      <a href={`${slug}/`}>{lang}</a>
+      <img
+        src="assets/kinyarwanda/chevron-right.svg"
+        alt=""
+        width="12"
+        height="12"
+      />
+      <strong>Speech to text</strong>
+    </nav>
+    <div class="st-hero">
+      <div class="st-visual">
+        <VoiceNote lang={lang} {...voice} />
+        <div class="st-heard">
+          <span>
+            <img
+              src={`assets/kinyarwanda/${heard.logo}.svg`}
+              alt=""
+              width="16"
+              height="16"
+            />
+            Transcript · {heard.label}
+          </span>
+          <p lang={langCode}>{heard.text}</p>
+        </div>
+      </div>
+      <div class="st-copy">
+        <h1 id="st-title">{lang} speech to text</h1>
+        <!-- prettier-ignore -->
+        <p class="lead">
+          Turn spoken {lang} into text. Our latest {lang} Index eval conducted on <strong>{lead.date}</strong> found that <strong>{lead.recognizer}</strong>{lead.model ? <Fragment> ASR, paired with the <strong>{lead.model}</strong> language model,</Fragment> : ", listening to the audio directly,"} scored the <strong>highest Index</strong> on answers to questions asked by native speakers.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

@@ -5,17 +5,27 @@
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import Faq from "../../../../components/language/Faq.astro";
+import Api from "../../../../components/language/speech-to-text/Api.astro";
+import Cta from "../../../../components/language/speech-to-text/Cta.astro";
+import Hero from "../../../../components/language/speech-to-text/Hero.astro";
+import Models from "../../../../components/language/speech-to-text/Models.astro";
+import Samples from "../../../../components/language/speech-to-text/Samples.astro";
+import Steps from "../../../../components/language/speech-to-text/Steps.astro";
 import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
-import VoiceNote from "../../../../components/language/VoiceNote.astro";
 
 interface Prepared {
   slug: string;
+  lang: string;
+  langCode: string;
   seo: string;
   config: unknown;
-  slots: Record<string, string>;
+  hero: Omit<ComponentProps<typeof Hero>, "slug" | "lang" | "langCode">;
+  models: ComponentProps<typeof Models>["cards"];
+  steps: Omit<ComponentProps<typeof Steps>, "slug" | "lang" | "langCode">;
+  api: Omit<ComponentProps<typeof Api>, "lang">;
+  cta: Omit<ComponentProps<typeof Cta>, "lang">;
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
-  voice: Omit<ComponentProps<typeof VoiceNote>, "lang">;
 }
 
 export function getStaticPaths() {
@@ -30,7 +40,6 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props as { p: Prepared };
-const s = p.slots;
 const config = `window.STT_PAGE = ${JSON.stringify(p.config)};`;
 ---
 
@@ -46,279 +55,19 @@ const config = `window.STT_PAGE = ${JSON.stringify(p.config)};`;
     Skip to main content
   </a>
   <main id="main" class="agent stt">
-    <section class="st-top" aria-labelledby="st-title">
-      <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb">
-          <span>Language</span>
-          <img
-            src="assets/kinyarwanda/chevron-right.svg"
-            alt=""
-            width="12"
-            height="12"
-          />
-          <a href={`${s.slug}/`}>
-            <Fragment set:html={s.lang} />
-          </a>
-          <img
-            src="assets/kinyarwanda/chevron-right.svg"
-            alt=""
-            width="12"
-            height="12"
-          />
-          <strong>Speech to text</strong>
-        </nav>
-        <div class="st-hero">
-          <div class="st-visual">
-            <VoiceNote lang={s.lang} {...p.voice} />
-            <div class="st-heard">
-              <span>
-                <img
-                  src={`assets/kinyarwanda/${s.heard_logo}.svg`}
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-                Transcript · <Fragment set:html={s.heard_label} />
-              </span>
-              <p lang={s.lang_code}>
-                <Fragment set:html={s.heard_text} />
-              </p>
-            </div>
-          </div>
-          <div class="st-copy">
-            <h1 id="st-title">
-              <Fragment set:html={s.lang} /> speech to text
-            </h1>
-            <p class="lead">
-              <Fragment set:html={s.lead_html} />
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <Hero slug={p.slug} lang={p.lang} langCode={p.langCode} {...p.hero} />
 
-    <section class="st-samples" aria-labelledby="samples-title">
-      <div class="container samples">
-        <h2 id="samples-title">
-          Try <Fragment set:html={s.lang} /> speech to text
-        </h2>
-        <div class="sp" id="sttPlayer"></div>
-      </div>
-    </section>
+    <Samples lang={p.lang} />
 
-    <section class="st-models" aria-labelledby="models-title">
-      <div class="container">
-        <div class="st-models-head">
-          <h2 id="models-title">
-            Which model works best for <Fragment set:html={s.lang} />?
-          </h2>
-          <a href={`${s.slug}/#leaderboard`}>
-            See the full <Fragment set:html={s.lang} /> leaderboard
-          </a>
-        </div>
-        <div class="st-cards">
-          <Fragment set:html={s.model_cards} />
-        </div>
-      </div>
-    </section>
+    <Models slug={p.slug} lang={p.lang} cards={p.models} />
 
-    <section class="ag-steps st-steps" aria-labelledby="steps-title">
-      <div class="container">
-        <div class="st-steps-head">
-          <h2 id="steps-title">
-            How <Fragment set:html={s.lang} /> speech to text works in Gooey
-          </h2>
-        </div>
+    <Steps slug={p.slug} lang={p.lang} langCode={p.langCode} {...p.steps} />
 
-        <div class="ag-step">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 1</span>
-            <h3>
-              Your users speak, in <Fragment set:html={s.lang} />
-            </h3>
-            <p>
-              They send a voice note on WhatsApp or tap the mic on the web. No
-              typing and no app to install.
-            </p>
-          </div>
-          <div class="ag-visual ag-panel">
-            <Fragment set:html={s.art_step1} />
-          </div>
-        </div>
-
-        <div class="ag-step flip">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 2</span>
-            <h3>Choose the speech recognizer</h3>
-            <p>
-              In the agent’s settings, turn on Speech recognition, choose{" "}
-              <Fragment set:html={s.rec_label} /> as the provider and{" "}
-              <Fragment set:html={s.lang} /> as the spoken language. Add a short
-              prompt with local names or terms if you need one.
-            </p>
-          </div>
-          <div class="ag-visual ag-panel">
-            <div class="ag-card st-settings" aria-hidden="true">
-              <h4>
-                <img
-                  src="assets/kinyarwanda/icon-microphone.svg"
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-                Speech recognition
-              </h4>
-              <div class="st-set">
-                <span>Provider</span>
-                <div class="st-fake-select">
-                  <img
-                    src={`assets/kinyarwanda/${s.rec_logo}.svg`}
-                    alt=""
-                    width="16"
-                    height="16"
-                  />
-                  <Fragment set:html={s.rec_label} />
-                  <img
-                    class="st-caret"
-                    src="assets/kinyarwanda/icon-chevron-down.svg"
-                    alt=""
-                    width="16"
-                    height="16"
-                  />
-                </div>
-              </div>
-              <div class="st-set">
-                <span>Spoken language</span>
-                <div class="st-fake-select">
-                  <Fragment set:html={s.lang} />
-                  <img
-                    class="st-caret"
-                    src="assets/kinyarwanda/icon-chevron-down.svg"
-                    alt=""
-                    width="16"
-                    height="16"
-                  />
-                </div>
-              </div>
-              <div class="st-set">
-                <span>Prompt (optional)</span>
-                <div class="st-fake-input">Local names and terms to expect</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="ag-step st-step3">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 3</span>
-            <h3>Use the text in an agent</h3>
-            <p>
-              The transcript goes straight to the language model, which answers.
-              Test it side by side with your instructions, then{" "}
-              <a href={`${s.slug}/ai-agent/`}>
-                publish to WhatsApp, a phone line or the web
-              </a>
-              .
-            </p>
-            <div class="ag-cta">
-              <a
-                class="hero-btn primary"
-                href={s.build_url}
-                data-cta="stt-step3"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Build <Fragment set:html={s.lang} /> agent
-              </a>
-            </div>
-          </div>
-          <div class="ag-visual ag-panel">
-            <div class="ag-card st-convo">
-              <div class="st-convo-voice" id="stConvoVoice"></div>
-              <div class="st-bubble">
-                <span>
-                  Question, as transcribed by{" "}
-                  <Fragment set:html={s.sample_speech} />
-                </span>
-                <p lang={s.lang_code}>
-                  <Fragment set:html={s.sample_transcript} />
-                </p>
-                <p class="st-en">
-                  “<Fragment set:html={s.sample_english} />”
-                </p>
-              </div>
-              <div class="st-bubble st-answer">
-                <span>
-                  <Fragment set:html={`${s.sample_model}’s answer`} />
-                </span>
-                <p>
-                  <Fragment set:html={s.sample_answer} />
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="st-api" aria-labelledby="api-title">
-      <div class="container">
-        <div class="st-api-box">
-          <div class="st-api-copy">
-            <h2 id="api-title">Use it through the API</h2>
-            <p>
-              One call, preset to <Fragment set:html={s.rec_label} /> ASR and{" "}
-              <Fragment set:html={s.lang} />.
-            </p>
-            <div class="st-buttons">
-              <a
-                class="hero-btn st-light"
-                href="https://gooey.ai/account/api-keys/"
-                data-cta="stt-api-key"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Get API key
-              </a>
-              <button
-                class="hero-btn st-ghost"
-                type="button"
-                id="stCopy"
-                data-copy={s.api_prompt}
-              >
-                <Fragment set:html={s.copy_svg} />
-                <span>Copy for coding agent</span>
-              </button>
-            </div>
-          </div>
-          <pre class="st-code"><code><Fragment set:html={s.api_curl} /></code></pre>
-        </div>
-      </div>
-    </section>
+    <Api lang={p.lang} {...p.api} />
 
     <Faq class="section" items={p.faq} />
 
-    <section class="st-cta" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="st-cta-box">
-          <h2 id="cta-title">
-            Build a <Fragment set:html={s.lang} /> voice agent
-          </h2>
-          <p>
-            <Fragment set:html={s.cta_text} />
-          </p>
-          <a
-            class="hero-btn primary"
-            href={s.voice_build_url}
-            data-cta="stt-footer"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Start building
-          </a>
-        </div>
-      </div>
-    </section>
+    <Cta lang={p.lang} {...p.cta} />
   </main>
   <LanguageFooter
     slot="footer"

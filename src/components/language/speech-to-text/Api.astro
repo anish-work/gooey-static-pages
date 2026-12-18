@@ -1,0 +1,57 @@
+---
+// "Use it through the API": a curl call preset to the recognizer, and the same as a prompt for a coding agent
+// (stt_parts() in scripts/build_language_pages.py writes both).
+interface Props {
+  lang: string;
+  recognizer: string;
+  prompt: string;
+  curl: string;
+}
+const { lang, recognizer, prompt, curl } = Astro.props;
+---
+
+<section class="st-api" aria-labelledby="api-title">
+  <div class="container">
+    <div class="st-api-box">
+      <div class="st-api-copy">
+        <h2 id="api-title">Use it through the API</h2>
+        <p>
+          One call, preset to {recognizer} ASR and {lang}.
+        </p>
+        <div class="st-buttons">
+          <a
+            class="hero-btn st-light"
+            href="https://gooey.ai/account/api-keys/"
+            data-cta="stt-api-key"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Get API key
+          </a>
+          <button
+            class="hero-btn st-ghost"
+            type="button"
+            id="stCopy"
+            data-copy={prompt}
+          >
+            <svg
+              viewBox="0 0 16 16"
+              width="16"
+              height="16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.4"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="5.5" y="5.5" width="8" height="8" rx="1.5" />
+              <path d="M10.5 3.5V3A1.5 1.5 0 0 0 9 1.5H3A1.5 1.5 0 0 0 1.5 3v6A1.5 1.5 0 0 0 3 10.5h.5" />
+            </svg>
+            <span>Copy for coding agent</span>
+          </button>
+        </div>
+      </div>
+      <pre class="st-code"><code>{curl}</code></pre>
+    </div>
+  </div>
+</section>

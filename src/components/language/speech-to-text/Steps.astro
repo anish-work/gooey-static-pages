@@ -1,0 +1,146 @@
+---
+// "How <language> speech to text works in Gooey": the three steps, with the recognizer the API section presets and a
+// sample question, its transcript and the answer it got.
+import type { ComponentProps } from "astro/types";
+import Art from "../Art.astro";
+
+interface Props {
+  slug: string;
+  lang: string;
+  langCode: string;
+  art: ComponentProps<typeof Art>;
+  recognizer: { label: string; logo: string };
+  buildUrl: string;
+  sample: {
+    speech: string;
+    model: string;
+    transcript: string;
+    english: string;
+    answer: string;
+  };
+}
+const { slug, lang, langCode, art, recognizer, buildUrl, sample } = Astro.props;
+---
+
+<section class="ag-steps st-steps" aria-labelledby="steps-title">
+  <div class="container">
+    <div class="st-steps-head">
+      <h2 id="steps-title">How {lang} speech to text works in Gooey</h2>
+    </div>
+
+    <div class="ag-step">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 1</span>
+        <h3>Your users speak, in {lang}</h3>
+        <p>
+          They send a voice note on WhatsApp or tap the mic on the web. No
+          typing and no app to install.
+        </p>
+      </div>
+      <div class="ag-visual ag-panel">
+        <Art {...art} />
+      </div>
+    </div>
+
+    <div class="ag-step flip">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 2</span>
+        <h3>Choose the speech recognizer</h3>
+        <p>
+          In the agent’s settings, turn on Speech recognition, choose{" "}
+          {recognizer.label} as the provider and {lang} as the spoken language.
+          Add a short prompt with local names or terms if you need one.
+        </p>
+      </div>
+      <div class="ag-visual ag-panel">
+        <div class="ag-card st-settings" aria-hidden="true">
+          <h4>
+            <img
+              src="assets/kinyarwanda/icon-microphone.svg"
+              alt=""
+              width="16"
+              height="16"
+            />
+            Speech recognition
+          </h4>
+          <div class="st-set">
+            <span>Provider</span>
+            <div class="st-fake-select">
+              <img
+                src={`assets/kinyarwanda/${recognizer.logo}.svg`}
+                alt=""
+                width="16"
+                height="16"
+              />
+              {recognizer.label}
+              <img
+                class="st-caret"
+                src="assets/kinyarwanda/icon-chevron-down.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </div>
+          </div>
+          <div class="st-set">
+            <span>Spoken language</span>
+            <div class="st-fake-select">
+              {lang}
+              <img
+                class="st-caret"
+                src="assets/kinyarwanda/icon-chevron-down.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+            </div>
+          </div>
+          <div class="st-set">
+            <span>Prompt (optional)</span>
+            <div class="st-fake-input">Local names and terms to expect</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ag-step st-step3">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 3</span>
+        <h3>Use the text in an agent</h3>
+        <p>
+          The transcript goes straight to the language model, which answers.
+          Test it side by side with your instructions, then{" "}
+          <a href={`${slug}/ai-agent/`}>
+            publish to WhatsApp, a phone line or the web
+          </a>
+          .
+        </p>
+        <div class="ag-cta">
+          <a
+            class="hero-btn primary"
+            href={buildUrl}
+            data-cta="stt-step3"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Build {lang} agent
+          </a>
+        </div>
+      </div>
+      <div class="ag-visual ag-panel">
+        <div class="ag-card st-convo">
+          <div class="st-convo-voice" id="stConvoVoice"></div>
+          <div class="st-bubble">
+            <span>Question, as transcribed by {sample.speech}</span>
+            <p lang={langCode}>{sample.transcript}</p>
+            <p class="st-en">“{sample.english}”</p>
+          </div>
+          <div class="st-bubble st-answer">
+            <span>{sample.model}’s answer</span>
+            <p>{sample.answer}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
