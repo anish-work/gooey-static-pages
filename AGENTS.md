@@ -160,13 +160,14 @@ twenty of them stay identical. Each language is **one content file** plus its da
 - A language that arrives from `master` in the old layout (`language/_src/<slug>/` with `page.json`, `.frag` files
   and so on) is converted with `python3 scripts/convert_language.py <slug>`.
 
-Each language also has an `ai-agent` page (`language/<slug>/ai-agent/`), generated from
-`language/_src/agent.tmpl`, the content file's `agent` block and the shared
+Each language also has an `ai-agent` page (`language/<slug>/ai-agent/`), an Astro page
+(`src/pages/language/[slug]/ai-agent/index.astro`) filled from the content file's `agent` block (through
+`agent_parts` and `prepare_pages.py`, like the language page) and the shared
 `language/assets/language-agent.{css,js}`. Its illustrations are `language/assets/ai-agent/hero.*` and
 `channel.*` (webp, jpg or png); a labelled placeholder shows until they exist.
 
-A language can also have a `speech-to-text` page (`language/<slug>/speech-to-text/`), generated from
-`language/_src/stt.tmpl`, the content file's `stt` block (which recognizers to show, the chain whose runs supply
+A language can also have a `speech-to-text` page (`language/<slug>/speech-to-text/`), an Astro page
+(`src/pages/language/[slug]/speech-to-text/index.astro`) filled from the content file's `stt` block (which recognizers to show, the chain whose runs supply
 each one's transcripts, the API preset, and wording) and the shared `language/assets/language-stt.{css,js}`. Card
 text, averages and FAQ numbers are computed from the language's data. Its hero reuses the language page's voice
 note (`language/_src/voice-note.frag`, played by `initVoiceNote` in `language/assets/language-samples.js`), and its
@@ -205,8 +206,8 @@ page and every model page; speech-to-text page to its language page and agent pa
 After any of those change:
 
 ```bash
-python3 scripts/build_language_pages.py     # rewrite the ai-agent, speech-to-text and model pages
-python3 scripts/prepare_pages.py            # rewrite the language pages' prepared JSON
+python3 scripts/build_language_pages.py     # rewrite the model pages
+python3 scripts/prepare_pages.py            # rewrite the language, ai-agent and speech-to-text pages' prepared JSON
 python3 scripts/build_og_images.py          # render any share image whose card changed
 python3 scripts/check_language_pages.py     # fail if a page is stale or off-template
 npm run build
@@ -233,8 +234,7 @@ To add a language:
    `hero.bulk_url`, then run `python3 scripts/fetch_language_workflows.py <slug>`.
 3. Run the commands above (`build_language_pages.py`, `prepare_pages.py`, `build_og_images.py`, `npm run build`) and
    commit what they write.
-4. Register its ai-agent page (and its speech-to-text page, if it has an `stt` block) in `PAGES` in
-   `scripts/site_header.py`, and add the language's name to `language/_src/languages.json` if it isn't there.
+4. Add the language's name to `language/_src/languages.json` if it isn't there (the footer's language list).
 
 ## 6. Every page's title, description and share image come from one place
 
