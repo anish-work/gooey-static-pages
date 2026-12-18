@@ -4,14 +4,20 @@
 // computes the other generated pages. Text slots are inserted as the Python template inserted them (set:html).
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import Cost from "../../../../components/language/ai-agent/Cost.astro";
+import Hero from "../../../../components/language/ai-agent/Hero.astro";
+import Steps from "../../../../components/language/ai-agent/Steps.astro";
 import Faq from "../../../../components/language/Faq.astro";
 import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
 
 interface Prepared {
   slug: string;
+  lang: string;
   seo: string;
   config: unknown;
-  slots: Record<string, string>;
+  hero: Omit<ComponentProps<typeof Hero>, "slug" | "lang">;
+  steps: Omit<ComponentProps<typeof Steps>, "lang">;
+  cost: ComponentProps<typeof Cost>;
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
 }
@@ -28,7 +34,6 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props as { p: Prepared };
-const s = p.slots;
 const config = `window.AGENT_PAGE = ${JSON.stringify(p.config)};`;
 ---
 
@@ -39,234 +44,11 @@ const config = `window.AGENT_PAGE = ${JSON.stringify(p.config)};`;
     Skip to main content
   </a>
   <main id="main" class="agent">
-    <section class="ag-hero" aria-labelledby="ag-title">
-      <div class="container">
-        <nav class="crumbs" aria-label="Breadcrumb">
-          <span>Language</span>
-          <img
-            src="assets/kinyarwanda/chevron-right.svg"
-            alt=""
-            width="12"
-            height="12"
-          />
-          <a href={`${s.slug}/`}>
-            <Fragment set:html={s.lang} />
-          </a>
-          <img
-            src="assets/kinyarwanda/chevron-right.svg"
-            alt=""
-            width="12"
-            height="12"
-          />
-          <strong>AI agent</strong>
-        </nav>
-        <div class="ag-hero-copy">
-          <h1 id="ag-title">
-            Build a <Fragment set:html={s.lang} /> AI agent
-          </h1>
-          <p class="ag-lead">
-            Launch a WhatsApp bot, phone line or web agent that listens and
-            answers in <Fragment set:html={s.lang} />, using the chain that
-            scored best in our tests. Free to start.
-          </p>
-          <div class="ag-cta">
-            <a
-              class="hero-btn primary"
-              href={s.build_url}
-              data-cta="ai-agent-hero"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Start building
-            </a>
-          </div>
-        </div>
-        <div class="ag-panel">
-          <Fragment set:html={s.art_hero} />
-        </div>
-      </div>
-    </section>
+    <Hero slug={p.slug} lang={p.lang} {...p.hero} />
 
-    <section class="ag-steps" aria-labelledby="steps-title">
-      <div class="container">
-        <h2 id="steps-title">
-          Three steps to a <Fragment set:html={s.lang} /> agent
-        </h2>
+    <Steps lang={p.lang} {...p.steps} />
 
-        <div class="ag-step">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 1</span>
-            <h3>Choose the AI chain</h3>
-            <p>
-              The model picker shows score, hosting region, eco cost and price
-              for every model, so the trade-offs are side by side. For{" "}
-              <Fragment set:html={s.lang} />, start with one of these:
-            </p>
-            <ul class="ag-chains">
-              <Fragment set:html={s.chain_rows} />
-            </ul>
-          </div>
-          <div class="ag-visual ag-panel">
-            <div class="ag-card ag-picker">
-              <h4>Choose a model</h4>
-              <label class="ag-search">
-                <svg
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  aria-hidden="true"
-                >
-                  <circle cx="7" cy="7" r="4.5" />
-                  <path d="m10.5 10.5 3 3" />
-                </svg>
-                <input
-                  id="agSearch"
-                  type="search"
-                  placeholder="Search models"
-                  aria-label="Search models"
-                  autocomplete="off"
-                />
-              </label>
-              <ul class="ag-models">
-                <Fragment set:html={s.model_rows} />
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <div class="ag-step flip">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 2</span>
-            <h3>Add what it should know</h3>
-            <p>
-              Add the PDFs, docs, FAQs or videos your agent should answer from.{" "}
-              <Fragment set:html={s.lang} /> and English sources both work.
-            </p>
-          </div>
-          <div class="ag-visual ag-panel">
-            <div class="ag-card ag-knowledge">
-              <div class="ag-knowledge-head">
-                <h4>Knowledge</h4>
-                <button class="ag-add" type="button">
-                  Add
-                </button>
-              </div>
-              <ul class="ag-files">
-                <Fragment set:html={s.file_rows} />
-              </ul>
-              <div class="ag-drop">Drop files here, or paste a link</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="ag-step">
-          <div class="ag-step-text">
-            <span class="ag-step-n">Step 3</span>
-            <h3>Go live where your users are</h3>
-            <p>Test it, then publish to the channel your users already use.</p>
-            <div class="ag-channels" role="group" aria-label="Channel">
-              <button type="button" data-channel="whatsapp" aria-pressed="true">
-                WhatsApp
-              </button>
-              <button type="button" data-channel="phone" aria-pressed="false">
-                Phone line
-              </button>
-              <button type="button" data-channel="web" aria-pressed="false">
-                Web
-              </button>
-            </div>
-            <p class="ag-note" id="agChannelText">
-              <Fragment set:html={s.channel_whatsapp} />
-            </p>
-          </div>
-          <div class="ag-visual ag-panel">
-            <Fragment set:html={s.art_channel} />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ag-cost" aria-labelledby="cost-title">
-      <div class="container ag-cost-row">
-        <div class="ag-cost-text">
-          <h2 id="cost-title">Know what every run costs</h2>
-          <p>
-            Each run shows its price and its carbon, water and energy footprint,
-            with the grid it ran on. Slide to see the cost at 1,000 or 100,000
-            conversations.
-          </p>
-          <div class="ag-chain-box">
-            <div>
-              <small>Your chain, per 1,000 conversations (observed)</small>
-              <span class="who">
-                <img
-                  src={`assets/kinyarwanda/${s.top_logo}.svg`}
-                  alt=""
-                  width="16"
-                  height="16"
-                />
-                <Fragment set:html={s.top_label} />
-              </span>
-            </div>
-            <div class="price">
-              <b>
-                About <Fragment set:html={s.top_cost} />
-              </b>
-              <small>
-                <Fragment set:html={s.top_co2e_line} />
-              </small>
-            </div>
-          </div>
-        </div>
-        <div class="ag-calc-panel ag-panel">
-          <div class="ag-card ag-calc">
-            <h4>Run cost and environmental impact</h4>
-            <div class="ag-calc-row">
-              <span>Conversations</span>
-              <b id="agConv">1,000</b>
-            </div>
-            <input
-              class="ag-range"
-              id="agRange"
-              type="range"
-              min="0"
-              max="100"
-              step="0.1"
-              value="26"
-              aria-label="Conversations"
-            />
-            <div class="ag-tiles">
-              <div class="ag-tile">
-                <span>Cost</span>
-                <b id="agCost">
-                  <Fragment set:html={s.top_cost} />
-                </b>
-              </div>
-              <div class="ag-tile">
-                <span>CO2e</span>
-                <b id="agCo2">
-                  <Fragment set:html={s.top_co2e} />
-                </b>
-              </div>
-              <div class="ag-tile">
-                <span>Water</span>
-                <b id="agWater">
-                  <Fragment set:html={s.top_water} />
-                </b>
-              </div>
-              <div class="ag-tile">
-                <span>Energy</span>
-                <b id="agEnergy">
-                  <Fragment set:html={s.top_energy} />
-                </b>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
+    <Cost {...p.cost} />
 
     <Faq class="ag-faq" items={p.faq} />
   </main>

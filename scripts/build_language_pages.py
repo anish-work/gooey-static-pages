@@ -627,12 +627,7 @@ def slugs() -> list[str]:
 # ---------------------------------------------------------------------------------------------------------
 # /language/<name>/ai-agent
 
-CHECK_SVG = ('<svg class="ag-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" '
-             'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>')
-FILE_SVG = ('<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" '
-            'stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="8" height="8.5" rx="1.5"/>'
-            '<path d="M3.5 10.5V3.8c0-.7.6-1.3 1.3-1.3H10"/></svg>')
-ART = {  # slot -> (file stem, alt text); an image is used when language/assets/ai-agent/<stem>.<ext> exists
+ART = {  # slot -> (file stem, alt text, height); an image is used when language/assets/ai-agent/<stem>.<ext> exists
     "hero": ("hero", "Hands holding a phone that shows a confirmation tick, in front of a shop counter", 485),
     "channel": ("channel", "Hands holding a phone with a voice note and a text message", 380),
 }
@@ -657,12 +652,17 @@ def logo24(model: str) -> str:
     return f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem
 
 
-def art(slot: str) -> str:
+def art_file(folder: str, stem: str, alt: str, size: tuple[int, int]) -> dict:
+    """An illustration (src/components/language/Art.astro): language/assets/<folder>/<stem>.{webp,jpg,png} once it
+    exists; until then src is None and the page shows a labelled placeholder."""
+    src = next((f"assets/{folder}/{stem}.{ext}" for ext in ("webp", "jpg", "png")
+                if (LANG / "assets" / folder / f"{stem}.{ext}").exists()), None)
+    return {"src": src, "alt": alt, "width": size[0], "height": size[1]}
+
+
+def art(slot: str) -> dict:
     stem, alt, height = ART[slot]
-    for ext in ("webp", "jpg", "png"):
-        if (LANG / "assets" / "ai-agent" / f"{stem}.{ext}").exists():
-            return f'<img class="ag-art" src="assets/ai-agent/{stem}.{ext}" alt="{alt}" width="984" height="{height}" />'
-    return f'<div class="ag-art ag-art-placeholder" role="img" aria-label="{alt}">Illustration to come</div>'
+    return art_file("ai-agent", stem, alt, (984, height))
 
 
 def chain_label(c: dict) -> str:
@@ -783,29 +783,16 @@ def agent_parts(slug: str) -> dict:
         if m not in logos:
             raise SystemExit(f"{slug} ai-agent: model {m!r} has no logo; add it to LOGO_FILES in language/assets/language-page.js")
 
-    chain_rows = []
-    for i, (c, tag) in enumerate(f["picks"]):
-        sel = " selected" if i == 0 else ""
-        chain_rows.append(
-            f'                <li><button class="ag-chain{sel}" type="button" data-model="{c["model"]}" aria-pressed="{str(i == 0).lower()}">'
-            f'<img src="assets/kinyarwanda/{logo24(c["model"])}.svg" alt="" width="24" height="24" />'
-            f'<span class="ag-chain-text"><b>{chain_label(c)}</b><small>{tag} · score {c["score"]} · {c["time"]:.1f} s</small></span>'
-            f"{CHECK_SVG}</button></li>")
-
-    model_rows = []
+    # Step 1: the recommended chains, and the model picker showing each model's best chain (so a model's score is
+    # never understated), the content file's models first
+    chains = [{"model": c["model"], "logo": logo24(c["model"]), "label": chain_label(c), "tag": tag, "score": c["score"],
+               "time": f"{c['time']:.1f}", "selected": i == 0} for i, (c, tag) in enumerate(f["picks"])]
+    models = []
     in_data = sorted({c["model"] for c in f["chains"]}, key=lambda m: -max(c["acc"] for c in f["chains"] if c["model"] == m))
     for m in [*a["models"], *[m for m in in_data if m not in a["models"]]]:
-        # the picker shows each model's best chain, so a model's score is never understated
         c = max((x for x in f["chains"] if x["model"] == m), key=lambda x: (x["acc"], -x["time"]))
-        sel = " selected" if m == top["model"] else ""
-        model_rows.append(
-            f'                  <li><button class="ag-model{sel}" type="button" data-model="{m}" aria-pressed="{str(bool(sel)).lower()}">'
-            f'<img src="assets/kinyarwanda/{logo24(m)}.svg" alt="" width="24" height="24" />'
-            f'<span><b>{m}</b><small>Score {c["score"]} · {c["time"]:.1f} s · Global</small></span>{CHECK_SVG}</button></li>')
-
-    file_rows = "\n".join(
-        f'                  <li class="ag-file">{FILE_SVG}<span><b>{n}</b><small>{sub}</small></span>{CHECK_SVG}</li>'
-        for n, sub in a["knowledge"])
+        models.append({"model": m, "logo": logo24(m), "score": c["score"], "time": f"{c['time']:.1f}",
+                       "selected": m == top["model"]})
 
     n_fast, n = len(f["fast"]), len(f["chains"])
     channels = {
@@ -824,17 +811,14 @@ def agent_parts(slug: str) -> dict:
     config = {"perThousand": {"cost": top["cost"], "co2e": per and per["co2e"], "waterL": per and per["waterL"],
                               "energyKwh": per and per["energyKwh"]}, "channels": channels}
 
-    slots = {
-        "slug": slug, "lang": lang, "art_hero": art("hero"), "art_channel": art("channel"),
-        "build_url": new_url(lang, top),
-        "chain_rows": "\n".join(chain_rows), "model_rows": "\n".join(model_rows), "file_rows": file_rows,
-        "channel_whatsapp": channels["whatsapp"],
-        "top_label": chain_label(top), "top_logo": logos[top["model"]], "top_cost": money(top["cost"]),
-        "top_co2e": "Not covered" if not per else (f"{per['co2e']:.0f} g"),
-        "top_co2e_line": "CO2e not covered" if not per else f"About {per['co2e']:.0f} g CO2e",
-        "top_water": "Not covered" if not per else amount(per["waterL"], "L"),
-        "top_energy": "Not covered" if not per else amount(per["energyKwh"], "kWh"),
-    }
+    hero = {"buildUrl": new_url(lang, top), "art": art("hero")}
+    steps = {"chains": chains, "models": models, "files": [{"name": n, "sub": sub} for n, sub in a["knowledge"]],
+             "channelText": channels["whatsapp"], "art": art("channel")}
+    cost = {"label": chain_label(top), "logo": logos[top["model"]], "cost": money(top["cost"]),
+            "co2e": "Not covered" if not per else (f"{per['co2e']:.0f} g"),
+            "co2eLine": "CO2e not covered" if not per else f"About {per['co2e']:.0f} g CO2e",
+            "water": "Not covered" if not per else amount(per["waterL"], "L"),
+            "energy": "Not covered" if not per else amount(per["energyKwh"], "kWh")}
     faq = agent_faq(a, f)
     launch = f"Launch a {lang} AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests"
     descriptions = [f"{launch}: {chain_label(top)} ({top['score']}/100).", f"{launch} ({top['score']}/100).",
@@ -852,8 +836,8 @@ def agent_parts(slug: str) -> dict:
            f"with a {top['time']:.1f} s median reply.")
     titles = [f"Build a {lang} AI Agent for WhatsApp & Phone{seo.BRAND}", f"Build a {lang} AI Agent{seo.BRAND}"]
     seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, faq, "AI agent")
-    return {"slots": slots, "config": config, "seo": seo_tags, "faq": faq_list(faq, open_first=2),
-            "footer": language_list(lang, lambda s: f"{s}/ai-agent/")}
+    return {"lang": lang, "seo": seo_tags, "config": config, "hero": hero, "steps": steps, "cost": cost,
+            "faq": faq_list(faq, open_first=2), "footer": language_list(lang, lambda s: f"{s}/ai-agent/")}
 
 
 def agent_slugs() -> list[str]:

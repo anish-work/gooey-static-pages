@@ -1,0 +1,82 @@
+---
+// "Know what every run costs": the top chain's observed cost and footprint per 1,000 conversations. The calculator's
+// slider (language-agent.js) scales them from the page config.
+interface Props {
+  label: string;
+  logo: string;
+  cost: string;
+  co2e: string;
+  co2eLine: string;
+  water: string;
+  energy: string;
+}
+const { label, logo, cost, co2e, co2eLine, water, energy } = Astro.props;
+---
+
+<section class="ag-cost" aria-labelledby="cost-title">
+  <div class="container ag-cost-row">
+    <div class="ag-cost-text">
+      <h2 id="cost-title">Know what every run costs</h2>
+      <p>
+        Each run shows its price and its carbon, water and energy footprint,
+        with the grid it ran on. Slide to see the cost at 1,000 or 100,000
+        conversations.
+      </p>
+      <div class="ag-chain-box">
+        <div>
+          <small>Your chain, per 1,000 conversations (observed)</small>
+          <span class="who">
+            <img
+              src={`assets/kinyarwanda/${logo}.svg`}
+              alt=""
+              width="16"
+              height="16"
+            />
+            {label}
+          </span>
+        </div>
+        <div class="price">
+          <b>About {cost}</b>
+          <small>{co2eLine}</small>
+        </div>
+      </div>
+    </div>
+    <div class="ag-calc-panel ag-panel">
+      <div class="ag-card ag-calc">
+        <h4>Run cost and environmental impact</h4>
+        <div class="ag-calc-row">
+          <span>Conversations</span>
+          <b id="agConv">1,000</b>
+        </div>
+        <input
+          class="ag-range"
+          id="agRange"
+          type="range"
+          min="0"
+          max="100"
+          step="0.1"
+          value="26"
+          aria-label="Conversations"
+        />
+        <div class="ag-tiles">
+          <div class="ag-tile">
+            <span>Cost</span>
+            <b id="agCost">{cost}</b>
+          </div>
+          <div class="ag-tile">
+            <span>CO2e</span>
+            <b id="agCo2">{co2e}</b>
+          </div>
+          <div class="ag-tile">
+            <span>Water</span>
+            <b id="agWater">{water}</b>
+          </div>
+          <div class="ag-tile">
+            <span>Energy</span>
+            <b id="agEnergy">{energy}</b>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

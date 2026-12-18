@@ -1,23 +1,7 @@
 {
   "slug": "hausa",
-  "slots": {
-    "slug": "hausa",
-    "lang": "Hausa",
-    "art_hero": "<div class=\"ag-art ag-art-placeholder\" role=\"img\" aria-label=\"Hands holding a phone that shows a confirmation tick, in front of a shop counter\">Illustration to come</div>",
-    "art_channel": "<div class=\"ag-art ag-art-placeholder\" role=\"img\" aria-label=\"Hands holding a phone with a voice note and a text message\">Illustration to come</div>",
-    "build_url": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Gemini",
-    "chain_rows": "                <li><button class=\"ag-chain selected\" type=\"button\" data-model=\"Gemini 3.1 Pro\" aria-pressed=\"true\"><img src=\"assets/kinyarwanda/logo-gemini-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span class=\"ag-chain-text\"><b>Gemini 3.1 Pro + built-in audio</b><small>Most accurate · score 71 · 16.3 s</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                <li><button class=\"ag-chain\" type=\"button\" data-model=\"GPT-5.6 Sol\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-openai-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span class=\"ag-chain-text\"><b>GPT-5.6 Sol + Omnilingual</b><small>Best trade-off · score 59 · 14.4 s</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                <li><button class=\"ag-chain\" type=\"button\" data-model=\"Kimi K3\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"\" width=\"24\" height=\"24\" /><span class=\"ag-chain-text\"><b>Kimi K3 + Omnilingual</b><small>Best self-hostable · score 63 · 20.8 s</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>",
-    "model_rows": "                  <li><button class=\"ag-model\" type=\"button\" data-model=\"DeepSeek V4\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-deepseek-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>DeepSeek V4</b><small>Score 47 · 29.6 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                  <li><button class=\"ag-model\" type=\"button\" data-model=\"GPT-5.6 Sol\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-openai-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>GPT-5.6 Sol</b><small>Score 59 · 14.4 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                  <li><button class=\"ag-model selected\" type=\"button\" data-model=\"Gemini 3.1 Pro\" aria-pressed=\"true\"><img src=\"assets/kinyarwanda/logo-gemini-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>Gemini 3.1 Pro</b><small>Score 71 · 16.3 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                  <li><button class=\"ag-model\" type=\"button\" data-model=\"Claude Sonnet 5\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-claude.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>Claude Sonnet 5</b><small>Score 50 · 13.6 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                  <li><button class=\"ag-model\" type=\"button\" data-model=\"Kimi K3\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-kimi.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>Kimi K3</b><small>Score 63 · 20.8 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>\n                  <li><button class=\"ag-model\" type=\"button\" data-model=\"Gemini 3.7 Flash\" aria-pressed=\"false\"><img src=\"assets/kinyarwanda/logo-gemini-24.svg\" alt=\"\" width=\"24\" height=\"24\" /><span><b>Gemini 3.7 Flash</b><small>Score 54 · 20.4 s · Global</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></button></li>",
-    "file_rows": "                  <li class=\"ag-file\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"8\" height=\"8.5\" rx=\"1.5\"/><path d=\"M3.5 10.5V3.8c0-.7.6-1.3 1.3-1.3H10\"/></svg><span><b>farmer-health-guide.pdf</b><small>PDF · 2.4 MB · Hausa</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></li>\n                  <li class=\"ag-file\"><svg viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5\" y=\"5\" width=\"8\" height=\"8.5\" rx=\"1.5\"/><path d=\"M3.5 10.5V3.8c0-.7.6-1.3 1.3-1.3H10\"/></svg><span><b>crop-calendar.pdf</b><small>PDF · 1.1 MB · English</small></span><svg class=\"ag-check\" viewBox=\"0 0 16 16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m3.5 8.5 3 3 6-7\"/></svg></li>",
-    "channel_whatsapp": "Connect your WhatsApp Business number. Users send voice notes or text and get answers back in Hausa.",
-    "top_label": "Gemini 3.1 Pro + built-in audio",
-    "top_logo": "logo-gemini",
-    "top_cost": "$40.00",
-    "top_co2e": "Not covered",
-    "top_co2e_line": "CO2e not covered",
-    "top_water": "Not covered",
-    "top_energy": "Not covered"
-  },
+  "lang": "Hausa",
+  "seo": "    <title>Build a Hausa AI Agent for WhatsApp &amp; Phone | Gooey.AI</title>\n    <meta name=\"description\" content=\"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/hausa/ai-agent/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/hausa/ai-agent/\" />\n    <meta property=\"og:title\" content=\"Build a Hausa AI Agent for WhatsApp &amp; Phone\" />\n    <meta property=\"og:description\" content=\"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/hausa/ai-agent/og-c7a7d11a4b.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Build a Hausa AI agent: Gemini 3.1 Pro + built-in audio, the most accurate chain tested, scored 71 out of 100 with a 16.3 s median reply.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Build a Hausa AI agent: Gemini 3.1 Pro + built-in audio, the most accurate chain tested, scored 71 out of 100 with a 16.3 s median reply.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/\", \"url\": \"https://gooey.ai/language/hausa/ai-agent/\", \"name\": \"Build a Hausa AI Agent for WhatsApp & Phone | Gooey.AI\", \"description\": \"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/hausa/ai-agent/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/hausa/ai-agent/og-c7a7d11a4b.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Hausa\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Hausa\", \"item\": \"https://gooey.ai/language/hausa/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"AI agent\", \"item\": \"https://gooey.ai/language/hausa/ai-agent/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Which AI should my Hausa agent use?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Start with Gemini 3.1 Pro + built-in audio: it scored highest on real Hausa questions (71 out of 100) and answers in a median 16.3 s. You can switch chains later without rebuilding.\"}}, {\"@type\": \"Question\", \"name\": \"Can it work on a phone line?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Not yet. None of the 13 chains we tested answered in under 10 s, which calls need; the fastest takes 13.6 s (Claude Sonnet 5 + Omnilingual). Use WhatsApp or the web for now, and test a phone line before launch.\"}}, {\"@type\": \"Question\", \"name\": \"What does it cost to run?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On Gooey.AI the observed charge was $40.00 to $62.67 per 1,000 Hausa runs, depending on the chain. The calculator above scales it to your volume.\"}}, {\"@type\": \"Question\", \"name\": \"Can I keep data in Nigeria?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes, with a sovereign-deployable chain: Kimi K3 + Omnilingual, Kimi K3 + Intron, DeepSeek V4 + Omnilingual and DeepSeek V4 + Intron can run in Nigeria or on your own servers. Other chains use a private API, which sends audio to its maker’s cloud. Hosting types are still being confirmed.\"}}]}]}</script>\n",
   "config": {
     "perThousand": {
       "cost": 40.0,
@@ -31,7 +15,116 @@
       "web": "Add the agent to your website as a chat widget. Visitors type or speak Hausa and read or hear the answer."
     }
   },
-  "seo": "    <title>Build a Hausa AI Agent for WhatsApp &amp; Phone | Gooey.AI</title>\n    <meta name=\"description\" content=\"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/hausa/ai-agent/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/hausa/ai-agent/\" />\n    <meta property=\"og:title\" content=\"Build a Hausa AI Agent for WhatsApp &amp; Phone\" />\n    <meta property=\"og:description\" content=\"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/hausa/ai-agent/og-c7a7d11a4b.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Build a Hausa AI agent: Gemini 3.1 Pro + built-in audio, the most accurate chain tested, scored 71 out of 100 with a 16.3 s median reply.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Build a Hausa AI agent: Gemini 3.1 Pro + built-in audio, the most accurate chain tested, scored 71 out of 100 with a 16.3 s median reply.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/\", \"url\": \"https://gooey.ai/language/hausa/ai-agent/\", \"name\": \"Build a Hausa AI Agent for WhatsApp & Phone | Gooey.AI\", \"description\": \"Launch a Hausa AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + built-in audio (71/100).\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/hausa/ai-agent/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/hausa/ai-agent/og-c7a7d11a4b.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Hausa\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Hausa\", \"item\": \"https://gooey.ai/language/hausa/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"AI agent\", \"item\": \"https://gooey.ai/language/hausa/ai-agent/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/hausa/ai-agent/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Which AI should my Hausa agent use?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Start with Gemini 3.1 Pro + built-in audio: it scored highest on real Hausa questions (71 out of 100) and answers in a median 16.3 s. You can switch chains later without rebuilding.\"}}, {\"@type\": \"Question\", \"name\": \"Can it work on a phone line?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Not yet. None of the 13 chains we tested answered in under 10 s, which calls need; the fastest takes 13.6 s (Claude Sonnet 5 + Omnilingual). Use WhatsApp or the web for now, and test a phone line before launch.\"}}, {\"@type\": \"Question\", \"name\": \"What does it cost to run?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On Gooey.AI the observed charge was $40.00 to $62.67 per 1,000 Hausa runs, depending on the chain. The calculator above scales it to your volume.\"}}, {\"@type\": \"Question\", \"name\": \"Can I keep data in Nigeria?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes, with a sovereign-deployable chain: Kimi K3 + Omnilingual, Kimi K3 + Intron, DeepSeek V4 + Omnilingual and DeepSeek V4 + Intron can run in Nigeria or on your own servers. Other chains use a private API, which sends audio to its maker’s cloud. Hosting types are still being confirmed.\"}}]}]}</script>\n",
+  "hero": {
+    "buildUrl": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Gemini",
+    "art": {
+      "src": null,
+      "alt": "Hands holding a phone that shows a confirmation tick, in front of a shop counter",
+      "width": 984,
+      "height": 485
+    }
+  },
+  "steps": {
+    "chains": [
+      {
+        "model": "Gemini 3.1 Pro",
+        "logo": "logo-gemini-24",
+        "label": "Gemini 3.1 Pro + built-in audio",
+        "tag": "Most accurate",
+        "score": 71,
+        "time": "16.3",
+        "selected": true
+      },
+      {
+        "model": "GPT-5.6 Sol",
+        "logo": "logo-openai-24",
+        "label": "GPT-5.6 Sol + Omnilingual",
+        "tag": "Best trade-off",
+        "score": 59,
+        "time": "14.4",
+        "selected": false
+      },
+      {
+        "model": "Kimi K3",
+        "logo": "logo-kimi",
+        "label": "Kimi K3 + Omnilingual",
+        "tag": "Best self-hostable",
+        "score": 63,
+        "time": "20.8",
+        "selected": false
+      }
+    ],
+    "models": [
+      {
+        "model": "DeepSeek V4",
+        "logo": "logo-deepseek-24",
+        "score": 47,
+        "time": "29.6",
+        "selected": false
+      },
+      {
+        "model": "GPT-5.6 Sol",
+        "logo": "logo-openai-24",
+        "score": 59,
+        "time": "14.4",
+        "selected": false
+      },
+      {
+        "model": "Gemini 3.1 Pro",
+        "logo": "logo-gemini-24",
+        "score": 71,
+        "time": "16.3",
+        "selected": true
+      },
+      {
+        "model": "Claude Sonnet 5",
+        "logo": "logo-claude",
+        "score": 50,
+        "time": "13.6",
+        "selected": false
+      },
+      {
+        "model": "Kimi K3",
+        "logo": "logo-kimi",
+        "score": 63,
+        "time": "20.8",
+        "selected": false
+      },
+      {
+        "model": "Gemini 3.7 Flash",
+        "logo": "logo-gemini-24",
+        "score": 54,
+        "time": "20.4",
+        "selected": false
+      }
+    ],
+    "files": [
+      {
+        "name": "farmer-health-guide.pdf",
+        "sub": "PDF · 2.4 MB · Hausa"
+      },
+      {
+        "name": "crop-calendar.pdf",
+        "sub": "PDF · 1.1 MB · English"
+      }
+    ],
+    "channelText": "Connect your WhatsApp Business number. Users send voice notes or text and get answers back in Hausa.",
+    "art": {
+      "src": null,
+      "alt": "Hands holding a phone with a voice note and a text message",
+      "width": 984,
+      "height": 380
+    }
+  },
+  "cost": {
+    "label": "Gemini 3.1 Pro + built-in audio",
+    "logo": "logo-gemini",
+    "cost": "$40.00",
+    "co2e": "Not covered",
+    "co2eLine": "CO2e not covered",
+    "water": "Not covered",
+    "energy": "Not covered"
+  },
   "faq": [
     {
       "q": "Which AI should my Hausa agent use?",
