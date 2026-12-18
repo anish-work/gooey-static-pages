@@ -43,8 +43,7 @@ export interface MenuLink {
   description: string;
   /** The phone drawer's shorter line, where Figma has one. */
   phoneDescription?: string;
-  /** Absent for the Company panel's offices, which are addresses, not links. */
-  href?: string;
+  href: string;
   /** Icon tile (Mega/Link kind=icon); absent for a plain link. */
   icon?: IconName;
   /** Another domain: shows the arrow-up-right after the title. */
@@ -56,8 +55,6 @@ export interface MenuLink {
 export interface Column {
   eyebrow: string;
   links: MenuLink[];
-  /** Desktop only: the phone drawer leaves this column out. */
-  desktopOnly?: boolean;
 }
 
 export interface SectorCard {
@@ -473,24 +470,6 @@ export const PANELS: Panel[] = [
             description: "press@gooey.ai",
             href: "mailto:press@gooey.ai",
             icon: "icon-newspaper",
-          },
-        ],
-      },
-      {
-        eyebrow: "OFFICES",
-        desktopOnly: true,
-        links: [
-          {
-            title: "Seattle",
-            description: "13034 39th Ave NE, Seattle, WA 98125",
-          },
-          {
-            title: "Bangalore",
-            description: "32/3, 6th Main Rd, Malleshwaram, Bangalore 560003",
-          },
-          {
-            title: "London",
-            description: "71-75 Shelton Street, Covent Garden, London WC2H 9JQ",
           },
         ],
       },
