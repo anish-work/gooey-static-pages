@@ -356,8 +356,9 @@ def voice_note(page: dict) -> dict:
 
 
 def hub_parts(slug: str) -> dict:
-    """Everything /language/<slug> computes: the values its Astro template (src/pages/language/[slug]/index.astro)
-    fills in, the page script's config and the SEO tags. scripts/prepare_pages.py writes them as JSON."""
+    """Everything /language/<slug> computes: the data its Astro page (src/pages/language/[slug]/index.astro) renders,
+    grouped by section (each a component in src/components/language/hub/), the page script's config and the SEO tags.
+    scripts/prepare_pages.py writes them as JSON."""
     page = content(slug)
     eval_url(page)
     csv_rows, pricing, ecocost = chains_for(page)
@@ -393,31 +394,31 @@ def hub_parts(slug: str) -> dict:
         faq_context, models_meta,
     ) + [contact_faq(page["lang"]), new_language_faq(page["lang"])]
 
-    slots = {
-        "lang": page["lang"], "updated": page["updated"],
-        "n": str(n), "n_sov": str(n_sov), "n_priv": str(n - n_sov), "questions": str(page["questions"]),
-        "board_hint": page["board"]["hint"],
-        "picks": pick_columns(page, csv_rows), "labs": lab_slides(page, csv_rows),
-        "contact_url": CONTACT_URL, "partner_url": partner_url(page["lang"]),
-        "eval_new_url": eval_new_url(page["lang"]),
-        "new_language_url": NEW_LANGUAGE_URL,
-        "scatter_aria": " " + page["scatter"]["aria"],
-        "score_front": metrics["score"]["front"], "score_note": metrics["score"]["note"],
-        "samples_intro": page["samples_intro"],
-        "slug": slug,
+    lang = page["lang"]
+    return {
+        # used by several sections
+        "lang": lang, "layout": page["layout"], "updated": page["updated"], "nChains": n,
+        "links": {"contact": CONTACT_URL, "partner": partner_url(lang), "newEval": eval_new_url(lang),
+                  "newLanguage": NEW_LANGUAGE_URL},
+        "seo": hub_seo(page, csv_rows, faq), "config": config,
+        # the page's sections, in order
+        "hero": {"endonym": page["endonym"], "country": page["country"], "flag": page["flag"],
+                 "map": {"file": hero["map"]["file"], "alt": hero["map"]["alt"], "pin": bool(hero["map"].get("pin")),
+                         "key": hero["map"]["file"].rsplit(".", 1)[0].removeprefix("map-")},
+                 "voice": voice_note(page), "top": hero_top(page, csv_rows, pricing, ecocost)},
+        "leaderboard": {"nSov": n_sov, "nPriv": n - n_sov,
+                        "charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
+                        "speechKey": page["board"]["speech_key"]},  # [name, icon]
+        "picks": pick_columns(page, csv_rows),
+        "tradeoff": {"aria": page["scatter"]["aria"], "front": metrics["score"]["front"],
+                     "note": metrics["score"]["note"]},
+        # the chains table's links to each model's page, best model first
+        "chains": {"models": [{"name": m, "href": f"../models/{models_meta[m]['slug']}/{slug}/"} for m in ranked_models]},
+        "labs": lab_slides(page, csv_rows),
+        "more": {"speechToText": f"{slug}/speech-to-text/" if "stt" in page else None},
+        "faq": faq_list(faq),
+        "footer": language_list(lang, lambda s: f"{s}/"),
     }
-    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq),
-            "faq": faq_list(faq), "footer": language_list(page["lang"], lambda s: f"{s}/"),
-            "hero": {"endonym": page["endonym"], "country": page["country"], "flag": page["flag"],
-                     "map": {"file": hero["map"]["file"], "alt": hero["map"]["alt"], "pin": bool(hero["map"].get("pin")),
-                             "key": hero["map"]["file"].rsplit(".", 1)[0].removeprefix("map-")},
-                     "voice": voice_note(page), "top": hero_top(page, csv_rows, pricing, ecocost)},
-            # the speech-recognition key under the leaderboard: [name, icon]
-            "speechKey": page["board"]["speech_key"],
-            "charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
-            # the chains table's links to each model's page, best model first
-            "models": [{"name": m, "href": f"../models/{models_meta[m]['slug']}/{slug}/"} for m in ranked_models],
-            "more": {"speechToText": f"{slug}/speech-to-text/" if "stt" in page else None}}
 
 
 def faq_list(items: list[tuple[str, str]], open_first: int | None = None) -> list[dict]:

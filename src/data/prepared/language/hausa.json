@@ -1,6 +1,15 @@
 {
   "slug": "hausa",
+  "lang": "Hausa",
   "layout": "standard",
+  "updated": "Aug 30, 2026",
+  "nChains": 13,
+  "links": {
+    "contact": "https://gooey.ai/contact/",
+    "partner": "mailto:research@gooey.ai?subject=Hausa%20evaluation%20%E2%80%94%20Partner%20with%20us",
+    "newEval": "https://gooey.ai/new/?text=Build+a+Hausa+Evaluation+with+my+dataset",
+    "newLanguage": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21"
+  },
   "seo": "    <title>Best AI for Hausa: 2026 Voice AI Benchmark | Gooey.AI</title>\n    <meta name=\"description\" content=\"Compare Hausa AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 30 spoken questions.\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/hausa/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/hausa/\" />\n    <meta property=\"og:title\" content=\"Best AI for Hausa: 2026 Voice AI Benchmark\" />\n    <meta property=\"og:description\" content=\"Compare Hausa AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 30 spoken questions.\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/hausa/og-f635672a05.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Best AI for Hausa: Gemini 3.1 Pro + built-in audio scored 71 out of 100, the highest of 13 AI chains tested on 30 spoken Hausa questions.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Best AI for Hausa: Gemini 3.1 Pro + built-in audio scored 71 out of 100, the highest of 13 AI chains tested on 30 spoken Hausa questions.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/hausa/\", \"url\": \"https://gooey.ai/language/hausa/\", \"name\": \"Best AI for Hausa: 2026 Voice AI Benchmark | Gooey.AI\", \"description\": \"Compare Hausa AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 30 spoken questions.\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/hausa/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/hausa/og-f635672a05.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Hausa\"}}, {\"@type\": \"Dataset\", \"@id\": \"https://gooey.ai/language/hausa/#dataset\", \"name\": \"Hausa AI evaluation, Aug 30, 2026\", \"description\": \"Questions, reference answers, scores and run links for 13 AI chains answering 30 spoken Hausa questions, from the Gooey.AI Hausa evaluation.\", \"url\": \"https://gooey.ai/language/hausa/\", \"creator\": {\"@id\": \"https://gooey.ai/#organization\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"dateModified\": \"2026-08-30\", \"isAccessibleForFree\": true, \"variableMeasured\": [\"Hausa Index\", \"Median response time (seconds)\"], \"distribution\": [{\"@type\": \"DataDownload\", \"encodingFormat\": \"text/csv\", \"contentUrl\": \"https://gooey-static-pages.pages.dev/language/data/hau/evaluation-latest.csv\"}]}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/hausa/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Hausa\", \"item\": \"https://gooey.ai/language/hausa/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/hausa/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is the best AI for Hausa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gemini 3.1 Pro (direct audio) was the highest-scoring chain in our 2026-08-30 Hausa benchmark. It achieved a Hausa Index of 71/100 with a median response time of 16.3 seconds across 30 questions; see the benchmark results . This result applies to the tested questions and workflows, not every use case.\"}}, {\"@type\": \"Question\", \"name\": \"Can AI models understand and answer questions in Hausa?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes—the tested workflows processed spoken Hausa questions and produced answers in English. Across 13 chains, the Hausa Index ranged from 38 to 71/100 in the benchmark results . These are complete-workflow results, not standalone speech-recognition scores or a test of answers written in Hausa.\"}}, {\"@type\": \"Question\", \"name\": \"Can I run Hausa AI on my own servers?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Open-weight language models such as DeepSeek V4 and Kimi K3 offer a starting point for running Hausa AI on your own servers. A fully local voice workflow also requires speech recognition that supports Hausa on local hardware. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment.\"}}, {\"@type\": \"Question\", \"name\": \"Which Hausa AI models are best for phone calls and WhatsApp?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"None of the 13 tested Hausa chains met our 10-second median response-time target for phone calls; the fastest was Claude Sonnet 5 + Omnilingual at 13.6 seconds. For WhatsApp voice-note replies, Gemini 3.1 Pro (direct audio) had the highest Hausa Index (71/100) in the benchmark results . These timings exclude a complete phone connection and spoken reply; test telephony, network and text-to-speech latency before launch.\"}}, {\"@type\": \"Question\", \"name\": \"What does the Hausa Index measure?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The Hausa Index is the mean semantic-similarity score between a workflow’s answers and the reference answers, scaled from 0 to 100. The evaluation CSV records scores for the 30 benchmark questions, with a higher Index indicating closer agreement in meaning. It is not the percentage of questions answered correctly, a standalone transcription score or a safety certification.\"}}, {\"@type\": \"Question\", \"name\": \"How were the Hausa AI models evaluated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On 2026-08-30, we evaluated 13 chains using 30 spoken Hausa questions: questions about pregnancy, childbirth and newborn care. The workflows used direct audio or speech recognition with a language model, and their answers were scored by semantic similarity against reference answers drawn from Essential obstetric and newborn care; the evaluation CSV contains the questions, references, scores and run links. Scores are averaged and response times are medians; this small, health-focused dataset does not establish performance across all clinical scenarios, accents or real-world conditions. These benchmark results are not a clinical safety assessment. Any clinical or patient-facing use requires qualified clinical review.\"}}, {\"@type\": \"Question\", \"name\": \"What is the environmental impact of Hausa AI models?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Our EcoCost estimates cover text-model inference for 10 of the 13 tested Hausa chains, not their full environmental impact. The EcoCost snapshot reports estimated CO₂e per 1,000 questions and uncertainty ranges with low confidence. Speech recognition and direct-audio inference are excluded, and missing estimates are not zero; these data cannot establish the lowest-impact complete voice workflow.\"}}, {\"@type\": \"Question\", \"name\": \"Can Gooey.AI help us deploy Hausa AI?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The Gooey.AI team helps organisations turn a benchmarked chain into a WhatsApp bot, phone line or web agent, including self-hosted setups. Contact us to talk about your use case, or partner with us to add your own model or dataset to the evaluation.\"}}, {\"@type\": \"Question\", \"name\": \"Can you evaluate a language that isn’t listed?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. If you have spoken or written questions with expert answers in another language, propose a language and we’ll build its evaluation with you. To test Hausa AI on your own questions, build your own eval .\"}}]}]}</script>\n",
   "config": {
     "lang": "Hausa",
@@ -331,129 +340,6 @@
       }
     }
   },
-  "picks": [
-    {
-      "icon": "icon-cloud",
-      "title": "Private API",
-      "sub": "9 chains",
-      "class": "",
-      "cards": [
-        {
-          "model": "GPT-5.6 Sol",
-          "modelLogo": "logo-openai-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "59",
-          "time": "14.4s",
-          "href": "https://gooey.ai/new/?text=Build+Hausa+voice+agent+with+GPT+and+Omnilingual",
-          "cta": "language-pick-private-api-voice"
-        },
-        {
-          "model": "Gemini 3.1 Pro",
-          "modelLogo": "logo-gemini-24",
-          "speech": null,
-          "speechLogo": null,
-          "score": "71",
-          "time": "16.3s",
-          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Gemini",
-          "cta": "language-pick-private-api-whatsapp"
-        }
-      ]
-    },
-    {
-      "icon": "icon-landmark",
-      "title": "Sovereign-deployable",
-      "sub": "4 chains",
-      "class": "sovereign",
-      "cards": [
-        {
-          "model": "Kimi K3",
-          "modelLogo": "logo-kimi",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "63",
-          "time": "20.8s",
-          "href": "https://gooey.ai/new/?text=Build+Hausa+voice+agent+with+Kimi+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-voice"
-        },
-        {
-          "model": "Kimi K3",
-          "modelLogo": "logo-kimi",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "63",
-          "time": "20.8s",
-          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Kimi+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-whatsapp"
-        }
-      ]
-    }
-  ],
-  "labs": {
-    "title": "Featured lab",
-    "slides": [
-      {
-        "name": "Intron",
-        "logo": "logo-intron",
-        "map": "map-africa-nigeria.svg",
-        "site": "https://intron.io/",
-        "site_label": "intron.io",
-        "blurb": "Speech recognition and text to speech for African languages.",
-        "points": [
-          [
-            "icon-language",
-            "Language switching",
-            "Kinyarwanda, English and French in one model"
-          ],
-          [
-            "icon-globe",
-            "57 languages",
-            "500+ accents, from Kinyarwanda to Zulu"
-          ],
-          [
-            "icon-mic-legend",
-            "Live speech in and out",
-            "Streaming recognition and text to speech"
-          ],
-          [
-            "icon-lock",
-            "Can run offline",
-            "Sahara v2 served 2,000+ clinic consultations"
-          ],
-          [
-            "icon-landmark",
-            "Proven in Rwanda",
-            "Irembo piloted it on 10,000+ requests"
-          ]
-        ],
-        "button": {
-          "text": "Build agent with Intron",
-          "cta": "language-intron-card",
-          "external": true,
-          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Intron"
-        }
-      }
-    ],
-    "rank": "6 of 13 chains"
-  },
-  "slots": {
-    "lang": "Hausa",
-    "updated": "Aug 30, 2026",
-    "n": "13",
-    "n_sov": "4",
-    "n_priv": "9",
-    "questions": "30",
-    "board_hint": "Blue columns can run in your own country. The dashed line is the 10 s limit for phone calls.",
-    "contact_url": "https://gooey.ai/contact/",
-    "partner_url": "mailto:research@gooey.ai?subject=Hausa%20evaluation%20%E2%80%94%20Partner%20with%20us",
-    "eval_new_url": "https://gooey.ai/new/?text=Build+a+Hausa+Evaluation+with+my+dataset",
-    "new_language_url": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21",
-    "scatter_aria": " Gemini 3.1 Pro with direct audio has the highest score; no chain answers within 10 seconds.",
-    "score_front": "Labelled: the best chain and the best sovereign-deployable one",
-    "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026.",
-    "samples_intro": "Three of the 30 questions, spoken in Hausa and chosen to show a range of scores. Answers are from Gemini 3.1 Pro listening to the audio directly, each graded against a reference answer.",
-    "slug": "hausa"
-  },
   "hero": {
     "endonym": "Hausa",
     "country": "Nigeria",
@@ -514,1605 +400,1721 @@
       "evalUrl": "https://gooey.ai/bulk/30qs-hausa-audio-to-text-benchmark-deepseek-v4-gpt-56-sol-claude-sonnet-5-gemini-37-flash-kimi-k3-gemini-31-pro-w-omnilingual-intron-2k5hpkl1mo2r/"
     }
   },
-  "charts": [
-    {
-      "key": "score",
-      "icon": "icon-bullseye",
-      "title": "Hausa Index",
-      "sub": "Out of 100, averaged over 30 questions. Higher is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 162,
-      "limit": null,
-      "lines": [
-        117,
-        22
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
-        ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:1.9px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "70.6667",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "71",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "17.234%",
-          "width": "5.106%",
-          "v": "62.6667",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "63",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "24.255%",
-          "width": "5.106%",
-          "v": "59.3333",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "59",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "31.277%",
-          "width": "5.106%",
-          "v": "58.6667",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
-            "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "59",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "38.298%",
-          "width": "5.106%",
-          "v": "56",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
-            "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "56",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "45.319%",
-          "width": "5.106%",
-          "v": "54",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
-            "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "54",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 11,
-          "left": "52.340%",
-          "width": "5.106%",
-          "v": "50.6667",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "51",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "59.362%",
-          "width": "5.106%",
-          "v": "50",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "50",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "66.383%",
-          "width": "5.106%",
-          "v": "46.6667",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
-            "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "47",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "73.404%",
-          "width": "5.106%",
-          "v": "42.6667",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
-            "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "43",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "80.426%",
-          "width": "5.106%",
-          "v": "39.3333",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
-            "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "39",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "87.447%",
-          "width": "5.106%",
-          "v": "38.6667",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
-            "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "39",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "94.468%",
-          "width": "5.106%",
-          "v": "38",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "38",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "shown": "63"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
-          },
-          "shown": "71"
-        }
-      ]
-    },
-    {
-      "key": "time",
-      "icon": "icon-stopwatch",
-      "title": "Response time",
-      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
-      "pending": false,
-      "tight": true,
-      "limitY": 162,
-      "limit": {
-        "top": true,
-        "dashes": [
-          26,
-          33,
-          40,
-          47,
-          54,
-          61,
-          68,
-          75,
-          82,
-          89,
-          96,
-          103,
-          110,
+  "leaderboard": {
+    "nSov": 4,
+    "nPriv": 9,
+    "charts": [
+      {
+        "key": "score",
+        "icon": "icon-bullseye",
+        "title": "Hausa Index",
+        "sub": "Out of 100, averaged over 30 questions. Higher is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 162,
+        "limit": null,
+        "lines": [
           117,
-          124,
-          131,
-          138,
-          145,
-          152,
-          159,
-          166,
-          173,
-          180,
-          187,
-          194,
-          201,
-          208,
-          215,
-          222,
-          229,
-          236,
-          243,
-          250,
-          257,
-          264,
-          271,
-          278,
-          285,
-          292,
-          299,
-          306,
-          390,
-          432,
-          439,
-          446,
-          453,
-          460,
-          467
+          22
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:1.9px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "70.6667",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "71",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "17.234%",
+            "width": "5.106%",
+            "v": "62.6667",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "63",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "24.255%",
+            "width": "5.106%",
+            "v": "59.3333",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "59",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "31.277%",
+            "width": "5.106%",
+            "v": "58.6667",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
+              "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "59",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "38.298%",
+            "width": "5.106%",
+            "v": "56",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
+              "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "56",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "45.319%",
+            "width": "5.106%",
+            "v": "54",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
+              "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "54",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 11,
+            "left": "52.340%",
+            "width": "5.106%",
+            "v": "50.6667",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "51",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "59.362%",
+            "width": "5.106%",
+            "v": "50",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "50",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "66.383%",
+            "width": "5.106%",
+            "v": "46.6667",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
+              "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "47",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "73.404%",
+            "width": "5.106%",
+            "v": "42.6667",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
+              "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "43",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "80.426%",
+            "width": "5.106%",
+            "v": "39.3333",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
+              "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "39",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "87.447%",
+            "width": "5.106%",
+            "v": "38.6667",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
+              "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "39",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "94.468%",
+            "width": "5.106%",
+            "v": "38",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "38",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "shown": "63"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "shown": "71"
+          }
         ]
       },
-      "lines": [
-        162,
-        112,
-        62
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+      {
+        "key": "time",
+        "icon": "icon-stopwatch",
+        "title": "Response time",
+        "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+        "pending": false,
+        "tight": true,
+        "limitY": 162,
+        "limit": {
+          "top": true,
+          "dashes": [
+            26,
+            33,
+            40,
+            47,
+            54,
+            61,
+            68,
+            75,
+            82,
+            89,
+            96,
+            103,
+            110,
+            117,
+            124,
+            131,
+            138,
+            145,
+            152,
+            159,
+            166,
+            173,
+            180,
+            187,
+            194,
+            201,
+            208,
+            215,
+            222,
+            229,
+            236,
+            243,
+            250,
+            257,
+            264,
+            271,
+            278,
+            285,
+            292,
+            299,
+            306,
+            390,
+            432,
+            439,
+            446,
+            453,
+            460,
+            467
+          ]
+        },
+        "lines": [
+          162,
+          112,
+          62
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:5px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "13.635",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "13.6",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "17.234%",
-          "width": "5.106%",
-          "v": "14.355",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "14.4",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "24.255%",
-          "width": "5.106%",
-          "v": "15.055",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
-            "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "15.1",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "31.277%",
-          "width": "5.106%",
-          "v": "16.33",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "16.3",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 11,
-          "left": "38.298%",
-          "width": "5.106%",
-          "v": "17.21",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "17.2",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "45.319%",
-          "width": "5.106%",
-          "v": "18.135",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
-            "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "18.1",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "52.340%",
-          "width": "5.106%",
-          "v": "20.405",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
-            "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "20.4",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "59.362%",
-          "width": "5.106%",
-          "v": "20.82",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "20.8",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "66.383%",
-          "width": "5.106%",
-          "v": "24.13",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
-            "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "24.1",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "73.404%",
-          "width": "5.106%",
-          "v": "26.795",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "26.8",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "80.426%",
-          "width": "5.106%",
-          "v": "29.615",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
-            "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "29.6",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "87.447%",
-          "width": "5.106%",
-          "v": "29.84",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
-            "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "29.8",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "94.468%",
-          "width": "5.106%",
-          "v": "32.93",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
-            "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "32.9",
-          "unit": "s"
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "shown": "20.8 s"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Claude Sonnet 5 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "shown": "13.6 s"
-        }
-      ]
-    },
-    {
-      "key": "cost",
-      "icon": "icon-dollar",
-      "title": "Cost per 1,000 questions",
-      "sub": "Pricing comparisons are coming soon.",
-      "pending": true,
-      "tight": false,
-      "limitY": 162,
-      "limit": null,
-      "lines": [
-        152,
-        92,
-        32
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:3px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+        "scale": "--k:5px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "13.635",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "13.6",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "17.234%",
+            "width": "5.106%",
+            "v": "14.355",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "14.4",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "24.255%",
+            "width": "5.106%",
+            "v": "15.055",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
+              "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "15.1",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "17.234%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "31.277%",
+            "width": "5.106%",
+            "v": "16.33",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "16.3",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 11,
+            "left": "38.298%",
+            "width": "5.106%",
+            "v": "17.21",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "17.2",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "45.319%",
+            "width": "5.106%",
+            "v": "18.135",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
+              "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "18.1",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "24.255%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
-            "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "52.340%",
+            "width": "5.106%",
+            "v": "20.405",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
+              "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "20.4",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "59.362%",
+            "width": "5.106%",
+            "v": "20.82",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "20.8",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "66.383%",
+            "width": "5.106%",
+            "v": "24.13",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
+              "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "24.1",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "31.277%",
-          "width": "5.106%",
-          "v": "46",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
-            "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "73.404%",
+            "width": "5.106%",
+            "v": "26.795",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "26.8",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "80.426%",
+            "width": "5.106%",
+            "v": "29.615",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
+              "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "29.6",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "87.447%",
+            "width": "5.106%",
+            "v": "29.84",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
+              "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "29.8",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 11,
-          "left": "38.298%",
-          "width": "5.106%",
-          "v": "46.3333",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "45.319%",
-          "width": "5.106%",
-          "v": "46.3333",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
-            "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "52.340%",
-          "width": "5.106%",
-          "v": "47",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "59.362%",
-          "width": "5.106%",
-          "v": "48",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
-            "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "66.383%",
-          "width": "5.106%",
-          "v": "48.3333",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
-            "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "73.404%",
-          "width": "5.106%",
-          "v": "50",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "80.426%",
-          "width": "5.106%",
-          "v": "50",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
-            "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "87.447%",
-          "width": "5.106%",
-          "v": "62",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
-            "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "94.468%",
-          "width": "5.106%",
-          "v": "62.6667",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "shown": "—"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
-          },
-          "shown": "—"
-        }
-      ]
-    },
-    {
-      "key": "carbon",
-      "icon": "icon-leaf",
-      "title": "CO₂e per 1,000 questions",
-      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 162,
-      "limit": null,
-      "lines": [
-        179,
-        146,
-        113,
-        80,
-        47
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "94.468%",
+            "width": "5.106%",
+            "v": "32.93",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
+              "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "32.9",
+            "unit": "s"
+          }
         ],
-        [
-          "LLM",
-          29.5
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "shown": "20.8 s"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Claude Sonnet 5 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "shown": "13.6 s"
+          }
         ]
-      ],
-      "scale": "--k:0.33px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "225.4667",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
-            "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+      },
+      {
+        "key": "cost",
+        "icon": "icon-dollar",
+        "title": "Cost per 1,000 questions",
+        "sub": "Pricing comparisons are coming soon.",
+        "pending": true,
+        "tight": false,
+        "limitY": 162,
+        "limit": null,
+        "lines": [
+          152,
+          92,
+          32
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:3px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "17.234%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "24.255%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
+              "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "225",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "17.234%",
-          "width": "5.106%",
-          "v": "228.7",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "31.277%",
+            "width": "5.106%",
+            "v": "46",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
+              "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 11,
+            "left": "38.298%",
+            "width": "5.106%",
+            "v": "46.3333",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "45.319%",
+            "width": "5.106%",
+            "v": "46.3333",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
+              "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "229",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "24.255%",
-          "width": "5.106%",
-          "v": "309.3667",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
-            "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "52.340%",
+            "width": "5.106%",
+            "v": "47",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "59.362%",
+            "width": "5.106%",
+            "v": "48",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
+              "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "66.383%",
+            "width": "5.106%",
+            "v": "48.3333",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
+              "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "309",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "31.277%",
-          "width": "5.106%",
-          "v": "321.9667",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
-            "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "73.404%",
+            "width": "5.106%",
+            "v": "50",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "80.426%",
+            "width": "5.106%",
+            "v": "50",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
+              "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "87.447%",
+            "width": "5.106%",
+            "v": "62",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
+              "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "322",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "38.298%",
-          "width": "5.106%",
-          "v": "381.7667",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
-            "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "94.468%",
+            "width": "5.106%",
+            "v": "62.6667",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "shown": "—"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "shown": "—"
+          }
+        ]
+      },
+      {
+        "key": "carbon",
+        "icon": "icon-leaf",
+        "title": "CO₂e per 1,000 questions",
+        "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 162,
+        "limit": null,
+        "lines": [
+          179,
+          146,
+          113,
+          80,
+          47
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:0.33px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "225.4667",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
+              "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "225",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "17.234%",
+            "width": "5.106%",
+            "v": "228.7",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/5-claude-sonnet-5-omni-hausa-z9gxdiijr4db/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "229",
+            "unit": "g"
           },
-          "value": "382",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "45.319%",
-          "width": "5.106%",
-          "v": "387.6",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "24.255%",
+            "width": "5.106%",
+            "v": "309.3667",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
+              "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "309",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "31.277%",
+            "width": "5.106%",
+            "v": "321.9667",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-hausa-4jcsv8umhv59/",
+              "label": "Open the DeepSeek V4 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "322",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "38.298%",
+            "width": "5.106%",
+            "v": "381.7667",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-intron-hausa-w5xneofpnjwd/",
+              "label": "Open the GPT-5.6 Sol + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "382",
+            "unit": "g"
           },
-          "value": "388",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "52.340%",
-          "width": "5.106%",
-          "v": "478.4793",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
-            "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "45.319%",
+            "width": "5.106%",
+            "v": "387.6",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gpt-56-sol-omni-hausa-372jckdvh5sv/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "388",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "52.340%",
+            "width": "5.106%",
+            "v": "478.4793",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-hausa-toa79gczyca7/",
+              "label": "Open the Gemini 3.1 Pro + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "478",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "59.362%",
+            "width": "5.106%",
+            "v": "509.04",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "509",
+            "unit": "g"
           },
-          "value": "478",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "59.362%",
-          "width": "5.106%",
-          "v": "509.04",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-hausa-qib2f16dk64h/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Hausa run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "66.383%",
+            "width": "5.106%",
+            "v": "511.8333",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
+              "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "512",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 11,
+            "left": "73.404%",
+            "width": "5.106%",
+            "v": "559.9",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "560",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "80.426%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
+              "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "N/A",
+            "unit": null
           },
-          "value": "509",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "66.383%",
-          "width": "5.106%",
-          "v": "511.8333",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/12-gemini-37-flash-intron-hausa-4fp0rde4taup/",
-            "label": "Open the Gemini 3.7 Flash + Intron Hausa run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "87.447%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
+              "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "94.468%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
+              "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "DeepSeek V4 + Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
+              "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
+            },
+            "shown": "309.4 g"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "512",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 11,
-          "left": "73.404%",
-          "width": "5.106%",
-          "v": "559.9",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/11-gemini-37-flash-omni-hausa-54a1on6m9tau/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "560",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "80.426%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-hausa-0hhesx3zfurs/",
-            "label": "Open the Gemini 3.1 Pro Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "87.447%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-kimi-k3-omni-hausa-memcz12wrum0/",
-            "label": "Open the Kimi K3 + Omnilingual Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "94.468%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-kimi-k3-intron-hausa-08wv0pab2sqj/",
-            "label": "Open the Kimi K3 + Intron Hausa run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "DeepSeek V4 + Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-hausa-5vpfb361e3yo/",
-            "label": "Open the DeepSeek V4 + Intron Hausa run on Gooey.AI"
-          },
-          "shown": "309.4 g"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Claude Sonnet 5 + Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
-            "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
-          },
-          "shown": "225.5 g"
-        }
-      ]
-    }
-  ],
-  "speechKey": [
-    [
-      "Omnilingual",
-      "logo-meta"
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Claude Sonnet 5 + Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/6-claude-sonnet-5-intron-hausa-2n0czixvyo3p/",
+              "label": "Open the Claude Sonnet 5 + Intron Hausa run on Gooey.AI"
+            },
+            "shown": "225.5 g"
+          }
+        ]
+      }
     ],
-    [
-      "Intron",
-      "logo-intron"
-    ],
-    [
-      "Built-in audio",
-      "icon-mic-legend"
+    "speechKey": [
+      [
+        "Omnilingual",
+        "logo-meta"
+      ],
+      [
+        "Intron",
+        "logo-intron"
+      ],
+      [
+        "Built-in audio",
+        "icon-mic-legend"
+      ]
     ]
-  ],
-  "models": [
+  },
+  "picks": [
     {
-      "name": "Gemini 3.1 Pro",
-      "href": "../models/gemini-3-1-pro/hausa/"
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "9 chains",
+      "class": "",
+      "cards": [
+        {
+          "model": "GPT-5.6 Sol",
+          "modelLogo": "logo-openai-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "59",
+          "time": "14.4s",
+          "href": "https://gooey.ai/new/?text=Build+Hausa+voice+agent+with+GPT+and+Omnilingual",
+          "cta": "language-pick-private-api-voice"
+        },
+        {
+          "model": "Gemini 3.1 Pro",
+          "modelLogo": "logo-gemini-24",
+          "speech": null,
+          "speechLogo": null,
+          "score": "71",
+          "time": "16.3s",
+          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Gemini",
+          "cta": "language-pick-private-api-whatsapp"
+        }
+      ]
     },
     {
-      "name": "Kimi K3",
-      "href": "../models/kimi-k3/hausa/"
-    },
-    {
-      "name": "GPT-5.6 Sol",
-      "href": "../models/gpt-5-6-sol/hausa/"
-    },
-    {
-      "name": "Gemini 3.7 Flash",
-      "href": "../models/gemini-3-7-flash/hausa/"
-    },
-    {
-      "name": "Claude Sonnet 5",
-      "href": "../models/claude-sonnet-5/hausa/"
-    },
-    {
-      "name": "DeepSeek V4",
-      "href": "../models/deepseek-v4/hausa/"
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "class": "sovereign",
+      "cards": [
+        {
+          "model": "Kimi K3",
+          "modelLogo": "logo-kimi",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "63",
+          "time": "20.8s",
+          "href": "https://gooey.ai/new/?text=Build+Hausa+voice+agent+with+Kimi+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-voice"
+        },
+        {
+          "model": "Kimi K3",
+          "modelLogo": "logo-kimi",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "63",
+          "time": "20.8s",
+          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Kimi+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-whatsapp"
+        }
+      ]
     }
   ],
+  "tradeoff": {
+    "aria": "Gemini 3.1 Pro with direct audio has the highest score; no chain answers within 10 seconds.",
+    "front": "Labelled: the best chain and the best sovereign-deployable one",
+    "note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026."
+  },
+  "chains": {
+    "models": [
+      {
+        "name": "Gemini 3.1 Pro",
+        "href": "../models/gemini-3-1-pro/hausa/"
+      },
+      {
+        "name": "Kimi K3",
+        "href": "../models/kimi-k3/hausa/"
+      },
+      {
+        "name": "GPT-5.6 Sol",
+        "href": "../models/gpt-5-6-sol/hausa/"
+      },
+      {
+        "name": "Gemini 3.7 Flash",
+        "href": "../models/gemini-3-7-flash/hausa/"
+      },
+      {
+        "name": "Claude Sonnet 5",
+        "href": "../models/claude-sonnet-5/hausa/"
+      },
+      {
+        "name": "DeepSeek V4",
+        "href": "../models/deepseek-v4/hausa/"
+      }
+    ]
+  },
+  "labs": {
+    "title": "Featured lab",
+    "slides": [
+      {
+        "name": "Intron",
+        "logo": "logo-intron",
+        "map": "map-africa-nigeria.svg",
+        "site": "https://intron.io/",
+        "site_label": "intron.io",
+        "blurb": "Speech recognition and text to speech for African languages.",
+        "points": [
+          [
+            "icon-language",
+            "Language switching",
+            "Kinyarwanda, English and French in one model"
+          ],
+          [
+            "icon-globe",
+            "57 languages",
+            "500+ accents, from Kinyarwanda to Zulu"
+          ],
+          [
+            "icon-mic-legend",
+            "Live speech in and out",
+            "Streaming recognition and text to speech"
+          ],
+          [
+            "icon-lock",
+            "Can run offline",
+            "Sahara v2 served 2,000+ clinic consultations"
+          ],
+          [
+            "icon-landmark",
+            "Proven in Rwanda",
+            "Irembo piloted it on 10,000+ requests"
+          ]
+        ],
+        "button": {
+          "text": "Build agent with Intron",
+          "cta": "language-intron-card",
+          "external": true,
+          "href": "https://gooey.ai/new/?text=Build+Hausa+WhatsApp+bot+with+Intron"
+        }
+      }
+    ],
+    "rank": "6 of 13 chains"
+  },
   "more": {
     "speechToText": null
   },

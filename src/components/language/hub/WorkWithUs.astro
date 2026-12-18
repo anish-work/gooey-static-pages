@@ -1,0 +1,87 @@
+---
+// "Work with Gooey.AI": deploy, evaluate on your own data, or propose a new language.
+interface Links {
+  contact: string;
+  partner: string;
+  newEval: string;
+  newLanguage: string;
+}
+interface Props {
+  lang: string;
+  nChains: number;
+  links: Links;
+}
+const { lang, nChains, links } = Astro.props;
+---
+
+<section class="section cta-band" id="work-with-us" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">Work with Gooey.AI</h2>
+    <div class="cta-grid cta-grid-3">
+      <div class="cta-card dark">
+        <span class="cta-eyebrow">Deploy</span>
+        <h3>Launch {lang} AI</h3>
+        <p>
+          We help NGOs, governments and companies turn the best-scoring chain
+          into a WhatsApp bot, phone line or app, hosted in your country or on
+          your own servers if you need it.
+        </p>
+        <a
+          class="hero-btn primary"
+          href={links.contact}
+          data-cta="language-cta-contact"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Contact us
+        </a>
+      </div>
+      <div class="cta-card">
+        <span class="cta-eyebrow">Evaluate</span>
+        <h3>Test it on your data</h3>
+        <p>
+          Use your users’ real questions and expert answers, and see how the
+          same {nChains} AI chains score on them. Add other models to the
+          comparison too.
+        </p>
+        <a
+          class="hero-btn secondary"
+          href={links.newEval}
+          data-cta="language-cta-build-eval"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Build your own eval
+          <img
+            src="assets/kinyarwanda/icon-arrow-ur.svg"
+            alt=""
+            width="12"
+            height="12"
+          />
+        </a>
+      </div>
+      <div class="cta-card">
+        <span class="cta-eyebrow">New language</span>
+        <h3>Add your language</h3>
+        <p>
+          Send us questions and expert answers in your language and we’ll build
+          its evaluation with you. If you can share the data openly, we’ll
+          publish the results as a page like this one.
+        </p>
+        <a
+          class="hero-btn secondary"
+          href={links.newLanguage}
+          data-cta="language-cta-new-language"
+        >
+          Propose language
+          <img
+            src="assets/kinyarwanda/icon-arrow-ur.svg"
+            alt=""
+            width="12"
+            height="12"
+          />
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

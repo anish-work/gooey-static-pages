@@ -1,6 +1,15 @@
 {
   "slug": "swahili",
+  "lang": "Swahili",
   "layout": "wide",
+  "updated": "Aug 30, 2026",
+  "nChains": 19,
+  "links": {
+    "contact": "https://gooey.ai/contact/",
+    "partner": "mailto:research@gooey.ai?subject=Swahili%20evaluation%20%E2%80%94%20Partner%20with%20us",
+    "newEval": "https://gooey.ai/new/?text=Build+a+Swahili+Evaluation+with+my+dataset",
+    "newLanguage": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21"
+  },
   "seo": "    <title>Best AI for Swahili: 2026 Voice AI Benchmark | Gooey.AI</title>\n    <meta name=\"description\" content=\"Compare Swahili AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 24 spoken questions.\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/swahili/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/swahili/\" />\n    <meta property=\"og:title\" content=\"Best AI for Swahili: 2026 Voice AI Benchmark\" />\n    <meta property=\"og:description\" content=\"Compare Swahili AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 24 spoken questions.\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/swahili/og-312e5f1e0d.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Best AI for Swahili: Gemini 3.1 Pro + built-in audio scored 95 out of 100, the highest of 19 AI chains tested on 24 spoken Swahili questions.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Best AI for Swahili: Gemini 3.1 Pro + built-in audio scored 95 out of 100, the highest of 19 AI chains tested on 24 spoken Swahili questions.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/swahili/\", \"url\": \"https://gooey.ai/language/swahili/\", \"name\": \"Best AI for Swahili: 2026 Voice AI Benchmark | Gooey.AI\", \"description\": \"Compare Swahili AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options. Tested on 24 spoken questions.\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/swahili/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/swahili/og-312e5f1e0d.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Swahili\", \"alternateName\": \"Kiswahili\"}}, {\"@type\": \"Dataset\", \"@id\": \"https://gooey.ai/language/swahili/#dataset\", \"name\": \"Swahili AI evaluation, Aug 30, 2026\", \"description\": \"Questions, reference answers, scores and run links for 19 AI chains answering 24 spoken Swahili questions, from the Gooey.AI Swahili evaluation.\", \"url\": \"https://gooey.ai/language/swahili/\", \"creator\": {\"@id\": \"https://gooey.ai/#organization\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"dateModified\": \"2026-08-30\", \"isAccessibleForFree\": true, \"variableMeasured\": [\"Swahili Index\", \"Median response time (seconds)\"], \"distribution\": [{\"@type\": \"DataDownload\", \"encodingFormat\": \"text/csv\", \"contentUrl\": \"https://gooey-static-pages.pages.dev/language/data/swa/evaluation-latest.csv\"}]}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/swahili/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Swahili\", \"item\": \"https://gooey.ai/language/swahili/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/swahili/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is the best AI for Swahili?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Gemini 3.1 Pro (direct audio) was the highest-scoring chain in our 2026-08-30 Swahili benchmark. It achieved a Swahili Index of 95/100 with a median response time of 5.8 seconds across 24 questions; see the benchmark results . This result applies to the tested questions and workflows, not every use case.\"}}, {\"@type\": \"Question\", \"name\": \"Can AI models understand and answer questions in Swahili?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes—the tested workflows processed spoken Swahili questions and produced answers in English. Across 19 chains, the Swahili Index ranged from 65 to 95/100 in the benchmark results . These are complete-workflow results, not standalone speech-recognition scores or a test of answers written in Swahili.\"}}, {\"@type\": \"Question\", \"name\": \"Can I run Swahili AI on my own servers?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Open-weight language models such as DeepSeek V4 and Kimi K3 offer a starting point for running Swahili AI on your own servers. A fully local voice workflow also requires speech recognition that supports Swahili on local hardware. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment.\"}}, {\"@type\": \"Question\", \"name\": \"Which Swahili AI models are best for phone calls and WhatsApp?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"For phone-call pilots, Gemini 3.1 Pro (direct audio) is the highest-scoring chain below our 10-second median response-time target (95/100, 5.8 seconds). For WhatsApp voice-note replies, Gemini 3.1 Pro (direct audio) had the highest Swahili Index (95/100) in the benchmark results . These timings exclude a complete phone connection and spoken reply; test telephony, network and text-to-speech latency before launch.\"}}, {\"@type\": \"Question\", \"name\": \"What does the Swahili Index measure?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The Swahili Index is the mean semantic-similarity score between a workflow’s answers and the reference answers, scaled from 0 to 100. The evaluation CSV records scores for the 24 benchmark questions, with a higher Index indicating closer agreement in meaning. It is not the percentage of questions answered correctly, a standalone transcription score or a safety certification.\"}}, {\"@type\": \"Question\", \"name\": \"How were the Swahili AI models evaluated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On 2026-08-30, we evaluated 19 chains using 24 spoken Swahili questions: general-knowledge questions about Kenya. The workflows used direct audio or speech recognition with a language model, and their answers were scored by semantic similarity against the reference answers supplied in the dataset; the evaluation CSV contains the questions, references, scores and run links. Scores are averaged and response times are medians; this small dataset does not establish performance across all topics, accents or real-world conditions. These benchmark results are not a clinical safety assessment. Any clinical or patient-facing use requires qualified clinical review.\"}}, {\"@type\": \"Question\", \"name\": \"What is the environmental impact of Swahili AI models?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Our EcoCost estimates cover text-model inference for 15 of the 19 tested Swahili chains, not their full environmental impact. The EcoCost snapshot reports estimated CO₂e per 1,000 questions and uncertainty ranges with low confidence. Speech recognition and direct-audio inference are excluded, and missing estimates are not zero; these data cannot establish the lowest-impact complete voice workflow.\"}}, {\"@type\": \"Question\", \"name\": \"Can Gooey.AI help us deploy Swahili AI?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The Gooey.AI team helps organisations turn a benchmarked chain into a WhatsApp bot, phone line or web agent, including self-hosted setups. Contact us to talk about your use case, or partner with us to add your own model or dataset to the evaluation.\"}}, {\"@type\": \"Question\", \"name\": \"Can you evaluate a language that isn’t listed?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. If you have spoken or written questions with expert answers in another language, propose a language and we’ll build its evaluation with you. To test Swahili AI on your own questions, build your own eval .\"}}]}]}</script>\n",
   "config": {
     "lang": "Swahili",
@@ -413,129 +422,6 @@
       }
     }
   },
-  "picks": [
-    {
-      "icon": "icon-cloud",
-      "title": "Private API",
-      "sub": "15 chains",
-      "class": "",
-      "cards": [
-        {
-          "model": "Gemini 3.1 Pro",
-          "modelLogo": "logo-gemini-24",
-          "speech": null,
-          "speechLogo": null,
-          "score": "95",
-          "time": "5.8s",
-          "href": "https://gooey.ai/new/?text=Build+Swahili+voice+agent+with+Gemini",
-          "cta": "language-pick-private-api-voice"
-        },
-        {
-          "model": "Gemini 3.1 Pro",
-          "modelLogo": "logo-gemini-24",
-          "speech": null,
-          "speechLogo": null,
-          "score": "95",
-          "time": "5.8s",
-          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+Gemini",
-          "cta": "language-pick-private-api-whatsapp"
-        }
-      ]
-    },
-    {
-      "icon": "icon-landmark",
-      "title": "Sovereign-deployable",
-      "sub": "4 chains",
-      "class": "sovereign",
-      "cards": [
-        {
-          "model": "DeepSeek V4",
-          "modelLogo": "logo-deepseek-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "93",
-          "time": "7.5s",
-          "href": "https://gooey.ai/new/?text=Build+Swahili+voice+agent+with+DeepSeek+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-voice"
-        },
-        {
-          "model": "DeepSeek V4",
-          "modelLogo": "logo-deepseek-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "93",
-          "time": "7.5s",
-          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+DeepSeek+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-whatsapp"
-        }
-      ]
-    }
-  ],
-  "labs": {
-    "title": "Featured lab",
-    "slides": [
-      {
-        "name": "Intron",
-        "logo": "logo-intron",
-        "map": "map-africa-nigeria.svg",
-        "site": "https://intron.io/",
-        "site_label": "intron.io",
-        "blurb": "Speech recognition and text to speech for African languages.",
-        "points": [
-          [
-            "icon-language",
-            "Language switching",
-            "Kinyarwanda, English and French in one model"
-          ],
-          [
-            "icon-globe",
-            "57 languages",
-            "500+ accents, from Kinyarwanda to Zulu"
-          ],
-          [
-            "icon-mic-legend",
-            "Live speech in and out",
-            "Streaming recognition and text to speech"
-          ],
-          [
-            "icon-lock",
-            "Can run offline",
-            "Sahara v2 served 2,000+ clinic consultations"
-          ],
-          [
-            "icon-landmark",
-            "Proven in Rwanda",
-            "Irembo piloted it on 10,000+ requests"
-          ]
-        ],
-        "button": {
-          "text": "Build agent with Intron",
-          "cta": "language-intron-card",
-          "external": true,
-          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+Intron"
-        }
-      }
-    ],
-    "rank": "6 of 19 chains"
-  },
-  "slots": {
-    "lang": "Swahili",
-    "updated": "Aug 30, 2026",
-    "n": "19",
-    "n_sov": "4",
-    "n_priv": "15",
-    "questions": "24",
-    "board_hint": "Blue columns can run in your own country. The dashed line is the 10 s limit for phone calls.",
-    "contact_url": "https://gooey.ai/contact/",
-    "partner_url": "mailto:research@gooey.ai?subject=Swahili%20evaluation%20%E2%80%94%20Partner%20with%20us",
-    "eval_new_url": "https://gooey.ai/new/?text=Build+a+Swahili+Evaluation+with+my+dataset",
-    "new_language_url": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21",
-    "scatter_aria": " Gemini 3.1 Pro with direct audio has the highest score and the fastest response.",
-    "score_front": "Labelled: the best chain and the best sovereign-deployable one",
-    "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026.",
-    "samples_intro": "Three of the 24 questions, spoken in Swahili. Answers are from GPT-5.6 Sol with Omnilingual, each graded against a reference answer.",
-    "slug": "swahili"
-  },
   "hero": {
     "endonym": "Kiswahili",
     "country": "Kenya",
@@ -596,2278 +482,2394 @@
       "evalUrl": "https://gooey.ai/bulk/24qs-swahili-audio-to-text-benchmark-deepseek-v4-gemini-37-flash-gpt-56-sol-claude-sonnet-5-kimi-k3-gemini-31-pro-w-omnilingual-intron-gpt-transcribe-rm8ch4x5217y/"
     }
   },
-  "charts": [
-    {
-      "key": "score",
-      "icon": "icon-bullseye",
-      "title": "Swahili Index",
-      "sub": "Out of 100, averaged over 24 questions. Higher is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        117,
-        22
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
-        ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:1.9px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "48px",
-          "width": "24px",
-          "v": "95",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "95",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 13,
-          "left": "98px",
-          "width": "24px",
-          "v": "93",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
-            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "93",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "148px",
-          "width": "24px",
-          "v": "93",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "93",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 14,
-          "left": "198px",
-          "width": "24px",
-          "v": "93",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
-            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "93",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 7,
-          "left": "248px",
-          "width": "24px",
-          "v": "91",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "91",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "298px",
-          "width": "24px",
-          "v": "91",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
-            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "91",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "348px",
-          "width": "24px",
-          "v": "91",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
-            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "91",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "398px",
-          "width": "24px",
-          "v": "90",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "90",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 8,
-          "left": "448px",
-          "width": "24px",
-          "v": "89",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
-            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "89",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 18,
-          "left": "498px",
-          "width": "24px",
-          "v": "88",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
-            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "88",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "548px",
-          "width": "24px",
-          "v": "88",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
-            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "88",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 15,
-          "left": "598px",
-          "width": "24px",
-          "v": "87",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
-            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "87",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "648px",
-          "width": "24px",
-          "v": "87",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
-            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "87",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 17,
-          "left": "698px",
-          "width": "24px",
-          "v": "85",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
-            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "85",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 9,
-          "left": "748px",
-          "width": "24px",
-          "v": "84",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
-            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "84",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 16,
-          "left": "798px",
-          "width": "24px",
-          "v": "84",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "84",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "848px",
-          "width": "24px",
-          "v": "70",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
-            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "70",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "898px",
-          "width": "24px",
-          "v": "68",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "68",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 11,
-          "left": "948px",
-          "width": "24px",
-          "v": "65",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
-            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "65",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "DeepSeek V4 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
-            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "shown": "93"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "shown": "95"
-        }
-      ]
-    },
-    {
-      "key": "time",
-      "icon": "icon-stopwatch",
-      "title": "Response time",
-      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": {
-        "top": false,
-        "dashes": [
-          26,
-          33,
-          40,
-          47,
-          54,
-          61,
-          68,
-          75,
-          82,
-          89,
-          96,
-          103,
-          110,
+  "leaderboard": {
+    "nSov": 4,
+    "nPriv": 15,
+    "charts": [
+      {
+        "key": "score",
+        "icon": "icon-bullseye",
+        "title": "Swahili Index",
+        "sub": "Out of 100, averaged over 24 questions. Higher is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
           117,
-          124,
-          131,
-          138,
-          145,
-          152,
-          159,
-          166,
-          173,
-          180,
-          187,
-          194,
-          201,
-          208,
-          215,
-          222,
-          229,
-          236,
-          243,
-          250,
-          257,
-          264,
-          271,
-          278,
-          285,
-          292,
-          299,
-          306,
-          313,
-          320,
-          327,
-          334,
-          341,
-          348,
-          355,
-          362,
-          369,
-          376,
-          383,
-          390,
-          397,
-          404,
-          411,
-          418,
-          425,
-          432,
-          439,
-          446,
-          453,
-          460,
-          467,
-          474,
-          481,
-          488,
-          495,
-          502,
-          509,
-          516,
-          523,
-          530,
-          537,
-          544,
-          551,
-          558,
-          565,
-          572,
-          579,
-          586,
-          593,
-          600,
-          607,
-          614,
-          621,
-          628,
-          635,
-          642,
-          649,
-          656,
-          663,
-          670,
-          677,
-          684,
-          733,
-          782,
-          789,
-          831,
-          838,
-          845,
-          852,
-          859,
-          866,
-          873,
-          880,
-          887,
-          894,
-          901,
-          908,
-          915,
-          922,
-          929,
-          936,
-          943,
-          950,
-          957,
-          964,
-          971,
-          978,
-          985
+          22
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:1.9px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "48px",
+            "width": "24px",
+            "v": "95",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "95",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 13,
+            "left": "98px",
+            "width": "24px",
+            "v": "93",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+              "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "93",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "148px",
+            "width": "24px",
+            "v": "93",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "93",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 14,
+            "left": "198px",
+            "width": "24px",
+            "v": "93",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+              "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "93",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 7,
+            "left": "248px",
+            "width": "24px",
+            "v": "91",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "91",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "298px",
+            "width": "24px",
+            "v": "91",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+              "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "91",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "348px",
+            "width": "24px",
+            "v": "91",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+              "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "91",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "398px",
+            "width": "24px",
+            "v": "90",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "90",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 8,
+            "left": "448px",
+            "width": "24px",
+            "v": "89",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+              "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "89",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 18,
+            "left": "498px",
+            "width": "24px",
+            "v": "88",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+              "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "88",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "548px",
+            "width": "24px",
+            "v": "88",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+              "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "88",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 15,
+            "left": "598px",
+            "width": "24px",
+            "v": "87",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+              "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "87",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "648px",
+            "width": "24px",
+            "v": "87",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+              "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "87",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 17,
+            "left": "698px",
+            "width": "24px",
+            "v": "85",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+              "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "85",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 9,
+            "left": "748px",
+            "width": "24px",
+            "v": "84",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+              "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "84",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 16,
+            "left": "798px",
+            "width": "24px",
+            "v": "84",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "84",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "848px",
+            "width": "24px",
+            "v": "70",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+              "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "70",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "898px",
+            "width": "24px",
+            "v": "68",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "68",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 11,
+            "left": "948px",
+            "width": "24px",
+            "v": "65",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+              "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "65",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "DeepSeek V4 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+              "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "shown": "93"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "shown": "95"
+          }
         ]
       },
-      "lines": [
-        149,
-        85
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+      {
+        "key": "time",
+        "icon": "icon-stopwatch",
+        "title": "Response time",
+        "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": {
+          "top": false,
+          "dashes": [
+            26,
+            33,
+            40,
+            47,
+            54,
+            61,
+            68,
+            75,
+            82,
+            89,
+            96,
+            103,
+            110,
+            117,
+            124,
+            131,
+            138,
+            145,
+            152,
+            159,
+            166,
+            173,
+            180,
+            187,
+            194,
+            201,
+            208,
+            215,
+            222,
+            229,
+            236,
+            243,
+            250,
+            257,
+            264,
+            271,
+            278,
+            285,
+            292,
+            299,
+            306,
+            313,
+            320,
+            327,
+            334,
+            341,
+            348,
+            355,
+            362,
+            369,
+            376,
+            383,
+            390,
+            397,
+            404,
+            411,
+            418,
+            425,
+            432,
+            439,
+            446,
+            453,
+            460,
+            467,
+            474,
+            481,
+            488,
+            495,
+            502,
+            509,
+            516,
+            523,
+            530,
+            537,
+            544,
+            551,
+            558,
+            565,
+            572,
+            579,
+            586,
+            593,
+            600,
+            607,
+            614,
+            621,
+            628,
+            635,
+            642,
+            649,
+            656,
+            663,
+            670,
+            677,
+            684,
+            733,
+            782,
+            789,
+            831,
+            838,
+            845,
+            852,
+            859,
+            866,
+            873,
+            880,
+            887,
+            894,
+            901,
+            908,
+            915,
+            922,
+            929,
+            936,
+            943,
+            950,
+            957,
+            964,
+            971,
+            978,
+            985
+          ]
+        },
+        "lines": [
+          149,
+          85
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:15.82px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "48px",
-          "width": "24px",
-          "v": "5.79",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "5.8",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 9,
-          "left": "98px",
-          "width": "24px",
-          "v": "5.85",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
-            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "5.8",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 15,
-          "left": "148px",
-          "width": "24px",
-          "v": "5.89",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
-            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "5.9",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "198px",
-          "width": "24px",
-          "v": "6.39",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
-            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "6.4",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "248px",
-          "width": "24px",
-          "v": "6.71",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
-            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "6.7",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 7,
-          "left": "298px",
-          "width": "24px",
-          "v": "6.72",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "6.7",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "348px",
-          "width": "24px",
-          "v": "7",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "7.0",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 18,
-          "left": "398px",
-          "width": "24px",
-          "v": "7.08",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
-            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "7.1",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "448px",
-          "width": "24px",
-          "v": "7.12",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "7.1",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 13,
-          "left": "498px",
-          "width": "24px",
-          "v": "7.55",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
-            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "7.5",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 16,
-          "left": "548px",
-          "width": "24px",
-          "v": "7.61",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "7.6",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "598px",
-          "width": "24px",
-          "v": "8.23",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
-            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "8.2",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 8,
-          "left": "648px",
-          "width": "24px",
-          "v": "8.36",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
-            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "8.4",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 11,
-          "left": "698px",
-          "width": "24px",
-          "v": "9.29",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
-            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "9.3",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "748px",
-          "width": "24px",
-          "v": "9.33",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "9.3",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 14,
-          "left": "798px",
-          "width": "24px",
-          "v": "9.7",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
-            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "9.7",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "848px",
-          "width": "24px",
-          "v": "9.89",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
-            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "9.9",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 17,
-          "left": "898px",
-          "width": "24px",
-          "v": "10.02",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
-            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "10.0",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "948px",
-          "width": "24px",
-          "v": "10.73",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
-            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "10.7",
-          "unit": "s"
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "shown": "7.1 s"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "shown": "5.8 s"
-        }
-      ]
-    },
-    {
-      "key": "cost",
-      "icon": "icon-dollar",
-      "title": "Cost per 1,000 questions",
-      "sub": "Pricing comparisons are coming soon.",
-      "pending": true,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        92
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:0px;--b:120px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "48px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+        "scale": "--k:15.82px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "48px",
+            "width": "24px",
+            "v": "5.79",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "5.8",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
+          {
+            "group": "priv",
+            "i": 9,
+            "left": "98px",
+            "width": "24px",
+            "v": "5.85",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+              "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "5.8",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 15,
+            "left": "148px",
+            "width": "24px",
+            "v": "5.89",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+              "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "5.9",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "98px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "198px",
+            "width": "24px",
+            "v": "6.39",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+              "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "6.4",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "248px",
+            "width": "24px",
+            "v": "6.71",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+              "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "6.7",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 7,
+            "left": "298px",
+            "width": "24px",
+            "v": "6.72",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "6.7",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 13,
-          "left": "148px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
-            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "348px",
+            "width": "24px",
+            "v": "7",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "7.0",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 18,
+            "left": "398px",
+            "width": "24px",
+            "v": "7.08",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+              "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "7.1",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "448px",
+            "width": "24px",
+            "v": "7.12",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "7.1",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 14,
-          "left": "198px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
-            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 13,
+            "left": "498px",
+            "width": "24px",
+            "v": "7.55",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+              "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "7.5",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "priv",
+            "i": 16,
+            "left": "548px",
+            "width": "24px",
+            "v": "7.61",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "7.6",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "598px",
+            "width": "24px",
+            "v": "8.23",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+              "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "8.2",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "248px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
-            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 8,
+            "left": "648px",
+            "width": "24px",
+            "v": "8.36",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+              "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "8.4",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 11,
+            "left": "698px",
+            "width": "24px",
+            "v": "9.29",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+              "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "9.3",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "748px",
+            "width": "24px",
+            "v": "9.33",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "9.3",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "298px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
-            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 14,
+            "left": "798px",
+            "width": "24px",
+            "v": "9.7",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+              "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "9.7",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "848px",
+            "width": "24px",
+            "v": "9.89",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+              "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "9.9",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 17,
+            "left": "898px",
+            "width": "24px",
+            "v": "10.02",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+              "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "10.0",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 7,
-          "left": "348px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "398px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 8,
-          "left": "448px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
-            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "498px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
-            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 18,
-          "left": "548px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
-            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "598px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
-            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 15,
-          "left": "648px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
-            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 17,
-          "left": "698px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
-            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 9,
-          "left": "748px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
-            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 16,
-          "left": "798px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "848px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
-            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "898px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 11,
-          "left": "948px",
-          "width": "24px",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
-            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "—",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "shown": "—"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "shown": "—"
-        }
-      ]
-    },
-    {
-      "key": "carbon",
-      "icon": "icon-leaf",
-      "title": "CO₂e per 1,000 questions",
-      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        167,
-        122,
-        77,
-        32
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "948px",
+            "width": "24px",
+            "v": "10.73",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+              "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "10.7",
+            "unit": "s"
+          }
         ],
-        [
-          "LLM",
-          29.5
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "shown": "7.1 s"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "shown": "5.8 s"
+          }
         ]
+      },
+      {
+        "key": "cost",
+        "icon": "icon-dollar",
+        "title": "Cost per 1,000 questions",
+        "sub": "Pricing comparisons are coming soon.",
+        "pending": true,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
+          92
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:0px;--b:120px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "48px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "98px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 13,
+            "left": "148px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+              "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 14,
+            "left": "198px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+              "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "248px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+              "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "298px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+              "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 7,
+            "left": "348px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "398px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 8,
+            "left": "448px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+              "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "498px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+              "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 18,
+            "left": "548px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+              "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "598px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+              "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 15,
+            "left": "648px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+              "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 17,
+            "left": "698px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+              "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 9,
+            "left": "748px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+              "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 16,
+            "left": "798px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "848px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+              "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "898px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 11,
+            "left": "948px",
+            "width": "24px",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+              "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "shown": "—"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "shown": "—"
+          }
+        ]
+      },
+      {
+        "key": "carbon",
+        "icon": "icon-leaf",
+        "title": "CO₂e per 1,000 questions",
+        "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
+          167,
+          122,
+          77,
+          32
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:3px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 8,
+            "left": "48px",
+            "width": "24px",
+            "v": "6.4212",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+              "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "6.4",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 9,
+            "left": "98px",
+            "width": "24px",
+            "v": "6.9088",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
+              "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "6.9",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 7,
+            "left": "148px",
+            "width": "24px",
+            "v": "6.9763",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "7.0",
+            "unit": "g"
+          },
+          {
+            "group": "sov",
+            "i": 14,
+            "left": "198px",
+            "width": "24px",
+            "v": "11.4771",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+              "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "11.5",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 15,
+            "left": "248px",
+            "width": "24px",
+            "v": "11.9021",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
+              "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "11.9",
+            "unit": "g"
+          },
+          {
+            "group": "sov",
+            "i": 13,
+            "left": "298px",
+            "width": "24px",
+            "v": "15.1825",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
+              "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "15.2",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "348px",
+            "width": "24px",
+            "v": "20.1333",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
+              "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "20.1",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "398px",
+            "width": "24px",
+            "v": "20.1917",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
+              "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "20.2",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "448px",
+            "width": "24px",
+            "v": "20.8583",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "20.9",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "498px",
+            "width": "24px",
+            "v": "22.5875",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
+              "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "22.6",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "548px",
+            "width": "24px",
+            "v": "23.3375",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "23.3",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "598px",
+            "width": "24px",
+            "v": "25.7583",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
+              "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "25.8",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 16,
+            "left": "648px",
+            "width": "24px",
+            "v": "49.8333",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
+              "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "49.8",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 18,
+            "left": "698px",
+            "width": "24px",
+            "v": "53.9083",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
+              "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "53.9",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 17,
+            "left": "748px",
+            "width": "24px",
+            "v": "55.0167",
+            "nameShift": "-70.50",
+            "nameSize": "75.2",
+            "model": "Gemini 3.7 Flash",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
+              "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "55.0",
+            "unit": "g"
+          },
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "798px",
+            "width": "24px",
+            "v": "0",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
+              "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "N/A",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "848px",
+            "width": "24px",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
+              "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 11,
+            "left": "898px",
+            "width": "24px",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
+              "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 12,
+            "left": "948px",
+            "width": "24px",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "GPT Transcribe",
+            "run": {
+              "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
+              "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-openai",
+              "alt": "GPT Transcribe"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "DeepSeek V4 + Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
+              "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
+            },
+            "shown": "11.5 g"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Claude Sonnet 5 + Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
+              "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
+            },
+            "shown": "6.4 g"
+          }
+        ]
+      }
+    ],
+    "speechKey": [
+      [
+        "Omnilingual",
+        "logo-meta"
       ],
-      "scale": "--k:3px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 8,
-          "left": "48px",
-          "width": "24px",
-          "v": "6.4212",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
-            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "6.4",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 9,
-          "left": "98px",
-          "width": "24px",
-          "v": "6.9088",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/9-claude-sonnet-5-gpt-transcribe-swahili-6rm2m88ohlqf/",
-            "label": "Open the Claude Sonnet 5 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "6.9",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 7,
-          "left": "148px",
-          "width": "24px",
-          "v": "6.9763",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/7-claude-sonnet-5-omni-swahili-rybedo629x0a/",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "7.0",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 14,
-          "left": "198px",
-          "width": "24px",
-          "v": "11.4771",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
-            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "11.5",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 15,
-          "left": "248px",
-          "width": "24px",
-          "v": "11.9021",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/15-deepseek-v4-gpt-transcribe-swahili-oan8batkft9v/",
-            "label": "Open the DeepSeek V4 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "11.9",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 13,
-          "left": "298px",
-          "width": "24px",
-          "v": "15.1825",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/13-deepseek-v4-omni-swahili-sznev984cfgd/",
-            "label": "Open the DeepSeek V4 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "15.2",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "348px",
-          "width": "24px",
-          "v": "20.1333",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/2-gemini-31-pro-intron-swahili-4ohn1j6hk2by/",
-            "label": "Open the Gemini 3.1 Pro + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "20.1",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "398px",
-          "width": "24px",
-          "v": "20.1917",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/3-gemini-31-pro-gpt-transcribe-swahili-p35gcmtzf8s5/",
-            "label": "Open the Gemini 3.1 Pro + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "20.2",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "448px",
-          "width": "24px",
-          "v": "20.8583",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/1-gemini-31-pro-omni-swahili-zygan6n4bjm7/",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "20.9",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "498px",
-          "width": "24px",
-          "v": "22.5875",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/5-gpt-56-sol-intron-swahili-n766i3bopiv7/",
-            "label": "Open the GPT-5.6 Sol + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "22.6",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "548px",
-          "width": "24px",
-          "v": "23.3375",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/4-gpt-56-sol-omni-swahili-jbpm0kq857cx/",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "23.3",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "598px",
-          "width": "24px",
-          "v": "25.7583",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/6-gpt-56-sol-gpt-transcribe-swahili-hwm21fcc0orq/",
-            "label": "Open the GPT-5.6 Sol + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "25.8",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 16,
-          "left": "648px",
-          "width": "24px",
-          "v": "49.8333",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/16-gemini-37-flash-omni-swahili-03fj7tm10scv/",
-            "label": "Open the Gemini 3.7 Flash + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "49.8",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 18,
-          "left": "698px",
-          "width": "24px",
-          "v": "53.9083",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/18-gemini-37-flash-gpt-transcribe-swahili-r6k85n472yhb/",
-            "label": "Open the Gemini 3.7 Flash + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "53.9",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 17,
-          "left": "748px",
-          "width": "24px",
-          "v": "55.0167",
-          "nameShift": "-70.50",
-          "nameSize": "75.2",
-          "model": "Gemini 3.7 Flash",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/17-gemini-37-flash-intron-swahili-u2b99ts425bm/",
-            "label": "Open the Gemini 3.7 Flash + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "55.0",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "798px",
-          "width": "24px",
-          "v": "0",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-swahili-dfil06v5xwai/",
-            "label": "Open the Gemini 3.1 Pro Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "848px",
-          "width": "24px",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/10-kimi-k3-omni-swahili-wr4tqtj3ctki/",
-            "label": "Open the Kimi K3 + Omnilingual Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 11,
-          "left": "898px",
-          "width": "24px",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/11-kimi-k3-intron-swahili-h97oc0lqruni/",
-            "label": "Open the Kimi K3 + Intron Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 12,
-          "left": "948px",
-          "width": "24px",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "GPT Transcribe",
-          "run": {
-            "href": "https://gooey.ai/agent/12-kimi-k3-gpt-transcribe-swahili-57gbz9dcin0h/",
-            "label": "Open the Kimi K3 + GPT Transcribe Swahili run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-openai",
-            "alt": "GPT Transcribe"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        }
+      [
+        "Intron",
+        "logo-intron"
       ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "DeepSeek V4 + Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/14-deepseek-v4-intron-swahili-hq7bzn2f5zyw/",
-            "label": "Open the DeepSeek V4 + Intron Swahili run on Gooey.AI"
-          },
-          "shown": "11.5 g"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Claude Sonnet 5 + Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/8-claude-sonnet-5-intron-swahili-ullxqn9fhf8q/",
-            "label": "Open the Claude Sonnet 5 + Intron Swahili run on Gooey.AI"
-          },
-          "shown": "6.4 g"
-        }
+      [
+        "GPT Transcribe",
+        "logo-openai"
+      ],
+      [
+        "Built-in audio",
+        "icon-mic-legend"
       ]
-    }
-  ],
-  "speechKey": [
-    [
-      "Omnilingual",
-      "logo-meta"
-    ],
-    [
-      "Intron",
-      "logo-intron"
-    ],
-    [
-      "GPT Transcribe",
-      "logo-openai"
-    ],
-    [
-      "Built-in audio",
-      "icon-mic-legend"
     ]
-  ],
-  "models": [
+  },
+  "picks": [
     {
-      "name": "Gemini 3.1 Pro",
-      "href": "../models/gemini-3-1-pro/swahili/"
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "15 chains",
+      "class": "",
+      "cards": [
+        {
+          "model": "Gemini 3.1 Pro",
+          "modelLogo": "logo-gemini-24",
+          "speech": null,
+          "speechLogo": null,
+          "score": "95",
+          "time": "5.8s",
+          "href": "https://gooey.ai/new/?text=Build+Swahili+voice+agent+with+Gemini",
+          "cta": "language-pick-private-api-voice"
+        },
+        {
+          "model": "Gemini 3.1 Pro",
+          "modelLogo": "logo-gemini-24",
+          "speech": null,
+          "speechLogo": null,
+          "score": "95",
+          "time": "5.8s",
+          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+Gemini",
+          "cta": "language-pick-private-api-whatsapp"
+        }
+      ]
     },
     {
-      "name": "DeepSeek V4",
-      "href": "../models/deepseek-v4/swahili/"
-    },
-    {
-      "name": "Claude Sonnet 5",
-      "href": "../models/claude-sonnet-5/swahili/"
-    },
-    {
-      "name": "GPT-5.6 Sol",
-      "href": "../models/gpt-5-6-sol/swahili/"
-    },
-    {
-      "name": "Gemini 3.7 Flash",
-      "href": "../models/gemini-3-7-flash/swahili/"
-    },
-    {
-      "name": "Kimi K3",
-      "href": "../models/kimi-k3/swahili/"
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "class": "sovereign",
+      "cards": [
+        {
+          "model": "DeepSeek V4",
+          "modelLogo": "logo-deepseek-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "93",
+          "time": "7.5s",
+          "href": "https://gooey.ai/new/?text=Build+Swahili+voice+agent+with+DeepSeek+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-voice"
+        },
+        {
+          "model": "DeepSeek V4",
+          "modelLogo": "logo-deepseek-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "93",
+          "time": "7.5s",
+          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+DeepSeek+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-whatsapp"
+        }
+      ]
     }
   ],
+  "tradeoff": {
+    "aria": "Gemini 3.1 Pro with direct audio has the highest score and the fastest response.",
+    "front": "Labelled: the best chain and the best sovereign-deployable one",
+    "note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026."
+  },
+  "chains": {
+    "models": [
+      {
+        "name": "Gemini 3.1 Pro",
+        "href": "../models/gemini-3-1-pro/swahili/"
+      },
+      {
+        "name": "DeepSeek V4",
+        "href": "../models/deepseek-v4/swahili/"
+      },
+      {
+        "name": "Claude Sonnet 5",
+        "href": "../models/claude-sonnet-5/swahili/"
+      },
+      {
+        "name": "GPT-5.6 Sol",
+        "href": "../models/gpt-5-6-sol/swahili/"
+      },
+      {
+        "name": "Gemini 3.7 Flash",
+        "href": "../models/gemini-3-7-flash/swahili/"
+      },
+      {
+        "name": "Kimi K3",
+        "href": "../models/kimi-k3/swahili/"
+      }
+    ]
+  },
+  "labs": {
+    "title": "Featured lab",
+    "slides": [
+      {
+        "name": "Intron",
+        "logo": "logo-intron",
+        "map": "map-africa-nigeria.svg",
+        "site": "https://intron.io/",
+        "site_label": "intron.io",
+        "blurb": "Speech recognition and text to speech for African languages.",
+        "points": [
+          [
+            "icon-language",
+            "Language switching",
+            "Kinyarwanda, English and French in one model"
+          ],
+          [
+            "icon-globe",
+            "57 languages",
+            "500+ accents, from Kinyarwanda to Zulu"
+          ],
+          [
+            "icon-mic-legend",
+            "Live speech in and out",
+            "Streaming recognition and text to speech"
+          ],
+          [
+            "icon-lock",
+            "Can run offline",
+            "Sahara v2 served 2,000+ clinic consultations"
+          ],
+          [
+            "icon-landmark",
+            "Proven in Rwanda",
+            "Irembo piloted it on 10,000+ requests"
+          ]
+        ],
+        "button": {
+          "text": "Build agent with Intron",
+          "cta": "language-intron-card",
+          "external": true,
+          "href": "https://gooey.ai/new/?text=Build+Swahili+WhatsApp+bot+with+Intron"
+        }
+      }
+    ],
+    "rank": "6 of 19 chains"
+  },
   "more": {
     "speechToText": null
   },

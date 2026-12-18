@@ -5,8 +5,8 @@ import Chart from "./Chart.astro";
 
 interface Props {
   lang: string;
-  nSov: string;
-  nPriv: string;
+  nSov: number;
+  nPriv: number;
   charts: ComponentProps<typeof Chart>[];
   speechKey: [string, string][];
 }

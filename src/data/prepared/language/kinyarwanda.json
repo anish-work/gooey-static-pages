@@ -1,6 +1,15 @@
 {
   "slug": "kinyarwanda",
+  "lang": "Kinyarwanda",
   "layout": "standard",
+  "updated": "Aug 30, 2026",
+  "nChains": 11,
+  "links": {
+    "contact": "https://gooey.ai/contact/",
+    "partner": "mailto:research@gooey.ai?subject=Kinyarwanda%20evaluation%20%E2%80%94%20Partner%20with%20us",
+    "newEval": "https://gooey.ai/new/?text=Build+a+Kinyarwanda+Evaluation+with+my+dataset",
+    "newLanguage": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21"
+  },
   "seo": "    <title>Best AI for Kinyarwanda: 2026 Voice AI Benchmark | Gooey.AI</title>\n    <meta name=\"description\" content=\"Compare Kinyarwanda AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options.\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/kinyarwanda/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/kinyarwanda/\" />\n    <meta property=\"og:title\" content=\"Best AI for Kinyarwanda: 2026 Voice AI Benchmark\" />\n    <meta property=\"og:description\" content=\"Compare Kinyarwanda AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options.\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/kinyarwanda/og-8910bc8c17.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Best AI for Kinyarwanda: DeepSeek V4 + Omnilingual scored 92 out of 100, the highest of 11 AI chains tested on 24 spoken Kinyarwanda questions.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Best AI for Kinyarwanda: DeepSeek V4 + Omnilingual scored 92 out of 100, the highest of 11 AI chains tested on 24 spoken Kinyarwanda questions.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/kinyarwanda/\", \"url\": \"https://gooey.ai/language/kinyarwanda/\", \"name\": \"Best AI for Kinyarwanda: 2026 Voice AI Benchmark | Gooey.AI\", \"description\": \"Compare Kinyarwanda AI models for voice calls and WhatsApp by accuracy, response time, cost, and sovereign deployment options.\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/kinyarwanda/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/kinyarwanda/og-8910bc8c17.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Kinyarwanda\", \"alternateName\": \"Ikinyarwanda\"}}, {\"@type\": \"Dataset\", \"@id\": \"https://gooey.ai/language/kinyarwanda/#dataset\", \"name\": \"Kinyarwanda AI evaluation, Aug 30, 2026\", \"description\": \"Questions, reference answers, scores and run links for 11 AI chains answering 24 spoken Kinyarwanda questions, from the Gooey.AI Kinyarwanda evaluation.\", \"url\": \"https://gooey.ai/language/kinyarwanda/\", \"creator\": {\"@id\": \"https://gooey.ai/#organization\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"dateModified\": \"2026-08-30\", \"isAccessibleForFree\": true, \"variableMeasured\": [\"Kinyarwanda Index\", \"Median response time (seconds)\"], \"distribution\": [{\"@type\": \"DataDownload\", \"encodingFormat\": \"text/csv\", \"contentUrl\": \"https://gooey-static-pages.pages.dev/language/data/kin/evaluation-latest.csv\"}]}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/kinyarwanda/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Kinyarwanda\", \"item\": \"https://gooey.ai/language/kinyarwanda/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/kinyarwanda/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is the best AI for Kinyarwanda?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"DeepSeek V4 + Omnilingual was the highest-scoring chain in our 2026-08-30 Kinyarwanda benchmark. It achieved a Kinyarwanda Index of 92/100 with a median response time of 7.1 seconds across 24 questions; see the benchmark results . This result applies to the tested questions and workflows, not every use case.\"}}, {\"@type\": \"Question\", \"name\": \"Can AI models understand and answer questions in Kinyarwanda?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes—the tested workflows processed spoken Kinyarwanda questions and produced answers in English. Across 11 chains, the Kinyarwanda Index ranged from 68 to 92/100 in the benchmark results . These are complete-workflow results, not standalone speech-recognition scores or a test of answers written in Kinyarwanda.\"}}, {\"@type\": \"Question\", \"name\": \"Can I run Kinyarwanda AI on my own servers?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Open-weight language models such as DeepSeek V4 and Kimi K3 offer a starting point for running Kinyarwanda AI on your own servers. A fully local voice workflow also requires speech recognition that supports Kinyarwanda on local hardware. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment.\"}}, {\"@type\": \"Question\", \"name\": \"Which Kinyarwanda AI models are best for phone calls and WhatsApp?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"For phone-call pilots, DeepSeek V4 + Omnilingual is the highest-scoring chain below our 10-second median response-time target (92/100, 7.1 seconds). For WhatsApp voice-note replies, DeepSeek V4 + Omnilingual had the highest Kinyarwanda Index (92/100) in the benchmark results . These timings exclude a complete phone connection and spoken reply; test telephony, network and text-to-speech latency before launch.\"}}, {\"@type\": \"Question\", \"name\": \"What does the Kinyarwanda Index measure?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The Kinyarwanda Index is the mean semantic-similarity score between a workflow’s answers and the reference answers, scaled from 0 to 100. The evaluation CSV records scores for the 24 benchmark questions, with a higher Index indicating closer agreement in meaning. It is not the percentage of questions answered correctly, a standalone transcription score or a safety certification.\"}}, {\"@type\": \"Question\", \"name\": \"How were the Kinyarwanda AI models evaluated?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On 2026-08-30, we evaluated 11 chains using 24 spoken Kinyarwanda questions: 22 general-knowledge questions about Kenya and two medical questions. The workflows used direct audio or speech recognition with a language model, and their answers were scored by semantic similarity against the reference answers supplied in the dataset; the evaluation CSV contains the questions, references, scores and run links. Scores are averaged and response times are medians; this small dataset does not establish performance across all topics, accents or real-world conditions. These benchmark results are not a clinical safety assessment. Any clinical or patient-facing use requires qualified clinical review.\"}}, {\"@type\": \"Question\", \"name\": \"What is the environmental impact of Kinyarwanda AI models?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Our EcoCost estimates cover text-model inference for 8 of the 11 tested Kinyarwanda chains, not their full environmental impact. The EcoCost snapshot reports estimated CO₂e per 1,000 questions and uncertainty ranges with low confidence. Speech recognition and direct-audio inference are excluded, and missing estimates are not zero; these data cannot establish the lowest-impact complete voice workflow.\"}}, {\"@type\": \"Question\", \"name\": \"Can Gooey.AI help us deploy Kinyarwanda AI?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. The Gooey.AI team helps organisations turn a benchmarked chain into a WhatsApp bot, phone line or web agent, including self-hosted setups. Contact us to talk about your use case, or partner with us to add your own model or dataset to the evaluation.\"}}, {\"@type\": \"Question\", \"name\": \"Can you evaluate a language that isn’t listed?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. If you have spoken or written questions with expert answers in another language, propose a language and we’ll build its evaluation with you. To test Kinyarwanda AI on your own questions, build your own eval .\"}}]}]}</script>\n",
   "config": {
     "lang": "Kinyarwanda",
@@ -408,129 +417,6 @@
       }
     }
   },
-  "picks": [
-    {
-      "icon": "icon-cloud",
-      "title": "Private API",
-      "sub": "7 chains",
-      "class": "",
-      "cards": [
-        {
-          "model": "GPT-5.6 Sol",
-          "modelLogo": "logo-openai-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "85",
-          "time": "6.9s",
-          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+voice+agent+with+GPT+and+Omnilingual",
-          "cta": "language-pick-private-api-voice"
-        },
-        {
-          "model": "Gemini 3.1 Pro",
-          "modelLogo": "logo-gemini-24",
-          "speech": null,
-          "speechLogo": null,
-          "score": "90",
-          "time": "8.9s",
-          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+Gemini",
-          "cta": "language-pick-private-api-whatsapp"
-        }
-      ]
-    },
-    {
-      "icon": "icon-landmark",
-      "title": "Sovereign-deployable",
-      "sub": "4 chains",
-      "class": "sovereign",
-      "cards": [
-        {
-          "model": "DeepSeek V4",
-          "modelLogo": "logo-deepseek-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "92",
-          "time": "7.1s",
-          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+voice+agent+with+DeepSeek+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-voice"
-        },
-        {
-          "model": "DeepSeek V4",
-          "modelLogo": "logo-deepseek-24",
-          "speech": "Omnilingual",
-          "speechLogo": "logo-meta",
-          "score": "92",
-          "time": "7.1s",
-          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+DeepSeek+and+Omnilingual",
-          "cta": "language-pick-sovereign-deployable-whatsapp"
-        }
-      ]
-    }
-  ],
-  "labs": {
-    "title": "Featured lab",
-    "slides": [
-      {
-        "name": "Intron",
-        "logo": "logo-intron",
-        "map": "map-africa-nigeria.svg",
-        "site": "https://intron.io/",
-        "site_label": "intron.io",
-        "blurb": "Speech recognition and text to speech for African languages.",
-        "points": [
-          [
-            "icon-language",
-            "Language switching",
-            "Kinyarwanda, English and French in one model"
-          ],
-          [
-            "icon-globe",
-            "57 languages",
-            "500+ accents, from Kinyarwanda to Zulu"
-          ],
-          [
-            "icon-mic-legend",
-            "Live speech in and out",
-            "Streaming recognition and text to speech"
-          ],
-          [
-            "icon-lock",
-            "Can run offline",
-            "Sahara v2 served 2,000+ clinic consultations"
-          ],
-          [
-            "icon-landmark",
-            "Proven in Rwanda",
-            "Irembo piloted it on 10,000+ requests"
-          ]
-        ],
-        "button": {
-          "text": "Build agent with Intron",
-          "cta": "language-intron-card",
-          "external": true,
-          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+Intron"
-        }
-      }
-    ],
-    "rank": "5 of 11 chains"
-  },
-  "slots": {
-    "lang": "Kinyarwanda",
-    "updated": "Aug 30, 2026",
-    "n": "11",
-    "n_sov": "4",
-    "n_priv": "7",
-    "questions": "24",
-    "board_hint": "Blue columns can run in your own country. The dashed line is the 10 s limit for phone calls.",
-    "contact_url": "https://gooey.ai/contact/",
-    "partner_url": "mailto:research@gooey.ai?subject=Kinyarwanda%20evaluation%20%E2%80%94%20Partner%20with%20us",
-    "eval_new_url": "https://gooey.ai/new/?text=Build+a+Kinyarwanda+Evaluation+with+my+dataset",
-    "new_language_url": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21",
-    "scatter_aria": " DeepSeek V4 with Omnilingual has the highest score.",
-    "score_front": "Labelled best trade-offs: none is both faster and higher on the Index",
-    "score_note": "Hover a point for a quick look, select it for details. Source: Gooey.AI and CLEAR Global, Aug 30, 2026.",
-    "samples_intro": "Three of the 24 questions, sent as WhatsApp voice notes. GPT-5.6 Sol with Omnilingual answers in English, graded against an expert’s answer.",
-    "slug": "kinyarwanda"
-  },
   "hero": {
     "endonym": "Ikinyarwanda",
     "country": "Rwanda",
@@ -595,1397 +481,1513 @@
       "evalUrl": "https://gooey.ai/bulk/25qs-kinyarwanda-audio-to-text-benchmark-kimi-k3-gemini-31-pro-gpt-56-sol-claude-sonnet-5-deepseek-v4-w-omnilingual-intron-7j0hktpptk0f/"
     }
   },
-  "charts": [
-    {
-      "key": "score",
-      "icon": "icon-bullseye",
-      "title": "Kinyarwanda Index",
-      "sub": "Out of 100, averaged over 24 questions. Higher is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        117,
-        22
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
-        ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:1.9px",
-      "columns": [
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "92",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "92",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "18.511%",
-          "width": "5.106%",
-          "v": "90",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "90",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "26.809%",
-          "width": "5.106%",
-          "v": "87",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "87",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "35.106%",
-          "width": "5.106%",
-          "v": "86",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "86",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "43.404%",
-          "width": "5.106%",
-          "v": "86",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "86",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "51.702%",
-          "width": "5.106%",
-          "v": "85",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "85",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "60.000%",
-          "width": "5.106%",
-          "v": "85",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
-            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "85",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "68.298%",
-          "width": "5.106%",
-          "v": "82",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "82",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "76.596%",
-          "width": "5.106%",
-          "v": "81",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "81",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "84.894%",
-          "width": "5.106%",
-          "v": "78",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "78",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "93.191%",
-          "width": "5.106%",
-          "v": "68",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "68",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "DeepSeek V4 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "92"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "90"
-        }
-      ]
-    },
-    {
-      "key": "time",
-      "icon": "icon-stopwatch",
-      "title": "Response time",
-      "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": {
-        "top": false,
-        "dashes": [
-          26,
-          33,
-          40,
-          47,
-          54,
-          61,
-          68,
-          75,
-          82,
-          89,
-          96,
-          103,
-          110,
+  "leaderboard": {
+    "nSov": 4,
+    "nPriv": 7,
+    "charts": [
+      {
+        "key": "score",
+        "icon": "icon-bullseye",
+        "title": "Kinyarwanda Index",
+        "sub": "Out of 100, averaged over 24 questions. Higher is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
           117,
-          124,
-          131,
-          138,
-          145,
-          152,
-          159,
-          166,
-          173,
-          180,
-          187,
-          194,
-          201,
-          208,
-          215,
-          222,
-          229,
-          236,
-          243,
-          250,
-          257,
-          264,
-          271,
-          278,
-          285,
-          292,
-          299,
-          306,
-          390,
-          432,
-          439,
-          446,
-          453,
-          460,
-          467
+          22
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:1.9px",
+        "columns": [
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "92",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "92",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "18.511%",
+            "width": "5.106%",
+            "v": "90",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "90",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "26.809%",
+            "width": "5.106%",
+            "v": "87",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "87",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "35.106%",
+            "width": "5.106%",
+            "v": "86",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "86",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "43.404%",
+            "width": "5.106%",
+            "v": "86",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "86",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "51.702%",
+            "width": "5.106%",
+            "v": "85",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "85",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "60.000%",
+            "width": "5.106%",
+            "v": "85",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+              "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "85",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "68.298%",
+            "width": "5.106%",
+            "v": "82",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "82",
+            "unit": null
+          },
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "76.596%",
+            "width": "5.106%",
+            "v": "81",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "81",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "84.894%",
+            "width": "5.106%",
+            "v": "78",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "78",
+            "unit": null
+          },
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "93.191%",
+            "width": "5.106%",
+            "v": "68",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "68",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "DeepSeek V4 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "92"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "90"
+          }
         ]
       },
-      "lines": [
-        149,
-        85
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+      {
+        "key": "time",
+        "icon": "icon-stopwatch",
+        "title": "Response time",
+        "sub": "Median seconds, voice note to answer. Lower is better. Calls need under 10 s.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": {
+          "top": false,
+          "dashes": [
+            26,
+            33,
+            40,
+            47,
+            54,
+            61,
+            68,
+            75,
+            82,
+            89,
+            96,
+            103,
+            110,
+            117,
+            124,
+            131,
+            138,
+            145,
+            152,
+            159,
+            166,
+            173,
+            180,
+            187,
+            194,
+            201,
+            208,
+            215,
+            222,
+            229,
+            236,
+            243,
+            250,
+            257,
+            264,
+            271,
+            278,
+            285,
+            292,
+            299,
+            306,
+            390,
+            432,
+            439,
+            446,
+            453,
+            460,
+            467
+          ]
+        },
+        "lines": [
+          149,
+          85
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:15.82px",
-      "columns": [
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "6.71",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "6.7",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "18.511%",
-          "width": "5.106%",
-          "v": "6.94",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "6.9",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "26.809%",
-          "width": "5.106%",
-          "v": "7.11",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "7.1",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "35.106%",
-          "width": "5.106%",
-          "v": "7.14",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "7.1",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "43.404%",
-          "width": "5.106%",
-          "v": "8.47",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "8.5",
-          "unit": "s"
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "51.702%",
-          "width": "5.106%",
-          "v": "8.53",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
-            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "8.5",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "60.000%",
-          "width": "5.106%",
-          "v": "8.65",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "8.7",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "68.298%",
-          "width": "5.106%",
-          "v": "8.85",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "8.8",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "76.596%",
-          "width": "5.106%",
-          "v": "8.88",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "8.9",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "84.894%",
-          "width": "5.106%",
-          "v": "9.48",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "9.5",
-          "unit": "s"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "93.191%",
-          "width": "5.106%",
-          "v": "10.7",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "10.7",
-          "unit": "s"
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "6.7 s"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "GPT-5.6 Sol + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "6.9 s"
-        }
-      ]
-    },
-    {
-      "key": "cost",
-      "icon": "icon-dollar",
-      "title": "Cost per 1,000 questions",
-      "sub": "Pricing comparisons are coming soon.",
-      "pending": true,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        85
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
         ],
-        [
-          "LLM",
-          29.5
-        ]
-      ],
-      "scale": "--k:72px;--b:-2774px",
-      "columns": [
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+        "scale": "--k:15.82px",
+        "columns": [
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "6.71",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "6.7",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "18.511%",
+            "width": "5.106%",
+            "v": "6.94",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "6.9",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "26.809%",
+            "width": "5.106%",
+            "v": "7.11",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "7.1",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "18.511%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "35.106%",
+            "width": "5.106%",
+            "v": "7.14",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "7.1",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "43.404%",
+            "width": "5.106%",
+            "v": "8.47",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "8.5",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "51.702%",
+            "width": "5.106%",
+            "v": "8.53",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+              "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "8.5",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "26.809%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "60.000%",
+            "width": "5.106%",
+            "v": "8.65",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "8.7",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "68.298%",
+            "width": "5.106%",
+            "v": "8.85",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "8.8",
+            "unit": "s"
           },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "76.596%",
+            "width": "5.106%",
+            "v": "8.88",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "8.9",
+            "unit": "s"
           },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "35.106%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "84.894%",
+            "width": "5.106%",
+            "v": "9.48",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "9.5",
+            "unit": "s"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "43.404%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "51.702%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "60.000%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
-            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "68.298%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "76.596%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "84.894%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "—",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "93.191%",
-          "width": "5.106%",
-          "v": "40",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "—",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "Kimi K3 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "—"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Gemini 3.1 Pro + Built-in audio",
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "—"
-        }
-      ]
-    },
-    {
-      "key": "carbon",
-      "icon": "icon-leaf",
-      "title": "CO₂e per 1,000 questions",
-      "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
-      "pending": false,
-      "tight": false,
-      "limitY": 54,
-      "limit": null,
-      "lines": [
-        170,
-        127,
-        85,
-        42
-      ],
-      "base": 212,
-      "axisTags": [
-        [
-          "ASR",
-          5.5
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "93.191%",
+            "width": "5.106%",
+            "v": "10.7",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "10.7",
+            "unit": "s"
+          }
         ],
-        [
-          "LLM",
-          29.5
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "6.7 s"
+          },
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "GPT-5.6 Sol + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "6.9 s"
+          }
         ]
-      ],
-      "scale": "--k:7px",
-      "columns": [
-        {
-          "group": "priv",
-          "i": 5,
-          "left": "10.213%",
-          "width": "5.106%",
-          "v": "4.8171",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+      },
+      {
+        "key": "cost",
+        "icon": "icon-dollar",
+        "title": "Cost per 1,000 questions",
+        "sub": "Pricing comparisons are coming soon.",
+        "pending": true,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
+          85
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:72px;--b:-2774px",
+        "columns": [
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "18.511%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "26.809%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "4.8",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 6,
-          "left": "18.511%",
-          "width": "5.106%",
-          "v": "4.9008",
-          "nameShift": "-72.40",
-          "nameSize": "77.075",
-          "model": "Claude Sonnet 5",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "35.106%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "43.404%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-claude",
-            "alt": "Anthropic"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "51.702%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "4.9",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 9,
-          "left": "26.809%",
-          "width": "5.106%",
-          "v": "12.325",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "60.000%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+              "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "68.298%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "—",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "76.596%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "value": "12.3",
-          "unit": "g"
-        },
-        {
-          "group": "sov",
-          "i": 10,
-          "left": "35.106%",
-          "width": "5.106%",
-          "v": "13.7554",
-          "nameShift": "-60.56",
-          "nameSize": "65.054",
-          "model": "DeepSeek V4",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
-            "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "84.894%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "93.191%",
+            "width": "5.106%",
+            "v": "40",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "—",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "Kimi K3 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "—"
           },
-          "llm": {
-            "logo": "logo-deepseek",
-            "alt": "DeepSeek"
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Gemini 3.1 Pro + Built-in audio",
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "—"
+          }
+        ]
+      },
+      {
+        "key": "carbon",
+        "icon": "icon-leaf",
+        "title": "CO₂e per 1,000 questions",
+        "sub": "Grams, LLM step only (EcoCost estimate). Lower is better.",
+        "pending": false,
+        "tight": false,
+        "limitY": 54,
+        "limit": null,
+        "lines": [
+          170,
+          127,
+          85,
+          42
+        ],
+        "base": 212,
+        "axisTags": [
+          [
+            "ASR",
+            5.5
+          ],
+          [
+            "LLM",
+            29.5
+          ]
+        ],
+        "scale": "--k:7px",
+        "columns": [
+          {
+            "group": "priv",
+            "i": 5,
+            "left": "10.213%",
+            "width": "5.106%",
+            "v": "4.8171",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "4.8",
+            "unit": "g"
           },
-          "value": "13.8",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 2,
-          "left": "43.404%",
-          "width": "5.106%",
-          "v": "18.9",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 6,
+            "left": "18.511%",
+            "width": "5.106%",
+            "v": "4.9008",
+            "nameShift": "-72.40",
+            "nameSize": "77.075",
+            "model": "Claude Sonnet 5",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-claude",
+              "alt": "Anthropic"
+            },
+            "value": "4.9",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "sov",
+            "i": 9,
+            "left": "26.809%",
+            "width": "5.106%",
+            "v": "12.325",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "12.3",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "sov",
+            "i": 10,
+            "left": "35.106%",
+            "width": "5.106%",
+            "v": "13.7554",
+            "nameShift": "-60.56",
+            "nameSize": "65.054",
+            "model": "DeepSeek V4",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/10-deepseek-v4-intron-kinyarwanda-pqqe18622ppf/",
+              "label": "Open the DeepSeek V4 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-deepseek",
+              "alt": "DeepSeek"
+            },
+            "value": "13.8",
+            "unit": "g"
           },
-          "value": "18.9",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 1,
-          "left": "51.702%",
-          "width": "5.106%",
-          "v": "19.2042",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 2,
+            "left": "43.404%",
+            "width": "5.106%",
+            "v": "18.9",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "18.9",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
+          {
+            "group": "priv",
+            "i": 1,
+            "left": "51.702%",
+            "width": "5.106%",
+            "v": "19.2042",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Gemini 3.1 Pro + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "19.2",
+            "unit": "g"
           },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
+          {
+            "group": "priv",
+            "i": 4,
+            "left": "60.000%",
+            "width": "5.106%",
+            "v": "22.8125",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "22.8",
+            "unit": "g"
           },
-          "value": "19.2",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 4,
-          "left": "60.000%",
-          "width": "5.106%",
-          "v": "22.8125",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Intron Kinyarwanda run on Gooey.AI"
+          {
+            "group": "priv",
+            "i": 3,
+            "left": "68.298%",
+            "width": "5.106%",
+            "v": "23.7208",
+            "nameShift": "-53.74",
+            "nameSize": "58.69",
+            "model": "GPT-5.6 Sol",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-openai",
+              "alt": "OpenAI"
+            },
+            "value": "23.7",
+            "unit": "g"
           },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
+          {
+            "group": "priv",
+            "i": 0,
+            "left": "76.596%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-62.58",
+            "nameSize": "67.175",
+            "model": "Gemini 3.1 Pro",
+            "speech": null,
+            "run": {
+              "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
+              "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "icon-mic",
+              "alt": "Built-in audio"
+            },
+            "llm": {
+              "logo": "logo-gemini",
+              "alt": "Google"
+            },
+            "value": "N/A",
+            "unit": null
           },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
+          {
+            "group": "sov",
+            "i": 7,
+            "left": "84.894%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-meta",
+              "alt": "Omnilingual"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
           },
-          "value": "22.8",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 3,
-          "left": "68.298%",
-          "width": "5.106%",
-          "v": "23.7208",
-          "nameShift": "-53.74",
-          "nameSize": "58.69",
-          "model": "GPT-5.6 Sol",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the GPT-5.6 Sol + Omnilingual Kinyarwanda run on Gooey.AI"
+          {
+            "group": "sov",
+            "i": 8,
+            "left": "93.191%",
+            "width": "5.106%",
+            "v": "0",
+            "nameShift": "-35.70",
+            "nameSize": "41.012",
+            "model": "Kimi K3",
+            "speech": "Intron",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
+            },
+            "asr": {
+              "logo": "logo-intron",
+              "alt": "Intron"
+            },
+            "llm": {
+              "logo": "logo-kimi",
+              "alt": "Moonshot AI"
+            },
+            "value": "N/A",
+            "unit": null
+          }
+        ],
+        "best": [
+          {
+            "sov": true,
+            "label": "Best sovereign",
+            "chain": "DeepSeek V4 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
+              "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "12.3 g"
           },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-openai",
-            "alt": "OpenAI"
-          },
-          "value": "23.7",
-          "unit": "g"
-        },
-        {
-          "group": "priv",
-          "i": 0,
-          "left": "76.596%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-62.58",
-          "nameSize": "67.175",
-          "model": "Gemini 3.1 Pro",
-          "speech": null,
-          "run": {
-            "href": "https://gooey.ai/agent/0-gemini-31-pro-kinyarwanda-vlim4iwy5zlw/",
-            "label": "Open the Gemini 3.1 Pro Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "icon-mic",
-            "alt": "Built-in audio"
-          },
-          "llm": {
-            "logo": "logo-gemini",
-            "alt": "Google"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 7,
-          "left": "84.894%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-meta",
-            "alt": "Omnilingual"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        },
-        {
-          "group": "sov",
-          "i": 8,
-          "left": "93.191%",
-          "width": "5.106%",
-          "v": "0",
-          "nameShift": "-35.70",
-          "nameSize": "41.012",
-          "model": "Kimi K3",
-          "speech": "Intron",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Kimi K3 + Intron Kinyarwanda run on Gooey.AI"
-          },
-          "asr": {
-            "logo": "logo-intron",
-            "alt": "Intron"
-          },
-          "llm": {
-            "logo": "logo-kimi",
-            "alt": "Moonshot AI"
-          },
-          "value": "N/A",
-          "unit": null
-        }
-      ],
-      "best": [
-        {
-          "sov": true,
-          "label": "Best sovereign",
-          "chain": "DeepSeek V4 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/9-deepseek-v4-omni-kinyarwanda-u70xqp4wseqx/",
-            "label": "Open the DeepSeek V4 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "12.3 g"
-        },
-        {
-          "sov": false,
-          "label": "Private",
-          "chain": "Claude Sonnet 5 + Omnilingual",
-          "run": {
-            "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
-            "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
-          },
-          "shown": "4.8 g"
-        }
-      ]
-    }
-  ],
-  "speechKey": [
-    [
-      "Omnilingual",
-      "logo-meta"
+          {
+            "sov": false,
+            "label": "Private",
+            "chain": "Claude Sonnet 5 + Omnilingual",
+            "run": {
+              "href": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+              "label": "Open the Claude Sonnet 5 + Omnilingual Kinyarwanda run on Gooey.AI"
+            },
+            "shown": "4.8 g"
+          }
+        ]
+      }
     ],
-    [
-      "Intron",
-      "logo-intron"
-    ],
-    [
-      "Built-in audio",
-      "icon-mic-legend"
+    "speechKey": [
+      [
+        "Omnilingual",
+        "logo-meta"
+      ],
+      [
+        "Intron",
+        "logo-intron"
+      ],
+      [
+        "Built-in audio",
+        "icon-mic-legend"
+      ]
     ]
-  ],
-  "models": [
+  },
+  "picks": [
     {
-      "name": "DeepSeek V4",
-      "href": "../models/deepseek-v4/kinyarwanda/"
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "7 chains",
+      "class": "",
+      "cards": [
+        {
+          "model": "GPT-5.6 Sol",
+          "modelLogo": "logo-openai-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "85",
+          "time": "6.9s",
+          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+voice+agent+with+GPT+and+Omnilingual",
+          "cta": "language-pick-private-api-voice"
+        },
+        {
+          "model": "Gemini 3.1 Pro",
+          "modelLogo": "logo-gemini-24",
+          "speech": null,
+          "speechLogo": null,
+          "score": "90",
+          "time": "8.9s",
+          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+Gemini",
+          "cta": "language-pick-private-api-whatsapp"
+        }
+      ]
     },
     {
-      "name": "Gemini 3.1 Pro",
-      "href": "../models/gemini-3-1-pro/kinyarwanda/"
-    },
-    {
-      "name": "Claude Sonnet 5",
-      "href": "../models/claude-sonnet-5/kinyarwanda/"
-    },
-    {
-      "name": "GPT-5.6 Sol",
-      "href": "../models/gpt-5-6-sol/kinyarwanda/"
-    },
-    {
-      "name": "Kimi K3",
-      "href": "../models/kimi-k3/kinyarwanda/"
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "class": "sovereign",
+      "cards": [
+        {
+          "model": "DeepSeek V4",
+          "modelLogo": "logo-deepseek-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "92",
+          "time": "7.1s",
+          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+voice+agent+with+DeepSeek+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-voice"
+        },
+        {
+          "model": "DeepSeek V4",
+          "modelLogo": "logo-deepseek-24",
+          "speech": "Omnilingual",
+          "speechLogo": "logo-meta",
+          "score": "92",
+          "time": "7.1s",
+          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+DeepSeek+and+Omnilingual",
+          "cta": "language-pick-sovereign-deployable-whatsapp"
+        }
+      ]
     }
   ],
+  "tradeoff": {
+    "aria": "DeepSeek V4 with Omnilingual has the highest score.",
+    "front": "Labelled best trade-offs: none is both faster and higher on the Index",
+    "note": "Hover a point for a quick look, select it for details. Source: Gooey.AI and CLEAR Global, Aug 30, 2026."
+  },
+  "chains": {
+    "models": [
+      {
+        "name": "DeepSeek V4",
+        "href": "../models/deepseek-v4/kinyarwanda/"
+      },
+      {
+        "name": "Gemini 3.1 Pro",
+        "href": "../models/gemini-3-1-pro/kinyarwanda/"
+      },
+      {
+        "name": "Claude Sonnet 5",
+        "href": "../models/claude-sonnet-5/kinyarwanda/"
+      },
+      {
+        "name": "GPT-5.6 Sol",
+        "href": "../models/gpt-5-6-sol/kinyarwanda/"
+      },
+      {
+        "name": "Kimi K3",
+        "href": "../models/kimi-k3/kinyarwanda/"
+      }
+    ]
+  },
+  "labs": {
+    "title": "Featured lab",
+    "slides": [
+      {
+        "name": "Intron",
+        "logo": "logo-intron",
+        "map": "map-africa-nigeria.svg",
+        "site": "https://intron.io/",
+        "site_label": "intron.io",
+        "blurb": "Speech recognition and text to speech for African languages.",
+        "points": [
+          [
+            "icon-language",
+            "Language switching",
+            "Kinyarwanda, English and French in one model"
+          ],
+          [
+            "icon-globe",
+            "57 languages",
+            "500+ accents, from Kinyarwanda to Zulu"
+          ],
+          [
+            "icon-mic-legend",
+            "Live speech in and out",
+            "Streaming recognition and text to speech"
+          ],
+          [
+            "icon-lock",
+            "Can run offline",
+            "Sahara v2 served 2,000+ clinic consultations"
+          ],
+          [
+            "icon-landmark",
+            "Proven in Rwanda",
+            "Irembo piloted it on 10,000+ requests"
+          ]
+        ],
+        "button": {
+          "text": "Build agent with Intron",
+          "cta": "language-intron-card",
+          "external": true,
+          "href": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+Intron"
+        }
+      }
+    ],
+    "rank": "5 of 11 chains"
+  },
   "more": {
     "speechToText": "kinyarwanda/speech-to-text/"
   },

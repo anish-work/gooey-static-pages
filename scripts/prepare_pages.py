@@ -22,21 +22,14 @@ import build_language_pages as build  # noqa: E402
 OUT = build.ROOT / "src" / "data" / "prepared"
 
 
-def hub(slug: str) -> dict:
-    p = build.hub_parts(slug)
-    slots = dict(p["slots"])
-    picks, labs = slots.pop("picks"), slots.pop("labs")  # structured; every other slot is a string
-    return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "picks": picks, "labs": labs,
-            "slots": slots, **{k: p[k] for k in ("hero", "charts", "speechKey", "models", "more", "faq", "footer")}}
-
-
-def sub(parts):
+def with_slug(parts):
     return lambda slug: {"slug": slug, **parts(slug)}
 
 
 # folder under OUT -> (the slugs that have this page, what it renders)
-KINDS = {"language": (build.slugs, hub), "ai-agent": (build.agent_slugs, sub(build.agent_parts)),
-         "speech-to-text": (build.stt_slugs, sub(build.stt_parts))}
+KINDS = {"language": (build.slugs, with_slug(build.hub_parts)),
+         "ai-agent": (build.agent_slugs, with_slug(build.agent_parts)),
+         "speech-to-text": (build.stt_slugs, with_slug(build.stt_parts))}
 
 
 def files() -> dict[pathlib.Path, str]:

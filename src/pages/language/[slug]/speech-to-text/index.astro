@@ -1,7 +1,7 @@
 ---
-// /language/<slug>/speech-to-text/ on the shared chrome ("<language> speech to text"; this file was language/_src/stt.tmpl). Every value
-// comes from src/data/prepared/speech-to-text/<slug>.json, written by scripts/prepare_pages.py with the same Python that
-// computes the other generated pages. Text slots are inserted as the Python template inserted them (set:html).
+// /language/<slug>/speech-to-text/ on the shared chrome ("<language> speech to text"). Its data is
+// src/data/prepared/speech-to-text/<slug>.json, written by scripts/prepare_pages.py from stt_parts() in
+// scripts/build_language_pages.py. Each section is a component in src/components/language/speech-to-text/.
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import Faq from "../../../../components/language/Faq.astro";

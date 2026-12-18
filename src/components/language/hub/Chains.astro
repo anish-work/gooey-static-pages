@@ -3,21 +3,21 @@
 // model's page (hub_parts() in scripts/build_language_pages.py lists them, best model first).
 interface Props {
   lang: string;
-  n: string;
-  evalNewUrl: string;
+  nChains: number;
+  newEvalUrl: string;
   models: { name: string; href: string }[];
 }
-const { lang, n, evalNewUrl, models } = Astro.props;
+const { lang, nChains, newEvalUrl, models } = Astro.props;
 ---
 
 <section class="section" id="all-chains" aria-labelledby="chains-title">
   <div class="container chains">
     <div class="chains-head">
       <div class="chains-title">
-        <h2 id="chains-title">All {n} AI chains</h2>
+        <h2 id="chains-title">All {nChains} AI chains</h2>
         <a
           class="hero-btn secondary"
-          href={evalNewUrl}
+          href={newEvalUrl}
           data-cta="language-build-eval"
           target="_blank"
           rel="noopener noreferrer"
@@ -43,7 +43,11 @@ const { lang, n, evalNewUrl, models } = Astro.props;
         </div>
       </div>
     </div>
-    <div class="chain-table" role="table" aria-label={`All ${n} AI chains`}>
+    <div
+      class="chain-table"
+      role="table"
+      aria-label={`All ${nChains} AI chains`}
+    >
       <div class="ct-row ct-head" role="row">
         <span class="c-rank" role="columnheader">
           #

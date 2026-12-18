@@ -1,34 +1,47 @@
 ---
-// /language/<slug>/ on the shared chrome (this file was language/_src/body.tmpl). Every value comes from
-// src/data/prepared/language/<slug>.json, written by scripts/prepare_pages.py with the same Python that computes the
-// generated pages, so numbers, units and chart positions can't drift. Text slots are inserted as the Python template
-// inserted them (set:html), to keep the HTML identical.
+// /language/<slug>/ on the shared chrome. Its data is src/data/prepared/language/<slug>.json, written by
+// scripts/prepare_pages.py from hub_parts() in scripts/build_language_pages.py, which computes every number, unit and
+// chart position from the language's data. Each section is a component in src/components/language/hub/; the FAQ and
+// the footer's language list are shared with the ai-agent and speech-to-text pages.
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import Faq from "../../../components/language/Faq.astro";
+import LanguageFooter from "../../../components/language/LanguageFooter.astro";
 import Chains from "../../../components/language/hub/Chains.astro";
 import Hero from "../../../components/language/hub/Hero.astro";
+import Labs from "../../../components/language/hub/Labs.astro";
 import Leaderboard from "../../../components/language/hub/Leaderboard.astro";
 import More from "../../../components/language/hub/More.astro";
-import Labs from "../../../components/language/Labs.astro";
-import LanguageFooter from "../../../components/language/LanguageFooter.astro";
-import Picks from "../../../components/language/Picks.astro";
+import Picks from "../../../components/language/hub/Picks.astro";
+import Samples from "../../../components/language/hub/Samples.astro";
+import Tradeoff from "../../../components/language/hub/Tradeoff.astro";
+import WorkWithUs from "../../../components/language/hub/WorkWithUs.astro";
 
+// src/data/prepared/language/<slug>.json: values used across the page, then one entry per section, in page order.
 interface Prepared {
   slug: string;
+  lang: string;
   layout: string;
+  updated: string;
+  nChains: number;
+  links: ComponentProps<typeof WorkWithUs>["links"];
   seo: string;
   config: unknown;
+  hero: Omit<ComponentProps<typeof Hero>, "lang" | "updated" | "contactUrl">;
+  leaderboard: Omit<ComponentProps<typeof Leaderboard>, "lang">;
   picks: ComponentProps<typeof Picks>["columns"];
+  tradeoff: Omit<
+    ComponentProps<typeof Tradeoff>,
+    "lang" | "updated" | "nChains"
+  >;
+  chains: Omit<
+    ComponentProps<typeof Chains>,
+    "lang" | "nChains" | "newEvalUrl"
+  >;
   labs: ComponentProps<typeof Labs>["labs"];
-  slots: Record<string, string>;
+  more: Omit<ComponentProps<typeof More>, "lang" | "slug">;
   faq: ComponentProps<typeof Faq>["items"];
   footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
-  hero: Omit<ComponentProps<typeof Hero>, "lang" | "updated" | "contactUrl">;
-  charts: ComponentProps<typeof Leaderboard>["charts"];
-  speechKey: [string, string][];
-  models: ComponentProps<typeof Chains>["models"];
-  more: { speechToText: string | null };
 }
 
 export function getStaticPaths() {
@@ -43,7 +56,6 @@ export function getStaticPaths() {
 }
 
 const { p } = Astro.props as { p: Prepared };
-const s = p.slots;
 const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
 ---
 
@@ -59,238 +71,45 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
   </a>
   <main id="main">
     <Hero
-      lang={s.lang}
-      updated={s.updated}
-      contactUrl={s.contact_url}
+      lang={p.lang}
+      updated={p.updated}
+      contactUrl={p.links.contact}
       {...p.hero}
     />
 
-    <Leaderboard
-      lang={s.lang}
-      nSov={s.n_sov}
-      nPriv={s.n_priv}
-      charts={p.charts}
-      speechKey={p.speechKey}
+    <Leaderboard lang={p.lang} {...p.leaderboard} />
+
+    <Picks lang={p.lang} columns={p.picks} />
+
+    <Tradeoff
+      lang={p.lang}
+      updated={p.updated}
+      nChains={p.nChains}
+      {...p.tradeoff}
     />
-
-    <Picks lang={s.lang} columns={p.picks} />
-
-    <section class="section" id="tradeoff" aria-labelledby="tradeoff-title">
-      <div class="container explore">
-        <div class="sec-head">
-          <h2 id="tradeoff-title">
-            <Fragment set:html={s.lang} /> Index vs Latency
-          </h2>
-          <p>
-            Compare <Fragment set:html={s.lang} /> AI models by answer accuracy,
-            response time, ecocost and cost.
-          </p>
-        </div>
-        <div class="evaluation">
-          <div class="scatter-card">
-            <div class="yaxis">
-              <span id="yaxisLabel">Chart</span>
-              <div class="select select-chart">
-                <button
-                  type="button"
-                  class="select-btn"
-                  id="yselectBtn"
-                  role="combobox"
-                  aria-haspopup="listbox"
-                  aria-expanded="false"
-                  aria-controls="yselectMenu"
-                  aria-labelledby="yaxisLabel yselectBtn"
-                >
-                  <span>
-                    <Fragment set:html={s.lang} /> Index vs Latency
-                  </span>
-                </button>
-                <ul
-                  class="select-menu"
-                  id="yselectMenu"
-                  role="listbox"
-                  aria-labelledby="yaxisLabel"
-                  hidden
-                ></ul>
-              </div>
-              <div class="select select-eval">
-                <button
-                  type="button"
-                  class="select-btn"
-                  id="evalBtn"
-                  aria-haspopup="listbox"
-                  aria-expanded="false"
-                  aria-controls="evalMenu"
-                >
-                  <img
-                    src="assets/kinyarwanda/icon-calendar-tertiary.svg"
-                    alt=""
-                    width="16"
-                    height="16"
-                  />
-                  <span>
-                    <Fragment set:html={s.updated} />
-                  </span>
-                </button>
-                <ul
-                  class="select-menu"
-                  id="evalMenu"
-                  role="listbox"
-                  aria-label="Evaluation date"
-                  hidden
-                >
-                  <li role="option" aria-selected="true">
-                    <span>
-                      <Fragment set:html={s.updated} />
-                    </span>
-                    <svg
-                      viewBox="0 0 16 16"
-                      width="16"
-                      height="16"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.6"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                      aria-hidden="true"
-                    >
-                      <path d="m3.5 8.5 3 3 6-7" />
-                    </svg>
-                  </li>
-                </ul>
-              </div>
-            </div>
-            <div
-              class="scatter"
-              id="scatter"
-              role="img"
-              aria-label={`${s.lang} Index against response time for ${s.n} AI chains.${s.scatter_aria}`}
-            ></div>
-            <p class="scatter-foot">
-              <span class="trade-key">
-                <i></i>
-                <span id="tradeText">
-                  <Fragment set:html={s.score_front} />
-                </span>
-              </span>
-              <span class="scatter-hint" id="scatterHint">
-                Higher and faster is better
-              </span>
-            </p>
-            <p class="scatter-source" id="scatterSource">
-              <Fragment set:html={s.score_note} />
-            </p>
-          </div>
-          <aside class="panel" id="chainPanel" aria-live="polite"></aside>
-        </div>
-      </div>
-    </section>
 
     <Chains
-      lang={s.lang}
-      n={s.n}
-      evalNewUrl={s.eval_new_url}
-      models={p.models}
+      lang={p.lang}
+      nChains={p.nChains}
+      newEvalUrl={p.links.newEval}
+      {...p.chains}
     />
 
-    <Labs lang={s.lang} partnerUrl={s.partner_url} labs={p.labs} />
+    <Labs lang={p.lang} partnerUrl={p.links.partner} labs={p.labs} />
 
-    <section class="section" id="samples" aria-labelledby="samples-title">
-      <div class="container samples">
-        <div class="sec-head samples-head">
-          <h2 id="samples-title">Sample answers</h2>
-        </div>
-        <div class="sample-cards" id="sampleCards"></div>
-      </div>
-    </section>
+    <Samples />
 
-    <More lang={s.lang} slug={s.slug} speechToText={p.more.speechToText} />
+    <More lang={p.lang} slug={p.slug} {...p.more} />
 
-    <section
-      class="section cta-band"
-      id="work-with-us"
-      aria-labelledby="cta-title"
-    >
-      <div class="container">
-        <h2 id="cta-title">Work with Gooey.AI</h2>
-        <div class="cta-grid cta-grid-3">
-          <div class="cta-card dark">
-            <span class="cta-eyebrow">Deploy</span>
-            <h3>
-              Launch <Fragment set:html={s.lang} /> AI
-            </h3>
-            <p>
-              We help NGOs, governments and companies turn the best-scoring
-              chain into a WhatsApp bot, phone line or app, hosted in your
-              country or on your own servers if you need it.
-            </p>
-            <a
-              class="hero-btn primary"
-              href={s.contact_url}
-              data-cta="language-cta-contact"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Contact us
-            </a>
-          </div>
-          <div class="cta-card">
-            <span class="cta-eyebrow">Evaluate</span>
-            <h3>Test it on your data</h3>
-            <p>
-              Use your users’ real questions and expert answers, and see how the
-              same <Fragment set:html={s.n} /> AI chains score on them. Add
-              other models to the comparison too.
-            </p>
-            <a
-              class="hero-btn secondary"
-              href={s.eval_new_url}
-              data-cta="language-cta-build-eval"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Build your own eval
-              <img
-                src="assets/kinyarwanda/icon-arrow-ur.svg"
-                alt=""
-                width="12"
-                height="12"
-              />
-            </a>
-          </div>
-          <div class="cta-card">
-            <span class="cta-eyebrow">New language</span>
-            <h3>Add your language</h3>
-            <p>
-              Send us questions and expert answers in your language and we’ll
-              build its evaluation with you. If you can share the data openly,
-              we’ll publish the results as a page like this one.
-            </p>
-            <a
-              class="hero-btn secondary"
-              href={s.new_language_url}
-              data-cta="language-cta-new-language"
-            >
-              Propose language
-              <img
-                src="assets/kinyarwanda/icon-arrow-ur.svg"
-                alt=""
-                width="12"
-                height="12"
-              />
-            </a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <WorkWithUs lang={p.lang} nChains={p.nChains} links={p.links} />
 
     <Faq class="section" items={p.faq} />
   </main>
   <LanguageFooter slot="footer" title="Other languages" {...p.footer} />
   <Fragment slot="footer-note">
-    Gooey Language Index v1.0 · Source chart, {s.updated} ·
+    Gooey Language Index v1.0 · Source chart, {p.updated} ·
     <a
-      href={s.contact_url}
+      href={p.links.contact}
       data-cta="language-footer-contact"
       target="_blank"
       rel="noopener noreferrer"
@@ -298,7 +117,7 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       Contact us
     </a>{" "}
     ·
-    <a href={s.partner_url} data-cta="language-footer-partner">
+    <a href={p.links.partner} data-cta="language-footer-partner">
       Partner with us
     </a>
   </Fragment>
