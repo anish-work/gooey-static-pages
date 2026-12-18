@@ -136,31 +136,37 @@ drifted from `site_header.py`. This also runs in CI on every PR.
 
 ## 5. `/language/<name>` pages are generated — don't edit their HTML
 
-The language evaluation pages (`language/kinyarwanda/`, `swahili/`, `kikuyu/`, ...)
-all share one layout so that twenty of them stay identical. Their
-`index.html` is **generated**; hand edits are overwritten and fail CI.
+The language evaluation pages (`language/kinyarwanda/`, `swahili/`, `kikuyu/`, ...) all share one template, so that
+twenty of them stay identical. Each language is **one content file** plus its data; no page has HTML of its own.
 
+- `/language/<slug>/` is an Astro page: `src/pages/language/[slug]/index.astro` on `BaseLayout` (MegaMenu, shared
+  footer), with `src/components/language/Picks.astro` and `Labs.astro`. Every value it shows (numbers, chart
+  positions, FAQ answers, SEO tags) is computed by `scripts/build_language_pages.py` (`hub_parts`) and written to
+  `src/data/prepared/language/<slug>.json` by `python3 scripts/prepare_pages.py`. Commit that JSON;
+  `prepare_pages.py --check` fails in CI when it is stale.
 - Layout/CSS: `language/assets/language-page.css`. Charts, table, scatter, samples:
   `language/assets/language-page.js`. Change these once and every page follows.
-- One language: `language/_src/<slug>/` (`page.json` plus `picks.frag`, `featured.frag`,
-  `faq.json`). FAQ layout is shared in `language/_src/faq.tmpl`; `scripts/language_faq.py`
-  generates the standard questions and answers from benchmark data and verified dataset
-  context in `faq.json` (not manually maintained answers or hosting claims). The shared
-  evaluation-method answer includes a clinical-safety caveat on every language page.
-  Numbers come from `language/data/<code>/` (summary CSV, pricing and
-  EcoCost JSON), so counts and charts can't disagree with the data.
-- Shared page skeleton: `language/_src/body.tmpl`. Footer language list:
-  `language/_src/languages.json`.
-- A model or speech engine the shared script doesn't know yet (logo, maker, label size,
-  ring colour) is added once to `language-page.js`; the check tells you what is missing.
+- One language: `language/_src/languages/<slug>.json`: names, hero, chart settings, `picks` (the "Which chain
+  should you pick?" columns: title, icon and the chain for Voice calls and for WhatsApp), `labs` (ids from
+  `language/_src/labs.json`), and the `faq`, `agent` and `stt` blocks. FAQ layout is shared in
+  `language/_src/faq.tmpl`; `scripts/language_faq.py` generates the standard questions and answers from benchmark
+  data and the verified dataset context in `faq` (not manually maintained answers or hosting claims). The shared
+  evaluation-method answer includes a clinical-safety caveat on every language page. Numbers come from
+  `language/data/<code>/` (summary CSV, pricing and EcoCost JSON), so counts and charts can't disagree with the data.
+- Footer language list: `language/_src/languages.json`.
+- A model or speech engine the pages don't know yet (logo, maker, short name, label size, ring colour) is added once
+  to `language/_src/registry.json`; the check tells you what is missing. A model is sovereign-deployable when
+  `models.json` marks it `open`, a speech engine when the registry gives it `self_host`.
+- A language that arrives from `master` in the old layout (`language/_src/<slug>/` with `page.json`, `.frag` files
+  and so on) is converted with `python3 scripts/convert_language.py <slug>`.
 
 Each language also has an `ai-agent` page (`language/<slug>/ai-agent/`), generated from
-`language/_src/agent.tmpl`, `language/_src/<slug>/agent.json` and the shared
+`language/_src/agent.tmpl`, the content file's `agent` block and the shared
 `language/assets/language-agent.{css,js}`. Its illustrations are `language/assets/ai-agent/hero.*` and
 `channel.*` (webp, jpg or png); a labelled placeholder shows until they exist.
 
 A language can also have a `speech-to-text` page (`language/<slug>/speech-to-text/`), generated from
-`language/_src/stt.tmpl`, `language/_src/<slug>/stt.json` (which recognizers to show, the chain whose runs supply
+`language/_src/stt.tmpl`, the content file's `stt` block (which recognizers to show, the chain whose runs supply
 each one's transcripts, the API preset, and wording) and the shared `language/assets/language-stt.{css,js}`. Card
 text, averages and FAQ numbers are computed from the language's data. Its hero reuses the language page's voice
 note (`language/_src/voice-note.frag`, played by `initVoiceNote` in `language/assets/language-samples.js`), and its
@@ -170,10 +176,10 @@ the clip plays. What each recognizer heard is saved by
 `python3 scripts/fetch_language_transcripts.py [slug]` to `language/data/<code>/transcripts-<snapshot>.json`; the
 expert transcript is `Prompt_Target` in `evaluation-latest.csv`, and the build compares the two word by word. Its step-1 illustration is
 `language/assets/speech-to-text/step1.*` (webp, jpg or png); a labelled placeholder shows until it exists. The
-language page's "Speech to text" card links to it once `stt.json` exists, and shows "Results coming soon" until then.
+language page's "Speech to text" card links to it once the `stt` block exists, and shows "Results coming soon" until then.
 
 Every link to a Gooey.AI run or workflow must be the specific one, never a generic page like `gooey.ai/bulk/`
-or `gooey.ai/speech/`; ask the team for it. `hero.bulk_url` in `page.json` is the language's own evaluation
+or `gooey.ai/speech/`; ask the team for it. `hero.bulk_url` in the content file is the language's own evaluation
 run, and the build fails if it is generic. The chains table links each chain to the saved workflow the
 evaluation ran, listed in `language/data/<code>/workflows-<snapshot>.json` by
 `python3 scripts/fetch_language_workflows.py [slug]` (re-run it when the evaluation run changes). A workflow
@@ -186,7 +192,7 @@ Each model has a page per language (`models/<model-slug>/<language-slug>/`, e.g.
 language's data, with `language/assets/language-model.{css,js}`. `models/` is its own top-level route, so it needs
 `models/assets/gooey-logo-horizontal.png` for the shared header, and gooey.ai must proxy it like `language`.
 A model page's "What changed since <previous model>" section (`language/_src/model-changed.tmpl`) appears only when
-`models.json` lists the model it replaced (`replaces`) and an archived snapshot of the language (`page.json`
+`models.json` lists the model it replaced (`replaces`) and an archived snapshot of the language (the content file's
 `archive`) ran that model on the same questions; otherwise it is left out. See the docstring of
 `scripts/build_model_pages.py`.
 
@@ -199,7 +205,8 @@ page and every model page; speech-to-text page to its language page and agent pa
 After any of those change:
 
 ```bash
-python3 scripts/build_language_pages.py     # rewrite the pages
+python3 scripts/build_language_pages.py     # rewrite the ai-agent, speech-to-text and model pages
+python3 scripts/prepare_pages.py            # rewrite the language pages' prepared JSON
 python3 scripts/build_og_images.py          # render any share image whose card changed
 python3 scripts/check_language_pages.py     # fail if a page is stale or off-template
 npm run build
@@ -220,12 +227,14 @@ To add a language:
 
 1. `python3 scripts/build_language_data.py --csv <evaluator.csv> --code <xxx> --lang <Name> --country <ISO> --date <YYYY-MM-DD> --samples 3,9,14`
    writes `language/data/<xxx>/` (summary, pricing, EcoCost, sample cards) from the evaluator CSV
-   and the public run pages it links to. Ask the team for the language's bulk evaluation run URL, set it as
-   `hero.bulk_url` in `page.json`, then run `python3 scripts/fetch_language_workflows.py <slug>`.
-2. Copy an existing `language/_src/<slug>/`, edit its wording and chart settings (`page.json`, the `.frag` files,
-   and `agent.json` for the ai-agent page), then build.
-3. Register its pages (language, ai-agent and, if it has `stt.json`, speech-to-text) in `PAGES` in `scripts/site_header.py` and add the language's name to
-   `language/_src/languages.json` if it isn't there.
+   and the public run pages it links to.
+2. Copy an existing `language/_src/languages/<slug>.json` to `<new slug>.json` and edit its wording, chart settings,
+   `picks`, `labs` and `agent` block. Ask the team for the language's bulk evaluation run URL and set it as
+   `hero.bulk_url`, then run `python3 scripts/fetch_language_workflows.py <slug>`.
+3. Run the commands above (`build_language_pages.py`, `prepare_pages.py`, `build_og_images.py`, `npm run build`) and
+   commit what they write.
+4. Register its ai-agent page (and its speech-to-text page, if it has an `stt` block) in `PAGES` in
+   `scripts/site_header.py`, and add the language's name to `language/_src/languages.json` if it isn't there.
 
 ## 6. Every page's title, description and share image come from one place
 
