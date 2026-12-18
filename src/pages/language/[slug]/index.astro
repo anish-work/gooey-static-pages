@@ -5,7 +5,9 @@
 // inserted them (set:html), to keep the HTML identical.
 import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Faq from "../../../components/language/Faq.astro";
 import Labs from "../../../components/language/Labs.astro";
+import LanguageFooter from "../../../components/language/LanguageFooter.astro";
 import Picks from "../../../components/language/Picks.astro";
 
 interface Prepared {
@@ -16,6 +18,8 @@ interface Prepared {
   picks: ComponentProps<typeof Picks>["columns"];
   labs: ComponentProps<typeof Labs>["labs"];
   slots: Record<string, string>;
+  faq: ComponentProps<typeof Faq>["items"];
+  footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
 }
 
 export function getStaticPaths() {
@@ -506,12 +510,9 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <Fragment set:html={s.faq_section} />
+    <Faq class="section" items={p.faq} />
   </main>
-  <div slot="footer" class="lang-footer">
-    <h2>Other languages</h2>
-    <Fragment set:html={s.language_list} />
-  </div>
+  <LanguageFooter slot="footer" title="Other languages" {...p.footer} />
   <Fragment slot="footer-note">
     Gooey Language Index v1.0 · Source chart, {s.updated} ·
     <a
@@ -534,12 +535,3 @@ const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
     <script is:inline src="assets/language-links.js"></script>
   </Fragment>
 </BaseLayout>
-
-<style is:global>
-  .lang-footer h2 {
-    margin: 0 0 var(--gooey-space-5);
-    font-family: var(--gooey-font-ui);
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-semibold);
-  }
-</style>

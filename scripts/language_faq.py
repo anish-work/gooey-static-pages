@@ -137,11 +137,3 @@ def faq_items(page: dict, rows: list, pricing: dict, eco: dict, editorial: dict,
                       eco_answer + "Speech recognition and direct-audio inference are excluded, and missing estimates are not zero; "
                       "these data cannot establish the lowest-impact complete voice workflow."))
     return items
-
-
-def render_faq(template: str, items: list[tuple[str, str]]) -> str:
-    if not items:
-        return ""
-    # Preserve the existing native, keyboard-accessible details interaction and styling.
-    markup = "\n".join(f"            <details open><summary>{q}</summary><p>{answer}</p></details>" for q, answer in items)
-    return template.replace("{{faq_items}}", markup).rstrip("\n")

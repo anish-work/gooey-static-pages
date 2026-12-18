@@ -6,7 +6,7 @@ import json
 import unittest
 
 import build_language_pages as build
-from language_faq import CLINICAL_SAFETY_CAVEAT, faq_items, render_faq, score
+from language_faq import CLINICAL_SAFETY_CAVEAT, faq_items, score
 
 
 class LanguageFAQTests(unittest.TestCase):
@@ -95,16 +95,15 @@ class LanguageFAQTests(unittest.TestCase):
         self.assertIn("no covered text-model estimates", dict(self.items(eco=uncovered))[
             "What is the environmental impact of Example AI models?"])
 
-    def test_escape_editorial_text_and_preserve_native_controls(self):
+    def test_escape_editorial_text(self):
+        # Questions and answers are HTML (answers carry links); Faq.astro inserts them as they are.
         page = self.page | {"lang": "A&B <Language>"}
         items = self.items(page=page, editorial=self.editorial | {"dataset_description": "<script>unsafe</script>"})
-        html = render_faq((build.SRC / "faq.tmpl").read_text(), items)
+        html = "".join(q + a for q, a in items)
+        self.assertEqual(len(items), 8)
         self.assertIn("A&amp;B &lt;Language&gt;", html)
         self.assertIn("&lt;script&gt;", html)
         self.assertNotIn("<script>", html)
-        self.assertEqual(html.count("<summary>"), 8)
-        self.assertEqual(html.count("<details open>"), 8)
-        self.assertNotIn("{{", html)
 
     def test_score_rounding_matches_charts(self):
         self.assertEqual(score(0.825), 83)
@@ -119,9 +118,9 @@ class LanguageFAQTests(unittest.TestCase):
         for slug in build.slugs():
             with self.subTest(slug=slug):
                 parts = build.hub_parts(slug)
-                section = parts["slots"]["faq_section"].split('id="faq"', 1)[1].split("</section>", 1)[0]
+                section = "".join(item["q"] + item["a"] for item in parts["faq"])
                 # eight data questions + "Can Gooey.AI help us deploy" + "Can you evaluate a language that isn't listed?"
-                self.assertEqual(section.count("<summary>"), 10)
+                self.assertEqual(len(parts["faq"]), 10)
                 self.assertIn("Can you evaluate a language that isn", section)
                 self.assertNotIn("Does ChatGPT", section)
                 self.assertNotIn("still being verified", section)

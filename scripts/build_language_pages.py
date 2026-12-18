@@ -38,7 +38,7 @@ from urllib.parse import quote, quote_plus
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from site_header import HEADER_CSS, HEADER_HTML  # noqa: E402
-from language_faq import PRICING_COMING_SOON, faq_items, render_faq  # noqa: E402
+from language_faq import PRICING_COMING_SOON, faq_items  # noqa: E402
 import seo  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -254,25 +254,20 @@ def archive_for(page: dict) -> list:
     return out
 
 
-def language_list(current: str, href=None) -> str:
-    """The footer's other-languages list. `href(slug)` gives the link for a language that has a page; a language
-    without one (or no `href`) is plain text."""
+def language_list(current: str, href=None) -> dict:
+    """The footer's other-languages list (src/components/language/LanguageFooter.astro). `href(slug)` gives the link
+    for a language that has a page; a language without one (or no `href`) gets None."""
     cfg = json.loads((SRC / "languages.json").read_text())
     slug_of = {content(s)["lang"]: s for s in slugs()}
-    def item(n: str) -> str:
-        return language_pill(n, href(slug_of[n]) if href and n in slug_of else None, cfg)
-    items = "".join(item(n) for n in cfg["languages"] if n != current)
-    propose = (f'<li><a class="lang-pill lang-pill-new" href="{escape(NEW_LANGUAGE_URL, quote=True)}" data-cta="footer-new-language">'
-               '<span class="lang-plus" aria-hidden="true">+</span><span>Your language</span>'
-               '<img class="lang-arrow" src="assets/kinyarwanda/icon-arrow-ur.svg" alt="" width="12" height="12" /></a></li>')
-    return (f'<ul class="language-list" aria-label="Other Gooey.AI languages">{items}{propose}'
-            f'<li class="lang-all">{cfg["all"]}</li></ul>')
+    items = [{"name": n, "flag": cfg.get("flags", {}).get(n), "href": href(slug_of[n]) if href and n in slug_of else None}
+             for n in cfg["languages"] if n != current]
+    return {"languages": items, "all": cfg["all"], "newLanguageUrl": NEW_LANGUAGE_URL}
 
 
 def language_pill(name: str, link: str | None, cfg: dict, asset: str = "assets/") -> str:
-    """One footer language: a pill with the country's round flag (`flags` in languages.json) and the name. A language
-    with a page links to it and shows an arrow; one without is a muted pill. `asset` is the assets folder relative to
-    the page's <base href>."""
+    """One footer language on a model page: a pill with the country's round flag (`flags` in languages.json) and the
+    name. A language with a page links to it and shows an arrow; one without is a muted pill. `asset` is the assets
+    folder relative to the page's <base href>."""
     code = cfg.get("flags", {}).get(name)
     flag = f'<img class="lang-flag" src="{asset}flags/{code}.svg" alt="" width="24" height="24" />' if code else ""
     if not link:
@@ -426,12 +421,12 @@ def hub_parts(slug: str) -> dict:
     lead_html, rec_card = hero_top(page, csv_rows, pricing, ecocost)
     faq_context = page.get("faq", {})
     data_dir = DATA / page["code"]
-    faq = render_faq((SRC / "faq.tmpl").read_text(), faq_items(
+    faq = faq_items(
         page, csv_rows,
         json.loads((data_dir / f"pricing-{page['snapshot']}.json").read_text()),
         json.loads((data_dir / f"ecocost-{page['snapshot']}.json").read_text()),
         faq_context, models_meta,
-    ) + [contact_faq(page["lang"]), new_language_faq(page["lang"])])
+    ) + [contact_faq(page["lang"]), new_language_faq(page["lang"])]
 
     slots = {
         "lang": page["lang"], "flag": page["flag"], "endonym": page["endonym"], "country": page["country"],
@@ -441,18 +436,24 @@ def hub_parts(slug: str) -> dict:
         "n": str(n), "n_sov": str(n_sov), "n_priv": str(n - n_sov), "questions": str(page["questions"]),
         "board_hint": page["board"]["hint"], "speech_key": speech_key,
         "picks": pick_columns(page, csv_rows), "labs": lab_slides(page, csv_rows),
-        "faq_section": faq,
         "contact_url": CONTACT_URL, "partner_url": partner_url(page["lang"]),
         "eval_new_url": eval_new_url(page["lang"]),
         "new_language_url": NEW_LANGUAGE_URL,
         "scatter_aria": " " + page["scatter"]["aria"],
         "score_front": metrics["score"]["front"], "score_note": metrics["score"]["note"],
         "model_nav": model_nav, "samples_intro": page["samples_intro"],
-        "language_list": language_list(page["lang"], lambda s: f"{s}/"), "slug": slug,
+        "slug": slug,
         "speech_card": speech_card(slug, page["lang"]),
         "metric_charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
     }
-    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq)}
+    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq),
+            "faq": faq_list(faq), "footer": language_list(page["lang"], lambda s: f"{s}/")}
+
+
+def faq_list(items: list[tuple[str, str]], open_first: int | None = None) -> list[dict]:
+    """The FAQ (src/components/language/Faq.astro): question and answer HTML, as language_faq.py writes them (answers
+    carry links), and whether the question starts open (all of them, or the first `open_first`)."""
+    return [{"q": q, "a": a, "open": open_first is None or i < open_first} for i, (q, a) in enumerate(items)]
 
 
 SOV_CLASS = ' class="sov"'
@@ -615,7 +616,7 @@ def index_bars(csv_rows: list) -> list:
              f"{a}{'icon-mic-legend' if speech[sp] == 'icon-mic' else speech[sp]}.svg"] for m, sp, acc, _, sov in rows]
 
 
-def hub_seo(page: dict, csv_rows: list, faq_html: str) -> str:
+def hub_seo(page: dict, csv_rows: list, faq: list[tuple[str, str]]) -> str:
     """Search and sharing tags for /language/<slug>: share card, WebPage, Dataset, breadcrumbs and FAQ."""
     lang, q, n, path = page["lang"], page["questions"], len(csv_rows), f"language/{page['slug']}"
     i = min(range(n), key=lambda k: (-csv_rows[k][2], csv_rows[k][3]))
@@ -648,13 +649,13 @@ def hub_seo(page: dict, csv_rows: list, faq_html: str) -> str:
                           f"Compare {lang} AI models by accuracy, response time, cost and sovereign deployment. Tested on {q} spoken questions.",
                           lo=seo.DESC_MIN, hi=seo.DESC_MAX, what=f"{lang} description")
     graph = [seo.ORG, seo.webpage(path, seo_title, description, image, page["snapshot"], seo.language(lang, page.get("endonym"))),
-             dataset, seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, None)]), *seo.faq(path, faq_html)]
+             dataset, seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, None)]), *seo.faq_page(path, faq)]
     return seo.head(path=path, title=seo_title, description=description, og_title=seo_title.removesuffix(seo.BRAND),
                     image=image, graph=graph)
 
 
-def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], card: dict, alt: str, faq_html: str,
-            crumb: str) -> str:
+def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], card: dict, alt: str,
+            faq: list[tuple[str, str]], crumb: str) -> str:
     """Search and sharing tags for a page under /language/<slug>/ (ai-agent, speech-to-text). titles and descriptions
     are wordings from fullest to shortest; the first that fits Google's limits is used."""
     lang = page["lang"]
@@ -663,7 +664,7 @@ def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], c
     image = seo.og_image(path, card, alt)
     graph = [seo.ORG, seo.webpage(path, title, description, image, page["snapshot"], seo.language(lang, page.get("endonym"))),
              seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, seo.url(f"language/{page['slug']}")), (crumb, None)]),
-             *seo.faq(path, faq_html)]
+             *seo.faq_page(path, faq)]
     return seo.head(path=path, title=title, description=description, og_title=title.removesuffix(seo.BRAND),
                     image=image, graph=graph)
 
@@ -801,7 +802,7 @@ def agent_facts(a: dict) -> dict:
             "fast": [c for c in chains if c["time"] < 10]}
 
 
-def agent_faq(a: dict, f: dict) -> str:
+def agent_faq(a: dict, f: dict) -> list[tuple[str, str]]:
     chains, top, fast = f["chains"], f["top"], f["fast"]
     n, lang = len(chains), a["lang"]
     fastest = min(chains, key=lambda c: c["time"])
@@ -829,8 +830,7 @@ def agent_faq(a: dict, f: dict) -> str:
            f"median {top['time']:.1f} s. You can switch chains later without rebuilding."),
           ("Can it work on a phone line?", phone), ("What does it cost to run?", price),
           (f"Can I keep data in {a['country']}?", data)]
-    return "\n".join(f"            <details{' open' if i < 2 else ''}><summary>{q}</summary><p>{ans}</p></details>"
-                     for i, (q, ans) in enumerate(qa))
+    return qa
 
 
 def agent_parts(slug: str) -> dict:
@@ -895,8 +895,8 @@ def agent_parts(slug: str) -> dict:
         "top_co2e_line": "CO2e not covered" if not per else f"About {per['co2e']:.0f} g CO2e",
         "top_water": "Not covered" if not per else amount(per["waterL"], "L"),
         "top_energy": "Not covered" if not per else amount(per["energyKwh"], "kWh"),
-        "faq_items": agent_faq(a, f), "language_list": language_list(lang, lambda s: f"{s}/ai-agent/"),
     }
+    faq = agent_faq(a, f)
     launch = f"Launch a {lang} AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests"
     descriptions = [f"{launch}: {chain_label(top)} ({top['score']}/100).", f"{launch} ({top['score']}/100).",
                     f"Launch a {lang} AI agent on WhatsApp, phone calls or the web with {chain_label(top)}, "
@@ -912,9 +912,9 @@ def agent_parts(slug: str) -> dict:
     alt = (f"{title}: {chain_label(top)}, the most accurate chain tested, scored {top['score']} out of 100 "
            f"with a {top['time']:.1f} s median reply.")
     titles = [f"Build a {lang} AI Agent for WhatsApp & Phone{seo.BRAND}", f"Build a {lang} AI Agent{seo.BRAND}"]
-    faq_html = f'<section id="faq">{slots["faq_items"]}</section>'
-    seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, faq_html, "AI agent")
-    return {"slots": slots, "config": config, "seo": seo_tags}
+    seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, faq, "AI agent")
+    return {"slots": slots, "config": config, "seo": seo_tags, "faq": faq_list(faq, open_first=2),
+            "footer": language_list(lang, lambda s: f"{s}/ai-agent/")}
 
 
 def agent_slugs() -> list[str]:
@@ -1129,7 +1129,6 @@ def stt_parts(slug: str) -> dict:
            ("Can I run it on my own servers?", st["self_host"])]
     if index_q in hub_faq:
         faq.append((index_q, hub_faq[index_q]))
-    faq_section = render_faq((SRC / "faq.tmpl").read_text(), faq)
 
     if rec["direct"]:
         found = f"<strong>{rec['label']}</strong>, listening to the audio directly,"
@@ -1150,10 +1149,9 @@ def stt_parts(slug: str) -> dict:
         "sample_transcript": esc(sample["transcript"]), "sample_answer": esc(sample["answer"]),
         "sample_speech": sample_speech, "sample_model": sample_model,
         "api_curl": esc(curl), "api_prompt": prompt,  # api_prompt is an attribute: Astro escapes it
-        "faq_section": faq_section, "lead_html": lead_html,
+        "lead_html": lead_html,
         "cta_text": f"Start from {name(top)}, the chain with the highest {lang} Index.",
         "build_url": new_url(lang, top), "voice_build_url": new_url(lang, top, "voice agent"),
-        "language_list": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None),
     }
     labels = f"{', '.join(r['label'] for r in recs[:-1])} and {recs[-1]['label']}"
     q, best = page["questions"], f"Best result: {top['score']}/100 with {rec['label']}."
@@ -1172,9 +1170,9 @@ def stt_parts(slug: str) -> dict:
             "visual": {"kind": "art", "src": stt_art_file()}}
     alt = (f"{title}: {len(recs)} recognizers compared on {page['questions']} spoken questions; the top chain, {name(top)}, "
            f"scored {top['score']} out of 100.")
-    seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, faq_section,
-                       "Speech to text")
-    return {"slots": slots, "config": stt_config, "seo": seo_tags}
+    seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, faq, "Speech to text")
+    return {"slots": slots, "config": stt_config, "seo": seo_tags, "faq": faq_list(faq),
+            "footer": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None)}
 
 
 def all_pages(only: list[str] | None = None) -> dict[pathlib.Path, str]:

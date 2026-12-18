@@ -2,13 +2,18 @@
 // /language/<slug>/ai-agent/ on the shared chrome ("Build a <language> AI agent"; this file was language/_src/agent.tmpl). Every value
 // comes from src/data/prepared/ai-agent/<slug>.json, written by scripts/prepare_pages.py with the same Python that
 // computes the other generated pages. Text slots are inserted as the Python template inserted them (set:html).
+import type { ComponentProps } from "astro/types";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import Faq from "../../../../components/language/Faq.astro";
+import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
 
 interface Prepared {
   slug: string;
   seo: string;
   config: unknown;
   slots: Record<string, string>;
+  faq: ComponentProps<typeof Faq>["items"];
+  footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
 }
 
 export function getStaticPaths() {
@@ -263,19 +268,13 @@ const config = `window.AGENT_PAGE = ${JSON.stringify(p.config)};`;
       </div>
     </section>
 
-    <section class="ag-faq" id="faq" aria-labelledby="faq-title">
-      <div class="container faq">
-        <h2 id="faq-title">Frequently asked questions</h2>
-        <div class="faq-list">
-          <Fragment set:html={s.faq_items} />
-        </div>
-      </div>
-    </section>
+    <Faq class="ag-faq" items={p.faq} />
   </main>
-  <div slot="footer" class="lang-footer">
-    <h2>AI agents in other languages</h2>
-    <Fragment set:html={s.language_list} />
-  </div>
+  <LanguageFooter
+    slot="footer"
+    title="AI agents in other languages"
+    {...p.footer}
+  />
   <Fragment slot="footer-note">Gooey Language Index v1.0</Fragment>
   <Fragment slot="after-footer">
     <script is:inline set:html={config} />
@@ -283,12 +282,3 @@ const config = `window.AGENT_PAGE = ${JSON.stringify(p.config)};`;
     <script is:inline src="assets/language-links.js"></script>
   </Fragment>
 </BaseLayout>
-
-<style is:global>
-  .lang-footer h2 {
-    margin: 0 0 var(--gooey-space-5);
-    font-family: var(--gooey-font-ui);
-    font-size: var(--gooey-text-base);
-    font-weight: var(--gooey-weight-semibold);
-  }
-</style>
