@@ -44,6 +44,8 @@ jobs:
         run: python3 scripts/check_tokens.py
       - name: Check language pages match their template
         run: python3 scripts/check_language_pages.py
+      - name: Check the Astro language pages' prepared data is current
+        run: python3 scripts/prepare_pages.py --check
       - name: Test shared language FAQ generation
         run: python3 scripts/test_language_faq.py
       - name: Check hand-written pages' SEO tags are current

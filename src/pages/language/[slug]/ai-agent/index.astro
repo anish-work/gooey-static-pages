@@ -1,0 +1,66 @@
+---
+// /language/<slug>/ai-agent/ on the shared chrome ("Build a <language> AI agent"). Its data is
+// src/data/prepared/ai-agent/<slug>.json, written by scripts/prepare_pages.py from agent_parts() in
+// scripts/build_language_pages.py. Each section is a component in src/components/language/ai-agent/.
+import type { ComponentProps } from "astro/types";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import Cost from "../../../../components/language/ai-agent/Cost.astro";
+import Hero from "../../../../components/language/ai-agent/Hero.astro";
+import Steps from "../../../../components/language/ai-agent/Steps.astro";
+import Faq from "../../../../components/language/Faq.astro";
+import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
+
+interface Prepared {
+  slug: string;
+  lang: string;
+  seo: string;
+  config: unknown;
+  hero: Omit<ComponentProps<typeof Hero>, "slug" | "lang">;
+  steps: Omit<ComponentProps<typeof Steps>, "lang">;
+  cost: ComponentProps<typeof Cost>;
+  faq: ComponentProps<typeof Faq>["items"];
+  footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
+}
+
+export function getStaticPaths() {
+  const files = import.meta.glob<Prepared>(
+    "../../../../data/prepared/ai-agent/*.json",
+    { eager: true, import: "default" },
+  );
+  return Object.values(files).map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props as { p: Prepared };
+const config = `window.AGENT_PAGE = ${JSON.stringify(p.config)};`;
+---
+
+<BaseLayout route={`language/${p.slug}/ai-agent`} base="/language/" seo={p.seo}>
+  <link slot="head" rel="stylesheet" href="assets/language-page.css" />
+  <link slot="head" rel="stylesheet" href="assets/language-agent.css" />
+  <a slot="before-header" class="skip-link" href="#main">
+    Skip to main content
+  </a>
+  <main id="main" class="agent">
+    <Hero slug={p.slug} lang={p.lang} {...p.hero} />
+
+    <Steps lang={p.lang} {...p.steps} />
+
+    <Cost {...p.cost} />
+
+    <Faq class="ag-faq" items={p.faq} />
+  </main>
+  <LanguageFooter
+    slot="footer"
+    title="AI agents in other languages"
+    {...p.footer}
+  />
+  <Fragment slot="footer-note">Gooey Language Index v1.0</Fragment>
+  <Fragment slot="after-footer">
+    <script is:inline set:html={config} />
+    <script is:inline src="assets/language-agent.js"></script>
+    <script is:inline src="assets/language-links.js"></script>
+  </Fragment>
+</BaseLayout>

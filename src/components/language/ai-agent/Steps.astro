@@ -1,0 +1,222 @@
+---
+// "Three steps to a <language> agent": the recommended chains and a model picker (step 1), the knowledge files
+// (step 2) and the channels (step 3; language-agent.js swaps the channel's text). agent_parts() in
+// scripts/build_language_pages.py picks the chains and models.
+import type { ComponentProps } from "astro/types";
+import Art from "../Art.astro";
+
+interface Chain {
+  model: string;
+  logo: string;
+  label: string;
+  tag: string;
+  score: number;
+  time: string;
+  selected: boolean;
+}
+interface Model {
+  model: string;
+  logo: string;
+  score: number;
+  time: string;
+  selected: boolean;
+}
+interface Props {
+  lang: string;
+  chains: Chain[];
+  models: Model[];
+  files: { name: string; sub: string }[];
+  channelText: string;
+  art: ComponentProps<typeof Art>;
+}
+const { lang, chains, models, files, channelText, art } = Astro.props;
+const logo = (name: string) => `assets/kinyarwanda/${name}.svg`;
+---
+
+<section class="ag-steps" aria-labelledby="steps-title">
+  <div class="container">
+    <h2 id="steps-title">Three steps to a {lang} agent</h2>
+
+    <div class="ag-step">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 1</span>
+        <h3>Choose the AI chain</h3>
+        <p>
+          The model picker shows score, hosting region, eco cost and price for
+          every model, so the trade-offs are side by side. For {lang}, start
+          with one of these:
+        </p>
+        <ul class="ag-chains">
+          {chains.map((c) => (
+            <li>
+              <button
+                class={c.selected ? "ag-chain selected" : "ag-chain"}
+                type="button"
+                data-model={c.model}
+                aria-pressed={String(c.selected)}
+              >
+                <img src={logo(c.logo)} alt="" width="24" height="24" />
+                <span class="ag-chain-text">
+                  <b>{c.label}</b>
+                  <small>
+                    {c.tag} · score {c.score} · {c.time} s
+                  </small>
+                </span>
+                <svg
+                  class="ag-check"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m3.5 8.5 3 3 6-7" />
+                </svg>
+              </button>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div class="ag-visual ag-panel">
+        <div class="ag-card ag-picker">
+          <h4>Choose a model</h4>
+          <label class="ag-search">
+            <svg
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <circle cx="7" cy="7" r="4.5" />
+              <path d="m10.5 10.5 3 3" />
+            </svg>
+            <input
+              id="agSearch"
+              type="search"
+              placeholder="Search models"
+              aria-label="Search models"
+              autocomplete="off"
+            />
+          </label>
+          <ul class="ag-models">
+            {models.map((m) => (
+              <li>
+                <button
+                  class={m.selected ? "ag-model selected" : "ag-model"}
+                  type="button"
+                  data-model={m.model}
+                  aria-pressed={String(m.selected)}
+                >
+                  <img src={logo(m.logo)} alt="" width="24" height="24" />
+                  <span>
+                    <b>{m.model}</b>
+                    <small>
+                      Score {m.score} · {m.time} s · Global
+                    </small>
+                  </span>
+                  <svg
+                    class="ag-check"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="m3.5 8.5 3 3 6-7" />
+                  </svg>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="ag-step flip">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 2</span>
+        <h3>Add what it should know</h3>
+        <p>
+          Add the PDFs, docs, FAQs or videos your agent should answer from.{" "}
+          {lang} and English sources both work.
+        </p>
+      </div>
+      <div class="ag-visual ag-panel">
+        <div class="ag-card ag-knowledge">
+          <div class="ag-knowledge-head">
+            <h4>Knowledge</h4>
+            <button class="ag-add" type="button">
+              Add
+            </button>
+          </div>
+          <ul class="ag-files">
+            {files.map((f) => (
+              <li class="ag-file">
+                <svg
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <rect x="5" y="5" width="8" height="8.5" rx="1.5" />
+                  <path d="M3.5 10.5V3.8c0-.7.6-1.3 1.3-1.3H10" />
+                </svg>
+                <span>
+                  <b>{f.name}</b>
+                  <small>{f.sub}</small>
+                </span>
+                <svg
+                  class="ag-check"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m3.5 8.5 3 3 6-7" />
+                </svg>
+              </li>
+            ))}
+          </ul>
+          <div class="ag-drop">Drop files here, or paste a link</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ag-step">
+      <div class="ag-step-text">
+        <span class="ag-step-n">Step 3</span>
+        <h3>Go live where your users are</h3>
+        <p>Test it, then publish to the channel your users already use.</p>
+        <div class="ag-channels" role="group" aria-label="Channel">
+          <button type="button" data-channel="whatsapp" aria-pressed="true">
+            WhatsApp
+          </button>
+          <button type="button" data-channel="phone" aria-pressed="false">
+            Phone line
+          </button>
+          <button type="button" data-channel="web" aria-pressed="false">
+            Web
+          </button>
+        </div>
+        <p class="ag-note" id="agChannelText">
+          {channelText}
+        </p>
+      </div>
+      <div class="ag-visual ag-panel">
+        <Art {...art} />
+      </div>
+    </div>
+  </div>
+</section>

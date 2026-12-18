@@ -1,0 +1,201 @@
+{
+  "slug": "kikuyu",
+  "lang": "Kikuyu",
+  "seo": "    <title>Build a Kikuyu AI Agent for WhatsApp &amp; Phone | Gooey.AI</title>\n    <meta name=\"description\" content=\"Launch a Kikuyu AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + Kikuyu Whisper v2 (86/100).\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/kikuyu/ai-agent/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/kikuyu/ai-agent/\" />\n    <meta property=\"og:title\" content=\"Build a Kikuyu AI Agent for WhatsApp &amp; Phone\" />\n    <meta property=\"og:description\" content=\"Launch a Kikuyu AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + Kikuyu Whisper v2 (86/100).\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/kikuyu/ai-agent/og-0e34520188.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Build a Kikuyu AI agent: Gemini 3.1 Pro + Kikuyu Whisper v2, the most accurate chain tested, scored 86 out of 100 with a 9.5 s median reply.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Build a Kikuyu AI agent: Gemini 3.1 Pro + Kikuyu Whisper v2, the most accurate chain tested, scored 86 out of 100 with a 9.5 s median reply.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/kikuyu/ai-agent/\", \"url\": \"https://gooey.ai/language/kikuyu/ai-agent/\", \"name\": \"Build a Kikuyu AI Agent for WhatsApp & Phone | Gooey.AI\", \"description\": \"Launch a Kikuyu AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests: Gemini 3.1 Pro + Kikuyu Whisper v2 (86/100).\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/kikuyu/ai-agent/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/kikuyu/ai-agent/og-0e34520188.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Kikuyu\", \"alternateName\": \"Gĩkũyũ\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/kikuyu/ai-agent/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Kikuyu\", \"item\": \"https://gooey.ai/language/kikuyu/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"AI agent\", \"item\": \"https://gooey.ai/language/kikuyu/ai-agent/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/kikuyu/ai-agent/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Which AI should my Kikuyu agent use?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Start with Gemini 3.1 Pro + Kikuyu Whisper v2: it scored highest on real Kikuyu questions (86 out of 100) and answers in a median 9.5 s. You can switch chains later without rebuilding.\"}}, {\"@type\": \"Question\", \"name\": \"Can it work on a phone line?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes. Eleven of the 13 chains we tested answer in under 10 s, fast enough for calls. Connect a number in step 3.\"}}, {\"@type\": \"Question\", \"name\": \"What does it cost to run?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"On Gooey.AI the observed charge was $40.00 to $40.42 per 1,000 Kikuyu runs, depending on the chain. The calculator above scales it to your volume.\"}}, {\"@type\": \"Question\", \"name\": \"Can I keep data in Kenya?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Yes, with a sovereign-deployable chain: DeepSeek V4 + Kikuyu Whisper v2, Kimi K3 + Kikuyu Whisper v2, DeepSeek V4 + Omnilingual and Kimi K3 + Omnilingual can run in Kenya or on your own servers. Other chains use a private API, which sends audio to its maker’s cloud. Hosting types are still being confirmed.\"}}]}]}</script>\n",
+  "config": {
+    "perThousand": {
+      "cost": 40.0,
+      "co2e": 20.595833333333335,
+      "waterL": 0.271,
+      "energyKwh": 0.052083333333333336
+    },
+    "channels": {
+      "whatsapp": "Connect your WhatsApp Business number. Users send voice notes or text and get answers back in Kikuyu.",
+      "phone": "Connect a phone number. Callers speak Kikuyu and hear spoken answers. Calls need a reply in under 10 s, which 11 of the 13 chains we tested achieve.",
+      "web": "Add the agent to your website as a chat widget. Visitors type or speak Kikuyu and read or hear the answer."
+    }
+  },
+  "hero": {
+    "buildUrl": "https://gooey.ai/new/?text=Build+Kikuyu+WhatsApp+bot+with+Gemini+and+Kikuyu+Whisper+v2",
+    "art": {
+      "src": null,
+      "alt": "Hands holding a phone that shows a confirmation tick, in front of a shop counter",
+      "width": 984,
+      "height": 485
+    }
+  },
+  "steps": {
+    "chains": [
+      {
+        "model": "Gemini 3.1 Pro",
+        "logo": "logo-gemini-24",
+        "label": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+        "tag": "Most accurate",
+        "score": 86,
+        "time": "9.5",
+        "selected": true
+      },
+      {
+        "model": "GPT-5.6 Sol",
+        "logo": "logo-openai-24",
+        "label": "GPT-5.6 Sol + Kikuyu Whisper v2",
+        "tag": "Best trade-off",
+        "score": 83,
+        "time": "7.7",
+        "selected": false
+      },
+      {
+        "model": "DeepSeek V4",
+        "logo": "logo-deepseek-24",
+        "label": "DeepSeek V4 + Kikuyu Whisper v2",
+        "tag": "Best self-hostable",
+        "score": 60,
+        "time": "7.8",
+        "selected": false
+      }
+    ],
+    "models": [
+      {
+        "model": "DeepSeek V4",
+        "logo": "logo-deepseek-24",
+        "score": 60,
+        "time": "7.8",
+        "selected": false
+      },
+      {
+        "model": "GPT-5.6 Sol",
+        "logo": "logo-openai-24",
+        "score": 83,
+        "time": "7.7",
+        "selected": false
+      },
+      {
+        "model": "Gemini 3.1 Pro",
+        "logo": "logo-gemini-24",
+        "score": 86,
+        "time": "9.5",
+        "selected": true
+      },
+      {
+        "model": "Claude Sonnet 5",
+        "logo": "logo-claude",
+        "score": 63,
+        "time": "6.3",
+        "selected": false
+      },
+      {
+        "model": "Gemini 3.7 Flash",
+        "logo": "logo-gemini-24",
+        "score": 82,
+        "time": "7.1",
+        "selected": false
+      },
+      {
+        "model": "Kimi K3",
+        "logo": "logo-kimi",
+        "score": 53,
+        "time": "7.9",
+        "selected": false
+      }
+    ],
+    "files": [
+      {
+        "name": "farmer-health-guide.pdf",
+        "sub": "PDF · 2.4 MB · Kikuyu"
+      },
+      {
+        "name": "crop-calendar.pdf",
+        "sub": "PDF · 1.1 MB · English"
+      }
+    ],
+    "channelText": "Connect your WhatsApp Business number. Users send voice notes or text and get answers back in Kikuyu.",
+    "art": {
+      "src": null,
+      "alt": "Hands holding a phone with a voice note and a text message",
+      "width": 984,
+      "height": 380
+    }
+  },
+  "cost": {
+    "label": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+    "logo": "logo-gemini",
+    "cost": "$40.00",
+    "co2e": "21 g",
+    "co2eLine": "About 21 g CO2e",
+    "water": "0.27 L",
+    "energy": "0.05 kWh"
+  },
+  "faq": [
+    {
+      "q": "Which AI should my Kikuyu agent use?",
+      "a": "Start with Gemini 3.1 Pro + Kikuyu Whisper v2: it scored highest on real Kikuyu questions (86 out of 100) and answers in a median 9.5 s. You can switch chains later without rebuilding.",
+      "open": true
+    },
+    {
+      "q": "Can it work on a phone line?",
+      "a": "Yes. Eleven of the 13 chains we tested answer in under 10 s, fast enough for calls. Connect a number in step 3.",
+      "open": true
+    },
+    {
+      "q": "What does it cost to run?",
+      "a": "On Gooey.AI the observed charge was $40.00 to $40.42 per 1,000 Kikuyu runs, depending on the chain. The calculator above scales it to your volume.",
+      "open": false
+    },
+    {
+      "q": "Can I keep data in Kenya?",
+      "a": "Yes, with a sovereign-deployable chain: DeepSeek V4 + Kikuyu Whisper v2, Kimi K3 + Kikuyu Whisper v2, DeepSeek V4 + Omnilingual and Kimi K3 + Omnilingual can run in Kenya or on your own servers. Other chains use a private API, which sends audio to its maker’s cloud. Hosting types are still being confirmed.",
+      "open": false
+    }
+  ],
+  "footer": {
+    "languages": [
+      {
+        "name": "Kinyarwanda",
+        "flag": "rw",
+        "href": "kinyarwanda/ai-agent/"
+      },
+      {
+        "name": "Swahili",
+        "flag": "ke",
+        "href": "swahili/ai-agent/"
+      },
+      {
+        "name": "Hausa",
+        "flag": "ng",
+        "href": "hausa/ai-agent/"
+      },
+      {
+        "name": "Yoruba",
+        "flag": "ng",
+        "href": null
+      },
+      {
+        "name": "Igbo",
+        "flag": "ng",
+        "href": null
+      },
+      {
+        "name": "Nigerian Pidgin",
+        "flag": "ng",
+        "href": null
+      },
+      {
+        "name": "Amharic",
+        "flag": "et",
+        "href": null
+      },
+      {
+        "name": "Hindi",
+        "flag": "in",
+        "href": null
+      },
+      {
+        "name": "Urdu",
+        "flag": "pk",
+        "href": null
+      }
+    ],
+    "all": "All 37 languages",
+    "newLanguageUrl": "mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21"
+  }
+}

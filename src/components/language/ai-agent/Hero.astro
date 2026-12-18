@@ -1,0 +1,57 @@
+---
+// The ai-agent page's hero: "Build a <language> AI agent", with a link that opens gooey.ai/new/ for the chain with
+// the highest Index (agent_parts() in scripts/build_language_pages.py).
+import type { ComponentProps } from "astro/types";
+import Art from "../Art.astro";
+
+interface Props {
+  slug: string;
+  lang: string;
+  buildUrl: string;
+  art: ComponentProps<typeof Art>;
+}
+const { slug, lang, buildUrl, art } = Astro.props;
+---
+
+<section class="ag-hero" aria-labelledby="ag-title">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <span>Language</span>
+      <img
+        src="assets/kinyarwanda/chevron-right.svg"
+        alt=""
+        width="12"
+        height="12"
+      />
+      <a href={`${slug}/`}>{lang}</a>
+      <img
+        src="assets/kinyarwanda/chevron-right.svg"
+        alt=""
+        width="12"
+        height="12"
+      />
+      <strong>AI agent</strong>
+    </nav>
+    <div class="ag-hero-copy">
+      <h1 id="ag-title">Build a {lang} AI agent</h1>
+      <p class="ag-lead">
+        Launch a WhatsApp bot, phone line or web agent that listens and answers
+        in {lang}, using the chain that scored best in our tests. Free to start.
+      </p>
+      <div class="ag-cta">
+        <a
+          class="hero-btn primary"
+          href={buildUrl}
+          data-cta="ai-agent-hero"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Start building
+        </a>
+      </div>
+    </div>
+    <div class="ag-panel">
+      <Art {...art} />
+    </div>
+  </div>
+</section>

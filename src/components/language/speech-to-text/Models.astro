@@ -1,0 +1,66 @@
+---
+// "Which model works best for <language>?": a card per recognizer in the content file's "stt" block. Its tag,
+// scores and comparisons are computed by stt_parts() in scripts/build_language_pages.py; the wording is here.
+interface Card {
+  recommended: boolean;
+  tag: string;
+  logo: string;
+  label: string;
+  about: string;
+  score: number;
+  time?: string; // direct audio: its median reply
+  fasterThan?: string[];
+  topChain?: string; // the recommended recognizer: the chain it powers
+  pairedWith?: string; // otherwise: the model it scored best with
+}
+interface Props {
+  slug: string;
+  lang: string;
+  cards: Card[];
+}
+const { slug, lang, cards } = Astro.props;
+---
+
+<section class="st-models" aria-labelledby="models-title">
+  <div class="container">
+    <div class="st-models-head">
+      <h2 id="models-title">Which model works best for {lang}?</h2>
+      <a href={`${slug}/#leaderboard`}>See the full {lang} leaderboard</a>
+    </div>
+    <div class="st-cards">
+      {cards.map((c) => (
+        <article class={c.recommended ? "st-card rec" : "st-card"}>
+          <span class="st-tag">
+            {c.recommended && (
+              <svg
+                viewBox="0 0 12 12"
+                width="12"
+                height="12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="m2.5 6.5 2.2 2.2 4.8-5.4" />
+              </svg>
+            )}
+            {c.tag}
+          </span>
+          <h3>
+            <img
+              src={`assets/kinyarwanda/${c.logo}.svg`}
+              alt=""
+              width="24"
+              height="24"
+            />
+            {c.label}
+          </h3>
+          <!-- prettier-ignore -->
+          <p>{c.about}{c.time ? <Fragment> It listens to the question and answers in one step: <strong>{c.score} / 100</strong> {lang} Index, {c.time} s median reply.</Fragment> : <Fragment>{c.fasterThan?.map((o) => ` Faster than ${o} with every language model we paired it with.`)}{c.topChain ? <Fragment> Powers the top chain, {c.topChain}: <strong>{c.score} / 100</strong> {lang} Index.</Fragment> : <Fragment> Best paired with {c.pairedWith}: <strong>{c.score} / 100</strong> {lang} Index.</Fragment>}</Fragment>}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

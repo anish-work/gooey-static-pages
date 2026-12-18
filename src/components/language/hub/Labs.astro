@@ -1,0 +1,160 @@
+---
+// The featured-lab carousel: the content file's "labs", each lab's content from language/_src/labs.json, its button
+// and the leaderboard count from lab_slides() in scripts/build_language_pages.py. language-page.js fills #labRank.
+interface Slide {
+  name: string;
+  logo: string;
+  map: string;
+  site: string;
+  site_label: string;
+  blurb: string;
+  points: [string, string, string][];
+  button: { text: string; href: string; cta: string; external: boolean };
+}
+interface Props {
+  lang: string;
+  partnerUrl: string;
+  labs: { title: string; slides: Slide[]; rank: string };
+}
+const { lang, partnerUrl, labs } = Astro.props;
+const icon = (name: string) => `assets/kinyarwanda/${name}.svg`;
+---
+
+<section class="section" id="labs" aria-labelledby="labs-title">
+  <div class="container lab">
+    <div class="lab-head-row">
+      <div class="sec-head">
+        <h2 id="labs-title">{labs.title}</h2>
+      </div>
+      <div class="carousel-controls" id="labControls" hidden>
+        <span class="carousel-count" aria-live="polite">
+          1 of 1
+        </span>
+        <button
+          type="button"
+          class="carousel-btn prev"
+          aria-label="Previous lab"
+        >
+          <img
+            src={icon("icon-chevron-right-16")}
+            alt=""
+            width="16"
+            height="16"
+          />
+        </button>
+        <button type="button" class="carousel-btn next" aria-label="Next lab">
+          <img
+            src={icon("icon-chevron-right-16")}
+            alt=""
+            width="16"
+            height="16"
+          />
+        </button>
+      </div>
+    </div>
+    <div class="carousel" id="labCarousel">
+      {labs.slides.map((lab) => (
+        <article class="lab-slide">
+          <div class="lab-about">
+            <div class="lab-top">
+              <span class="lab-tile">
+                <img src={icon(lab.logo)} alt="" width="36" height="36" />
+              </span>
+              <img
+                class="lab-map"
+                src={`assets/kinyarwanda/${lab.map}`}
+                alt=""
+                width="352"
+                height="495"
+              />
+            </div>
+            <div class="lab-id">
+              <h3>{lab.name}</h3>
+              <span class="lab-country">
+                <a
+                  class="site-link"
+                  href={lab.site}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {lab.site_label}
+                  <img
+                    src={icon("icon-arrow-ur")}
+                    alt=""
+                    width="12"
+                    height="12"
+                  />
+                </a>
+              </span>
+            </div>
+            <p class="lab-blurb">{lab.blurb}</p>
+            {lab.button.external ? (
+              <a
+                class="lab-btn"
+                href={lab.button.href}
+                data-cta={lab.button.cta}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {lab.button.text}
+              </a>
+            ) : (
+              <a
+                class="lab-btn"
+                href={lab.button.href}
+                data-cta={lab.button.cta}
+              >
+                {lab.button.text}
+              </a>
+            )}
+          </div>
+          <div class="lab-points">
+            {lab.points.map(([name, title, text]) => (
+              <div class="lab-point">
+                <span class="lab-icon">
+                  <img src={icon(name)} alt="" width="14" height="14" />
+                </span>
+                <div>
+                  <strong>{title}</strong>
+                  <span>{text}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div class="lab-rank">
+            <div class="lab-rank-head">
+              <span>In our leaderboard</span>
+              <span>{labs.rank}</span>
+            </div>
+            <ul id="labRank" />
+            <div class="lab-rank-key">
+              <span>
+                <i class="sw sov" />
+                Sovereign-deployable
+              </span>
+              <span>
+                <i class="sw" />
+                Private API
+              </span>
+            </div>
+          </div>
+        </article>
+      ))}
+      <div class="carousel-dots" hidden></div>
+    </div>
+    <div class="lab-partner">
+      <p>
+        <strong>Building speech or language models for {lang}?</strong>Get your
+        lab evaluated and featured on this page.
+      </p>
+      <a
+        class="hero-btn secondary"
+        href={partnerUrl}
+        data-cta="language-labs-partner"
+      >
+        Partner with us
+        <img src={icon("icon-arrow-ur")} alt="" width="12" height="12" />
+      </a>
+    </div>
+  </div>
+</section>

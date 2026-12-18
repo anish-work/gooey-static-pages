@@ -2,8 +2,7 @@
 // Each page sets window.LANG_PAGE (chains, axis ranges) before loading this file;
 // scripts/build_language_pages.py writes that object. Nothing language-specific lives here.
 // The leaderboard's bar charts are written into the page by the build (metric_charts()); this script only adds
-// their hover cards. The build also reads the model and speech registries below (LOGO_FILES, SPEECH_FILES,
-// MAKERS, LABEL_BOX), so a new model or speech engine is still added here once.
+// their hover cards. A new model or speech engine is added once, to language/_src/registry.json.
 const P = window.LANG_PAGE;
 const CSV_DATA = P.csv, PRICING_DATA = P.pricing, ECOCOST_DATA = P.eco;
 const PRICING_COMING_SOON = P.pricingComingSoon === true;
@@ -20,12 +19,8 @@ const group = c => (c.sovereign ? "sov" : "priv");
 const fullName = c => c.model + (c.speech === "Built-in audio" ? "" : " + " + c.speech);
 const bestOf = (list, key, desc) => [...list].sort((a, b) => (desc ? b[key] - a[key] : a[key] - b[key]))[0];
 const bestSovereign = bestOf(chains.filter(c => c.sovereign), "acc", true);
-const LOGO_FILES = { "DeepSeek V4": "logo-deepseek", "Gemini 3.1 Pro": "logo-gemini", "Gemini 3.7 Flash": "logo-gemini", "GPT-5.6 Sol": "logo-openai", "Claude Sonnet 5": "logo-claude", "Kimi K3": "logo-kimi", "GPT-5.1": "logo-openai", "GPT Realtime": "logo-openai", "Gemini 3 Pro": "logo-gemini", "Gemini 3 Flash": "logo-gemini" };
-const SPEECH_FILES = { Omnilingual: "logo-meta", Intron: "logo-intron", "GPT Transcribe": "logo-openai", "Kikuyu Whisper v2": "icon-mic-legend", Mbaza: "icon-mic-legend", Sunbird: "icon-mic-legend", "Mbaza + Translate": "icon-mic-legend", "Built-in audio": "icon-mic" };
-const MAKERS = { "DeepSeek V4": "DeepSeek", "Gemini 3.1 Pro": "Google", "Gemini 3.7 Flash": "Google", "GPT-5.6 Sol": "OpenAI", "Claude Sonnet 5": "Anthropic", "Kimi K3": "Moonshot AI", "GPT-5.1": "OpenAI", "GPT Realtime": "OpenAI", "Gemini 3 Pro": "Google", "Gemini 3 Flash": "Google" };
-const SHORT = { "DeepSeek V4": "DeepSeek", "Gemini 3.1 Pro": "Gemini", "Gemini 3.7 Flash": "Gemini Flash", "GPT-5.6 Sol": "GPT", "Claude Sonnet 5": "Claude", "Kimi K3": "Kimi", "GPT-5.1": "GPT", "GPT Realtime": "GPT Realtime", "Gemini 3 Pro": "Gemini Pro", "Gemini 3 Flash": "Gemini Flash" };
-// Rotated-label box [size, offset past the column centre] for a 12px label at -45 degrees (used by the build).
-const LABEL_BOX = { "DeepSeek V4": [65.054, 4.49], "Gemini 3.1 Pro": [67.175, 4.59], "Gemini 3.7 Flash": [75.2, 4.7], "Claude Sonnet 5": [77.075, 4.68], "GPT-5.6 Sol": [58.69, 4.95], "Kimi K3": [41.012, 5.31] };
+// Model and speech engine names, logos and colours, from language/_src/registry.json (written into the config).
+const { logos: LOGO_FILES, speechLogos: SPEECH_FILES, makers: MAKERS, short: SHORT, ring: RING } = P.registry;
 const model = (name, size) => `<img src="assets/kinyarwanda/${LOGO_FILES[name]}.svg" alt="" width="${size}" height="${size}" />`;
 const speechIcon = (name, size = 16) => `<img src="assets/kinyarwanda/${SPEECH_FILES[name] === "icon-mic" ? "icon-mic-legend" : SPEECH_FILES[name]}.svg" alt="" width="${size}" height="${size}" />`;
 
@@ -105,7 +100,6 @@ function withSnapshot(snap, fn) { const prev = activeSnap; useSnapshot(snap); tr
 const metricKeys = () => (activeSnap.archived ? ["score"] : Object.keys(SCATTER.metrics));
 const scoreRankOf = c => scoreRanked.indexOf(c) + 1;
 const timeRankOf = c => timeRanked.indexOf(c) + 1;
-const RING = { "DeepSeek V4": "#4d6bfe", "Gemini 3.1 Pro": "#4285f4", "Gemini 3.7 Flash": "#4285f4", "GPT-5.6 Sol": "#10131c", "Claude Sonnet 5": "#d97757", "Kimi K3": "#1783ff", "GPT-5.1": "#10131c", "GPT Realtime": "#10131c", "Gemini 3 Pro": "#4285f4", "Gemini 3 Flash": "#4285f4" };
 const FORMAT = { score: c => String(c.score), time: c => c.time.toFixed(1) + " s", cost: c => PRICING_COMING_SOON ? "Coming soon" : "$" + c.cost.toFixed(2), carbon: c => Number.isFinite(c.carbon) ? c.carbon.toFixed(1) + " g" : "Not covered" };
 const SC_W = 690, SC_H = 509;
 const pctX = x => (x / SC_W * 100).toFixed(3) + "%";
@@ -460,7 +454,8 @@ document.querySelectorAll("[data-sort]").forEach(button => button.addEventListen
 }));
 
 const header = document.getElementById("siteHeader");
-const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 220);
+// Pages built with Astro carry the MegaMenu, which has no #siteHeader.
+const onScroll = () => header?.classList.toggle("scrolled", window.scrollY > 220);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();
 

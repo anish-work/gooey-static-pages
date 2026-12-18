@@ -1,0 +1,76 @@
+{
+  "_note": "Labs a language page can feature (page.json \"labs\"). Icons and logos are language/assets/kinyarwanda/<name>.svg. \"button\": \"build\" (default) opens gooey.ai/new/ to build with the lab; \"evaluation\" opens the language's own evaluation run.",
+  "labs": {
+    "intron": {
+      "name": "Intron",
+      "logo": "logo-intron",
+      "map": "map-africa-nigeria.svg",
+      "site": "https://intron.io/",
+      "site_label": "intron.io",
+      "blurb": "Speech recognition and text to speech for African languages.",
+      "points": [
+        [
+          "icon-language",
+          "Language switching",
+          "Kinyarwanda, English and French in one model"
+        ],
+        [
+          "icon-globe",
+          "57 languages",
+          "500+ accents, from Kinyarwanda to Zulu"
+        ],
+        [
+          "icon-mic-legend",
+          "Live speech in and out",
+          "Streaming recognition and text to speech"
+        ],
+        [
+          "icon-lock",
+          "Can run offline",
+          "Sahara v2 served 2,000+ clinic consultations"
+        ],
+        [
+          "icon-landmark",
+          "Proven in Rwanda",
+          "Irembo piloted it on 10,000+ requests"
+        ]
+      ]
+    },
+    "kikuyu-whisper-v2": {
+      "name": "Kikuyu Whisper v2",
+      "logo": "icon-mic-legend",
+      "map": "map-africa-kenya.svg",
+      "site": "https://huggingface.co/collections/Sunbird/kikuyu",
+      "site_label": "huggingface.co",
+      "blurb": "A Kikuyu-specific speech-recognition step, tested before six language models.",
+      "button": "evaluation",
+      "points": [
+        [
+          "icon-language",
+          "Built for Kikuyu",
+          "Used before six different language models"
+        ],
+        [
+          "icon-bullseye",
+          "Beat Omnilingual every time",
+          "13 to 20 points higher with all six models"
+        ],
+        [
+          "icon-bolt",
+          "Faster too",
+          "Lower median response time in every pairing"
+        ],
+        [
+          "icon-check",
+          "13-chain benchmark",
+          "24 questions, mean semantic score"
+        ],
+        [
+          "icon-lock",
+          "Hosting to confirm",
+          "Exact hosting and model provenance need separate documentation"
+        ]
+      ]
+    }
+  }
+}

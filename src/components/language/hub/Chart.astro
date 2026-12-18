@@ -1,0 +1,144 @@
+---
+// One of the leaderboard's four bar charts (Index, response time, cost, CO2e). metric_charts() in
+// scripts/build_language_pages.py computes every position: the columns' left and width, the name labels' offsets, the
+// gridlines and zero line, the dashes of the 10 s line and the logo rows' labels. language-page.js adds the hover cards.
+interface Run {
+  href: string;
+  label: string;
+}
+interface Column {
+  group: "sov" | "priv";
+  i: number;
+  left: string;
+  width: string;
+  v: string;
+  nameShift: string;
+  nameSize: string;
+  model: string;
+  speech: string | null;
+  run: Run;
+  asr: { logo: string; alt: string };
+  llm: { logo: string; alt: string };
+  value: string;
+  unit: string | null;
+}
+interface Best {
+  sov: boolean;
+  label: string;
+  chain: string;
+  run: Run;
+  shown: string;
+}
+interface Props {
+  key: string;
+  icon: string;
+  title: string;
+  sub: string;
+  pending: boolean;
+  tight: boolean;
+  limitY: number;
+  limit: { top: boolean; dashes: number[] } | null;
+  lines: number[];
+  base: number;
+  axisTags: [string, number][];
+  scale: string;
+  columns: Column[];
+  best: Best[];
+}
+const c = Astro.props;
+const icon = (name: string) => `assets/kinyarwanda/${name}.svg`;
+const hidden = c.pending ? { inert: true, "aria-hidden": "true" } : {};
+---
+
+<article
+  class={c.pending ? "chart-card pricing-pending" : "chart-card"}
+  data-metric={c.key}
+>
+  <div class="chart-head">
+    <h3 class="chart-title">
+      <img src={icon(c.icon)} alt="" width="16" height="16" />
+      {c.title}
+    </h3>
+    <p class="chart-sub">{c.sub}</p>
+  </div>
+  <div class="chart-body" {...hidden}>
+    <div class={c.tight ? "plot tight" : "plot"} style={`--ly:${c.limitY}px`}>
+      {c.limit && (
+        <Fragment>
+          <div class="zone" />
+          <span class="zone-label">Async only</span>
+          {c.limit.dashes.map((left) => (
+            <i class="dash" style={`left:${left}px`} />
+          ))}
+          <span class={c.limit.top ? "limit top" : "limit"}>
+            <img src={icon("icon-phone")} alt="" width="12" height="12" />
+            10 s limit for calls
+          </span>
+        </Fragment>
+      )}
+      {c.lines.map((top) => (
+        <i class="gl" style={`top:${top}px`} />
+      ))}
+      <i class="gl base" style={`top:${c.base}px`}></i>
+      <ol class="bars" style={c.scale} aria-label={`${c.title}, best first`}>
+        {c.columns.map((col) => (
+          <li
+            class={col.group}
+            style={`left:${col.left};width:${col.width};--v:${col.v}`}
+          >
+            <div
+              class="name"
+              style={`left:calc(50% + ${col.nameShift}px);width:${col.nameSize}px;height:${col.nameSize}px`}
+            >
+              <!-- prettier-ignore -->
+              <a href={col.run.href} target="_blank" rel="noopener noreferrer" aria-label={col.run.label}><span>{col.model}</span>{col.speech && <span class="sr-only"> + {col.speech}</span>}</a>
+            </div>
+            <img
+              src={icon(col.asr.logo)}
+              alt={col.asr.alt}
+              width="16"
+              height="16"
+              class="asr"
+            />
+            <img
+              src={icon(col.llm.logo)}
+              alt={col.llm.alt}
+              width="20"
+              height="20"
+              class="llm"
+            />
+            <i
+              class="col"
+              data-g={col.group}
+              data-i={col.i}
+              aria-hidden="true"
+            />
+            <!-- prettier-ignore -->
+            <span class="val" data-g={col.group}>{col.value}{col.unit && <span class="u"> {col.unit}</span>}</span>
+          </li>
+        ))}
+      </ol>
+    </div>
+    <div class="labels">
+      {c.axisTags.map(([label, top]) => (
+        <span class="axis-tag" style={`top:${top}px`}>
+          {label}
+        </span>
+      ))}
+    </div>
+  </div>
+  <div class="chart-foot" {...hidden}>
+    <hr />
+    <div class="best">
+      {c.best.map((b) => (
+        <div>
+          <i class={b.sov ? "sov" : undefined} />
+          <!-- prettier-ignore -->
+          <span>{b.label} · <a href={b.run.href} target="_blank" rel="noopener noreferrer" aria-label={b.run.label}><em>{b.chain}</em></a></span>
+          <b>{b.shown}</b>
+        </div>
+      ))}
+    </div>
+  </div>
+  {c.pending && <p class="coming-soon-label">Coming soon</p>}
+</article>

@@ -1,0 +1,130 @@
+---
+// /language/<slug>/ on the shared chrome. Its data is src/data/prepared/language/<slug>.json, written by
+// scripts/prepare_pages.py from hub_parts() in scripts/build_language_pages.py, which computes every number, unit and
+// chart position from the language's data. Each section is a component in src/components/language/hub/; the FAQ and
+// the footer's language list are shared with the ai-agent and speech-to-text pages.
+import type { ComponentProps } from "astro/types";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Faq from "../../../components/language/Faq.astro";
+import LanguageFooter from "../../../components/language/LanguageFooter.astro";
+import Chains from "../../../components/language/hub/Chains.astro";
+import Hero from "../../../components/language/hub/Hero.astro";
+import Labs from "../../../components/language/hub/Labs.astro";
+import Leaderboard from "../../../components/language/hub/Leaderboard.astro";
+import More from "../../../components/language/hub/More.astro";
+import Picks from "../../../components/language/hub/Picks.astro";
+import Samples from "../../../components/language/hub/Samples.astro";
+import Tradeoff from "../../../components/language/hub/Tradeoff.astro";
+import WorkWithUs from "../../../components/language/hub/WorkWithUs.astro";
+
+// src/data/prepared/language/<slug>.json: values used across the page, then one entry per section, in page order.
+interface Prepared {
+  slug: string;
+  lang: string;
+  layout: string;
+  updated: string;
+  nChains: number;
+  links: ComponentProps<typeof WorkWithUs>["links"];
+  seo: string;
+  config: unknown;
+  hero: Omit<ComponentProps<typeof Hero>, "lang" | "updated" | "contactUrl">;
+  leaderboard: Omit<ComponentProps<typeof Leaderboard>, "lang">;
+  picks: ComponentProps<typeof Picks>["columns"];
+  tradeoff: Omit<
+    ComponentProps<typeof Tradeoff>,
+    "lang" | "updated" | "nChains"
+  >;
+  chains: Omit<
+    ComponentProps<typeof Chains>,
+    "lang" | "nChains" | "newEvalUrl"
+  >;
+  labs: ComponentProps<typeof Labs>["labs"];
+  more: Omit<ComponentProps<typeof More>, "lang" | "slug">;
+  faq: ComponentProps<typeof Faq>["items"];
+  footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
+}
+
+export function getStaticPaths() {
+  const files = import.meta.glob<Prepared>(
+    "../../../data/prepared/language/*.json",
+    { eager: true, import: "default" },
+  );
+  return Object.values(files).map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props as { p: Prepared };
+const config = `window.LANG_PAGE = ${JSON.stringify(p.config)};`;
+---
+
+<BaseLayout
+  route={`language/${p.slug}`}
+  base="/language/"
+  seo={p.seo}
+  bodyClass={`layout-${p.layout} hub`}
+>
+  <link slot="head" rel="stylesheet" href="assets/language-page.css" />
+  <a slot="before-header" class="skip-link" href="#main">
+    Skip to main content
+  </a>
+  <main id="main">
+    <Hero
+      lang={p.lang}
+      updated={p.updated}
+      contactUrl={p.links.contact}
+      {...p.hero}
+    />
+
+    <Leaderboard lang={p.lang} {...p.leaderboard} />
+
+    <Picks lang={p.lang} columns={p.picks} />
+
+    <Tradeoff
+      lang={p.lang}
+      updated={p.updated}
+      nChains={p.nChains}
+      {...p.tradeoff}
+    />
+
+    <Chains
+      lang={p.lang}
+      nChains={p.nChains}
+      newEvalUrl={p.links.newEval}
+      {...p.chains}
+    />
+
+    <Labs lang={p.lang} partnerUrl={p.links.partner} labs={p.labs} />
+
+    <Samples />
+
+    <More lang={p.lang} slug={p.slug} {...p.more} />
+
+    <WorkWithUs lang={p.lang} nChains={p.nChains} links={p.links} />
+
+    <Faq class="section" items={p.faq} />
+  </main>
+  <LanguageFooter slot="footer" title="Other languages" {...p.footer} />
+  <Fragment slot="footer-note">
+    Gooey Language Index v1.0 · Source chart, {p.updated} ·
+    <a
+      href={p.links.contact}
+      data-cta="language-footer-contact"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Contact us
+    </a>{" "}
+    ·
+    <a href={p.links.partner} data-cta="language-footer-partner">
+      Partner with us
+    </a>
+  </Fragment>
+  <Fragment slot="after-footer">
+    <script is:inline set:html={config} />
+    <script is:inline src="assets/language-samples.js"></script>
+    <script is:inline src="assets/language-page.js"></script>
+    <script is:inline src="assets/language-links.js"></script>
+  </Fragment>
+</BaseLayout>

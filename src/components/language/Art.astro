@@ -1,0 +1,19 @@
+---
+// An illustration on the ai-agent and speech-to-text pages: the picture once language/assets/<folder>/<stem>.* exists
+// (art_file() in scripts/build_language_pages.py looks for it), a labelled placeholder until then.
+interface Props {
+  src: string | null;
+  alt: string;
+  width: number;
+  height: number;
+}
+const { src, alt, width, height } = Astro.props;
+---
+
+{src ? (
+  <img class="ag-art" src={src} alt={alt} width={width} height={height} />
+) : (
+  <div class="ag-art ag-art-placeholder" role="img" aria-label={alt}>
+    Illustration to come
+  </div>
+)}

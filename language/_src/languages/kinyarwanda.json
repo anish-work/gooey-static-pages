@@ -1,0 +1,246 @@
+{
+  "lang": "Kinyarwanda",
+  "endonym": "Ikinyarwanda",
+  "country": "Rwanda",
+  "flag": "rw",
+  "code": "kin",
+  "snapshot": "2026-08-30",
+  "updated": "Aug 30, 2026",
+  "questions": 24,
+  "layout": "standard",
+  "hero": {
+    "bulk_url": "https://gooey.ai/bulk/25qs-kinyarwanda-audio-to-text-benchmark-kimi-k3-gemini-31-pro-gpt-56-sol-claude-sonnet-5-deepseek-v4-w-omnilingual-intron-7j0hktpptk0f/",
+    "map": {
+      "file": "map-rwanda-led.svg",
+      "alt": "Dotted LED map of Rwanda",
+      "pin": true
+    },
+    "voice": {
+      "question": 24,
+      "time": "0:12",
+      "text": "Muraho! Umwana wanjye<br />afite umuriro. Nkore iki?",
+      "sub": "Hello! My child has a fever.<br />What should I do?"
+    }
+  },
+  "board": {
+    "hint": "Blue columns can run in your own country. The dashed line is the 10 s limit for phone calls.",
+    "note": "Sovereign-deployable: every step can run in your country or on your own servers, using open-weight models or, for Intron, speech recognition on local hardware. Private API: at least one step is only available from its maker’s cloud. Cost is the observed whole-workflow Gooey.AI charge across the 24 benchmark runs; all chains were charged the same rounded $0.04 per run. Hosting types are sample values until confirmed. CO₂e uses EcoCost estimates from the benchmark runs and covers text-model inference only, excluding speech recognition and direct-audio inference. Intron’s offline option still needs confirming for Kinyarwanda.",
+    "speech_key": [
+      [
+        "Omnilingual",
+        "logo-meta"
+      ],
+      [
+        "Intron",
+        "logo-intron"
+      ],
+      [
+        "Built-in audio",
+        "icon-mic-legend"
+      ]
+    ]
+  },
+  "scatter": {
+    "aria": "DeepSeek V4 with Omnilingual has the highest score.",
+    "x": [
+      125,
+      7,
+      133.2
+    ],
+    "xTicks": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "labelBestSovereign": false,
+    "metrics": {
+      "score": {
+        "min": 65,
+        "max": 95,
+        "ticks": [
+          65,
+          70,
+          75,
+          80,
+          85,
+          90,
+          95
+        ],
+        "front": "Labelled best trade-offs: none is both faster and higher on the Index",
+        "note": "Hover a point for a quick look, select it for details. Source: Gooey.AI and CLEAR Global, Aug 30, 2026."
+      },
+      "cost": {
+        "min": 36,
+        "max": 44,
+        "ticks": [
+          36,
+          38,
+          40,
+          42,
+          44
+        ],
+        "front": "All chains had the same observed rounded charge",
+        "note": "Arithmetic mean of 24 observed whole-workflow Gooey.AI charges per chain, normalized to 1,000 questions. Historical benchmark pricing, not a future-price guarantee. Source: public Gooey.AI run records, Aug 30, 2026."
+      },
+      "carbon": {
+        "min": 0,
+        "max": 25,
+        "ticks": [
+          0,
+          5,
+          10,
+          15,
+          20,
+          25
+        ],
+        "front": "Labelled best trade-offs among covered chains",
+        "note": "EcoCost estimate from 24 runs per covered chain; low confidence. Speech recognition and direct-audio inference are excluded. Source: Gooey.AI run records, Aug 30, 2026."
+      }
+    }
+  },
+  "geometry": {
+    "pitch": 39,
+    "score": 1.9,
+    "time": 15.82,
+    "costBase": 106,
+    "costPerDollar": 72,
+    "carbon": 7,
+    "lines": {
+      "score": [
+        117,
+        22
+      ],
+      "time": [
+        149,
+        85
+      ],
+      "cost": [
+        85
+      ],
+      "carbon": [
+        170,
+        127,
+        85,
+        42
+      ]
+    }
+  },
+  "samples_intro": "Three of the 24 questions, sent as WhatsApp voice notes. GPT-5.6 Sol with Omnilingual answers in English, graded against an expert’s answer.",
+  "labSpeech": "Intron",
+  "archive": [
+    {
+      "snapshot": "2026-01-12",
+      "label": "Jan 12, 2026",
+      "x": [
+        95,
+        3,
+        65.6
+      ],
+      "xTicks": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "score": {
+        "min": 0,
+        "max": 100,
+        "ticks": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100
+        ]
+      },
+      "note": "Archived Jan 12, 2026 results. Cost and CO₂e were not recorded."
+    }
+  ],
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "7 chains",
+      "voice": "GPT-5.6 Sol + Omnilingual",
+      "whatsapp": "Gemini 3.1 Pro"
+    },
+    {
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "voice": "DeepSeek V4 + Omnilingual",
+      "whatsapp": "DeepSeek V4 + Omnilingual",
+      "class": "sovereign"
+    }
+  ],
+  "labs": [
+    "intron"
+  ],
+  "agent": {
+    "models": [
+      "DeepSeek V4",
+      "GPT-5.6 Sol",
+      "Gemini 3.1 Pro",
+      "Claude Sonnet 5"
+    ],
+    "knowledge": [
+      [
+        "farmer-health-guide.pdf",
+        "PDF · 2.4 MB · Kinyarwanda"
+      ],
+      [
+        "crop-calendar.pdf",
+        "PDF · 1.1 MB · English"
+      ]
+    ]
+  },
+  "faq": {
+    "output_language": "English",
+    "dataset_description": "22 general-knowledge questions about Kenya and two medical questions",
+    "reference_description": "the reference answers supplied in the dataset",
+    "limitations": "this small dataset does not establish performance across all topics, accents or real-world conditions."
+  },
+  "stt": {
+    "lang_code": "rw",
+    "recognizers": [
+      {
+        "speech": "Omnilingual",
+        "maker": "Meta",
+        "logo": "logo-meta",
+        "about": "By Meta.",
+        "chain": "DeepSeek V4 + Omnilingual",
+        "api": {
+          "model": "meta_omnilingual_asr_llm_7b",
+          "language": "kin_Latn"
+        }
+      },
+      {
+        "speech": "Built-in audio",
+        "label": "Gemini 3.1 Pro",
+        "logo": "logo-gemini",
+        "about": "By Google.",
+        "chain": "Gemini 3.1 Pro + Built-in audio"
+      },
+      {
+        "speech": "Intron",
+        "logo": "logo-intron",
+        "tag": "Regional model",
+        "about": "Built for African languages.",
+        "chain": "DeepSeek V4 + Intron",
+        "api": {
+          "model": "intron",
+          "language": "rw"
+        }
+      }
+    ],
+    "self_host": "Omnilingual is an open-weight speech recognition model from Meta, so it can run on your own servers; paired with an open-weight language model such as DeepSeek V4, the whole Kinyarwanda chain can run on local hardware. Intron’s offline option still needs confirming for Kinyarwanda, and Gemini 3.1 Pro is a private API. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment."
+  }
+}

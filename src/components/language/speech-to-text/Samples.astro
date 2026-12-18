@@ -1,0 +1,14 @@
+---
+// "Try <language> speech to text": the sample player, drawn by language-stt.js from the page config.
+interface Props {
+  lang: string;
+}
+const { lang } = Astro.props;
+---
+
+<section class="st-samples" aria-labelledby="samples-title">
+  <div class="container samples">
+    <h2 id="samples-title">Try {lang} speech to text</h2>
+    <div class="sp" id="sttPlayer"></div>
+  </div>
+</section>

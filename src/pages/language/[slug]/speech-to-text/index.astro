@@ -1,0 +1,84 @@
+---
+// /language/<slug>/speech-to-text/ on the shared chrome ("<language> speech to text"). Its data is
+// src/data/prepared/speech-to-text/<slug>.json, written by scripts/prepare_pages.py from stt_parts() in
+// scripts/build_language_pages.py. Each section is a component in src/components/language/speech-to-text/.
+import type { ComponentProps } from "astro/types";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import Faq from "../../../../components/language/Faq.astro";
+import Api from "../../../../components/language/speech-to-text/Api.astro";
+import Cta from "../../../../components/language/speech-to-text/Cta.astro";
+import Hero from "../../../../components/language/speech-to-text/Hero.astro";
+import Models from "../../../../components/language/speech-to-text/Models.astro";
+import Samples from "../../../../components/language/speech-to-text/Samples.astro";
+import Steps from "../../../../components/language/speech-to-text/Steps.astro";
+import LanguageFooter from "../../../../components/language/LanguageFooter.astro";
+
+interface Prepared {
+  slug: string;
+  lang: string;
+  langCode: string;
+  seo: string;
+  config: unknown;
+  hero: Omit<ComponentProps<typeof Hero>, "slug" | "lang" | "langCode">;
+  models: ComponentProps<typeof Models>["cards"];
+  steps: Omit<ComponentProps<typeof Steps>, "slug" | "lang" | "langCode">;
+  api: Omit<ComponentProps<typeof Api>, "lang">;
+  cta: Omit<ComponentProps<typeof Cta>, "lang">;
+  faq: ComponentProps<typeof Faq>["items"];
+  footer: Omit<ComponentProps<typeof LanguageFooter>, "title">;
+}
+
+export function getStaticPaths() {
+  const files = import.meta.glob<Prepared>(
+    "../../../../data/prepared/speech-to-text/*.json",
+    { eager: true, import: "default" },
+  );
+  return Object.values(files).map((p) => ({
+    params: { slug: p.slug },
+    props: { p },
+  }));
+}
+
+const { p } = Astro.props as { p: Prepared };
+const config = `window.STT_PAGE = ${JSON.stringify(p.config)};`;
+---
+
+<BaseLayout
+  route={`language/${p.slug}/speech-to-text`}
+  base="/language/"
+  seo={p.seo}
+>
+  <link slot="head" rel="stylesheet" href="assets/language-page.css" />
+  <link slot="head" rel="stylesheet" href="assets/language-agent.css" />
+  <link slot="head" rel="stylesheet" href="assets/language-stt.css" />
+  <a slot="before-header" class="skip-link" href="#main">
+    Skip to main content
+  </a>
+  <main id="main" class="agent stt">
+    <Hero slug={p.slug} lang={p.lang} langCode={p.langCode} {...p.hero} />
+
+    <Samples lang={p.lang} />
+
+    <Models slug={p.slug} lang={p.lang} cards={p.models} />
+
+    <Steps slug={p.slug} lang={p.lang} langCode={p.langCode} {...p.steps} />
+
+    <Api lang={p.lang} {...p.api} />
+
+    <Faq class="section" items={p.faq} />
+
+    <Cta lang={p.lang} {...p.cta} />
+  </main>
+  <LanguageFooter
+    slot="footer"
+    title="Speech to text in other languages"
+    {...p.footer}
+  />
+  <Fragment slot="footer-note">Gooey Language Index v1.0</Fragment>
+  <Fragment slot="after-footer">
+    <script is:inline set:html={config} />
+    <script is:inline src="assets/language-samples.js"></script>
+    <script is:inline src="assets/language-stt.js"></script>
+    <script is:inline src="assets/language-links.js"></script>
+  </Fragment>
+</BaseLayout>

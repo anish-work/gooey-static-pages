@@ -75,6 +75,7 @@ if (range) {
 
 // Header title appears once the page heading has scrolled away.
 const header = document.getElementById("siteHeader");
-const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 220);
+// Pages built with Astro carry the MegaMenu, which has no #siteHeader.
+const onScroll = () => header?.classList.toggle("scrolled", window.scrollY > 220);
 window.addEventListener("scroll", onScroll, { passive: true });
 onScroll();

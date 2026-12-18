@@ -6,7 +6,7 @@ import json
 import unittest
 
 import build_language_pages as build
-from language_faq import CLINICAL_SAFETY_CAVEAT, faq_items, render_faq, score
+from language_faq import CLINICAL_SAFETY_CAVEAT, faq_items, score
 
 
 class LanguageFAQTests(unittest.TestCase):
@@ -95,16 +95,15 @@ class LanguageFAQTests(unittest.TestCase):
         self.assertIn("no covered text-model estimates", dict(self.items(eco=uncovered))[
             "What is the environmental impact of Example AI models?"])
 
-    def test_escape_editorial_text_and_preserve_native_controls(self):
+    def test_escape_editorial_text(self):
+        # Questions and answers are HTML (answers carry links); Faq.astro inserts them as they are.
         page = self.page | {"lang": "A&B <Language>"}
         items = self.items(page=page, editorial=self.editorial | {"dataset_description": "<script>unsafe</script>"})
-        html = render_faq((build.SRC / "faq.tmpl").read_text(), items)
+        html = "".join(q + a for q, a in items)
+        self.assertEqual(len(items), 8)
         self.assertIn("A&amp;B &lt;Language&gt;", html)
         self.assertIn("&lt;script&gt;", html)
         self.assertNotIn("<script>", html)
-        self.assertEqual(html.count("<summary>"), 8)
-        self.assertEqual(html.count("<details open>"), 8)
-        self.assertNotIn("{{", html)
 
     def test_score_rounding_matches_charts(self):
         self.assertEqual(score(0.825), 83)
@@ -118,21 +117,21 @@ class LanguageFAQTests(unittest.TestCase):
     def test_all_language_pages_share_ten_questions_and_local_context(self):
         for slug in build.slugs():
             with self.subTest(slug=slug):
-                html = build.render(slug)
-                section = html.split('id="faq"', 1)[1].split("</section>", 1)[0]
+                parts = build.hub_parts(slug)
+                section = "".join(item["q"] + item["a"] for item in parts["faq"])
                 # eight data questions + "Can Gooey.AI help us deploy" + "Can you evaluate a language that isn't listed?"
-                self.assertEqual(section.count("<summary>"), 10)
+                self.assertEqual(len(parts["faq"]), 10)
                 self.assertIn("Can you evaluate a language that isn", section)
                 self.assertNotIn("Does ChatGPT", section)
                 self.assertNotIn("still being verified", section)
                 self.assertIn(CLINICAL_SAFETY_CAVEAT, section)
                 self.assertEqual(section.count(CLINICAL_SAFETY_CAVEAT), 1)
-                page = json.loads((build.SRC / slug / "page.json").read_text())
+                page = build.content(slug)
                 self.assertIn(f"data/{page['code']}/ecocost-{page['snapshot']}.json", section)
                 self.assertNotIn(f"data/{page['code']}/pricing-{page['snapshot']}.json", section)
                 self.assertIn("Coming soon", section)
                 self.assertNotIn("$", section)
-                self.assertIn('"pricingComingSoon": true', html)
+                self.assertTrue(parts["config"]["pricingComingSoon"])
                 if slug == "kinyarwanda":
                     self.assertIn("22 general-knowledge questions about Kenya and two medical questions", section)
                     self.assertNotIn("health and farming", section)

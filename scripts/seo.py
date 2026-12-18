@@ -153,8 +153,13 @@ def faq(path: str, body: str) -> list[dict]:
     m = re.search(r'<section[^>]*\bid="faq".*?</section>', body, re.S)
     if not m:
         return []
+    return faq_page(path, re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>(.*?)</details>", m.group(0), re.S))
+
+
+def faq_page(path: str, items: list[tuple[str, str]]) -> list[dict]:
+    """FAQPage from the question and answer pairs (HTML) the page shows."""
     pairs = []
-    for q, a in re.findall(r"<details[^>]*>\s*<summary[^>]*>(.*?)</summary>(.*?)</details>", m.group(0), re.S):
+    for q, a in items:
         if "pricing-pending" in a:
             continue
         pairs.append({"@type": "Question", "name": text(q), "acceptedAnswer": {"@type": "Answer", "text": text(a)}})

@@ -1,0 +1,180 @@
+{
+  "lang": "Swahili",
+  "endonym": "Kiswahili",
+  "country": "Kenya",
+  "flag": "ke",
+  "code": "swa",
+  "snapshot": "2026-08-30",
+  "updated": "Aug 30, 2026",
+  "questions": 24,
+  "layout": "wide",
+  "hero": {
+    "bulk_url": "https://gooey.ai/bulk/24qs-swahili-audio-to-text-benchmark-deepseek-v4-gemini-37-flash-gpt-56-sol-claude-sonnet-5-kimi-k3-gemini-31-pro-w-omnilingual-intron-gpt-transcribe-rm8ch4x5217y/",
+    "map": {
+      "file": "map-kenya-led.svg",
+      "alt": "Dotted LED map of Kenya",
+      "pin": false
+    },
+    "voice": {
+      "time": "0:12",
+      "text": "Habari! Mtoto wangu<br />ana homa. Nifanye nini?",
+      "sub": "Hello! My child has a fever.<br />What should I do?"
+    }
+  },
+  "board": {
+    "hint": "Blue columns can run in your own country. The dashed line is the 10 s limit for phone calls.",
+    "note": "Cost is the observed whole-workflow Gooey.AI charge across 24 benchmark runs per chain; every Swahili chain was charged the same rounded $0.04 per run. EcoCost estimates cover text-model inference only and exclude speech recognition and direct-audio inference. Sovereign-deployable: every step can run in your country or on your own servers, using open-weight models or, for Intron, speech recognition on local hardware. Private API: at least one step is only available from its maker’s cloud.",
+    "speech_key": [
+      [
+        "Omnilingual",
+        "logo-meta"
+      ],
+      [
+        "Intron",
+        "logo-intron"
+      ],
+      [
+        "GPT Transcribe",
+        "logo-openai"
+      ],
+      [
+        "Built-in audio",
+        "icon-mic-legend"
+      ]
+    ]
+  },
+  "scatter": {
+    "aria": "Gemini 3.1 Pro with direct audio has the highest score and the fastest response.",
+    "x": [
+      58,
+      5,
+      99.83
+    ],
+    "xTicks": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "labelBestSovereign": true,
+    "metrics": {
+      "score": {
+        "min": 60,
+        "max": 100,
+        "ticks": [
+          60,
+          70,
+          80,
+          90,
+          100
+        ],
+        "front": "Labelled: the best chain and the best sovereign-deployable one",
+        "note": "Hover a point for a quick look, select it for details. Source: Gooey.AI, Aug 30, 2026."
+      },
+      "cost": {
+        "min": 38,
+        "max": 42,
+        "ticks": [
+          38,
+          39,
+          40,
+          41,
+          42
+        ],
+        "front": "All 19 chains had the same observed rounded charge",
+        "note": "Arithmetic mean of 24 observed whole-workflow Gooey.AI charges per chain, normalized to 1,000 questions. Historical benchmark pricing, not a future-price guarantee. Source: public Gooey.AI run records, Aug 30, 2026."
+      },
+      "carbon": {
+        "min": 0,
+        "max": 60,
+        "ticks": [
+          0,
+          10,
+          20,
+          30,
+          40,
+          50,
+          60
+        ],
+        "front": "Labelled best trade-offs among covered chains",
+        "note": "EcoCost estimate from 24 runs per covered chain; low confidence. Speech recognition and direct-audio inference are excluded. Source: public Gooey.AI run records, Aug 30, 2026."
+      }
+    }
+  },
+  "geometry": {
+    "pitch": 50,
+    "score": 1.9,
+    "time": 15.82,
+    "costBase": 120,
+    "costPerDollar": 0,
+    "carbon": 3,
+    "lines": {
+      "score": [
+        117,
+        22
+      ],
+      "time": [
+        149,
+        85
+      ],
+      "cost": [
+        92
+      ],
+      "carbon": [
+        167,
+        122,
+        77,
+        32
+      ]
+    }
+  },
+  "samples_intro": "Three of the 24 questions, spoken in Swahili. Answers are from GPT-5.6 Sol with Omnilingual, each graded against a reference answer.",
+  "labSpeech": "Intron",
+  "picks": [
+    {
+      "icon": "icon-cloud",
+      "title": "Private API",
+      "sub": "15 chains",
+      "voice": "Gemini 3.1 Pro",
+      "whatsapp": "Gemini 3.1 Pro"
+    },
+    {
+      "icon": "icon-landmark",
+      "title": "Sovereign-deployable",
+      "sub": "4 chains",
+      "voice": "DeepSeek V4 + Omnilingual",
+      "whatsapp": "DeepSeek V4 + Omnilingual",
+      "class": "sovereign"
+    }
+  ],
+  "labs": [
+    "intron"
+  ],
+  "agent": {
+    "models": [
+      "DeepSeek V4",
+      "GPT-5.6 Sol",
+      "Gemini 3.1 Pro",
+      "Claude Sonnet 5"
+    ],
+    "knowledge": [
+      [
+        "farmer-health-guide.pdf",
+        "PDF · 2.4 MB · Swahili"
+      ],
+      [
+        "crop-calendar.pdf",
+        "PDF · 1.1 MB · English"
+      ]
+    ]
+  },
+  "faq": {
+    "output_language": "English",
+    "dataset_description": "general-knowledge questions about Kenya",
+    "reference_description": "the reference answers supplied in the dataset",
+    "limitations": "this small dataset does not establish performance across all topics, accents or real-world conditions."
+  }
+}

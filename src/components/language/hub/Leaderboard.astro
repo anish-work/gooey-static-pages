@@ -1,0 +1,53 @@
+---
+// The leaderboard: the four bar charts (Chart.astro), the sovereign/private legend and the speech-recognition key.
+import type { ComponentProps } from "astro/types";
+import Chart from "./Chart.astro";
+
+interface Props {
+  lang: string;
+  nSov: number;
+  nPriv: number;
+  charts: ComponentProps<typeof Chart>[];
+  speechKey: [string, string][];
+}
+const { lang, nSov, nPriv, charts, speechKey } = Astro.props;
+---
+
+<section class="section" id="leaderboard" aria-labelledby="leaderboard-title">
+  <div class="container board">
+    <div class="board-title-row">
+      <h2 id="leaderboard-title">{lang} leaderboard</h2>
+    </div>
+    <div class="charts" id="metricGrid">
+      {charts.map((chart) => (
+        <Chart {...chart} />
+      ))}
+    </div>
+    <div class="board-key">
+      <div class="legend">
+        <span data-g="sov" tabindex="0">
+          <i class="sw sov"></i>
+          <em>{nSov}</em> Sovereign deployable
+        </span>
+        <span data-g="priv" tabindex="0">
+          <i class="sw"></i>
+          <em>{nPriv}</em> Private API
+        </span>
+      </div>
+      <div class="speech" aria-label="Speech recognition key">
+        <span class="speech-label">Speech recognition/ASR</span>
+        {speechKey.map(([name, icon]) => (
+          <span>
+            <img
+              src={`assets/kinyarwanda/${icon}.svg`}
+              alt=""
+              width="16"
+              height="16"
+            />
+            {name}
+          </span>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

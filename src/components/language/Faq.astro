@@ -1,0 +1,31 @@
+---
+// "Frequently asked questions" on the language, ai-agent and speech-to-text pages. Questions and answers are HTML from
+// scripts/build_language_pages.py (faq_list; the language page's come from scripts/language_faq.py): answers carry
+// links, and any text from a content file is escaped there. The SEO tags' FAQPage is built from the same pairs.
+interface Item {
+  q: string;
+  a: string;
+  open: boolean;
+}
+interface Props {
+  class: string;
+  items: Item[];
+}
+const { class: sectionClass, items } = Astro.props;
+---
+
+{items.length > 0 && (
+  <section class={sectionClass} id="faq" aria-labelledby="faq-title">
+    <div class="container faq">
+      <h2 id="faq-title">Frequently asked questions</h2>
+      <div class="faq-list">
+        {items.map((item) => (
+          <details open={item.open}>
+            <summary set:html={item.q} />
+            <p set:html={item.a} />
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+)}

@@ -1,0 +1,114 @@
+---
+// "<language> Index vs Latency": the scatter chart and its panel, drawn by language-page.js from the page config. The
+// chart's description and notes come from the content file's "scatter" block.
+interface Props {
+  lang: string;
+  updated: string;
+  nChains: number;
+  aria: string;
+  front: string;
+  note: string;
+}
+const { lang, updated, nChains, aria, front, note } = Astro.props;
+---
+
+<section class="section" id="tradeoff" aria-labelledby="tradeoff-title">
+  <div class="container explore">
+    <div class="sec-head">
+      <h2 id="tradeoff-title">{lang} Index vs Latency</h2>
+      <p>
+        Compare {lang} AI models by answer accuracy, response time, ecocost and
+        cost.
+      </p>
+    </div>
+    <div class="evaluation">
+      <div class="scatter-card">
+        <div class="yaxis">
+          <span id="yaxisLabel">Chart</span>
+          <div class="select select-chart">
+            <button
+              type="button"
+              class="select-btn"
+              id="yselectBtn"
+              role="combobox"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="yselectMenu"
+              aria-labelledby="yaxisLabel yselectBtn"
+            >
+              <span>{lang} Index vs Latency</span>
+            </button>
+            <ul
+              class="select-menu"
+              id="yselectMenu"
+              role="listbox"
+              aria-labelledby="yaxisLabel"
+              hidden
+            ></ul>
+          </div>
+          <div class="select select-eval">
+            <button
+              type="button"
+              class="select-btn"
+              id="evalBtn"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="evalMenu"
+            >
+              <img
+                src="assets/kinyarwanda/icon-calendar-tertiary.svg"
+                alt=""
+                width="16"
+                height="16"
+              />
+              <span>{updated}</span>
+            </button>
+            <ul
+              class="select-menu"
+              id="evalMenu"
+              role="listbox"
+              aria-label="Evaluation date"
+              hidden
+            >
+              <li role="option" aria-selected="true">
+                <span>{updated}</span>
+                <svg
+                  viewBox="0 0 16 16"
+                  width="16"
+                  height="16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="m3.5 8.5 3 3 6-7" />
+                </svg>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="scatter"
+          id="scatter"
+          role="img"
+          aria-label={`${lang} Index against response time for ${nChains} AI chains. ${aria}`}
+        ></div>
+        <p class="scatter-foot">
+          <span class="trade-key">
+            <i></i>
+            <span id="tradeText">{front}</span>
+          </span>
+          <span class="scatter-hint" id="scatterHint">
+            Higher and faster is better
+          </span>
+        </p>
+        <p class="scatter-source" id="scatterSource">
+          {note}
+        </p>
+      </div>
+      <aside class="panel" id="chainPanel" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>

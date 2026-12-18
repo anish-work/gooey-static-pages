@@ -4,7 +4,7 @@
     python3 scripts/fetch_language_workflows.py              # every language
     python3 scripts/fetch_language_workflows.py kinyarwanda  # one language
 
-Reads `hero.bulk_url` from language/_src/<slug>/page.json (the language's own bulk evaluation run),
+Reads `hero.bulk_url` from language/_src/languages/<slug>.json (the language's own bulk evaluation run),
 lists the saved workflows that run compared, in run order, and writes
 language/data/<code>/workflows-<snapshot>.json. Run order matches the "(N <title>) Run URL" columns
 of evaluation-latest.csv, which is how the build pairs each chain with its workflow.
@@ -44,7 +44,7 @@ def norm(s: str) -> str:
 
 
 def fetch(slug: str) -> int:
-    page = json.loads((SRC / slug / "page.json").read_text())
+    page = json.loads((SRC / "languages" / f"{slug}.json").read_text())
     url = page["hero"]["bulk_url"]
     if not BULK_RE.match(url):
         print(f"{slug}: hero.bulk_url {url!r} is not a specific evaluation run; ask the team for it", file=sys.stderr)
@@ -75,7 +75,7 @@ def fetch(slug: str) -> int:
 
 
 def main(argv: list[str]) -> int:
-    slugs = argv or sorted(p.parent.name for p in SRC.glob("*/page.json"))
+    slugs = argv or sorted(p.stem for p in (SRC / "languages").glob("*.json"))
     return max(fetch(s) for s in slugs)
 
 

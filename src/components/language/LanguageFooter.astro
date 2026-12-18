@@ -1,0 +1,79 @@
+---
+// The footer's list of other languages on the language, ai-agent and speech-to-text pages, from language_list() in
+// scripts/build_language_pages.py. A language with a page of this kind links to it; one without is a muted pill.
+interface Language {
+  name: string;
+  flag: string | null;
+  href: string | null;
+}
+interface Props {
+  title: string;
+  languages: Language[];
+  all: string;
+  newLanguageUrl: string;
+}
+const { title, languages, all, newLanguageUrl } = Astro.props;
+const arrow = "assets/kinyarwanda/icon-arrow-ur.svg";
+---
+
+<div class="lang-footer">
+  <h2>{title}</h2>
+  <ul class="language-list" aria-label="Other Gooey.AI languages">
+    {languages.map((l) => {
+      const flag = l.flag && (
+        <img
+          class="lang-flag"
+          src={`assets/flags/${l.flag}.svg`}
+          alt=""
+          width="24"
+          height="24"
+        />
+      );
+      return (
+        <li>
+          {l.href ? (
+            <a class="lang-pill" href={l.href}>
+              {flag}
+              <span>{l.name}</span>
+              <img
+                class="lang-arrow"
+                src={arrow}
+                alt=""
+                width="12"
+                height="12"
+              />
+            </a>
+          ) : (
+            <span class="lang-pill">
+              {flag}
+              <span>{l.name}</span>
+            </span>
+          )}
+        </li>
+      );
+    })}
+    <li>
+      <a
+        class="lang-pill lang-pill-new"
+        href={newLanguageUrl}
+        data-cta="footer-new-language"
+      >
+        <span class="lang-plus" aria-hidden="true">
+          +
+        </span>
+        <span>Your language</span>
+        <img class="lang-arrow" src={arrow} alt="" width="12" height="12" />
+      </a>
+    </li>
+    <li class="lang-all">{all}</li>
+  </ul>
+</div>
+
+<style is:global>
+  .lang-footer h2 {
+    margin: 0 0 var(--gooey-space-5);
+    font-family: var(--gooey-font-ui);
+    font-size: var(--gooey-text-base);
+    font-weight: var(--gooey-weight-semibold);
+  }
+</style>
