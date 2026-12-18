@@ -9,19 +9,17 @@
 here, which scripts/prepare_pages.py writes to src/data/prepared/language/<slug>.json; its layout and behaviour live
 in language/assets/language-page.css and language-page.js.
 
-What is specific to one language lives in language/_src/<slug>/:
-
-    page.json      names, hero voice note, chart geometry (metric_charts), axis ranges, notes
-                   "picks": the "Which chain should you pick?" columns (pick_columns); "labs": the featured
-                   labs, ids from labs.json (lab_slides)
-    faq.json       verified dataset context for the shared, data-driven FAQ
+What is specific to one language is its content file, language/_src/languages/<slug>.json (read by content()):
+names, hero voice note, chart geometry (metric_charts), axis ranges and notes; "picks", the "Which chain should you
+pick?" columns (pick_columns); "labs", the featured labs, ids from labs.json (lab_slides); "faq", verified dataset
+context for the shared, data-driven FAQ; "agent" for the ai-agent page and "stt" for the speech-to-text page.
 
 The numbers come straight from the data files in language/data/<code>/ (summary CSV, pricing JSON, EcoCost JSON),
 so the chart, table, hero sentence and hero "recommended chain" card can't disagree with the data. Models and speech
 engines (logos, makers, short names) are in language/_src/registry.json.
 
 A second page type, /language/<name>/ai-agent, is built from language/_src/agent.tmpl,
-language/_src/<slug>/agent.json and the shared language/assets/language-agent.{css,js}. Everything on it
+the content file's "agent" block and the shared language/assets/language-agent.{css,js}. Everything on it
 that is not wording (recommended chains, scores, costs, CO2e, FAQ numbers) is computed from the same data.
 """
 
@@ -47,6 +45,21 @@ LANG = ROOT / "language"
 SRC = LANG / "_src"
 DATA = LANG / "data"
 
+# One content file per language: page fields, plus "agent", "faq" and "stt" blocks for its other pages.
+LANGUAGES = SRC / "languages"
+
+
+def content(slug: str) -> dict:
+    """language/_src/languages/<slug>.json, with its slug."""
+    return {**json.loads((LANGUAGES / f"{slug}.json").read_text(encoding="utf-8")), "slug": slug}
+
+
+def agent_content(slug: str) -> dict:
+    """The language's fields with its "agent" block (models, knowledge files) on top, as the ai-agent page reads them."""
+    c = content(slug)
+    return {**c, **c["agent"]}
+
+
 # Every model and speech engine the pages show: logo, maker, short name, scatter ring colour, chart label box.
 REGISTRY = json.loads((SRC / "registry.json").read_text(encoding="utf-8"))
 LOGO_FILES = {m: v["logo"] for m, v in REGISTRY["models"].items()}
@@ -56,7 +69,7 @@ LABEL_BOX = {m: tuple(v["label_box"]) for m, v in REGISTRY["models"].items() if 
 SPEECH_FILES = {s: v["logo"] for s, v in REGISTRY["speech"].items()}
 # A chain is sovereign-deployable when every step can run in the country: an open-weight language model
 # (models.json "open") plus a speech step that can be self-hosted (registry.json "self_host"). Override per page
-# with "sovereign_models" / "sovereign_speech" in page.json.
+# with "sovereign_models" / "sovereign_speech" in the language's content file.
 SOVEREIGN_MODELS = {m for m, v in json.loads((SRC / "models.json").read_text(encoding="utf-8")).items() if v["open"]}
 SOVEREIGN_SPEECH = {s for s, v in REGISTRY["speech"].items() if v.get("self_host")}
 DIRECT_AUDIO = "Built-in audio"
@@ -156,11 +169,11 @@ LABS = json.loads((SRC / "labs.json").read_text(encoding="utf-8"))["labs"]
 
 
 def lab_slides(page: dict, csv_rows: list) -> dict:
-    """The featured-lab section (page.json "labs", ids in labs.json): "Featured lab" or "Featured labs", and each
-    slide with its button. The leaderboard count is the chains using page.json's labSpeech."""
+    """The featured-lab section ("labs" in the content file, ids in labs.json): "Featured lab" or "Featured labs", and each
+    slide with its button. The leaderboard count is the chains using the content file's labSpeech."""
     lang, ids = page["lang"], page.get("labs") or []
     if not ids:
-        raise SystemExit(f"{page['slug']}: page.json needs \"labs\", one or more ids from language/_src/labs.json")
+        raise SystemExit(f"{page['slug']}: {LANGUAGES.name}/{page['slug']}.json needs \"labs\", one or more ids from language/_src/labs.json")
     slides = []
     for lab_id in ids:
         if lab_id not in LABS:
@@ -197,13 +210,13 @@ def new_language_faq(lang: str) -> tuple[str, str]:
 
 
 def pick_columns(page: dict, csv_rows: list) -> list[dict]:
-    """The "Which chain should you pick?" matrix (page.json "picks"). Each column names a Voice calls chain and a WhatsApp
+    """The "Which chain should you pick?" matrix ("picks" in the content file). Each column names a Voice calls chain and a WhatsApp
     chain ("<model> + <speech>", or "<model>" for direct audio), which must each be one evaluated chain; their Index,
     response time and gooey.ai/new/ link come from the data. A link's data-cta names its column and row, e.g.
     language-pick-private-api-voice."""
     lang, cols = page["lang"], page.get("picks") or []
     if not cols:
-        raise SystemExit(f"{page['slug']}: page.json needs \"picks\", the columns of \"Which chain should you pick?\"")
+        raise SystemExit(f"{page['slug']}: {LANGUAGES.name}/{page['slug']}.json needs \"picks\", the columns of \"Which chain should you pick?\"")
     out = []
     for col in cols:
         slug = re.sub(r"[^a-z0-9]+", "-", col["title"].lower()).strip("-")
@@ -244,7 +257,7 @@ def language_list(current: str, href=None) -> str:
     """The footer's other-languages list. `href(slug)` gives the link for a language that has a page; a language
     without one (or no `href`) is plain text."""
     cfg = json.loads((SRC / "languages.json").read_text())
-    slug_of = {json.loads(p.read_text())["lang"]: p.parent.name for p in SRC.glob("*/page.json")}
+    slug_of = {content(s)["lang"]: s for s in slugs()}
     def item(n: str) -> str:
         return language_pill(n, href(slug_of[n]) if href and n in slug_of else None, cfg)
     items = "".join(item(n) for n in cfg["languages"] if n != current)
@@ -326,7 +339,7 @@ AUDIO_RE = re.compile(r"\.(wav|mp3|m4a|opus|ogg)(\?|$)", re.I)
 
 
 def hero_row(page: dict) -> tuple[int, dict]:
-    """The evaluation row the hero voice note is built from: `hero.voice.question` in page.json when set (pick a
+    """The evaluation row the hero voice note is built from: `hero.voice.question` in the content file when set (pick a
     question that is not about one country), otherwise row 1."""
     n = page["hero"].get("voice", {}).get("question", 1)
     with (DATA / page["code"] / "evaluation-latest.csv").open(encoding="utf-8-sig") as f:
@@ -375,8 +388,7 @@ def hero_voice(page: dict) -> dict:
 def hub_parts(slug: str) -> dict:
     """Everything /language/<slug> computes: the values its Astro template (src/pages/language/[slug]/index.astro)
     fills in, the page script's config and the SEO tags. scripts/prepare_pages.py writes them as JSON."""
-    d = SRC / slug
-    page = json.loads((d / "page.json").read_text())
+    page = content(slug)
     eval_url(page)
     csv_rows, pricing, ecocost = chains_for(page)
     n = len(csv_rows)
@@ -411,7 +423,7 @@ def hub_parts(slug: str) -> dict:
     model_nav = ('<nav class="sr-only" aria-label="Results by model">' + " ".join(
         f'<a href="../models/{models_meta[m]["slug"]}/{slug}/">{m} in {page["lang"]}</a>' for m in ranked_models) + "</nav>")
     lead_html, rec_card = hero_top(page, csv_rows, pricing, ecocost)
-    faq_context = json.loads((d / "faq.json").read_text()) if (d / "faq.json").exists() else {}
+    faq_context = page.get("faq", {})
     data_dir = DATA / page["code"]
     faq = render_faq((SRC / "faq.tmpl").read_text(), faq_items(
         page, csv_rows,
@@ -466,7 +478,7 @@ def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, work
 
     Each chart's columns are an <ol>, best first. A column's value is its --v (the Index, seconds, dollars or grams),
     scaled to pixels by the list's --k (and --b for the cost chart, whose axis does not start at zero). Positions
-    follow page.json's "geometry". language-page.js only adds the hover cards."""
+    follow the content file's "geometry". language-page.js only adds the hover cards."""
     lang, g, q = page["lang"], page["geometry"], page["questions"]
     wide = page["layout"] == "wide"
     logos, speech_files, makers, boxes = LOGO_FILES, SPEECH_FILES, MAKERS, LABEL_BOX
@@ -659,7 +671,7 @@ def speech_card(slug: str, lang: str) -> str:
     """The "More for <language>" Speech to text card: a link once the language has a speech-to-text page."""
     inner = ('<img class="more-art" src="assets/more/speech-to-text.png" alt="" width="800" height="600" loading="lazy" />\n'
              '              <div class="more-body"><div class="more-h"><span class="more-title"><img src="assets/kinyarwanda/icon-microphone.svg" alt="" width="16" height="16" />Speech to text</span>{arrow}</div><p>{sub}</p></div>')
-    if (SRC / slug / "stt.json").exists():
+    if "stt" in content(slug):
         arrow = '<img src="assets/kinyarwanda/icon-arrow-right.svg" alt="" width="16" height="16" />'
         return (f'<a class="more-card" href="{slug}/speech-to-text/" data-cta="language-more-stt">\n              '
                 + inner.format(arrow=arrow, sub=f"Transcribe {lang} audio") + "\n            </a>")
@@ -668,7 +680,7 @@ def speech_card(slug: str, lang: str) -> str:
 
 
 def slugs() -> list[str]:
-    return sorted(p.parent.name for p in SRC.glob("*/page.json"))
+    return sorted(p.stem for p in LANGUAGES.glob("*.json"))
 
 
 # ---------------------------------------------------------------------------------------------------------
@@ -857,7 +869,7 @@ def agent_faq(a: dict, f: dict) -> str:
 
 
 def render_agent(slug: str) -> str:
-    a = json.loads((SRC / slug / "agent.json").read_text())
+    a = agent_content(slug)
     f = agent_facts(a)
     lang, top = a["lang"], f["top"]
     logos = LOGO_FILES
@@ -929,7 +941,7 @@ def render_agent(slug: str) -> str:
     descriptions = [f"{launch}: {chain_label(top)} ({top['score']}/100).", f"{launch} ({top['score']}/100).",
                     f"Launch a {lang} AI agent on WhatsApp, phone calls or the web with {chain_label(top)}, "
                     f"the most accurate AI in our tests."]
-    page = json.loads((SRC / slug / "page.json").read_text())
+    page = content(slug)
     title = f"Build a {lang} AI agent"
     card = {"eyebrow": f"AI agent · {a['country']}", "title": title, "date": page["updated"],
             "lead": ["Recommended chain", chain_label(top)],
@@ -947,7 +959,7 @@ def render_agent(slug: str) -> str:
 
 
 def agent_slugs() -> list[str]:
-    return sorted(p.parent.name for p in SRC.glob("*/agent.json"))
+    return [s for s in slugs() if "agent" in content(s)]
 
 
 STT_HEAD = AGENT_HEAD.replace(
@@ -1009,16 +1021,16 @@ def compare_words(expert: str, heard: str) -> dict:
 
 
 def stt_slugs() -> list[str]:
-    return sorted(p.parent.name for p in SRC.glob("*/stt.json"))
+    return [s for s in slugs() if "stt" in content(s)]
 
 
 def render_stt(slug: str) -> str:
-    """/language/<slug>/speech-to-text. Wording comes from _src/<slug>/stt.json; every score, time, average and
+    """/language/<slug>/speech-to-text. Wording comes from the content file's "stt" block; every score, time, average and
     link is computed from the language's evaluation data, so this page can't disagree with the language page."""
     import html as _html
     esc = lambda t: _html.escape(str(t), quote=True)
-    st = json.loads((SRC / slug / "stt.json").read_text())
-    page = json.loads((SRC / slug / "page.json").read_text())
+    page = content(slug)
+    st = page["stt"]
     lang, bulk = page["lang"], eval_url(page)
     csv_rows, _, _ = chains_for(page)
     links = workflow_urls(page, csv_rows)
@@ -1040,11 +1052,11 @@ def render_stt(slug: str) -> str:
                      "best": max(cs, key=lambda c: (c["acc"], -c["time"])), "direct": r["speech"] == DIRECT_AUDIO})
     rec = next((r for r in recs if r["speech"] == top["speech"]), None)
     if rec is None:
-        raise SystemExit(f"{slug} speech-to-text: the top chain's speech step {top['speech']!r} is not in stt.json recognizers")
+        raise SystemExit(f"{slug} speech-to-text: the top chain's speech step {top['speech']!r} is not in the 'stt' block's recognizers")
     recs.sort(key=lambda r: r is not rec)
     api = rec if rec.get("api") else next((r for r in recs if r.get("api")), None)
     if api is None:
-        raise SystemExit(f"{slug} speech-to-text: no recognizer in stt.json has an 'api' preset")
+        raise SystemExit(f"{slug} speech-to-text: no recognizer in the 'stt' block has an 'api' preset")
     separate = [r for r in recs if not r["direct"]]
 
     index = lambda c: f'<strong>{c["score"]} / 100</strong> {lang} Index'
@@ -1165,7 +1177,7 @@ def render_stt(slug: str) -> str:
     data_dir = DATA / page["code"]
     hub_faq = dict(faq_items(page, csv_rows, json.loads((data_dir / f"pricing-{page['snapshot']}.json").read_text()),
                              json.loads((data_dir / f"ecocost-{page['snapshot']}.json").read_text()),
-                             json.loads((SRC / slug / "faq.json").read_text()) if (SRC / slug / "faq.json").exists() else {},
+                             page.get("faq", {}),
                              json.loads((SRC / "models.json").read_text())))
     index_q = f"What does the {lang} Index measure?"
     faq = [(f"What is the best {lang} speech to text?", a1),
@@ -1198,7 +1210,7 @@ def render_stt(slug: str) -> str:
         "faq_section": faq_section, "lead_html": lead_html,
         "cta_text": f"Start from {name(top)}, the chain with the highest {lang} Index.",
         "build_url": new_url(lang, top), "voice_build_url": new_url(lang, top, "voice agent"),
-        "language_list": language_list(lang, lambda s: f"{s}/speech-to-text/" if (SRC / s / "stt.json").exists() else None),
+        "language_list": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None),
     }
     body = (SRC / "stt.tmpl").read_text()
     for key, value in slots.items():

@@ -7,8 +7,7 @@ for every model that has results in a language: models/<model-slug>/<language-sl
 Inputs, all shared with the language and ai-agent pages:
 
     language/data/<code>/               summary CSV, pricing + EcoCost JSON, evaluator CSV, samples.json
-    language/_src/<slug>/agent.json     language name, country, data folder
-    language/_src/<slug>/page.json      hero voice note, run URL, updated date
+    language/_src/languages/<slug>.json language name, country, data folder, hero voice note, run URL, updated date
     language/_src/models.json           per-model facts: maker, open weights, hosting regions, previous version
     language/_src/model.tmpl            page skeleton
 
@@ -25,7 +24,7 @@ have yet is simply left out (the Figma frame's translation / transcription score
 
      "on" (optional) is when it was replaced; "notes" (optional) are the "In the answers" lines, per language,
      each ["good" | "info", text].
-  2. An archived snapshot of the language (page.json "archive", data/<code>/summary-<date>.csv) has a chain of the
+  2. An archived snapshot of the language (its content file's "archive", data/<code>/summary-<date>.csv) has a chain of the
      replaced model, and its evaluation-<date>.csv asked the same questions as the current run. The chain with the
      same speech recognition as this model's best chain is used (like for like), else that model's best chain.
 
@@ -162,8 +161,8 @@ def languages() -> dict[str, dict]:
     """Language slug -> everything the model pages need about it (name, data folder, hero voice, run URL)."""
     out = {}
     for slug in b.agent_slugs():
-        a = json.loads((SRC / slug / "agent.json").read_text())
-        page = json.loads((SRC / slug / "page.json").read_text())
+        a = b.agent_content(slug)
+        page = b.content(slug)
         facts = b.agent_facts(a)
         best = {}
         for c in facts["chains"]:
@@ -185,7 +184,7 @@ def questions(path: pathlib.Path) -> set[str] | None:
 
 
 def archived_runs(code: str, page: dict) -> list[dict]:
-    """Older snapshots of a language (page.json "archive"), newest first, that asked the same questions as the current
+    """Older snapshots of a language ("archive" in its content file), newest first, that asked the same questions as the current
     run: each with its chains' scores and response times. A snapshot whose questions differ, or can't be checked, is
     skipped, so its numbers are never set beside today's."""
     now = questions(b.DATA / code / "evaluation-latest.csv")
@@ -675,7 +674,7 @@ def render_model(model: str, lslug: str) -> str:
                                                  f"language/assets/kinyarwanda/{'icon-mic-legend' if speech_logo == 'icon-mic' else speech_logo}.svg"]}}
     image = seo.og_image(path, card, f"{model} in {lang}: {lang} Index {c['score']} out of 100, #{rank} of {N} models, "
                                      f"with a {c['time']:.1f} s median reply.")
-    lang_page = json.loads((SRC / lslug / "page.json").read_text())
+    lang_page = b.content(lslug)
     graph = [seo.ORG, seo.webpage(path, title, description, image, L["snapshot"],
                                   seo.language(lang, lang_page.get("endonym"))),
              seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, seo.url(f"language/{lslug}")), (model, None)]),

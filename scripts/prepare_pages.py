@@ -6,7 +6,7 @@
 
 Every number, unit, chart position, FAQ answer and SEO tag comes from the same Python as the generated pages
 (scripts/build_language_pages.py hub_parts), so the Astro page can't disagree with them. Run it after the data in
-language/data/<code>/ or a language's language/_src/<slug>/ files change, and commit the result.
+language/data/<code>/ or a language's content file (language/_src/languages/<slug>.json) changes, and commit the result.
 """
 
 from __future__ import annotations

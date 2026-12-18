@@ -42,7 +42,7 @@ REGISTRY = "language/_src/registry.json"
 def check_hub(slug: str) -> list[str]:
     """/language/<slug>/ is built by Astro from prepared data (scripts/prepare_pages.py); check the built page in dist/."""
     problems, rel = [], f"language/{slug}/index.html"
-    page = json.loads((build.SRC / slug / "page.json").read_text())
+    page = build.content(slug)
     rows = build.chains_for(page)[0]
     models = {r[0].replace("GPT 5.6 Sol", "GPT-5.6 Sol") for r in rows}
     speech = {r[1] for r in rows}
@@ -76,7 +76,7 @@ def check_agent(slug: str) -> list[str]:
     scripts = re.findall(r"<script(?: [^>]*)?>", actual)
     if scripts != [LD_JSON, "<script>", '<script src="assets/language-agent.js">', '<script src="assets/language-links.js">']:
         problems.append(f"{rel}: unexpected <script> tags {scripts}")
-    agent = json.loads((build.SRC / slug / "agent.json").read_text())
+    agent = build.agent_content(slug)
     for model in agent["models"]:
         if model not in build.LOGO_FILES:
             problems.append(f"{rel}: model {model!r} is missing from {REGISTRY}")

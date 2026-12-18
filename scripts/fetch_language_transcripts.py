@@ -4,8 +4,8 @@
     python3 scripts/fetch_language_transcripts.py              # every language with a speech-to-text page
     python3 scripts/fetch_language_transcripts.py kinyarwanda  # one language
 
-For each recognizer in language/_src/<slug>/stt.json (except direct audio), it opens the public Gooey.AI run of
-that recognizer's chain ("chain" in stt.json) for the hero question and for every sample question in
+For each recognizer in the "stt" block of language/_src/languages/<slug>.json (except direct audio), it opens the public Gooey.AI run of
+that recognizer's chain ("chain" in that block) for the hero question and for every sample question in
 language/data/<code>/samples.json, and stores the run's `raw_input_text`: the recognizer's transcript of the
 question audio, before the language model sees it. Output: language/data/<code>/transcripts-<snapshot>.json.
 
@@ -50,8 +50,8 @@ def heard(url: str) -> str:
 
 
 def fetch(slug: str) -> int:
-    page = json.loads((build.SRC / slug / "page.json").read_text())
-    st = json.loads((build.SRC / slug / "stt.json").read_text())
+    page = build.content(slug)
+    st = page["stt"]
     d = build.DATA / page["code"]
     with (d / "evaluation-latest.csv").open(encoding="utf-8-sig", newline="") as f:
         rows = list(csv.DictReader(f))

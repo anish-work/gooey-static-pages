@@ -127,7 +127,7 @@ class LanguageFAQTests(unittest.TestCase):
                 self.assertNotIn("still being verified", section)
                 self.assertIn(CLINICAL_SAFETY_CAVEAT, section)
                 self.assertEqual(section.count(CLINICAL_SAFETY_CAVEAT), 1)
-                page = json.loads((build.SRC / slug / "page.json").read_text())
+                page = build.content(slug)
                 self.assertIn(f"data/{page['code']}/ecocost-{page['snapshot']}.json", section)
                 self.assertNotIn(f"data/{page['code']}/pricing-{page['snapshot']}.json", section)
                 self.assertIn("Coming soon", section)

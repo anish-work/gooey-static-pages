@@ -1,5 +1,4 @@
 {
-  "slug": "swahili",
   "lang": "Swahili",
   "endonym": "Kiswahili",
   "country": "Kenya",
@@ -153,5 +152,29 @@
   ],
   "labs": [
     "intron"
-  ]
+  ],
+  "agent": {
+    "models": [
+      "DeepSeek V4",
+      "GPT-5.6 Sol",
+      "Gemini 3.1 Pro",
+      "Claude Sonnet 5"
+    ],
+    "knowledge": [
+      [
+        "farmer-health-guide.pdf",
+        "PDF · 2.4 MB · Swahili"
+      ],
+      [
+        "crop-calendar.pdf",
+        "PDF · 1.1 MB · English"
+      ]
+    ]
+  },
+  "faq": {
+    "output_language": "English",
+    "dataset_description": "general-knowledge questions about Kenya",
+    "reference_description": "the reference answers supplied in the dataset",
+    "limitations": "this small dataset does not establish performance across all topics, accents or real-world conditions."
+  }
 }

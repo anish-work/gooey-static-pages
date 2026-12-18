@@ -1,6 +1,0 @@
-{
-  "output_language": "English",
-  "dataset_description": "general-knowledge questions about Kenya",
-  "reference_description": "the reference answers supplied in the dataset",
-  "limitations": "this small dataset does not establish performance across all topics, accents or real-world conditions."
-}

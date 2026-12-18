@@ -1,5 +1,4 @@
 {
-  "slug": "hausa",
   "lang": "Hausa",
   "endonym": "Hausa",
   "country": "Nigeria",
@@ -155,5 +154,29 @@
   ],
   "labs": [
     "intron"
-  ]
+  ],
+  "agent": {
+    "models": [
+      "DeepSeek V4",
+      "GPT-5.6 Sol",
+      "Gemini 3.1 Pro",
+      "Claude Sonnet 5"
+    ],
+    "knowledge": [
+      [
+        "farmer-health-guide.pdf",
+        "PDF · 2.4 MB · Hausa"
+      ],
+      [
+        "crop-calendar.pdf",
+        "PDF · 1.1 MB · English"
+      ]
+    ]
+  },
+  "faq": {
+    "output_language": "English",
+    "dataset_description": "questions about pregnancy, childbirth and newborn care",
+    "reference_description": "reference answers drawn from Essential obstetric and newborn care",
+    "limitations": "this small, health-focused dataset does not establish performance across all clinical scenarios, accents or real-world conditions."
+  }
 }

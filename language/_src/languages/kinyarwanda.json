@@ -1,5 +1,4 @@
 {
-  "slug": "kinyarwanda",
   "lang": "Kinyarwanda",
   "endonym": "Ikinyarwanda",
   "country": "Rwanda",
@@ -134,9 +133,34 @@
     {
       "snapshot": "2026-01-12",
       "label": "Jan 12, 2026",
-      "x": [95, 3, 65.6],
-      "xTicks": [3, 4, 5, 6, 7, 8, 9, 10, 11],
-      "score": { "min": 0, "max": 100, "ticks": [0, 20, 40, 60, 80, 100] },
+      "x": [
+        95,
+        3,
+        65.6
+      ],
+      "xTicks": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "score": {
+        "min": 0,
+        "max": 100,
+        "ticks": [
+          0,
+          20,
+          40,
+          60,
+          80,
+          100
+        ]
+      },
       "note": "Archived Jan 12, 2026 results. Cost and CO₂e were not recorded."
     }
   ],
@@ -159,5 +183,64 @@
   ],
   "labs": [
     "intron"
-  ]
+  ],
+  "agent": {
+    "models": [
+      "DeepSeek V4",
+      "GPT-5.6 Sol",
+      "Gemini 3.1 Pro",
+      "Claude Sonnet 5"
+    ],
+    "knowledge": [
+      [
+        "farmer-health-guide.pdf",
+        "PDF · 2.4 MB · Kinyarwanda"
+      ],
+      [
+        "crop-calendar.pdf",
+        "PDF · 1.1 MB · English"
+      ]
+    ]
+  },
+  "faq": {
+    "output_language": "English",
+    "dataset_description": "22 general-knowledge questions about Kenya and two medical questions",
+    "reference_description": "the reference answers supplied in the dataset",
+    "limitations": "this small dataset does not establish performance across all topics, accents or real-world conditions."
+  },
+  "stt": {
+    "lang_code": "rw",
+    "recognizers": [
+      {
+        "speech": "Omnilingual",
+        "maker": "Meta",
+        "logo": "logo-meta",
+        "about": "By Meta.",
+        "chain": "DeepSeek V4 + Omnilingual",
+        "api": {
+          "model": "meta_omnilingual_asr_llm_7b",
+          "language": "kin_Latn"
+        }
+      },
+      {
+        "speech": "Built-in audio",
+        "label": "Gemini 3.1 Pro",
+        "logo": "logo-gemini",
+        "about": "By Google.",
+        "chain": "Gemini 3.1 Pro + Built-in audio"
+      },
+      {
+        "speech": "Intron",
+        "logo": "logo-intron",
+        "tag": "Regional model",
+        "about": "Built for African languages.",
+        "chain": "DeepSeek V4 + Intron",
+        "api": {
+          "model": "intron",
+          "language": "rw"
+        }
+      }
+    ],
+    "self_host": "Omnilingual is an open-weight speech recognition model from Meta, so it can run on your own servers; paired with an open-weight language model such as DeepSeek V4, the whole Kinyarwanda chain can run on local hardware. Intron’s offline option still needs confirming for Kinyarwanda, and Gemini 3.1 Pro is a private API. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment."
+  }
 }
