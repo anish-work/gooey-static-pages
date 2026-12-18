@@ -1,8 +1,8 @@
 ---
 // A page's search and sharing tags, exactly as scripts/build_static_seo.py computes them with scripts/seo.py (the
-// one place their rules live until Phase 7 of docs/astro-migration.md). Edit scripts/static_seo.json, then run that
+// one place their rules live until Phase 4 of docs/astro-migration.md). Edit scripts/static_seo.json, then run that
 // script; it rewrites src/data/seo.json.
-import seo from '../data/seo.json';
+import seo from "../data/seo.json";
 
 interface Props {
   /** The page's folder, as in scripts/static_seo.json ("digital-public-good"). */
@@ -12,7 +12,10 @@ const { route } = Astro.props;
 const tags: Record<string, string> = seo;
 const block = tags[route];
 if (!block) {
-  throw new Error(`src/data/seo.json has no tags for "${route}": add it to scripts/static_seo.json, then run python3 scripts/build_static_seo.py`);
+  throw new Error(
+    `src/data/seo.json has no tags for "${route}": add it to scripts/static_seo.json, then run python3 scripts/build_static_seo.py`,
+  );
 }
 ---
+
 <Fragment set:html={block} />

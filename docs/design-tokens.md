@@ -68,14 +68,14 @@ Extending the scale on the server's own rule (4px a step: `--gooey-space-8` 32px
 ### E. Pages that override the shared values
 
 `language/assets/language-page.css` redefines ink, ink-muted, ink-soft, line-default, line-soft, surface-50/100/200,
-blue and blue-soft with its own Figma frame's values (`#111522`, `#646a76`, ...). Already decided: in Phase 7 those
+blue and blue-soft with its own Figma frame's values (`#111522`, `#646a76`, ...). Already decided: in Phase 4 those
 pages adopt the shared values (docs/astro-migration.md, Phase 2 decision 3).
 
 ### F. Not on tokens yet
 
 - **The hand-written pages (sovereignty, rural-journalism) and the generated language, model and paper pages** keep
   their own `:root` copy of the tokens they use, and raw values beside them (sovereignty has about 70 raw colours, the language CSS about 100).
-  `check_tokens.py` covers them as each moves to Astro (Phases 3 to 7).
+  `check_tokens.py` covers them as each moves to Astro (Phases 3 to 5).
 - **The older header** (`scripts/site_header.py`): 26px padding, 14px and 15px text, a 12px radius, a translucent
   background. It is pasted into pages that don't load `tokens.css`; each page leaves it for the MegaMenu, which is on
   tokens, when it moves to Astro.
