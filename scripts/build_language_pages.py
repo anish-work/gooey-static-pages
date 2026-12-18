@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Build the /language/<name>/index.html evaluation pages from one template.
+"""Compute the /language/<name> pages, and build their ai-agent and speech-to-text pages.
 
-    python3 scripts/build_language_pages.py              # rewrite every page
+    python3 scripts/build_language_pages.py              # rewrite every generated page
     python3 scripts/build_language_pages.py swahili      # just one
     python3 scripts/build_language_pages.py --check      # fail if a page is stale
 
-Layout and behaviour live in two shared files that every page links to:
-
-    language/assets/language-page.css
-    language/assets/language-page.js
+/language/<name>/ itself is an Astro page (src/pages/language/[slug]/index.astro). Its values come from hub_parts()
+here, which scripts/prepare_pages.py writes to src/data/prepared/language/<slug>.json; its layout and behaviour live
+in language/assets/language-page.css and language-page.js.
 
 What is specific to one language lives in language/_src/<slug>/:
 
@@ -19,19 +18,13 @@ What is specific to one language lives in language/_src/<slug>/:
                    becomes "Featured lab" or "Featured labs" from the slide count (editorial)
     faq.json       verified dataset context for the shared, data-driven FAQ
 
-The numbers come straight from the data files in language/data/<code>/
-(summary CSV, pricing JSON, EcoCost JSON), so the chart, table, hero sentence
-and hero "recommended chain" card can't disagree with the data. The page header is pasted in
-from scripts/site_header.py, and the footer's language list from
-language/_src/languages.json.
+The numbers come straight from the data files in language/data/<code>/ (summary CSV, pricing JSON, EcoCost JSON),
+so the chart, table, hero sentence and hero "recommended chain" card can't disagree with the data. Models and speech
+engines (logos, makers, short names) are in language/_src/registry.json.
 
-A second page type, /language/<name>/ai-agent, is built the same way from language/_src/agent.tmpl,
+A second page type, /language/<name>/ai-agent, is built from language/_src/agent.tmpl,
 language/_src/<slug>/agent.json and the shared language/assets/language-agent.{css,js}. Everything on it
 that is not wording (recommended chains, scores, costs, CO2e, FAQ numbers) is computed from the same data.
-
-To add a language: copy language/_src/<existing>/ to a new folder, edit it,
-drop the data files in language/data/<code>/, run this script, then run
-scripts/check_language_pages.py and scripts/check_site_header.py.
 """
 
 from __future__ import annotations
@@ -71,43 +64,6 @@ SOVEREIGN_SPEECH = {s for s, v in REGISTRY["speech"].items() if v.get("self_host
 DIRECT_AUDIO = "Built-in audio"
 # Some summary CSVs abbreviate the speech step ("Omni"); the page always shows the full name.
 SPEECH_ALIASES = {a: s for s, v in REGISTRY["speech"].items() for a in v.get("aliases", [])}
-
-# The page's own <base> comes before the GOOEY-BASE-HREF placeholder. Only the first <base> in a document counts, and
-# gooey.ai's proxy replaces the placeholder with <base href="<Pages host>/<this page's folder>/">, which would send the
-# relative paths below one or two folders too deep. With ours first, gooey.ai requests <path> on gooey.ai, which
-# redirects to the Pages host (CORS allows the fetch of samples.json). It is root-absolute, not "../": gooey.ai
-# serves a page both with and without its trailing slash, and "../" from /language/x (no slash) is the site root.
-HEAD = """<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <base href="/language/" />
-    <!-- GOOEY-BASE-HREF -->
-{seo}    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-    />
-    <style>
-{header_css}    </style>
-    <link rel="stylesheet" href="assets/language-page.css" />
-  </head>
-  <body class="layout-{layout} hub">
-"""
-
-TAIL = """
-    <script>
-      window.LANG_PAGE = {config};
-    </script>
-    <script src="assets/language-samples.js"></script>
-    <script src="assets/language-page.js"></script>
-    <script src="assets/language-links.js"></script>
-  </body>
-</html>
-"""
-
 
 def norm(name: str) -> str:
     """Match workflow names across the CSV ("GPT 5.6 Sol") and the JSON files ("GPT-5.6 Sol (direct audio)")."""
@@ -417,16 +373,9 @@ def hero_voice(page: dict) -> dict:
             "time": f"{secs // 60}:{secs % 60:02d}"}
 
 
-def render(slug: str) -> str:
-    p = hub_parts(slug)
-    head = HEAD.format(layout=p["layout"], header_css=HEADER_CSS, seo=p["seo"])
-    cfg_json = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
-    return head + p["body"].rstrip("\n") + "\n" + TAIL.format(config=cfg_json)
-
-
 def hub_parts(slug: str) -> dict:
-    """Everything /language/<slug> computes: the template slots, the page script's config, the SEO tags and the filled
-    body. render() writes them as HTML; scripts/prepare_pages.py writes them as JSON for the Astro page."""
+    """Everything /language/<slug> computes: the values its Astro template (src/pages/language/[slug]/index.astro)
+    fills in, the page script's config and the SEO tags. scripts/prepare_pages.py writes them as JSON."""
     d = SRC / slug
     page = json.loads((d / "page.json").read_text())
     eval_url(page)
@@ -473,7 +422,6 @@ def hub_parts(slug: str) -> dict:
     ) + [contact_faq(page["lang"]), new_language_faq(page["lang"])])
 
     slots = {
-        "header": HEADER_HTML.format(title=f"Best AI for {page['lang']}").rstrip("\n"),
         "lang": page["lang"], "flag": page["flag"], "endonym": page["endonym"], "country": page["country"],
         "updated": page["updated"], "lead_html": lead_html, "rec_card": rec_card, "bulk_url": hero["bulk_url"],
         "map_alt": hero["map"]["alt"], "map_img": map_img, "map_key": hero["map"]["file"].rsplit(".", 1)[0].removeprefix("map-"),
@@ -483,9 +431,9 @@ def hub_parts(slug: str) -> dict:
         "picks_section": pick_runs((d / "picks.frag").read_text().rstrip("\n"), page, csv_rows),
         "featured_section": featured_labs((d / "featured.frag").read_text().rstrip("\n"), page["lang"]),
         "faq_section": faq,
-        "contact_url": CONTACT_URL, "partner_url": escape(partner_url(page["lang"]), quote=True),
+        "contact_url": CONTACT_URL, "partner_url": partner_url(page["lang"]),
         "eval_new_url": eval_new_url(page["lang"]),
-        "new_language_url": escape(NEW_LANGUAGE_URL, quote=True),
+        "new_language_url": NEW_LANGUAGE_URL,
         "scatter_aria": " " + page["scatter"]["aria"],
         "score_front": metrics["score"]["front"], "score_note": metrics["score"]["note"],
         "model_nav": model_nav, "samples_intro": page["samples_intro"],
@@ -493,13 +441,7 @@ def hub_parts(slug: str) -> dict:
         "speech_card": speech_card(slug, page["lang"]),
         "metric_charts": metric_charts(page, csv_rows, pricing, ecocost, config["workflows"]),
     }
-    body = (SRC / "body.tmpl").read_text()
-    for key, value in slots.items():
-        body = body.replace("{{%s}}" % key, value)
-    left = re.findall(r"\{\{\w+\}\}", body)
-    if left:
-        raise SystemExit(f"{slug}: unfilled template slots {sorted(set(left))}")
-    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, body), "body": body}
+    return {"layout": page["layout"], "slots": slots, "config": config, "seo": hub_seo(page, csv_rows, faq)}
 
 
 SOV_CLASS = ' class="sov"'
@@ -662,7 +604,7 @@ def index_bars(csv_rows: list) -> list:
              f"{a}{'icon-mic-legend' if speech[sp] == 'icon-mic' else speech[sp]}.svg"] for m, sp, acc, _, sov in rows]
 
 
-def hub_seo(page: dict, csv_rows: list, body: str) -> str:
+def hub_seo(page: dict, csv_rows: list, faq_html: str) -> str:
     """Search and sharing tags for /language/<slug>: share card, WebPage, Dataset, breadcrumbs and FAQ."""
     lang, q, n, path = page["lang"], page["questions"], len(csv_rows), f"language/{page['slug']}"
     i = min(range(n), key=lambda k: (-csv_rows[k][2], csv_rows[k][3]))
@@ -695,7 +637,7 @@ def hub_seo(page: dict, csv_rows: list, body: str) -> str:
                           f"Compare {lang} AI models by accuracy, response time, cost and sovereign deployment. Tested on {q} spoken questions.",
                           lo=seo.DESC_MIN, hi=seo.DESC_MAX, what=f"{lang} description")
     graph = [seo.ORG, seo.webpage(path, seo_title, description, image, page["snapshot"], seo.language(lang, page.get("endonym"))),
-             dataset, seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, None)]), *seo.faq(path, body)]
+             dataset, seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, None)]), *seo.faq(path, faq_html)]
     return seo.head(path=path, title=seo_title, description=description, og_title=seo_title.removesuffix(seo.BRAND),
                     image=image, graph=graph)
 
@@ -734,6 +676,11 @@ def slugs() -> list[str]:
 # ---------------------------------------------------------------------------------------------------------
 # /language/<name>/ai-agent
 
+# The page's own <base> comes before the GOOEY-BASE-HREF placeholder. Only the first <base> in a document counts, and
+# gooey.ai's proxy replaces the placeholder with <base href="<Pages host>/<this page's folder>/">, which would send the
+# relative paths below one or two folders too deep. With ours first, gooey.ai requests <path> on gooey.ai, which
+# redirects to the Pages host (CORS allows the fetch of samples.json). It is root-absolute, not "../": gooey.ai
+# serves a page both with and without its trailing slash, and "../" from /language/x (no slash) is the site root.
 AGENT_HEAD = """<!doctype html>
 <html lang="en">
   <head>
@@ -1287,9 +1234,6 @@ def render_stt(slug: str) -> str:
 def all_pages(only: list[str] | None = None) -> dict[pathlib.Path, str]:
     """Every generated page: output path -> HTML. `only` filters by language slug."""
     pages = {}
-    for slug in slugs():
-        if not only or slug in only:
-            pages[LANG / slug / "index.html"] = render(slug)
     for slug in agent_slugs():
         if not only or slug in only:
             pages[LANG / slug / "ai-agent" / "index.html"] = render_agent(slug)

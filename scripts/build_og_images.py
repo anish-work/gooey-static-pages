@@ -52,6 +52,8 @@ def cards() -> dict[pathlib.Path, dict]:
     import build_papers
     import build_static_seo
     build_language_pages.all_pages()
+    for slug in build_language_pages.slugs():  # /language/<slug>/ is an Astro page; its card is registered here
+        build_language_pages.hub_parts(slug)
     build_static_seo.pages()
     for paper in build_papers.PAPERS:
         if (build_papers.RESEARCH / "pdf" / f"{paper['slug']}.pdf").exists():

@@ -11,7 +11,6 @@ language/data/<code>/ or a language's language/_src/<slug>/ files change, and co
 
 from __future__ import annotations
 
-import html
 import json
 import pathlib
 import sys
@@ -20,16 +19,11 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import build_language_pages as build  # noqa: E402
 
 OUT = build.ROOT / "src" / "data" / "prepared" / "language"
-# Slots the Python template puts in attributes already escaped; the Astro page escapes attributes itself.
-ATTRIBUTES = ("partner_url", "new_language_url")
 
 
 def prepared(slug: str) -> dict:
     p = build.hub_parts(slug)
-    slots = {k: v for k, v in p["slots"].items() if k != "header"}
-    for key in ATTRIBUTES:
-        slots[key] = html.unescape(slots[key])
-    return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "slots": slots}
+    return {"slug": slug, "layout": p["layout"], "seo": p["seo"], "config": p["config"], "slots": p["slots"]}
 
 
 def files() -> dict[pathlib.Path, str]:

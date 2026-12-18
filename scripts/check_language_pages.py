@@ -30,6 +30,7 @@ import site_paths  # noqa: E402
 from site_header import HEADER_CSS  # noqa: E402
 
 LANG = build.LANG
+DIST = site_paths.built()
 JS = (LANG / "assets" / "language-page.js").read_text(encoding="utf-8")
 # The one inline script a page may carry besides its config: the structured data in <head>, written by scripts/seo.py
 LD_JSON = '<script type="application/ld+json">'
@@ -38,40 +39,24 @@ LD_JSON = '<script type="application/ld+json">'
 REGISTRY = "language/_src/registry.json"
 
 
-def check(slug: str) -> list[str]:
-    problems = []
-    page_file = LANG / slug / "index.html"
-    rel = f"language/{slug}/index.html"
-
-    # 1. generated output is current
-    expected = build.render(slug)
-    actual = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
-    if actual != expected:
-        problems.append(f"{rel}: differs from the generator's output; run `python3 scripts/build_language_pages.py {slug}`")
-        return problems
-
-    # 2. no page-level layout CSS/JS beyond the shared files
-    styles = re.findall(r"<style>(.*?)</style>", actual, re.S)
-    if len(styles) != 1 or styles[0].strip() != HEADER_CSS.strip():
-        problems.append(f"{rel}: has CSS other than the shared header; put layout CSS in language/assets/language-page.css")
-    scripts = re.findall(r"<script(?: [^>]*)?>", actual)
-    if scripts != [LD_JSON, "<script>", '<script src="assets/language-samples.js">', '<script src="assets/language-page.js">',
-                   '<script src="assets/language-links.js">']:
-        problems.append(f"{rel}: unexpected <script> tags {scripts}")
-
-    # 3. every model / speech engine in the data is known to the shared script
-    config = json.loads(re.search(r"window\.LANG_PAGE = (.*?);\n    </script>", actual, re.S).group(1))
-    models = {r[0].replace("GPT 5.6 Sol", "GPT-5.6 Sol") for r in config["csv"]}
-    speech = {r[1] for r in config["csv"]}
+def check_hub(slug: str) -> list[str]:
+    """/language/<slug>/ is built by Astro from prepared data (scripts/prepare_pages.py); check the built page in dist/."""
+    problems, rel = [], f"language/{slug}/index.html"
+    page = json.loads((build.SRC / slug / "page.json").read_text())
+    rows = build.chains_for(page)[0]
+    models = {r[0].replace("GPT 5.6 Sol", "GPT-5.6 Sol") for r in rows}
+    speech = {r[1] for r in rows}
     for missing in sorted(models - set(build.REGISTRY["models"])):
         problems.append(f"{rel}: model {missing!r} is missing from {REGISTRY}")
     for missing in sorted(models - set(build.LABEL_BOX)):
         problems.append(f"{rel}: model {missing!r} has no label_box in {REGISTRY}")
     for missing in sorted(speech - set(build.REGISTRY["speech"])):
         problems.append(f"{rel}: speech engine {missing!r} is missing from {REGISTRY}")
-
-    # 4. images referenced by the page exist (<base href="/language/"> makes them relative to language/)
-    for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', actual))):
+    built = DIST / rel
+    if not built.exists():
+        return problems + [f"dist/{rel} is missing: run `npm run build` (and `python3 scripts/prepare_pages.py`)"]
+    # <base href="/language/"> makes asset and data paths relative to language/
+    for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', built.read_text(encoding="utf-8")))):
         if not (LANG / ref).exists():
             problems.append(f"{rel}: {ref} does not exist under language/")
     return problems
@@ -167,7 +152,7 @@ def check_links(pages: dict[pathlib.Path, str]) -> list[str]:
             if re.match(r"([a-z][a-z0-9+.-]*:|//|#)", href, re.I):
                 continue
             target = resolve(page, text, href)
-            if not target.exists():
+            if target not in pages and not target.exists():
                 problems.append(f"{page.relative_to(build.ROOT)}: link {href!r} does not resolve ({target.relative_to(build.ROOT) if build.ROOT in target.parents else target})")
             elif target in pages:
                 out[page].add(target)
@@ -199,16 +184,19 @@ def main() -> int:
     problems = []
     slugs = build.slugs()
     for slug in slugs:
-        problems.extend(check(slug))
+        problems.extend(check_hub(slug))
     for slug in build.agent_slugs():
         problems.extend(check_agent(slug))
     for slug in build.stt_slugs():
         problems.extend(check_stt(slug))
     pages = build.all_pages()
+    # the Astro-built language pages join the link graph from dist/, under their served path
+    hubs = {LANG / slug / "index.html": (DIST / "language" / slug / "index.html").read_text(encoding="utf-8")
+            for slug in slugs if (DIST / "language" / slug / "index.html").exists()}
     for path, html in pages.items():
         if path.parts[-4] == "models" or "models" in path.relative_to(build.ROOT).parts[:1]:
             problems.extend(check_model(path, html))
-    problems.extend(check_links(pages))
+    problems.extend(check_links({**pages, **hubs}))
 
     # images the shared script builds at run time
     for name in sorted(set(re.findall(r'"((?:logo|icon|map)-[\w-]+)"', JS)) | set(build.LOGO_FILES.values())
@@ -218,8 +206,7 @@ def main() -> int:
 
     # a language page that exists on disk but has no source can't be regenerated
     for page in sorted(LANG.glob("*/index.html")):
-        if page.parent.name not in slugs and 'class="layout-' in page.read_text(encoding="utf-8"):
-            problems.append(f"language/{page.parent.name}/index.html: generated-looking page with no language/_src/{page.parent.name}/")
+        problems.append(f"language/{page.parent.name}/index.html: /language/<slug>/ is built by Astro now; delete this file")
 
     if problems:
         print("\n".join(problems))

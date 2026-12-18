@@ -118,8 +118,8 @@ class LanguageFAQTests(unittest.TestCase):
     def test_all_language_pages_share_ten_questions_and_local_context(self):
         for slug in build.slugs():
             with self.subTest(slug=slug):
-                html = build.render(slug)
-                section = html.split('id="faq"', 1)[1].split("</section>", 1)[0]
+                parts = build.hub_parts(slug)
+                section = parts["slots"]["faq_section"].split('id="faq"', 1)[1].split("</section>", 1)[0]
                 # eight data questions + "Can Gooey.AI help us deploy" + "Can you evaluate a language that isn't listed?"
                 self.assertEqual(section.count("<summary>"), 10)
                 self.assertIn("Can you evaluate a language that isn", section)
@@ -132,7 +132,7 @@ class LanguageFAQTests(unittest.TestCase):
                 self.assertNotIn(f"data/{page['code']}/pricing-{page['snapshot']}.json", section)
                 self.assertIn("Coming soon", section)
                 self.assertNotIn("$", section)
-                self.assertIn('"pricingComingSoon": true', html)
+                self.assertTrue(parts["config"]["pricingComingSoon"])
                 if slug == "kinyarwanda":
                     self.assertIn("22 general-knowledge questions about Kenya and two medical questions", section)
                     self.assertNotIn("health and farming", section)
