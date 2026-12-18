@@ -56,14 +56,21 @@ LANG = ROOT / "language"
 SRC = LANG / "_src"
 DATA = LANG / "data"
 
-# A chain is sovereign-deployable when every step can run in the country: an open-weight
-# language model plus a speech step that can be self-hosted. Override per page with
-# "sovereign_models" / "sovereign_speech" in page.json.
-SOVEREIGN_MODELS = {"DeepSeek V4", "Kimi K3"}
-SOVEREIGN_SPEECH = {"Omnilingual", "Intron", "Kikuyu Whisper v2"}
+# Every model and speech engine the pages show: logo, maker, short name, scatter ring colour, chart label box.
+REGISTRY = json.loads((SRC / "registry.json").read_text(encoding="utf-8"))
+LOGO_FILES = {m: v["logo"] for m, v in REGISTRY["models"].items()}
+MAKERS = {m: v["maker"] for m, v in REGISTRY["models"].items()}
+SHORT_MODEL = {m: v["short"] for m, v in REGISTRY["models"].items()}
+LABEL_BOX = {m: tuple(v["label_box"]) for m, v in REGISTRY["models"].items() if "label_box" in v}
+SPEECH_FILES = {s: v["logo"] for s, v in REGISTRY["speech"].items()}
+# A chain is sovereign-deployable when every step can run in the country: an open-weight language model
+# (models.json "open") plus a speech step that can be self-hosted (registry.json "self_host"). Override per page
+# with "sovereign_models" / "sovereign_speech" in page.json.
+SOVEREIGN_MODELS = {m for m, v in json.loads((SRC / "models.json").read_text(encoding="utf-8")).items() if v["open"]}
+SOVEREIGN_SPEECH = {s for s, v in REGISTRY["speech"].items() if v.get("self_host")}
 DIRECT_AUDIO = "Built-in audio"
-# Some summary CSVs abbreviate the speech step; the page always shows the full name.
-SPEECH_ALIASES = {"Omni": "Omnilingual"}
+# Some summary CSVs abbreviate the speech step ("Omni"); the page always shows the full name.
+SPEECH_ALIASES = {a: s for s, v in REGISTRY["speech"].items() for a in v.get("aliases", [])}
 
 # The page's own <base> comes before the GOOEY-BASE-HREF placeholder. Only the first <base> in a document counts, and
 # gooey.ai's proxy replaces the placeholder with <base href="<Pages host>/<this page's folder>/">, which would send the
@@ -329,7 +336,7 @@ def hero_top(page: dict, csv_rows: list, pricing: list, ecocost: list) -> tuple[
     icon = lambda name, size: f'<img src="assets/kinyarwanda/{name}.svg" alt="" width="{size}" height="{size}" />'
     logos = icon(logo24(model), 24)
     if not direct:
-        stem = js_dict("SPEECH_FILES")[speech]
+        stem = SPEECH_FILES[speech]
         stem = f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem
         logos += icon(stem, 24)
     name = f"{model} (direct audio)" if direct else f"{model} + {speech}"
@@ -436,6 +443,8 @@ def hub_parts(slug: str) -> dict:
         "archive": archive_for(page),
         "sample": samples_answered_by(page), "labSpeech": page.get("labSpeech"), "labSpeechShort": page.get("labSpeechShort"), "slug": slug, "workflows": workflow_urls(page, csv_rows),
         "modelSlugs": {m: v["slug"] for m, v in json.loads((SRC / "models.json").read_text()).items()},
+        "registry": {"logos": LOGO_FILES, "speechLogos": SPEECH_FILES, "makers": MAKERS, "short": SHORT_MODEL,
+                     "ring": {m: v["ring"] for m, v in REGISTRY["models"].items()}},
     }
 
     hero = page["hero"]
@@ -511,13 +520,6 @@ def js_num(x: float) -> str:
     return str(int(x)) if float(x).is_integer() else repr(float(x))
 
 
-def js_label_boxes() -> dict:
-    """LABEL_BOX in language-page.js: a model's rotated-name box, {model: (size, offset past the column centre)}."""
-    text = (LANG / "assets" / "language-page.js").read_text(encoding="utf-8")
-    m = re.search(r"const LABEL_BOX = \{(.*?)\};", text, re.S)
-    return {k: (float(a), float(b)) for k, a, b in re.findall(r'"([^"]+)"\s*:\s*\[\s*([\d.]+)\s*,\s*([\d.]+)\s*\]', m.group(1))}
-
-
 def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, workflows: list) -> str:
     """The leaderboard's four bar charts (Index, response time, cost, CO2e), written into the page so the scores,
     chain names and logos are in the HTML that search engines and AI crawlers read, not drawn later by script.
@@ -527,7 +529,7 @@ def metric_charts(page: dict, csv_rows: list, pricing: list, ecocost: list, work
     follow page.json's "geometry". language-page.js only adds the hover cards."""
     lang, g, q = page["lang"], page["geometry"], page["questions"]
     wide = page["layout"] == "wide"
-    logos, speech_files, makers, boxes = js_dict("LOGO_FILES"), js_dict("SPEECH_FILES"), js_dict("MAKERS"), js_label_boxes()
+    logos, speech_files, makers, boxes = LOGO_FILES, SPEECH_FILES, MAKERS, LABEL_BOX
     chains = []
     for i, (m, speech, acc, time, sov) in enumerate(csv_rows):
         e = ecocost[i]
@@ -654,7 +656,7 @@ def index_bars(csv_rows: list) -> list:
     """The leaderboard's top 10 Index bars for a share card: [score, sovereign, model logo, speech logo], highest first.
     More than 10 bars and the logos are unreadable."""
     a = "language/assets/kinyarwanda/"
-    speech = js_dict("SPEECH_FILES")
+    speech = SPEECH_FILES
     rows = sorted(csv_rows, key=lambda r: (-r[2], r[3]))[:10]
     return [[round(acc * 100 + 1e-9), sov, f"{a}{logo24(m.replace('GPT 5.6 Sol', 'GPT-5.6 Sol'))}.svg",
              f"{a}{'icon-mic-legend' if speech[sp] == 'icon-mic' else speech[sp]}.svg"] for m, sp, acc, _, sov in rows]
@@ -775,18 +777,11 @@ ART = {  # slot -> (file stem, alt text); an image is used when language/assets/
 NUMBER_WORDS = ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten", "Eleven", "Twelve"]
 
 
-def js_dict(name: str) -> dict:
-    """A `const NAME = { "key": "value", ... };` object literal from the shared page script."""
-    text = (LANG / "assets" / "language-page.js").read_text(encoding="utf-8")
-    m = re.search(r"const %s = \{(.*?)\};" % name, text, re.S)
-    return {(a or b): c for a, b, c in re.findall(r'(?:"([^"]+)"|(\w+))\s*:\s*"([^"]*)"', m.group(1))}
-
-
 def answered_by(model: str, speech: str) -> dict:
     """The sample cards' "<model> + <speech>'s answer" heading data (renderSampleCards' `who`)."""
     direct = speech == DIRECT_AUDIO
-    return {"model": model, "logo": js_dict("LOGO_FILES")[model], "speech": None if direct else speech,
-            "speechLogo": None if direct else js_dict("SPEECH_FILES")[speech]}
+    return {"model": model, "logo": LOGO_FILES[model], "speech": None if direct else speech,
+            "speechLogo": None if direct else SPEECH_FILES[speech]}
 
 
 def samples_answered_by(page: dict) -> dict:
@@ -796,7 +791,7 @@ def samples_answered_by(page: dict) -> dict:
 
 
 def logo24(model: str) -> str:
-    stem = js_dict("LOGO_FILES")[model]
+    stem = LOGO_FILES[model]
     return f"{stem}-24" if (LANG / "assets" / "kinyarwanda" / f"{stem}-24.svg").exists() else stem
 
 
@@ -813,9 +808,7 @@ def chain_label(c: dict) -> str:
 
 
 # "Build" CTAs open gooey.ai/new/ with a prompt naming the language and chain, e.g.
-# "Build Kinyarwanda WhatsApp bot with Claude and Intron". Keep SHORT_MODEL in step with SHORT in language-page.js.
-SHORT_MODEL = {"DeepSeek V4": "DeepSeek", "Gemini 3.1 Pro": "Gemini", "Gemini 3.7 Flash": "Gemini Flash",
-               "GPT-5.6 Sol": "GPT", "Claude Sonnet 5": "Claude", "Kimi K3": "Kimi"}
+# "Build Kinyarwanda WhatsApp bot with Claude and Intron" (SHORT_MODEL, from registry.json).
 
 
 def new_url(lang: str, c: dict | None = None, kind: str = "WhatsApp bot") -> str:
@@ -922,7 +915,7 @@ def render_agent(slug: str) -> str:
     a = json.loads((SRC / slug / "agent.json").read_text())
     f = agent_facts(a)
     lang, top = a["lang"], f["top"]
-    logos = js_dict("LOGO_FILES")
+    logos = LOGO_FILES
     for m in sorted({*a["models"], *(c["model"] for c in f["chains"])}):
         if m not in logos:
             raise SystemExit(f"{slug} ai-agent: model {m!r} has no logo; add it to LOGO_FILES in language/assets/language-page.js")

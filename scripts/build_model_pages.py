@@ -666,7 +666,7 @@ def render_model(model: str, lslug: str) -> str:
                           lo=seo.DESC_MIN, hi=seo.DESC_MAX, what=f"{model} in {lang} description")
     path = f"models/{mslug}/{lslug}"
     # Share card: whether the model can be self-hosted, and its Index (its best chain's) with its rank among the models.
-    speech_logo = b.js_dict("SPEECH_FILES")[c["speech"]]
+    speech_logo = b.SPEECH_FILES[c["speech"]]
     card = {"eyebrow": f"{lang} evaluation · {meta['maker']}", "title": f"{model} in {lang}", "date": L["updated"],
             **({"badge": ["Sovereign-deployable", "landmark"]} if own_sov else {}),   # no tag for private models
             "visual": {"kind": "score", "label": f"{lang} Index", "sub": "Accuracy on spoken questions",

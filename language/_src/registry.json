@@ -1,0 +1,121 @@
+{
+  "_note": "Display names, logos and colours of every model and speech engine the language pages show. A language model is sovereign-deployable when language/_src/models.json marks it open; a speech engine when it has self_host. Logos are language/assets/kinyarwanda/<logo>.svg.",
+  "models": {
+    "DeepSeek V4": {
+      "logo": "logo-deepseek",
+      "maker": "DeepSeek",
+      "short": "DeepSeek",
+      "ring": "#4d6bfe",
+      "label_box": [
+        65.054,
+        4.49
+      ]
+    },
+    "Gemini 3.1 Pro": {
+      "logo": "logo-gemini",
+      "maker": "Google",
+      "short": "Gemini",
+      "ring": "#4285f4",
+      "label_box": [
+        67.175,
+        4.59
+      ]
+    },
+    "Gemini 3.7 Flash": {
+      "logo": "logo-gemini",
+      "maker": "Google",
+      "short": "Gemini Flash",
+      "ring": "#4285f4",
+      "label_box": [
+        75.2,
+        4.7
+      ]
+    },
+    "GPT-5.6 Sol": {
+      "logo": "logo-openai",
+      "maker": "OpenAI",
+      "short": "GPT",
+      "ring": "#10131c",
+      "label_box": [
+        58.69,
+        4.95
+      ]
+    },
+    "Claude Sonnet 5": {
+      "logo": "logo-claude",
+      "maker": "Anthropic",
+      "short": "Claude",
+      "ring": "#d97757",
+      "label_box": [
+        77.075,
+        4.68
+      ]
+    },
+    "Kimi K3": {
+      "logo": "logo-kimi",
+      "maker": "Moonshot AI",
+      "short": "Kimi",
+      "ring": "#1783ff",
+      "label_box": [
+        41.012,
+        5.31
+      ]
+    },
+    "GPT-5.1": {
+      "logo": "logo-openai",
+      "maker": "OpenAI",
+      "short": "GPT",
+      "ring": "#10131c"
+    },
+    "GPT Realtime": {
+      "logo": "logo-openai",
+      "maker": "OpenAI",
+      "short": "GPT Realtime",
+      "ring": "#10131c"
+    },
+    "Gemini 3 Pro": {
+      "logo": "logo-gemini",
+      "maker": "Google",
+      "short": "Gemini Pro",
+      "ring": "#4285f4"
+    },
+    "Gemini 3 Flash": {
+      "logo": "logo-gemini",
+      "maker": "Google",
+      "short": "Gemini Flash",
+      "ring": "#4285f4"
+    }
+  },
+  "speech": {
+    "Omnilingual": {
+      "logo": "logo-meta",
+      "self_host": true,
+      "aliases": [
+        "Omni"
+      ]
+    },
+    "Intron": {
+      "logo": "logo-intron",
+      "self_host": true
+    },
+    "GPT Transcribe": {
+      "logo": "logo-openai"
+    },
+    "Kikuyu Whisper v2": {
+      "logo": "icon-mic-legend",
+      "self_host": true
+    },
+    "Mbaza": {
+      "logo": "icon-mic-legend"
+    },
+    "Sunbird": {
+      "logo": "icon-mic-legend"
+    },
+    "Mbaza + Translate": {
+      "logo": "icon-mic-legend"
+    },
+    "Built-in audio": {
+      "logo": "icon-mic"
+    }
+  }
+}

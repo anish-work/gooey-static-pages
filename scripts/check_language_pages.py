@@ -35,12 +35,7 @@ JS = (LANG / "assets" / "language-page.js").read_text(encoding="utf-8")
 LD_JSON = '<script type="application/ld+json">'
 
 
-def dict_keys(name: str) -> set[str]:
-    """Keys of a `const NAME = { ... };` object literal in the shared script."""
-    m = re.search(r"const %s = \{(.*?)\};" % name, JS, re.S)
-    if not m:
-        raise SystemExit(f"language-page.js: no `const {name}` found (did the check need updating?)")
-    return {k1 or k2 for k1, k2 in re.findall(r'"([^"]+)"\s*:|(\w+)\s*:', m.group(1))}
+REGISTRY = "language/_src/registry.json"
 
 
 def check(slug: str) -> list[str]:
@@ -68,11 +63,12 @@ def check(slug: str) -> list[str]:
     config = json.loads(re.search(r"window\.LANG_PAGE = (.*?);\n    </script>", actual, re.S).group(1))
     models = {r[0].replace("GPT 5.6 Sol", "GPT-5.6 Sol") for r in config["csv"]}
     speech = {r[1] for r in config["csv"]}
-    for registry in ("LOGO_FILES", "MAKERS", "SHORT", "LABEL_BOX", "RING"):
-        for missing in sorted(models - dict_keys(registry)):
-            problems.append(f"{rel}: model {missing!r} is missing from {registry} in language/assets/language-page.js")
-    for missing in sorted(speech - dict_keys("SPEECH_FILES")):
-        problems.append(f"{rel}: speech engine {missing!r} is missing from SPEECH_FILES in language/assets/language-page.js")
+    for missing in sorted(models - set(build.REGISTRY["models"])):
+        problems.append(f"{rel}: model {missing!r} is missing from {REGISTRY}")
+    for missing in sorted(models - set(build.LABEL_BOX)):
+        problems.append(f"{rel}: model {missing!r} has no label_box in {REGISTRY}")
+    for missing in sorted(speech - set(build.REGISTRY["speech"])):
+        problems.append(f"{rel}: speech engine {missing!r} is missing from {REGISTRY}")
 
     # 4. images referenced by the page exist (<base href="/language/"> makes them relative to language/)
     for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', actual))):
@@ -97,8 +93,8 @@ def check_agent(slug: str) -> list[str]:
         problems.append(f"{rel}: unexpected <script> tags {scripts}")
     agent = json.loads((build.SRC / slug / "agent.json").read_text())
     for model in agent["models"]:
-        if model not in dict_keys("LOGO_FILES"):
-            problems.append(f"{rel}: model {model!r} is missing from LOGO_FILES in language/assets/language-page.js")
+        if model not in build.LOGO_FILES:
+            problems.append(f"{rel}: model {model!r} is missing from {REGISTRY}")
     # <base href="/language/"> makes asset and data paths relative to language/
     for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', actual))):
         if not (LANG / ref).exists():
@@ -215,7 +211,8 @@ def main() -> int:
     problems.extend(check_links(pages))
 
     # images the shared script builds at run time
-    for name in sorted(set(re.findall(r'"((?:logo|icon|map)-[\w-]+)"', JS))):
+    for name in sorted(set(re.findall(r'"((?:logo|icon|map)-[\w-]+)"', JS)) | set(build.LOGO_FILES.values())
+                       | set(build.SPEECH_FILES.values())):
         if not (LANG / "assets" / "kinyarwanda" / f"{name}.svg").exists():
             problems.append(f"language/assets/language-page.js: language/assets/kinyarwanda/{name}.svg does not exist")
 
