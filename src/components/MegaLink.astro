@@ -1,7 +1,6 @@
 ---
 // One leaf in a MegaMenu panel or the phone drawer (Figma: Mega/Link). kind=icon has a 36px tile with a 16px icon;
-// kind=plain is the title and description alone, its title cut to two lines. A link without href (the offices) is
-// plain text with no hover.
+// kind=plain is the title and description alone, its title cut to two lines.
 import type { MenuLink } from '../data/mega-menu';
 
 interface Props {
@@ -10,10 +9,9 @@ interface Props {
   phone?: boolean;
 }
 const { link, phone = false } = Astro.props;
-const Tag = link.href ? 'a' : 'div';
 const description = phone && link.phoneDescription ? link.phoneDescription : link.description;
 ---
-<Tag class:list={['mega-link', link.icon ? 'mega-link-icon' : 'mega-link-plain']} href={link.href}>
+<a class:list={['mega-link', link.icon ? 'mega-link-icon' : 'mega-link-plain']} href={link.href}>
   {link.icon && (
     <span class="mega-tile">
       <img src={`/mega-menu/${link.icon}.svg`} width="16" height="16" alt="" loading="lazy" />
@@ -27,7 +25,7 @@ const description = phone && link.phoneDescription ? link.phoneDescription : lin
     </span>
     <span class="mega-link-desc">{description}</span>
   </span>
-</Tag>
+</a>
 <style is:global>
   .mega-link {
     display: flex;

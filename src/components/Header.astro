@@ -262,20 +262,18 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
                 </div>
               </div>
             )}
-            {panel.columns
-              .filter((column) => !column.desktopOnly)
-              .map((column) => (
-                <div class="mega-block">
-                  <p class="mega-eyebrow">{column.eyebrow}</p>
-                  <ul class="mega-links">
-                    {column.links.map((link) => (
-                      <li>
-                        <MegaLink link={link} phone />
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              ))}
+            {panel.columns.map((column) => (
+              <div class="mega-block">
+                <p class="mega-eyebrow">{column.eyebrow}</p>
+                <ul class="mega-links">
+                  {column.links.map((link) => (
+                    <li>
+                      <MegaLink link={link} phone />
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
             {panel.phoneMore && (
               <a class="mega-cta mega-more" href={panel.phoneMore.href}>
                 {panel.phoneMore.label}

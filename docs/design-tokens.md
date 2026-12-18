@@ -133,11 +133,11 @@ Also different from the Figma frames, and why:
   "Login" (so not Figma's "Log in"). Figma's account menu, phone account sheet and signed-in drawer card are left out
   (decided 2026-12-16). The button is in the phone bar too, since the proxy swaps only one "Login" per page, so the
   phone drawer ends with Book a demo alone. Book a demo stays visible when signed in.
-- **Left out**: "Model pages" and "Model leaderboards" (no live page yet). "Language pages" links to
-  `/language-evaluation/` until its page exists.
+- **Left out**: "Model pages" and "Model leaderboards" (no live page yet). Company's "Offices" column, until the
+  team settles which locations and entities to list. "Language pages" links to `/language-evaluation/` until its
+  page exists.
 - **Links**: Agent Builder goes to `gooey.ai/agent/`, where Figma's `/copilot` redirects. Community is gooey.ai's
-  Discord invite, "Talk to the research team" is the contact page; Figma gives no URL for either. The offices are
-  addresses, not links.
+  Discord invite, "Talk to the research team" is the contact page; Figma gives no URL for either.
 - **Figma's own inconsistency**, followed as drawn: phone group rows are 60px (the component note says 56).
 - **The phone menu alternatives** on the "Mobile options" page (drill-in, in place) are undecided; this is the
   accordion from the "Mega menu" page.
