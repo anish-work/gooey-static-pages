@@ -137,7 +137,8 @@ Also different from the Figma frames, and why:
   team settles which locations and entities to list. "Language pages" links to `/language-evaluation/` until its
   page exists.
 - **Links**: Agent Builder goes to `gooey.ai/agent/`, where Figma's `/copilot` redirects. Community is gooey.ai's
-  Discord invite, "Talk to the research team" is the contact page; Figma gives no URL for either.
+  Discord invite, "Talk to the research team" is the contact page; Figma gives no URL for either. Book a demo
+  opens in a new tab: the contact page's demo form redirects to Google Calendar's booking page.
 - **Figma's own inconsistency**, followed as drawn: phone group rows are 60px (the component note says 56).
 - **The phone menu alternatives** on the "Mobile options" page (drill-in, in place) are undecided; this is the
   accordion from the "Mega menu" page.

@@ -11,6 +11,13 @@
 import { Image } from "astro:assets";
 import MegaLink from "./MegaLink.astro";
 import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
+
+// Booking a demo ends on Google Calendar (the contact page's form redirects there), so it opens in a new tab and the
+// visitor keeps this page.
+function linkTarget(href: string) {
+  if (href === BOOK_DEMO) return { target: "_blank", rel: "noopener" };
+  return {};
+}
 ---
 
 <header class="mega" id="megaHeader">
@@ -157,7 +164,11 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
                   <div class="mega-strip">
                     <div class="mega-inner mega-strip-body">
                       <p>{panel.footer.text}</p>
-                      <a class="mega-cta" href={panel.footer.href}>
+                      <a
+                        class="mega-cta"
+                        href={panel.footer.href}
+                        {...linkTarget(panel.footer.href)}
+                      >
                         {panel.footer.label}
                         <img
                           src="/mega-menu/arrow-right.svg"
@@ -184,7 +195,11 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
         {/* Kept on one line: the gooey.ai proxy swaps the exact text ">Login<". */}
         <!-- prettier-ignore -->
         <a class="mega-btn mega-btn-ghost mega-login" href={LOGIN}><span class="mega-login-text">Login</span></a>
-        <a class="mega-btn mega-btn-primary mega-desktop" href={BOOK_DEMO}>
+        <a
+          class="mega-btn mega-btn-primary mega-desktop"
+          href={BOOK_DEMO}
+          {...linkTarget(BOOK_DEMO)}
+        >
           Book a demo
         </a>
         <button
@@ -275,7 +290,11 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
               </div>
             ))}
             {panel.phoneMore && (
-              <a class="mega-cta mega-more" href={panel.phoneMore.href}>
+              <a
+                class="mega-cta mega-more"
+                href={panel.phoneMore.href}
+                {...linkTarget(panel.phoneMore.href)}
+              >
                 {panel.phoneMore.label}
                 <img
                   src="/mega-menu/arrow-right.svg"
@@ -296,7 +315,11 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
       </li>
     </ul>
     <div class="mega-drawer-foot">
-      <a class="mega-btn mega-btn-primary" href={BOOK_DEMO}>
+      <a
+        class="mega-btn mega-btn-primary"
+        href={BOOK_DEMO}
+        {...linkTarget(BOOK_DEMO)}
+      >
         Book a demo
       </a>
     </div>
