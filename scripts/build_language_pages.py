@@ -869,6 +869,14 @@ def agent_faq(a: dict, f: dict) -> str:
 
 
 def render_agent(slug: str) -> str:
+    p = agent_parts(slug)
+    head = AGENT_HEAD.format(lang=p["slots"]["lang"], header_css=HEADER_CSS, seo=p["seo"])
+    cfg = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
+    return head + p["body"].rstrip("\n") + "\n" + AGENT_TAIL.format(config=cfg)
+
+
+def agent_parts(slug: str) -> dict:
+    """Everything /language/<slug>/ai-agent computes: template slots, page script config, SEO tags, filled body."""
     a = agent_content(slug)
     f = agent_facts(a)
     lang, top = a["lang"], f["top"]
@@ -953,9 +961,7 @@ def render_agent(slug: str) -> str:
            f"with a {top['time']:.1f} s median reply.")
     titles = [f"Build a {lang} AI Agent for WhatsApp & Phone{seo.BRAND}", f"Build a {lang} AI Agent{seo.BRAND}"]
     seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, body, "AI agent")
-    head = AGENT_HEAD.format(lang=lang, header_css=HEADER_CSS, seo=seo_tags)
-    cfg = json.dumps(config, ensure_ascii=False, separators=(", ", ": "))
-    return head + body.rstrip("\n") + "\n" + AGENT_TAIL.format(config=cfg)
+    return {"slots": slots, "config": config, "seo": seo_tags, "body": body}
 
 
 def agent_slugs() -> list[str]:
@@ -1025,6 +1031,13 @@ def stt_slugs() -> list[str]:
 
 
 def render_stt(slug: str) -> str:
+    p = stt_parts(slug)
+    head = STT_HEAD.format(lang=p["slots"]["lang"], header_css=HEADER_CSS, seo=p["seo"])
+    cfg = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
+    return head + p["body"].rstrip("\n") + "\n" + STT_TAIL.format(config=cfg)
+
+
+def stt_parts(slug: str) -> dict:
     """/language/<slug>/speech-to-text. Wording comes from the content file's "stt" block; every score, time, average and
     link is computed from the language's evaluation data, so this page can't disagree with the language page."""
     import html as _html
@@ -1236,9 +1249,7 @@ def render_stt(slug: str) -> str:
     alt = (f"{title}: {len(recs)} recognizers compared on {page['questions']} spoken questions; the top chain, {name(top)}, "
            f"scored {top['score']} out of 100.")
     seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, body, "Speech to text")
-    head = STT_HEAD.format(lang=lang, header_css=HEADER_CSS, seo=seo_tags)
-    cfg = json.dumps(stt_config, ensure_ascii=False, separators=(", ", ": "))
-    return head + body.rstrip("\n") + "\n" + STT_TAIL.format(config=cfg)
+    return {"slots": slots, "config": stt_config, "seo": seo_tags, "body": body}
 
 
 def all_pages(only: list[str] | None = None) -> dict[pathlib.Path, str]:
