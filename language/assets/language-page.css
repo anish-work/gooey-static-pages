@@ -302,7 +302,11 @@ body {
   font-size: 14px;
   line-height: 1.5;
 }
+/* tokens.css loads after this file on the Astro pages and sets the site's column (--maxw, --pad-x) on :root.
+   Setting it on main keeps these pages' 1032px column for the content and leaves the MegaMenu and footer on the site's. */
 main {
+  --pad-x: clamp(20px, 4vw, 60px);
+  --maxw: 1032px;
   display: flex;
   flex-direction: column;
   gap: 72px;
@@ -2659,7 +2663,8 @@ a.lang-pill.lang-pill-new {
   }
 }
 @media (max-width: 640px) {
-  :root {
+  :root,
+  main {
     --pad-x: 16px;
   }
   main {
