@@ -52,59 +52,29 @@ def check_hub(slug: str) -> list[str]:
         problems.append(f"{rel}: model {missing!r} has no label_box in {REGISTRY}")
     for missing in sorted(speech - set(build.REGISTRY["speech"])):
         problems.append(f"{rel}: speech engine {missing!r} is missing from {REGISTRY}")
+    return problems + built_assets(rel)
+
+
+def built_assets(rel: str) -> list[str]:
+    """An Astro-built language page in dist/: it exists, and the assets and data it references exist
+    (<base href="/language/"> makes their paths relative to language/)."""
     built = DIST / rel
     if not built.exists():
-        return problems + [f"dist/{rel} is missing: run `npm run build` (and `python3 scripts/prepare_pages.py`)"]
-    # <base href="/language/"> makes asset and data paths relative to language/
-    for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', built.read_text(encoding="utf-8")))):
-        if not (LANG / ref).exists():
-            problems.append(f"{rel}: {ref} does not exist under language/")
-    return problems
+        return [f"dist/{rel} is missing: run `python3 scripts/prepare_pages.py` and `npm run build`"]
+    return [f"{rel}: {ref} does not exist under language/"
+            for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', built.read_text(encoding="utf-8"))))
+            if not (LANG / ref).exists()]
 
 
 def check_agent(slug: str) -> list[str]:
-    problems = []
-    page_file = LANG / slug / "ai-agent" / "index.html"
     rel = f"language/{slug}/ai-agent/index.html"
-    expected = build.render_agent(slug)
-    actual = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
-    if actual != expected:
-        return [f"{rel}: differs from the generator's output; run `python3 scripts/build_language_pages.py {slug}`"]
-    styles = re.findall(r"<style>(.*?)</style>", actual, re.S)
-    if len(styles) != 1 or styles[0].strip() != HEADER_CSS.strip():
-        problems.append(f"{rel}: has CSS other than the shared header; put it in language/assets/language-agent.css")
-    scripts = re.findall(r"<script(?: [^>]*)?>", actual)
-    if scripts != [LD_JSON, "<script>", '<script src="assets/language-agent.js">', '<script src="assets/language-links.js">']:
-        problems.append(f"{rel}: unexpected <script> tags {scripts}")
-    agent = build.agent_content(slug)
-    for model in agent["models"]:
-        if model not in build.LOGO_FILES:
-            problems.append(f"{rel}: model {model!r} is missing from {REGISTRY}")
-    # <base href="/language/"> makes asset and data paths relative to language/
-    for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', actual))):
-        if not (LANG / ref).exists():
-            problems.append(f"{rel}: {ref} does not exist under language/")
-    return problems
+    problems = [f"{rel}: model {m!r} is missing from {REGISTRY}"
+                for m in build.agent_content(slug)["models"] if m not in build.LOGO_FILES]
+    return problems + built_assets(rel)
 
 
 def check_stt(slug: str) -> list[str]:
-    problems = []
-    page_file = LANG / slug / "speech-to-text" / "index.html"
-    rel = f"language/{slug}/speech-to-text/index.html"
-    actual = page_file.read_text(encoding="utf-8") if page_file.exists() else ""
-    if actual != build.render_stt(slug):
-        return [f"{rel}: differs from the generator's output; run `python3 scripts/build_language_pages.py {slug}`"]
-    styles = re.findall(r"<style>(.*?)</style>", actual, re.S)
-    if len(styles) != 1 or styles[0].strip() != HEADER_CSS.strip():
-        problems.append(f"{rel}: has CSS other than the shared header; put it in language/assets/language-stt.css")
-    scripts = re.findall(r"<script(?: [^>]*)?>", actual)
-    if scripts != [LD_JSON, "<script>", '<script src="assets/language-samples.js">', '<script src="assets/language-stt.js">',
-                   '<script src="assets/language-links.js">']:
-        problems.append(f"{rel}: unexpected <script> tags {scripts}")
-    for ref in sorted(set(re.findall(r'(?:src|href)="((?:assets|data)/[^"?#]+)"', actual))):
-        if not (LANG / ref).exists():
-            problems.append(f"{rel}: {ref} does not exist under language/")
-    return problems
+    return built_assets(f"language/{slug}/speech-to-text/index.html")
 
 
 def resolve(page: pathlib.Path, text: str, href: str) -> pathlib.Path:
@@ -190,9 +160,11 @@ def main() -> int:
     for slug in build.stt_slugs():
         problems.extend(check_stt(slug))
     pages = build.all_pages()
-    # the Astro-built language pages join the link graph from dist/, under their served path
-    hubs = {LANG / slug / "index.html": (DIST / "language" / slug / "index.html").read_text(encoding="utf-8")
-            for slug in slugs if (DIST / "language" / slug / "index.html").exists()}
+    # the Astro-built language, ai-agent and speech-to-text pages join the link graph from dist/, under their served path
+    built = [f"{slug}/index.html" for slug in slugs] + [f"{slug}/ai-agent/index.html" for slug in build.agent_slugs()] + [
+        f"{slug}/speech-to-text/index.html" for slug in build.stt_slugs()]
+    hubs = {LANG / rel: (DIST / "language" / rel).read_text(encoding="utf-8")
+            for rel in built if (DIST / "language" / rel).exists()}
     for path, html in pages.items():
         if path.parts[-4] == "models" or "models" in path.relative_to(build.ROOT).parts[:1]:
             problems.extend(check_model(path, html))
@@ -205,15 +177,15 @@ def main() -> int:
             problems.append(f"language/assets/language-page.js: language/assets/kinyarwanda/{name}.svg does not exist")
 
     # a language page that exists on disk but has no source can't be regenerated
-    for page in sorted(LANG.glob("*/index.html")):
-        problems.append(f"language/{page.parent.name}/index.html: /language/<slug>/ is built by Astro now; delete this file")
+    for page in sorted([*LANG.glob("*/index.html"), *LANG.glob("*/ai-agent/index.html"), *LANG.glob("*/speech-to-text/index.html")]):
+        problems.append(f"{page.relative_to(build.ROOT)}: this page is built by Astro now; delete this file")
 
     if problems:
         print("\n".join(problems))
         return 1
     n_models = sum(1 for p in pages if p.relative_to(build.ROOT).parts[0] == "models")
     print(f"ok: {len(slugs)} language, {len(build.agent_slugs())} ai-agent, {len(build.stt_slugs())} speech-to-text and "
-          f"{n_models} model page(s) are in sync with the templates, "
+          f"{n_models} model page(s) are built and in sync, "
           f"and their links resolve ({', '.join(slugs)})")
     return 0
 

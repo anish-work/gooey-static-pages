@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compute the /language/<name> pages, and build their ai-agent and speech-to-text pages.
+"""Compute the /language/<name> pages and their ai-agent and speech-to-text pages, and build the model pages.
 
     python3 scripts/build_language_pages.py              # rewrite every generated page
     python3 scripts/build_language_pages.py swahili      # just one
@@ -18,9 +18,10 @@ The numbers come straight from the data files in language/data/<code>/ (summary 
 so the chart, table, hero sentence and hero "recommended chain" card can't disagree with the data. Models and speech
 engines (logos, makers, short names) are in language/_src/registry.json.
 
-A second page type, /language/<name>/ai-agent, is built from language/_src/agent.tmpl,
-the content file's "agent" block and the shared language/assets/language-agent.{css,js}. Everything on it
-that is not wording (recommended chains, scores, costs, CO2e, FAQ numbers) is computed from the same data.
+The ai-agent and speech-to-text pages are Astro pages too (src/pages/language/[slug]/ai-agent/ and speech-to-text/),
+filled from agent_parts() and stt_parts() the same way. Everything on them that is not wording (recommended chains,
+scores, costs, CO2e, FAQ numbers, transcripts) is computed from the same data. This script still writes the
+/models/<model>/<language>/ pages (scripts/build_model_pages.py).
 """
 
 from __future__ import annotations
@@ -652,7 +653,7 @@ def hub_seo(page: dict, csv_rows: list, faq_html: str) -> str:
                     image=image, graph=graph)
 
 
-def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], card: dict, alt: str, body: str,
+def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], card: dict, alt: str, faq_html: str,
             crumb: str) -> str:
     """Search and sharing tags for a page under /language/<slug>/ (ai-agent, speech-to-text). titles and descriptions
     are wordings from fullest to shortest; the first that fits Google's limits is used."""
@@ -662,7 +663,7 @@ def sub_seo(page: dict, path: str, titles: list[str], descriptions: list[str], c
     image = seo.og_image(path, card, alt)
     graph = [seo.ORG, seo.webpage(path, title, description, image, page["snapshot"], seo.language(lang, page.get("endonym"))),
              seo.breadcrumbs(path, [("Home", seo.SITE), seo.EVALS, (lang, seo.url(f"language/{page['slug']}")), (crumb, None)]),
-             *seo.faq(path, body)]
+             *seo.faq(path, faq_html)]
     return seo.head(path=path, title=title, description=description, og_title=title.removesuffix(seo.BRAND),
                     image=image, graph=graph)
 
@@ -685,42 +686,6 @@ def slugs() -> list[str]:
 
 # ---------------------------------------------------------------------------------------------------------
 # /language/<name>/ai-agent
-
-# The page's own <base> comes before the GOOEY-BASE-HREF placeholder. Only the first <base> in a document counts, and
-# gooey.ai's proxy replaces the placeholder with <base href="<Pages host>/<this page's folder>/">, which would send the
-# relative paths below one or two folders too deep. With ours first, gooey.ai requests <path> on gooey.ai, which
-# redirects to the Pages host (CORS allows the fetch of samples.json). It is root-absolute, not "../": gooey.ai
-# serves a page both with and without its trailing slash, and "../" from /language/x (no slash) is the site root.
-AGENT_HEAD = """<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <base href="/language/" />
-    <!-- GOOEY-BASE-HREF -->
-{seo}    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-    />
-    <style>
-{header_css}    </style>
-    <link rel="stylesheet" href="assets/language-page.css" />
-    <link rel="stylesheet" href="assets/language-agent.css" />
-  </head>
-  <body>
-"""
-
-AGENT_TAIL = """
-    <script>
-      window.AGENT_PAGE = {config};
-    </script>
-    <script src="assets/language-agent.js"></script>
-    <script src="assets/language-links.js"></script>
-  </body>
-</html>
-"""
 
 CHECK_SVG = ('<svg class="ag-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" '
              'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3.5 8.5 3 3 6-7"/></svg>')
@@ -868,15 +833,9 @@ def agent_faq(a: dict, f: dict) -> str:
                      for i, (q, ans) in enumerate(qa))
 
 
-def render_agent(slug: str) -> str:
-    p = agent_parts(slug)
-    head = AGENT_HEAD.format(lang=p["slots"]["lang"], header_css=HEADER_CSS, seo=p["seo"])
-    cfg = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
-    return head + p["body"].rstrip("\n") + "\n" + AGENT_TAIL.format(config=cfg)
-
-
 def agent_parts(slug: str) -> dict:
-    """Everything /language/<slug>/ai-agent computes: template slots, page script config, SEO tags, filled body."""
+    """Everything /language/<slug>/ai-agent computes: the values its Astro template
+    (src/pages/language/[slug]/ai-agent/index.astro) fills in, the page script's config and the SEO tags."""
     a = agent_content(slug)
     f = agent_facts(a)
     lang, top = a["lang"], f["top"]
@@ -927,7 +886,6 @@ def agent_parts(slug: str) -> dict:
                               "energyKwh": per and per["energyKwh"]}, "channels": channels}
 
     slots = {
-        "header": HEADER_HTML.format(title=f"Build a {lang} AI agent").rstrip("\n"),
         "slug": slug, "lang": lang, "art_hero": art("hero"), "art_channel": art("channel"),
         "build_url": new_url(lang, top),
         "chain_rows": "\n".join(chain_rows), "model_rows": "\n".join(model_rows), "file_rows": file_rows,
@@ -939,12 +897,6 @@ def agent_parts(slug: str) -> dict:
         "top_energy": "Not covered" if not per else amount(per["energyKwh"], "kWh"),
         "faq_items": agent_faq(a, f), "language_list": language_list(lang, lambda s: f"{s}/ai-agent/"),
     }
-    body = (SRC / "agent.tmpl").read_text()
-    for key, value in slots.items():
-        body = body.replace("{{%s}}" % key, value)
-    left = re.findall(r"\{\{\w+\}\}", body)
-    if left:
-        raise SystemExit(f"{slug} ai-agent: unfilled template slots {sorted(set(left))}")
     launch = f"Launch a {lang} AI agent on WhatsApp, phone calls or the web, built on the most accurate AI in our tests"
     descriptions = [f"{launch}: {chain_label(top)} ({top['score']}/100).", f"{launch} ({top['score']}/100).",
                     f"Launch a {lang} AI agent on WhatsApp, phone calls or the web with {chain_label(top)}, "
@@ -960,28 +912,14 @@ def agent_parts(slug: str) -> dict:
     alt = (f"{title}: {chain_label(top)}, the most accurate chain tested, scored {top['score']} out of 100 "
            f"with a {top['time']:.1f} s median reply.")
     titles = [f"Build a {lang} AI Agent for WhatsApp & Phone{seo.BRAND}", f"Build a {lang} AI Agent{seo.BRAND}"]
-    seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, body, "AI agent")
-    return {"slots": slots, "config": config, "seo": seo_tags, "body": body}
+    faq_html = f'<section id="faq">{slots["faq_items"]}</section>'
+    seo_tags = sub_seo(page, f"language/{slug}/ai-agent", titles, descriptions, card, alt, faq_html, "AI agent")
+    return {"slots": slots, "config": config, "seo": seo_tags}
 
 
 def agent_slugs() -> list[str]:
     return [s for s in slugs() if "agent" in content(s)]
 
-
-STT_HEAD = AGENT_HEAD.replace(
-    '<link rel="stylesheet" href="assets/language-agent.css" />',
-    '<link rel="stylesheet" href="assets/language-agent.css" />\n    <link rel="stylesheet" href="assets/language-stt.css" />')
-
-STT_TAIL = """
-    <script>
-      window.STT_PAGE = {config};
-    </script>
-    <script src="assets/language-samples.js"></script>
-    <script src="assets/language-stt.js"></script>
-    <script src="assets/language-links.js"></script>
-  </body>
-</html>
-"""
 
 COPY_SVG = ('<svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.4" '
             'stroke-linejoin="round" aria-hidden="true"><rect x="5.5" y="5.5" width="8" height="8" rx="1.5"/>'
@@ -1028,13 +966,6 @@ def compare_words(expert: str, heard: str) -> dict:
 
 def stt_slugs() -> list[str]:
     return [s for s in slugs() if "stt" in content(s)]
-
-
-def render_stt(slug: str) -> str:
-    p = stt_parts(slug)
-    head = STT_HEAD.format(lang=p["slots"]["lang"], header_css=HEADER_CSS, seo=p["seo"])
-    cfg = json.dumps(p["config"], ensure_ascii=False, separators=(", ", ": "))
-    return head + p["body"].rstrip("\n") + "\n" + STT_TAIL.format(config=cfg)
 
 
 def stt_parts(slug: str) -> dict:
@@ -1209,7 +1140,6 @@ def stt_parts(slug: str) -> dict:
                  f"<strong>highest Index</strong> on answers to questions asked by native speakers.")
 
     slots = {
-        "header": HEADER_HTML.format(title=f"{lang} speech to text").rstrip("\n"),
         "slug": slug, "lang": lang, "lang_code": st.get("lang_code", ""),
         "voice_note": voice_note(page), "heard_label": shown["label"], "heard_logo": shown["logo"],
         "heard_text": esc(heard_by(hero_q, shown)),
@@ -1219,18 +1149,12 @@ def stt_parts(slug: str) -> dict:
         "sample_english": esc(sample["questionEnglish"]),
         "sample_transcript": esc(sample["transcript"]), "sample_answer": esc(sample["answer"]),
         "sample_speech": sample_speech, "sample_model": sample_model,
-        "api_curl": esc(curl), "api_prompt": esc(prompt),
+        "api_curl": esc(curl), "api_prompt": prompt,  # api_prompt is an attribute: Astro escapes it
         "faq_section": faq_section, "lead_html": lead_html,
         "cta_text": f"Start from {name(top)}, the chain with the highest {lang} Index.",
         "build_url": new_url(lang, top), "voice_build_url": new_url(lang, top, "voice agent"),
         "language_list": language_list(lang, lambda s: f"{s}/speech-to-text/" if "stt" in content(s) else None),
     }
-    body = (SRC / "stt.tmpl").read_text()
-    for key, value in slots.items():
-        body = body.replace("{{%s}}" % key, value)
-    left = re.findall(r"\{\{\w+\}\}", body)
-    if left:
-        raise SystemExit(f"{slug} speech-to-text: unfilled template slots {sorted(set(left))}")
     labels = f"{', '.join(r['label'] for r in recs[:-1])} and {recs[-1]['label']}"
     q, best = page["questions"], f"Best result: {top['score']}/100 with {rec['label']}."
     descriptions = [f"Turn spoken {lang} into text. {labels} compared on {q} real spoken questions; {name(top)} scored {top['score']}/100.",
@@ -1248,19 +1172,14 @@ def stt_parts(slug: str) -> dict:
             "visual": {"kind": "art", "src": stt_art_file()}}
     alt = (f"{title}: {len(recs)} recognizers compared on {page['questions']} spoken questions; the top chain, {name(top)}, "
            f"scored {top['score']} out of 100.")
-    seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, body, "Speech to text")
-    return {"slots": slots, "config": stt_config, "seo": seo_tags, "body": body}
+    seo_tags = sub_seo(page, f"language/{slug}/speech-to-text", titles, descriptions, card, alt, faq_section,
+                       "Speech to text")
+    return {"slots": slots, "config": stt_config, "seo": seo_tags}
 
 
 def all_pages(only: list[str] | None = None) -> dict[pathlib.Path, str]:
     """Every generated page: output path -> HTML. `only` filters by language slug."""
     pages = {}
-    for slug in agent_slugs():
-        if not only or slug in only:
-            pages[LANG / slug / "ai-agent" / "index.html"] = render_agent(slug)
-    for slug in stt_slugs():
-        if not only or slug in only:
-            pages[LANG / slug / "speech-to-text" / "index.html"] = render_stt(slug)
     import build_model_pages  # imported here: it imports this module
     for path, page in build_model_pages.pages().items():
         if not only or path.parent.name in only:

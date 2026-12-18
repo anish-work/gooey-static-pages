@@ -1,0 +1,369 @@
+{
+  "slug": "kinyarwanda",
+  "slots": {
+    "slug": "kinyarwanda",
+    "lang": "Kinyarwanda",
+    "lang_code": "rw",
+    "voice_note": "<div class=\"voice-note\" id=\"heroVoice\">\n              <div class=\"player\">\n                <button type=\"button\" class=\"play\" aria-label=\"Play the Kinyarwanda question\"><img class=\"vp-play\" src=\"assets/kinyarwanda/icon-play.svg\" alt=\"\" width=\"10\" height=\"10\" /><svg class=\"vp-pause\" width=\"10\" height=\"10\" viewBox=\"0 0 10 10\" aria-hidden=\"true\"><rect x=\"1.5\" y=\"1\" width=\"2.5\" height=\"8\" rx=\"1\" /><rect x=\"6\" y=\"1\" width=\"2.5\" height=\"8\" rx=\"1\" /></svg></button>\n                <span class=\"wave\" aria-hidden=\"true\"><i style=\"height:4px\"></i><i style=\"height:8px\"></i><i style=\"height:14px\"></i><i style=\"height:10px\"></i><i style=\"height:18px\"></i><i style=\"height:12px\"></i><i style=\"height:8px\"></i><i style=\"height:16px\"></i><i style=\"height:20px\"></i><i class=\"dim\" style=\"height:14px\"></i><i class=\"dim\" style=\"height:9px\"></i><i class=\"dim\" style=\"height:6px\"></i><i class=\"dim\" style=\"height:12px\"></i><i class=\"dim\" style=\"height:18px\"></i><i class=\"dim\" style=\"height:14px\"></i><i class=\"dim\" style=\"height:8px\"></i><i class=\"dim\" style=\"height:5px\"></i><i class=\"dim\" style=\"height:10px\"></i><i class=\"dim\" style=\"height:15px\"></i><i class=\"dim\" style=\"height:9px\"></i><i class=\"dim\" style=\"height:6px\"></i><i class=\"dim\" style=\"height:4px\"></i><i class=\"dim\" style=\"height:8px\"></i><i class=\"dim\" style=\"height:12px\"></i></span>\n                <time></time>\n              </div>\n              <p class=\"vn-text\">Ni gute imiti igabanya ububabare (aspirine) igira uruhare mu kuvura kw’amaraso?</p>\n              <p class=\"vn-sub\">“How does aspirin affect the coagulation process?”</p>\n              <audio preload=\"metadata\" src=\"https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/a6ebafb8-db32-11f0-86f2-02420a0001e9/Health_Q18_RW_B09.wav.wav\"></audio>\n            </div>",
+    "heard_label": "Omnilingual",
+    "heard_logo": "logo-meta",
+    "heard_text": "nigute imiti igabanya ububabare aspirine igira uruhare mu kuvura kw&#x27;amaraso",
+    "copy_svg": "<svg viewBox=\"0 0 16 16\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect x=\"5.5\" y=\"5.5\" width=\"8\" height=\"8\" rx=\"1.5\"/><path d=\"M10.5 3.5V3A1.5 1.5 0 0 0 9 1.5H3A1.5 1.5 0 0 0 1.5 3v6A1.5 1.5 0 0 0 3 10.5h.5\"/></svg>",
+    "model_cards": "            <article class=\"st-card rec\"><span class=\"st-tag\"><svg viewBox=\"0 0 12 12\" width=\"12\" height=\"12\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m2.5 6.5 2.2 2.2 4.8-5.4\"/></svg>Recommended · Sovereign</span><h3><img src=\"assets/kinyarwanda/logo-meta-24.svg\" alt=\"\" width=\"24\" height=\"24\" />Omnilingual</h3><p>By Meta. Faster than Intron with every language model we paired it with. Powers the top chain, DeepSeek V4 + Omnilingual: <strong>92 / 100</strong> Kinyarwanda Index.</p></article>\n            <article class=\"st-card\"><span class=\"st-tag\">Built-in audio · Private API</span><h3><img src=\"assets/kinyarwanda/logo-gemini-24.svg\" alt=\"\" width=\"24\" height=\"24\" />Gemini 3.1 Pro</h3><p>By Google. It listens to the question and answers in one step: <strong>90 / 100</strong> Kinyarwanda Index, 8.9 s median reply.</p></article>\n            <article class=\"st-card\"><span class=\"st-tag\">Regional model · Sovereign</span><h3><img src=\"assets/kinyarwanda/logo-intron.svg\" alt=\"\" width=\"24\" height=\"24\" />Intron</h3><p>Built for African languages. Best paired with Claude Sonnet 5: <strong>87 / 100</strong> Kinyarwanda Index.</p></article>",
+    "art_step1": "<img class=\"ag-art\" src=\"assets/speech-to-text/step1.webp\" alt=\"A hand holding a phone that turns a spoken voice note into text, outside a health clinic\" width=\"1024\" height=\"768\" />",
+    "rec_label": "Omnilingual",
+    "rec_logo": "logo-meta",
+    "sample_english": "What is the official language of Kenya?",
+    "sample_transcript": "ni uruhe rurimi rwemewe n&#x27;amategeko muri kenya",
+    "sample_answer": "The official languages of Kenya are English and Swahili.",
+    "sample_speech": "Omnilingual",
+    "sample_model": "GPT-5.6 Sol",
+    "api_curl": "curl https://api.gooey.ai/v2/speech \\\n  -H &quot;Authorization: Bearer $GOOEY_API_KEY&quot; \\\n  -H &quot;Content-Type: application/json&quot; \\\n  -d &#x27;{\n    &quot;documents&quot;: [&quot;https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/f51c98dc-8f29-11f0-b9e2-02420a0001fa/Generic_Q5_RW_B05.m4a.wav&quot;],\n    &quot;selected_model&quot;: &quot;meta_omnilingual_asr_llm_7b&quot;,\n    &quot;language&quot;: &quot;kin_Latn&quot;\n  }&#x27;",
+    "api_prompt": "Transcribe spoken Kinyarwanda with the Gooey.AI speech API.\nPOST https://api.gooey.ai/v2/speech with the header Authorization: Bearer $GOOEY_API_KEY and a JSON body:\n- documents: a list of public audio file URLs\n- selected_model: \"meta_omnilingual_asr_llm_7b\" (Omnilingual, the speech recognizer in the best Kinyarwanda chain in our Aug 30, 2026 evaluation)\n- language: \"kin_Latn\"\nGet a key at https://gooey.ai/account/api-keys/ and see https://api.gooey.ai/docs for the response format.\n\nExample:\ncurl https://api.gooey.ai/v2/speech \\\n  -H \"Authorization: Bearer $GOOEY_API_KEY\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\n    \"documents\": [\"https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/f51c98dc-8f29-11f0-b9e2-02420a0001fa/Generic_Q5_RW_B05.m4a.wav\"],\n    \"selected_model\": \"meta_omnilingual_asr_llm_7b\",\n    \"language\": \"kin_Latn\"\n  }'\n",
+    "faq_section": "<section class=\"section\" id=\"faq\" aria-labelledby=\"faq-title\">\n        <div class=\"container faq\">\n          <h2 id=\"faq-title\">Frequently asked questions</h2>\n          <div class=\"faq-list\">\n            <details open><summary>What is the best Kinyarwanda speech to text?</summary><p>Meta’s Omnilingual was the strongest speech recognition in our Aug 30, 2026 Kinyarwanda benchmark: chains using it averaged a Kinyarwanda Index of 84.6/100, against 81.4/100 for Intron. Gemini 3.1 Pro (direct audio), which needs no separate speech step, scored 90/100. See the <a href=\"kinyarwanda/#all-chains\">benchmark results</a>. These are complete-workflow results, not standalone speech-recognition scores.</p></details>\n            <details open><summary>Does it work on WhatsApp voice notes and phone calls?</summary><p>The 24 benchmark questions were sent as WhatsApp voice notes. For phone-call pilots, 10 of the 11 chains stayed below our 10-second median response-time target; the fastest was Kimi K3 + Omnilingual (6.7 seconds). These timings exclude a complete phone connection and spoken reply; test telephony, network and text-to-speech latency before launch.</p></details>\n            <details open><summary>Can I run it on my own servers?</summary><p>Omnilingual is an open-weight speech recognition model from Meta, so it can run on your own servers; paired with an open-weight language model such as DeepSeek V4, the whole Kinyarwanda chain can run on local hardware. Intron’s offline option still needs confirming for Kinyarwanda, and Gemini 3.1 Pro is a private API. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment.</p></details>\n            <details open><summary>What does the Kinyarwanda Index measure?</summary><p>The Kinyarwanda Index is the mean semantic-similarity score between a workflow’s answers and the reference answers, scaled from 0 to 100. The evaluation CSV records scores for the 24 benchmark questions, with a higher Index indicating closer agreement in meaning. It is not the percentage of questions answered correctly, a standalone transcription score or a safety certification.</p></details>\n          </div>\n        </div>\n      </section>",
+    "lead_html": "Turn spoken Kinyarwanda into text. Our latest Kinyarwanda Index eval conducted on <strong>30th Aug, 2026</strong> found that <strong>Omnilingual</strong> ASR, paired with the <strong>DeepSeek V4</strong> language model, scored the <strong>highest Index</strong> on answers to questions asked by native speakers.",
+    "cta_text": "Start from DeepSeek V4 + Omnilingual, the chain with the highest Kinyarwanda Index.",
+    "build_url": "https://gooey.ai/new/?text=Build+Kinyarwanda+WhatsApp+bot+with+DeepSeek+and+Omnilingual",
+    "voice_build_url": "https://gooey.ai/new/?text=Build+Kinyarwanda+voice+agent+with+DeepSeek+and+Omnilingual",
+    "language_list": "<ul class=\"language-list\" aria-label=\"Other Gooey.AI languages\"><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ke.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Swahili</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ng.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Hausa</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ng.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Yoruba</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ng.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Igbo</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ng.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Nigerian Pidgin</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/ke.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Kikuyu</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/et.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Amharic</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/in.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Hindi</span></span></li><li><span class=\"lang-pill\"><img class=\"lang-flag\" src=\"assets/flags/pk.svg\" alt=\"\" width=\"24\" height=\"24\" /><span>Urdu</span></span></li><li><a class=\"lang-pill lang-pill-new\" href=\"mailto:research@gooey.ai?subject=New%20language%20evaluation%3A%20%3Cyour%20language%3E&amp;body=Hi%20Gooey.AI%20team%2C%0A%0AWe%27d%20like%20to%20build%20an%20AI%20evaluation%20for%20a%20language%20you%20don%27t%20cover%20yet.%0A%0ALanguage%3A%0ACountry%20/%20region%3A%0ANumber%20of%20question%20%2B%20expert%20answer%20pairs%3A%0ADo%20you%20have%20audio%20recordings%3F%20%28yes%20/%20no%29%0ACan%20the%20data%20be%20shared%20back%20publicly%3F%20%28yes%20/%20no%20/%20need%20to%20discuss%29%0AOrganisation%3A%0A%0AThanks%21\" data-cta=\"footer-new-language\"><span class=\"lang-plus\" aria-hidden=\"true\">+</span><span>Your language</span><img class=\"lang-arrow\" src=\"assets/kinyarwanda/icon-arrow-ur.svg\" alt=\"\" width=\"12\" height=\"12\" /></a></li><li class=\"lang-all\">All 37 languages</li></ul>"
+  },
+  "config": {
+    "lang": "Kinyarwanda",
+    "langCode": "rw",
+    "dataBase": "data/kin/",
+    "totalQuestions": 24,
+    "samples": [
+      {
+        "questionNumber": 3,
+        "category": "General Q&A",
+        "audioUrl": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/f51c98dc-8f29-11f0-b9e2-02420a0001fa/Generic_Q5_RW_B05.m4a.wav",
+        "audioDurationSeconds": 4.66425,
+        "expert": "Ni uruhe rurimi rwemewe n’amategeko muri Kenya?",
+        "english": "What is the official language of Kenya?",
+        "heard": [
+          {
+            "label": "Omnilingual",
+            "logo": "logo-meta",
+            "recommended": true,
+            "run": "https://gooey.ai/agent/?run_id=7bdsan6mfw12&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "ni",
+                true
+              ],
+              [
+                "uruhe",
+                true
+              ],
+              [
+                "rurimi",
+                true
+              ],
+              [
+                "rwemewe",
+                true
+              ],
+              [
+                "n'amategeko",
+                true
+              ],
+              [
+                "muri",
+                true
+              ],
+              [
+                "kenya",
+                true
+              ]
+            ],
+            "matched": 7,
+            "total": 7
+          },
+          {
+            "label": "Intron",
+            "logo": "logo-intron",
+            "recommended": false,
+            "run": "https://gooey.ai/agent/?run_id=3lewcwb049xo&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "ni",
+                true
+              ],
+              [
+                "uruhe",
+                true
+              ],
+              [
+                "rurimi",
+                true
+              ],
+              [
+                "rwemewe",
+                true
+              ],
+              [
+                "n'amategeko",
+                true
+              ],
+              [
+                "muri",
+                true
+              ],
+              [
+                "Kenya",
+                true
+              ]
+            ],
+            "matched": 7,
+            "total": 7
+          }
+        ]
+      },
+      {
+        "questionNumber": 11,
+        "category": "General Q&A",
+        "audioUrl": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/2f2ecd18-8f2c-11f0-b8b7-02420a0001f9/Generic_Q14_RW_B06.opus.wav",
+        "audioDurationSeconds": 7.017813,
+        "expert": "Vuga igihugu kimwe mu bihugu bihana imbibi na Kenya.",
+        "english": "Name any one of Kenya’s neighboring countries.",
+        "heard": [
+          {
+            "label": "Omnilingual",
+            "logo": "logo-meta",
+            "recommended": true,
+            "run": "https://gooey.ai/agent/?run_id=21rrh7llf79h&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "kuvuga",
+                false
+              ],
+              [
+                "igihugu",
+                true
+              ],
+              [
+                "kimwe",
+                true
+              ],
+              [
+                "mu",
+                true
+              ],
+              [
+                "bihugu",
+                true
+              ],
+              [
+                "bihana",
+                true
+              ],
+              [
+                "imbibi",
+                true
+              ],
+              [
+                "na",
+                true
+              ],
+              [
+                "kenya",
+                true
+              ]
+            ],
+            "matched": 8,
+            "total": 9
+          },
+          {
+            "label": "Intron",
+            "logo": "logo-intron",
+            "recommended": false,
+            "run": "https://gooey.ai/agent/?run_id=tbgen5rkjoom&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "vuga",
+                true
+              ],
+              [
+                "igihugu",
+                true
+              ],
+              [
+                "kimwe",
+                true
+              ],
+              [
+                "mu",
+                true
+              ],
+              [
+                "bihugu",
+                true
+              ],
+              [
+                "bihana",
+                true
+              ],
+              [
+                "imbibi",
+                true
+              ],
+              [
+                "na",
+                true
+              ],
+              [
+                "Kenya",
+                true
+              ]
+            ],
+            "matched": 9,
+            "total": 9
+          }
+        ]
+      },
+      {
+        "questionNumber": 18,
+        "category": "General Q&A",
+        "audioUrl": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/50f07fe0-8f2d-11f0-ab14-02420a0001fa/Generic_Q22_RW_B10.m4a.wav",
+        "audioDurationSeconds": 8.554688,
+        "expert": "Ni he hantu ndanga-mateka mu majyaruguru ya Kenya haboneka ibimenyetso by’inkomoko n’ihindagurika rya muntu?",
+        "english": "Which major archaeological site in northern Kenya provides evidence of early human evolution?",
+        "heard": [
+          {
+            "label": "Omnilingual",
+            "logo": "logo-meta",
+            "recommended": true,
+            "run": "https://gooey.ai/agent/?run_id=uw6ykbmuaifl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "ni",
+                true
+              ],
+              [
+                "he",
+                true
+              ],
+              [
+                "hantu",
+                true
+              ],
+              [
+                "ndangamateka",
+                true
+              ],
+              [
+                "mu",
+                true
+              ],
+              [
+                "majyaruguru",
+                true
+              ],
+              [
+                "ya",
+                true
+              ],
+              [
+                "kenya",
+                true
+              ],
+              [
+                "haboneka",
+                true
+              ],
+              [
+                "ibimenyetso",
+                true
+              ],
+              [
+                "by'inkomoko",
+                true
+              ],
+              [
+                "n'ihindagurika",
+                true
+              ],
+              [
+                "rya",
+                true
+              ],
+              [
+                "muntu",
+                true
+              ]
+            ],
+            "matched": 14,
+            "total": 14
+          },
+          {
+            "label": "Intron",
+            "logo": "logo-intron",
+            "recommended": false,
+            "run": "https://gooey.ai/agent/?run_id=1jn1b23nx2rj&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+            "words": [
+              [
+                "Ni",
+                true
+              ],
+              [
+                "hehe",
+                false
+              ],
+              [
+                "hantu",
+                true
+              ],
+              [
+                "ndangamateka",
+                true
+              ],
+              [
+                "mu",
+                true
+              ],
+              [
+                "majyaruguru",
+                true
+              ],
+              [
+                "ya",
+                true
+              ],
+              [
+                "Kenya",
+                true
+              ],
+              [
+                "haboneka",
+                true
+              ],
+              [
+                "ibimenyetso",
+                true
+              ],
+              [
+                "by'inkomoko",
+                true
+              ],
+              [
+                "n'ihindagurika",
+                true
+              ],
+              [
+                "rya",
+                true
+              ],
+              [
+                "muntu",
+                true
+              ]
+            ],
+            "matched": 13,
+            "total": 14
+          }
+        ]
+      }
+    ]
+  },
+  "seo": "    <title>Kinyarwanda Speech to Text: ASR Models Compared | Gooey.AI</title>\n    <meta name=\"description\" content=\"Turn spoken Kinyarwanda into text. Omnilingual, Gemini 3.1 Pro and Intron compared on 24 real spoken questions; DeepSeek V4 + Omnilingual scored 92/100.\" />\n    <link rel=\"canonical\" href=\"https://gooey.ai/language/kinyarwanda/speech-to-text/\" />\n    <meta name=\"robots\" content=\"max-image-preview:large\" />\n    <meta property=\"og:type\" content=\"website\" />\n    <meta property=\"og:site_name\" content=\"Gooey.AI\" />\n    <meta property=\"og:url\" content=\"https://gooey.ai/language/kinyarwanda/speech-to-text/\" />\n    <meta property=\"og:title\" content=\"Kinyarwanda Speech to Text: ASR Models Compared\" />\n    <meta property=\"og:description\" content=\"Turn spoken Kinyarwanda into text. Omnilingual, Gemini 3.1 Pro and Intron compared on 24 real spoken questions; DeepSeek V4 + Omnilingual scored 92/100.\" />\n    <meta property=\"og:image\" content=\"https://gooey-static-pages.pages.dev/language/kinyarwanda/speech-to-text/og-281c34017e.jpg\" />\n    <meta property=\"og:image:type\" content=\"image/jpeg\" />\n    <meta property=\"og:image:width\" content=\"1200\" />\n    <meta property=\"og:image:height\" content=\"630\" />\n    <meta property=\"og:image:alt\" content=\"Kinyarwanda speech to text: 3 recognizers compared on 24 spoken questions; the top chain, DeepSeek V4 + Omnilingual, scored 92 out of 100.\" />\n    <meta name=\"twitter:card\" content=\"summary_large_image\" />\n    <meta name=\"twitter:image:alt\" content=\"Kinyarwanda speech to text: 3 recognizers compared on 24 spoken questions; the top chain, DeepSeek V4 + Omnilingual, scored 92 out of 100.\" />\n    <link rel=\"icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad67680a9b0bee5776fa97_gooey-ico-2.png\" />\n    <link rel=\"apple-touch-icon\" href=\"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\" />\n    <meta name=\"theme-color\" content=\"#ffffff\" />\n    <script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@graph\": [{\"@type\": \"Organization\", \"@id\": \"https://gooey.ai/#organization\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\", \"logo\": {\"@type\": \"ImageObject\", \"url\": \"https://cdn.prod.website-files.com/6864c89c210135e40bbd6674/68ad688f8931b3329a5b2083_webclip.png\"}}, {\"@type\": \"WebPage\", \"@id\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/\", \"url\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/\", \"name\": \"Kinyarwanda Speech to Text: ASR Models Compared | Gooey.AI\", \"description\": \"Turn spoken Kinyarwanda into text. Omnilingual, Gemini 3.1 Pro and Intron compared on 24 real spoken questions; DeepSeek V4 + Omnilingual scored 92/100.\", \"inLanguage\": \"en\", \"isPartOf\": {\"@type\": \"WebSite\", \"name\": \"Gooey.AI\", \"url\": \"https://gooey.ai/\"}, \"publisher\": {\"@id\": \"https://gooey.ai/#organization\"}, \"breadcrumb\": {\"@id\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/#breadcrumb\"}, \"primaryImageOfPage\": {\"@type\": \"ImageObject\", \"url\": \"https://gooey-static-pages.pages.dev/language/kinyarwanda/speech-to-text/og-281c34017e.jpg\", \"width\": 1200, \"height\": 630}, \"dateModified\": \"2026-08-30\", \"about\": {\"@type\": \"Language\", \"name\": \"Kinyarwanda\", \"alternateName\": \"Ikinyarwanda\"}}, {\"@type\": \"BreadcrumbList\", \"@id\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/#breadcrumb\", \"itemListElement\": [{\"@type\": \"ListItem\", \"position\": 1, \"name\": \"Home\", \"item\": \"https://gooey.ai/\"}, {\"@type\": \"ListItem\", \"position\": 2, \"name\": \"Language evaluations\", \"item\": \"https://gooey.ai/language-evaluation/\"}, {\"@type\": \"ListItem\", \"position\": 3, \"name\": \"Kinyarwanda\", \"item\": \"https://gooey.ai/language/kinyarwanda/\"}, {\"@type\": \"ListItem\", \"position\": 4, \"name\": \"Speech to text\", \"item\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/\"}]}, {\"@type\": \"FAQPage\", \"@id\": \"https://gooey.ai/language/kinyarwanda/speech-to-text/#faq\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"What is the best Kinyarwanda speech to text?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Meta’s Omnilingual was the strongest speech recognition in our Aug 30, 2026 Kinyarwanda benchmark: chains using it averaged a Kinyarwanda Index of 84.6/100, against 81.4/100 for Intron. Gemini 3.1 Pro (direct audio), which needs no separate speech step, scored 90/100. See the benchmark results . These are complete-workflow results, not standalone speech-recognition scores.\"}}, {\"@type\": \"Question\", \"name\": \"Does it work on WhatsApp voice notes and phone calls?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The 24 benchmark questions were sent as WhatsApp voice notes. For phone-call pilots, 10 of the 11 chains stayed below our 10-second median response-time target; the fastest was Kimi K3 + Omnilingual (6.7 seconds). These timings exclude a complete phone connection and spoken reply; test telephony, network and text-to-speech latency before launch.\"}}, {\"@type\": \"Question\", \"name\": \"Can I run it on my own servers?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Omnilingual is an open-weight speech recognition model from Meta, so it can run on your own servers; paired with an open-weight language model such as DeepSeek V4, the whole Kinyarwanda chain can run on local hardware. Intron’s offline option still needs confirming for Kinyarwanda, and Gemini 3.1 Pro is a private API. Choose hardware that meets the models’ requirements and check each component’s licence and language support before deployment.\"}}, {\"@type\": \"Question\", \"name\": \"What does the Kinyarwanda Index measure?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"The Kinyarwanda Index is the mean semantic-similarity score between a workflow’s answers and the reference answers, scaled from 0 to 100. The evaluation CSV records scores for the 24 benchmark questions, with a higher Index indicating closer agreement in meaning. It is not the percentage of questions answered correctly, a standalone transcription score or a safety certification.\"}}]}]}</script>\n"
+}
