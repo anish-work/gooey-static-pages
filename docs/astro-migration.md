@@ -289,8 +289,10 @@ their body markup unchanged. One commit per page.
    1400px), rounded to a token, and stepped with `@media (min-width)` rules. So hero h1s are 32px
    (`--gooey-text-2xl`) on every page, as large as section titles; research's lockup was up to 64px.
 3. **One content column, like Bootstrap's `.container`,** on every Astro page: `--pad-x` 12px, and `--maxw` 100% stepping
-   to 540, 720, 960, 1140 and 1320px, both in `tokens.css` (replaces Phase 2 decision 4). The MegaMenu keeps its own
-   1200px cap, since its desktop bar needs about 1052px.
+   to 540, 720, 960, 1140 and 1320px, both in `tokens.css` (replaces Phase 2 decision 4). The MegaMenu's desktop bar
+   and panels use the same column, not Figma's 1200px, so they line up with the content. The bar needs 964px, so
+   between 1080 and 1199px (a 936px column) its menu items' side padding drops from 12px to 8px, and a signed-in
+   name longer than about "Hi, Asha" ends in "…". Below 1080px the phone bar stays full width, as in Figma.
 4. **Hero top:** 80px from the page top on every ported page, an exception in `check_tokens.py` (`HERO_TOP`).
 5. **Geometry that must line up is kept exact:** language-evaluation's timeline (icon, line, indent) and its lightbox
    close button, as exceptions; skip links hide with `top: -100%`.

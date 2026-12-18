@@ -421,10 +421,11 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
     overflow: hidden;
   }
 
-  /* The 1200px content column: Figma's 120px gutters at 1440; --pad-x on narrower screens. */
+  /* The pages' content column (tokens.css), so the menu lines up with the content under it. */
   .mega-inner {
-    width: min(100% - 2 * var(--pad-x), 1200px);
+    max-width: var(--maxw);
     margin-inline: auto;
+    padding-inline: var(--pad-x);
   }
 
   /* The bottom line is a shadow, not a border, so the panels (positioned against the bar) start right under it. */
@@ -475,6 +476,12 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
     text-decoration: none;
     white-space: nowrap;
     cursor: pointer;
+  }
+  /* Below 1200px the content column is 936px: Figma's 12px padding would make the bar 964px. */
+  @media (max-width: 1199px) {
+    .mega-trigger {
+      padding-inline: var(--gooey-space-2);
+    }
   }
   .mega-trigger:hover {
     background: var(--gooey-surface-200);
@@ -722,7 +729,7 @@ import { BOOK_DEMO, HOME, LOGIN, PANELS, PRICING } from "../data/mega-menu";
       display: none !important;
     }
     .mega-bar > .mega-inner {
-      width: 100%;
+      max-width: none;
       padding: 0 var(--gooey-space-2) 0 var(--gooey-space-4);
     }
   }
