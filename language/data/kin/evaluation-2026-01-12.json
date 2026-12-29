@@ -1,0 +1,83 @@
+{
+  "language": "Kinyarwanda",
+  "date": "2026-01-12",
+  "source": {
+    "file": "kinyarwanda/2026-01-12.csv",
+    "sha256": "89ee7973cac0546b142801e1a38e8f089826cd7cf0ab954f2df181be960b51d4"
+  },
+  "questions": 24,
+  "questions_sha256": "339e02c8f20655d431b19f2a0bf5d1ecd2c5105018962ed70e35557f52a945d7",
+  "chains": [
+    {
+      "name": "GPT Realtime",
+      "title": "0 GPT-Realtime (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=ya7j2wqdn0je&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.04166667,
+      "latency": 5.58
+    },
+    {
+      "name": "GPT-5.1 + Mbaza",
+      "title": "1Mbza+GPT-5.1 (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=npjf4liey822&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.925,
+      "latency": 3.455
+    },
+    {
+      "name": "Gemini 3 Pro + Mbaza",
+      "title": "2 Mbaza+Gem3pro (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=asmenonk927p&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.95,
+      "latency": 8.98
+    },
+    {
+      "name": "GPT-5.1 + Sunbird",
+      "title": "3Sunbird+GPT-5.1 (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=1txesckkjfyc&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.63333333,
+      "latency": 4.275
+    },
+    {
+      "name": "GPT-5.1 + Mbaza + Translate",
+      "title": "4MBaza+GPT5.1+GMT (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=hwbe06p1cvyj&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.86666667,
+      "latency": 3.245
+    },
+    {
+      "name": "GPT-5.1 + Omnilingual",
+      "title": "5 Omni+GPT5.1 (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=cw08ys91f8oj&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.84166667,
+      "latency": 4.61
+    },
+    {
+      "name": "Gemini 3 Pro + Omnilingual",
+      "title": "6 Omni+Gem3pro (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=emiggj35fbxl&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.95,
+      "latency": 9.975
+    },
+    {
+      "name": "Gemini 3 Pro",
+      "title": "7 GemPro3 (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=978057efb1t2&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.9,
+      "latency": 9.54
+    },
+    {
+      "name": "Gemini 3 Flash + Omnilingual",
+      "title": "8 Omni+Gem3flash (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=mj8j8pjr1ezu&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.91666667,
+      "latency": 6.06
+    },
+    {
+      "name": "Gemini 3 Flash + Mbaza",
+      "title": "9 Mbaza+Gem3flash (A2T) - Kinyarwanda",
+      "first_run": "https://gooey.ai/copilot/?run_id=1jel65u86zq6&uid=fm165fOmucZlpa5YHupPBdcvDR02",
+      "accuracy": 0.90833333,
+      "latency": 5.04
+    }
+  ],
+  "rows": []
+}

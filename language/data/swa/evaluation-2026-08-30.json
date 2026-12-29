@@ -1,0 +1,146 @@
+{
+  "language": "Swahili",
+  "date": "2026-08-30",
+  "source": {
+    "file": "swahili/2026-08-30.csv",
+    "sha256": "1b00f08ab607b6621c8cf0057266c766b4d90bada9fd31f5d2fc536d7a14945b"
+  },
+  "questions": 24,
+  "questions_sha256": "1917c6616ed066507889da43f1a39da5cae9f586485a3f7143d194483013b320",
+  "chains": [
+    {
+      "name": "Gemini 3.1 Pro",
+      "title": "0 Gemini 3.1 Pro - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=66g6ufjrnnj8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.95,
+      "latency": 5.79
+    },
+    {
+      "name": "Gemini 3.1 Pro + Omni",
+      "title": "1 Gemini 3.1 Pro + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=9r5h7rb22j9d&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.93,
+      "latency": 9.33
+    },
+    {
+      "name": "Gemini 3.1 Pro + Intron",
+      "title": "2 Gemini 3.1 Pro + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=f4hwjdl7ted4&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.91,
+      "latency": 10.73
+    },
+    {
+      "name": "Gemini 3.1 Pro + GPT Transcribe",
+      "title": "3 Gemini 3.1 Pro + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=cq71k0t22h16&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.91,
+      "latency": 8.23
+    },
+    {
+      "name": "GPT 5.6 Sol + Omni",
+      "title": "4 GPT 5.6 Sol + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=h3i67n4qtlli&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.9,
+      "latency": 7.0
+    },
+    {
+      "name": "GPT 5.6 Sol + Intron",
+      "title": "5 GPT 5.6 Sol + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=nbj8axh11b1i&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.88,
+      "latency": 9.89
+    },
+    {
+      "name": "GPT 5.6 Sol + GPT Transcribe",
+      "title": "6 GPT 5.6 Sol + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=na9796709a2f&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.87,
+      "latency": 6.39
+    },
+    {
+      "name": "Claude Sonnet 5 + Omni",
+      "title": "7 Claude Sonnet 5 + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=y3a9qekwmhrx&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.91,
+      "latency": 6.72
+    },
+    {
+      "name": "Claude Sonnet 5 + Intron",
+      "title": "8 Claude Sonnet 5 + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=wd2bw4c3esqi&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.89,
+      "latency": 8.36
+    },
+    {
+      "name": "Claude Sonnet 5 + GPT Transcribe",
+      "title": "9 Claude Sonnet 5 + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=y5tdoddibram&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.84,
+      "latency": 5.85
+    },
+    {
+      "name": "Kimi K3 + Omni",
+      "title": "10 Kimi K3 + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=k00ytdwd7cjd&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.68,
+      "latency": 7.12
+    },
+    {
+      "name": "Kimi K3 + Intron",
+      "title": "11 Kimi K3 + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=t8yh3e2vdg5n&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.65,
+      "latency": 9.29
+    },
+    {
+      "name": "Kimi K3 + GPT Transcribe",
+      "title": "12 Kimi K3 + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=z642atffw8by&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.7,
+      "latency": 6.71
+    },
+    {
+      "name": "DeepSeek V4 + Omni",
+      "title": "13 DeepSeek V4 + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=352ms83s6xqq&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.93,
+      "latency": 7.55
+    },
+    {
+      "name": "DeepSeek V4 + Intron",
+      "title": "14 DeepSeek V4 + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=56kwaf0pv108&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.93,
+      "latency": 9.7
+    },
+    {
+      "name": "DeepSeek V4 + GPT Transcribe",
+      "title": "15 DeepSeek V4 + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=3atskne5w3uf&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.87,
+      "latency": 5.89
+    },
+    {
+      "name": "Gemini 3.7 Flash + Omni",
+      "title": "16 Gemini 3.7 Flash + Omni - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=ff661mpqaux1&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.84,
+      "latency": 7.61
+    },
+    {
+      "name": "Gemini 3.7 Flash + Intron",
+      "title": "17 Gemini 3.7 Flash + Intron - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=lq47n2754nra&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.85,
+      "latency": 10.02
+    },
+    {
+      "name": "Gemini 3.7 Flash + GPT Transcribe",
+      "title": "18 Gemini 3.7 Flash + GPT Transcribe - Swahili",
+      "first_run": "https://gooey.ai/agent/?run_id=673yid5dacpr&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.88,
+      "latency": 7.08
+    }
+  ],
+  "rows": []
+}

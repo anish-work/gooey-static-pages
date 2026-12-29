@@ -9,34 +9,16 @@ that recognizer's chain ("chain" in that block) for the hero question and for ev
 language/data/<code>/samples.json, and stores the run's `raw_input_text`: the recognizer's transcript of the
 question audio, before the language model sees it. Output: language/data/<code>/transcripts-<snapshot>.json.
 
-The expert transcript is not copied here: the build reads it from evaluation-latest.csv (Prompt_Target).
+The expert transcript is not copied here: the build reads it from evaluation-<snapshot>.json (each row's `target`).
 """
 from __future__ import annotations
 
-import csv
 import datetime
 import json
-import re
 import sys
 import urllib.request
 
 import build_language_pages as build
-
-
-def run_urls(page: dict) -> dict[str, str]:
-    """Normalized chain name -> its "(N title) Run URL" column in evaluation-latest.csv."""
-    with (build.DATA / page["code"] / "evaluation-latest.csv").open(encoding="utf-8-sig", newline="") as f:
-        header = next(csv.reader(f))
-    cols = {}
-    for c in header:
-        if not (c.startswith("(") and c.endswith(") Run URL")):
-            continue
-        name = re.sub(r"^\d+\s+", "", c[1:-len(") Run URL")])
-        name = re.sub(r"\s+-\s+" + re.escape(page["lang"]) + r"$", "", name)
-        model, _, speech = name.partition(" + ")
-        speech = build.SPEECH_ALIASES.get(speech.strip(), speech.strip()) or build.DIRECT_AUDIO
-        cols[build.norm(f"{model.strip()} + {speech}")] = c
-    return cols
 
 
 def heard(url: str) -> str:
@@ -53,27 +35,24 @@ def fetch(slug: str) -> int:
     page = build.content(slug)
     st = page["stt"]
     d = build.DATA / page["code"]
-    with (d / "evaluation-latest.csv").open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
+    names = [build.norm(build.full_name(c["name"])) for c in build.evaluation(page["code"], page["snapshot"])["chains"]]
     questions = [build.hero_question(page)] + [s["questionNumber"] for s in json.loads((d / "samples.json").read_text())["samples"]]
-    cols = run_urls(page)
     out = []
     for r in st["recognizers"]:
         if r["speech"] == build.DIRECT_AUDIO:
             continue
-        col = cols.get(build.norm(r["chain"]))
-        if not col:
-            print(f"{slug}: chain {r['chain']!r} has no Run URL column in evaluation-latest.csv", file=sys.stderr)
+        if build.norm(r["chain"]) not in names:
+            print(f"{slug}: chain {r['chain']!r} is not in evaluation-{page['snapshot']}.json", file=sys.stderr)
             return 1
         for q in dict.fromkeys(questions):
-            url = rows[q - 1][col].strip()
+            url = build.evaluation_row(page, q)["answers"][names.index(build.norm(r["chain"]))]["run"]
             out.append({"question": q, "recognizer": r["speech"], "chain": r["chain"], "run": url, "text": heard(url)})
     path = d / f"transcripts-{page['snapshot']}.json"
     path.write_text(json.dumps({
-        "source": "Public Gooey.AI runs linked from evaluation-latest.csv",
+        "source": "Public Gooey.AI runs of the evaluation",
         "fetched": datetime.date.today().isoformat(),
         "note": "text is the run's raw_input_text: the speech recognizer's transcript of the question audio, "
-                "before the language model. The expert transcript is Prompt_Target in evaluation-latest.csv.",
+                "before the language model. The expert transcript is `target` in the evaluation JSON.",
         "transcripts": out,
     }, indent=2, ensure_ascii=False) + "\n")
     print(f"{slug}: wrote {path.relative_to(build.ROOT)} ({len(out)} transcripts)")

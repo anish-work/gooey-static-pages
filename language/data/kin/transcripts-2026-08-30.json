@@ -1,7 +1,7 @@
 {
-  "source": "Public Gooey.AI runs linked from evaluation-latest.csv",
+  "source": "Public Gooey.AI runs linked from kinyarwanda/2026-08-30.csv",
   "fetched": "2026-11-26",
-  "note": "text is the run's raw_input_text: the speech recognizer's transcript of the question audio, before the language model. The expert transcript is Prompt_Target in evaluation-latest.csv.",
+  "note": "text is the run's raw_input_text: the speech recognizer's transcript of the question audio, before the language model. The expert transcript is Prompt_Target in kinyarwanda/2026-08-30.csv.",
   "transcripts": [
     {
       "question": 24,

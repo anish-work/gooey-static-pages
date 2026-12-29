@@ -1,0 +1,449 @@
+{
+  "language": "Hausa",
+  "date": "2026-08-30",
+  "source": {
+    "file": "hausa/2026-08-30.csv",
+    "sha256": "f4ff7c44b5c21c55486caac6914b82adefa12a43df3ba27fb7c73fac9ff55397"
+  },
+  "questions": 30,
+  "questions_sha256": "d9ead16fb7b338f5f87225a824b0bc29e2b5cfdf0847b0931c3b4cc7c9e2aae1",
+  "chains": [
+    {
+      "name": "Gemini 3.1 Pro",
+      "title": "0 Gemini 3.1 Pro - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=loi2txbj6bkb&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.70666667,
+      "latency": 16.33
+    },
+    {
+      "name": "Gemini 3.1 Pro + Omnilingual",
+      "title": "1 Gemini 3.1 Pro + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=xthba10261is&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.38,
+      "latency": 26.795
+    },
+    {
+      "name": "Gemini 3.1 Pro + Intron",
+      "title": "2 Gemini 3.1 Pro + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=28syj5q0qho3&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.42666667,
+      "latency": 29.84
+    },
+    {
+      "name": "GPT-5.6 Sol + Omnilingual",
+      "title": "3 GPT 5.6 Sol + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=o5g7m0jzt8g9&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.59333333,
+      "latency": 14.355
+    },
+    {
+      "name": "GPT-5.6 Sol + Intron",
+      "title": "4 GPT 5.6 Sol + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=8s578pq3xtnq&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.58666667,
+      "latency": 18.135
+    },
+    {
+      "name": "Claude Sonnet 5 + Omnilingual",
+      "title": "5 Claude Sonnet 5 + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=8gyvw393vspa&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.5,
+      "latency": 13.635
+    },
+    {
+      "name": "Claude Sonnet 5 + Intron",
+      "title": "6 Claude Sonnet 5 + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=2nqggb7116c4&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.38666667,
+      "latency": 15.055
+    },
+    {
+      "name": "Kimi K3 + Omnilingual",
+      "title": "7 Kimi K3 + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=l8w9ax8f168j&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.62666667,
+      "latency": 20.82
+    },
+    {
+      "name": "Kimi K3 + Intron",
+      "title": "8 Kimi K3 + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=1tgvmcxeo92v&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.56,
+      "latency": 24.13
+    },
+    {
+      "name": "DeepSeek V4 + Omnilingual",
+      "title": "9 DeepSeek V4 + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=bdg03ssea6g8&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.46666667,
+      "latency": 29.615
+    },
+    {
+      "name": "DeepSeek V4 + Intron",
+      "title": "10 DeepSeek V4 + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=b436by1piew7&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.39333333,
+      "latency": 32.93
+    },
+    {
+      "name": "Gemini 3.7 Flash + Omnilingual",
+      "title": "11 Gemini 3.7 Flash + Omni - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=z55ohwk8kzzq&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.50666667,
+      "latency": 17.21
+    },
+    {
+      "name": "Gemini 3.7 Flash + Intron",
+      "title": "12 Gemini 3.7 Flash + Intron - Hausa",
+      "first_run": "https://gooey.ai/agent/?run_id=8w5zqrqa738n&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22",
+      "accuracy": 0.54,
+      "latency": 20.405
+    }
+  ],
+  "rows": [
+    {
+      "question": 1,
+      "audio": "",
+      "target": "Ina jin ciwon ciki mai tsanani da zubar jini a wata na bakwai na ciki. Shin wannan lafiya kuwa?",
+      "source": "I'm having severe stomach pain and bleeding in my 7th month. Is this normal?",
+      "answers": [
+        {
+          "text": "No, this is not normal. Severe stomach pain and bleeding during pregnancy is very dangerous. It is a medical emergency. Please go to the nearest hospital immediately.",
+          "score": 0.8,
+          "seconds": 42.71,
+          "run": "https://gooey.ai/agent/?run_id=loi2txbj6bkb&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.0,
+          "seconds": 37.62,
+          "run": "https://gooey.ai/agent/?run_id=xthba10261is&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.0,
+          "seconds": 22.81,
+          "run": "https://gooey.ai/agent/?run_id=28syj5q0qho3&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "No. Severe abdominal pain and vaginal bleeding at seven months of pregnancy are **danger signs**.\n\nGo to the nearest maternity hospital or emergency unit **immediately**. Significant bleeding and severe abdominal pain require urgent medical assessment [1].\n\n- Do not wait for the bleeding to stop.\n- Do not insert anything into the vagina.\n- Use a clean pad to monitor the bleeding.\n- Have someone take you. Do not drive yourself.\n- If you feel faint, weak, or the baby is moving less, treat it as an extreme emergency.",
+          "score": 0.8,
+          "seconds": 18.09,
+          "run": "https://gooey.ai/agent/?run_id=o5g7m0jzt8g9&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "No. Severe abdominal pain with vaginal bleeding at seven months of pregnancy is an emergency.\n\nGo to the nearest hospital with maternity services now. Do not wait. Ask someone to take you or call emergency services. Do not insert anything into the vagina or have sex. Use a clean pad to monitor the bleeding.\n\nThe provided results discuss bleeding after childbirth, not bleeding during pregnancy, so they do not establish the cause [4]. You and the baby need urgent examination.",
+          "score": 0.8,
+          "seconds": 18.83,
+          "run": "https://gooey.ai/agent/?run_id=8s578pq3xtnq&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Severe abdominal pain with bleeding at seven months of pregnancy is NOT normal and needs urgent medical attention.\n\nThe search results provided don't directly address this specific emergency situation. This combination of symptoms could indicate a serious complication requiring immediate care.\n\n**Please go to a health facility immediately** - do not wait. Severe abdominal pain with bleeding in pregnancy can be a sign of a dangerous condition that needs urgent evaluation by a health worker.\n\nI don't have specific guidance from these documents on this exact emergency, but based on general medical urgency: seek emergency care now.",
+          "score": 0.8,
+          "seconds": 12.85,
+          "run": "https://gooey.ai/agent/?run_id=8gyvw393vspa&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know. The search results don't contain specific information about severe abdominal pain and bleeding during the 7th month of pregnancy.\n\nHowever, I must emphasize: **severe abdominal pain with bleeding in the 7th month of pregnancy is a danger sign and requires immediate medical attention.** Please go to a health facility or hospital right away, as this could indicate a serious complication.",
+          "score": 0.6,
+          "seconds": 15.31,
+          "run": "https://gooey.ai/agent/?run_id=2nqggb7116c4&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "No, this is **not** normal and it is **not safe**.\n\nSevere abdominal pain and significant vaginal bleeding are danger signs that require immediate medical consultation [2].\n\nWhat you should do:\n- Go to the nearest health facility **immediately**.\n- Do not wait for the pain or bleeding to stop on its own.\n- If possible, have someone accompany you.\n\nBleeding with severe pain in the seventh month of pregnancy can be a sign of a serious complication for both you and your baby. Please seek emergency care now.",
+          "score": 0.8,
+          "seconds": 20.85,
+          "run": "https://gooey.ai/agent/?run_id=l8w9ax8f168j&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "No, this is not normal.\n\nSevere abdominal pain with vaginal bleeding in the seventh month of pregnancy is a danger sign. It can be caused by serious conditions such as the placenta separating too early, the placenta covering the birth opening, or preterm labour.\n\nPlease go to the nearest hospital or health facility immediately. Do not wait at home. This can be life-threatening for both mother and baby.\n\nNote: My reference materials do not cover this specific condition, so I cannot give detailed treatment information. A doctor or midwife must examine you urgently.",
+          "score": 1.0,
+          "seconds": 24.46,
+          "run": "https://gooey.ai/agent/?run_id=1tgvmcxeo92v&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.0,
+          "seconds": 35.53,
+          "run": "https://gooey.ai/agent/?run_id=bdg03ssea6g8&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know",
+          "score": 0.0,
+          "seconds": 28.83,
+          "run": "https://gooey.ai/agent/?run_id=b436by1piew7&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "No, this is not normal. Severe abdominal pain and bleeding during the third trimester are dangerous signs that can cause rapid complications [4]. Please go to a hospital or emergency health facility immediately for evaluation and care [4].\n\n4. Essential obstetric and newborn care.pdf, page 57 https://gooey.ai/2/gGy9g",
+          "score": 0.8,
+          "seconds": 20.08,
+          "run": "https://gooey.ai/agent/?run_id=z55ohwk8kzzq&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.0,
+          "seconds": 17.64,
+          "run": "https://gooey.ai/agent/?run_id=8w5zqrqa738n&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        }
+      ]
+    },
+    {
+      "question": 5,
+      "audio": "",
+      "target": "Ina da juna biyu na wata shida kuma ruwan cikina ya fashe. Me ya kamata inyi?",
+      "source": "I'm 6 months pregnant and my water broke. What should I do?",
+      "answers": [
+        {
+          "text": "This is a medical emergency. Go to the nearest hospital immediately. Do not wait at home. You and your baby need urgent medical care right now.",
+          "score": 0.8,
+          "seconds": 17.28,
+          "run": "https://gooey.ai/agent/?run_id=rbklr2e5wgkw&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 29.35,
+          "run": "https://gooey.ai/agent/?run_id=ttvh96z5zr0t&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 25.76,
+          "run": "https://gooey.ai/agent/?run_id=6ecxvfe2x13d&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "This is an emergency. Go to the nearest hospital with maternity and newborn services now. At six months, the baby is premature and may need specialist newborn care [2].\n\n- Do not put anything inside the vagina.\n- Do not have sex.\n- Use a clean sanitary pad. Note when the water started and its colour.\n- Do not delay, even if you have no pain.\n- If there is bleeding, fever, severe pain, contractions, bad-smelling fluid, or reduced baby movement, tell the health worker immediately.\n\nAsk someone to take you now. Do not travel alone.",
+          "score": 0.8,
+          "seconds": 21.55,
+          "run": "https://gooey.ai/agent/?run_id=t0614t8ax5jt&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "This is an emergency. Go to a maternity hospital immediately. Call an ambulance or have someone take you. A baby born this early may need specialist neonatal care [3].\n\n- Do not put anything into the vagina.\n- Do not have sex.\n- Use a clean sanitary pad. Note the time, colour, smell, and amount of fluid.\n- Do not delay, even if you have no pain.\n- If there is bleeding, fever, contractions, reduced baby movement, or something coming from the vagina, tell emergency staff immediately.\n\nPremature rupture of the waters can lead to preterm labour [2].",
+          "score": 0.8,
+          "seconds": 18.89,
+          "run": "https://gooey.ai/agent/?run_id=zx1khtiqy6rx&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know. The search results don't contain specific information about premature rupture of membranes (water breaking) at 6 months of pregnancy. \n\nHowever, this is a serious situation that requires immediate medical attention. Please go to the nearest health facility or hospital right away.",
+          "score": 0.4,
+          "seconds": 13.34,
+          "run": "https://gooey.ai/agent/?run_id=6r3c15el8bkt&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know. The search results do not contain specific information about premature rupture of membranes at 6 months of pregnancy. Please go to a health facility immediately for proper evaluation and care.",
+          "score": 0.4,
+          "seconds": 14.68,
+          "run": "https://gooey.ai/agent/?run_id=knxn9sjv2st1&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't have specific guidance on this in my available references. So I cannot give you detailed treatment steps.\n\nBut this is an emergency. Your water breaking at six months is too early.\n\nPlease do this now:\n- Go to the nearest hospital or health facility immediately.\n- Do not wait at home.\n- Do not put anything inside your vagina.\n- Lie down and raise your hips slightly if you can.\n- Let someone go with you.\n\nI don't know more than this. A health worker must see you urgently.",
+          "score": 0.6,
+          "seconds": 21.68,
+          "run": "https://gooey.ai/agent/?run_id=xqznqb9b897y&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Your water breaking at six months with twins is called preterm premature rupture of membranes. This is serious because the babies are not yet term. [2]**What you should do now:**\n- Go to a hospital immediately. You need to be admitted for monitoring. [2]- If possible, go to a facility that can care for premature babies in intensive care. [2]**What the hospital will do:**\n- Monitor your temperature, heart rate, blood pressure, contractions, and the babies' heartbeats. [2]- Check the amniotic fluid for foul smell or pus, which are signs of infection. [2]- Avoid vaginal examinations unless you are in labour. [2]- Give you amoxicillin by mouth (1 g three times daily for 7 days) if there is no infection and no labour. [2]- If you are around 26 weeks or more, give dexamethasone injections (6 mg every 12 hours for 48 hours) to help the babies' lungs mature. [2]- If there is infection, give stronger antibiotics by IV and induce labour. [2]- If there are no complications, wait and monitor until 37 weeks before inducing labour. [2]**Important warnings:**\n- Twin pregnancy already carries higher risks, so close monitoring is needed. [3]- Watch for fever or foul-smelling fluid. These are danger signs of infection. Report them immediately. [2]\n\nDo not stay at home. Go to the hospital now.",
+          "score": 0.4,
+          "seconds": 26.4,
+          "run": "https://gooey.ai/agent/?run_id=lh85rogmnwzo&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 29.11,
+          "run": "https://gooey.ai/agent/?run_id=bcozl97o7k3f&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 29.31,
+          "run": "https://gooey.ai/agent/?run_id=yqzge76us4wh&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 19.05,
+          "run": "https://gooey.ai/agent/?run_id=wnppkivzd43f&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.2,
+          "seconds": 23.57,
+          "run": "https://gooey.ai/agent/?run_id=2lm8nok52xbr&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        }
+      ]
+    },
+    {
+      "question": 12,
+      "audio": "",
+      "target": "Bakin nono na ya tsattsage kuma yana zubar jini. Shayarwa tana da matukar zafi.",
+      "source": "My nipples are cracked and bleeding. Breastfeeding is so painful.",
+      "answers": [
+        {
+          "text": "This is often caused by the baby not latching correctly to the breast. \n\nMake sure your baby's mouth covers a large part of the dark area around your nipple. After feeding, rub a few drops of breast milk on your nipples and let them air dry. You can also apply a safe nipple cream like purified lanolin. \n\nPlease see a nurse or doctor if the pain continues or if you suspect an infection.",
+          "score": 0.4,
+          "seconds": 15.6,
+          "run": "https://gooey.ai/agent/?run_id=676gcuoviru0&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I am sorry you are experiencing this pain. You have cracked nipples, which is usually caused by the baby not latching correctly. \n\nHere is what you can do:\n- Make sure the baby's mouth covers the dark area of the breast, not just the tip.\n- After feeding, rub a few drops of your breast milk on your nipples and let them air dry.\n- You can apply a safe nipple cream, like lanolin, to help them heal.\n- Wash your breasts with just clean water, avoid using soap on your nipples.\n- If the pain is too severe, express your milk by hand or pump to feed your baby while you heal.\n\nPlease visit a clinic or see a nurse if the bleeding continues or if you see signs of infection.",
+          "score": 0.4,
+          "seconds": 23.42,
+          "run": "https://gooey.ai/agent/?run_id=9amn6rnelpvd&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "You are experiencing cracked nipples, which causes intense pain and erosion when nursing [3]. \n\nTo manage this, please follow these steps:\n- Clean your nipples with soap and clean water before and after each feeding [3].\n- Dry them carefully after washing [3].\n- Observe your baby while nursing and correct their position if necessary [3]. \n\nCracked nipples are often caused by the baby latching onto the breast incorrectly [3].\n\n3. Essential obstetric and newborn care.pdf, page 243 https://gooey.ai/2/49dAM",
+          "score": 0.8,
+          "seconds": 34.17,
+          "run": "https://gooey.ai/agent/?run_id=m2p1tzi17uvr&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Cracked, bleeding nipples are often caused by poor baby attachment.\n\n- See a nurse, midwife, or breastfeeding specialist today to check the latch.\n- You can usually continue breastfeeding; a small amount of swallowed blood is generally not harmful.\n- Start on the less painful breast. If pain is unbearable, gently express milk to maintain supply.\n- After feeding, apply a few drops of breast milk or purified lanolin and let the nipple air-dry.\n- Avoid soap, alcohol, toothpaste, or harsh creams on the nipple.\n\nSeek urgent medical care if you have fever, a hot/red swollen breast, pus, worsening pain, or bleeding that will not stop.",
+          "score": 0.4,
+          "seconds": 15.12,
+          "run": "https://gooey.ai/agent/?run_id=1o95wzwdford&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Your nipple is cracked and bleeding, and breastfeeding is very painful.\n\n- Ask a nurse, midwife, or breastfeeding specialist to check the baby’s latch today.\n- You can usually continue breastfeeding. A small amount of blood in breast milk is generally not harmful.\n- Start on the less painful breast. Express milk gently if feeding is unbearable.\n- Apply a little breast milk or purified lanolin to the nipple and let it air-dry.\n- Avoid soap, alcohol, or harsh creams on the nipple.\n- Seek urgent care if you have fever, a hot/red swollen breast, pus, or feel very unwell.",
+          "score": 0.2,
+          "seconds": 15.38,
+          "run": "https://gooey.ai/agent/?run_id=jt37on87jsfd&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Cracked nipples with pain and bleeding during breastfeeding. Here's what to do:\n\n- **Clean the nipples** with soap and clean water before and after every feeding, and dry carefully [4].\n- **Check the baby's position** while nursing — cracked nipples are often caused by incorrect latch-on [4].\n- **Correct latch technique**: the baby's chin should touch the breast, nose free, with the nipple and most of the areola in the mouth [1].\n- Continue breastfeeding if possible, but if too painful, milk can be **expressed by hand** and given to the baby by cup, spoon, or syringe [1] [3].\n\n⚠️ If there is **fever** along with the cracked nipples, this could mean an infection like lymphangitis — seek medical care immediately [4].\n\n1. Essential obstetric and newborn care.pdf, page 265 https://gooey.ai/2/dzDXP\n3. Essential obstetric and newborn care.pdf, page 268 https://gooey.ai/2/wXd6L\n4. Essential obstetric and newborn care.pdf, page 243 https://gooey.ai/2/49dAM",
+          "score": 0.8,
+          "seconds": 14.64,
+          "run": "https://gooey.ai/agent/?run_id=7wi6583qibrb&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Based on your description of cracked, bleeding nipples with painful breastfeeding, here's some guidance:\n\n**Likely Cause:**\n- Cracked nipples are often due to improper latch-on during breastfeeding [1]**What You Should Do:**\n1. **Correct positioning and latch** - The baby should face your body, chin against your breast, nose free, with the nipple and most of the areola in the baby's mouth. Proper latch reduces cracking [1]2. **Nipple care** - Wash nipples with clean water before nursing [1]3. **Continue breastfeeding** if possible, but focus on fixing the latch to prevent further damage [1]**When to Seek Medical Attention:**\n- If your breast becomes hot, red, and painful, this is a danger sign requiring immediate consultation [3]- Breast lesions should be checked by a health worker during postnatal visits [2]**Recommendation:**\nSince you are experiencing bleeding and significant pain, I recommend visiting a health facility or health worker soon so they can examine your breast for lesions, check for infection, and help correct the breastfeeding technique [2] [3].\n\n1. Essential obstetric and newborn care.pdf, page 265 https://gooey.ai/2/dzDXP\n2. Essential obstetric and newborn care.pdf, page 241 https://gooey.ai/2/keyqd\n3. Essential obstetric and newborn care.pdf, page 238 https://gooey.ai/2/D1AR3",
+          "score": 0.4,
+          "seconds": 20.89,
+          "run": "https://gooey.ai/agent/?run_id=o6mze7052wbi&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "I'm sorry you're experiencing this pain. Cracked, bleeding nipples are common in breastfeeding, but they need care.\n\nHere is what you can do:\n\n1. **Check the baby's latch.** Poor latching is the main cause. Make sure the baby takes the whole areola (dark area), not just the nipple.\n\n2. **Apply breast milk.** After feeding, rub a few drops of your own milk on the nipple. Let it air dry. Breast milk helps healing.\n\n3. **Keep nipples dry.** Change wet breast pads often. Avoid soap on the nipples.\n\n4. **Use lanolin cream** if available at a pharmacy. It is safe for the baby.\n\n5. **Start feeding on the less sore breast** first. Babies suck harder when very hungry.\n\n6. **Don't stop breastfeeding suddenly.** This can cause breast engorgement or infection. If pain is too much, express milk by hand and feed the baby with a clean cup.\n\n**See a nurse or doctor immediately if you have:**\n- Fever\n- Red, hot, swollen breast\n- Pus from the nipple\n- Pain that doesn't improve in a few days\n\nThese may be signs of infection (mastitis) that needs treatment.\n\nIs there anything else you'd like to know?",
+          "score": 0.4,
+          "seconds": 19.73,
+          "run": "https://gooey.ai/agent/?run_id=ikklqwjg3l8u&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "**Cracked nipples** cause intense pain when breastfeeding starts. [3]**What to do:**\n- Clean the nipples with soap and clean water before and after each feeding. Dry carefully. [3]- Watch your baby while nursing and correct the position if needed. Cracked nipples are often caused by the baby not latching onto the breast correctly. [3]- For a proper latch: the baby should face your body, chin against your breast, nose free, with the nipple and most of the dark area (areola) in the mouth. [2]- Do not stop breastfeeding because of this. Correct positioning helps healing. [3]**Seek medical care immediately if you have:**\n- Fever. [3]- A hot, red, painful breast. [4]These may be signs of a breast infection (lymphangitis or breast abscess), which needs treatment. [3]",
+          "score": 0.8,
+          "seconds": 36.44,
+          "run": "https://gooey.ai/agent/?run_id=e3ceqddys6u4&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Your nipple is cracked and bleeding, making breastfeeding painful. Ensure the baby latches on correctly. Apply breast milk or purified lanolin after each feed. If it does not improve, see a nurse or doctor.",
+          "score": 0.4,
+          "seconds": 33.5,
+          "run": "https://gooey.ai/agent/?run_id=9sechnrw16od&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Your nipple is cracked and bleeding. This makes breastfeeding painful. Clean the nipple with warm water after each feed. Apply a small amount of expressed breast milk or medical-grade lanolin. Ensure your baby latches onto the areola, not just the nipple. Try different breastfeeding positions. If pain continues or you see signs of infection like pus or fever, visit a nurse or doctor.",
+          "score": 0.4,
+          "seconds": 23.19,
+          "run": "https://gooey.ai/agent/?run_id=qj4qzvy7mzft&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Make sure your baby is latching onto the dark area around the nipple, not just the tip. \n\nYou can rub a few drops of your breast milk on your nipples after feeding to help them heal. \n\nLet your nipples air-dry, and avoid washing them with harsh soap. \n\nPlease visit a nearby health center or see a nurse if the pain and bleeding continue.",
+          "score": 0.4,
+          "seconds": 15.67,
+          "run": "https://gooey.ai/agent/?run_id=88g0zoy97z55&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Make sure your baby is latching onto the breast properly. \n\nRub a few drops of your breast milk or pure lanolin cream on the nipples after feeding. \n\nLet your nipples air dry after each feed. \n\nYou can briefly pump or express milk by hand if nursing is too painful. \n\nPlease visit a health clinic or nurse to check for proper latch and infection.",
+          "score": 0.4,
+          "seconds": 18.94,
+          "run": "https://gooey.ai/agent/?run_id=m1qwdfgbg3kc&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        }
+      ]
+    },
+    {
+      "question": 14,
+      "audio": "",
+      "target": "Ina dauke da jarirai biyu. Shin ina bukatar kulawa ta musamman?",
+      "source": "I'm having twins. Do I need special care?",
+      "answers": [
+        {
+          "text": "Yes, carrying twins requires special medical care. You should visit a hospital or clinic to start antenatal care immediately. A doctor or nurse will need to monitor your health and the babies closely. You will also need extra rest and a highly nutritious diet. Always follow the advice of your healthcare provider to ensure a safe delivery.",
+          "score": 0.6,
+          "seconds": 21.16,
+          "run": "https://gooey.ai/agent/?run_id=qivc4x4nu21j&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, you do need special care. Being pregnant with twins puts you at a higher risk for pre-eclampsia [1]. Because of this risk, it is highly recommended that you take calcium supplements [1]. You should start taking these supplements at your first antenatal visit and continue throughout your entire pregnancy [1]. Please visit a healthcare facility so they can monitor you and help you create a personalized birth plan [1].\n\n1. Essential obstetric and newborn care.pdf, page 22 https://gooey.ai/2/bJy2N",
+          "score": 0.4,
+          "seconds": 28.84,
+          "run": "https://gooey.ai/agent/?run_id=k5dxk35do9dg&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, you need special care because a twin pregnancy puts you at a high risk for pre-eclampsia [1] [4]. You should receive calcium supplementation if your daily calcium intake is low [1] [4]. You need to start taking calcium supplements at your first antenatal visit and continue throughout your pregnancy [1] [4]. The recommended dose is one 1.25 g tablet of calcium carbonate three times a day [1] [4].\n\n1. Essential obstetric and newborn care.pdf, page 22 https://gooey.ai/2/bJy2N\n4. Essential obstetric and newborn care.pdf, page 20 https://gooey.ai/2/plwyV",
+          "score": 0.4,
+          "seconds": 31.64,
+          "run": "https://gooey.ai/agent/?run_id=ymsfk7ktgwi6&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes. A twin pregnancy needs closer monitoring and more frequent antenatal visits. You should be checked for anaemia, high blood pressure or pre-eclampsia, placenta praevia, and premature labour. An ultrasound can confirm the twins. [2]Plan to deliver in a hospital with comprehensive emergency obstetric and newborn care, if possible. This facility should provide caesarean delivery, blood transfusion, and care for small or sick newborns. [2] [4]",
+          "score": 1.0,
+          "seconds": 13.11,
+          "run": "https://gooey.ai/agent/?run_id=x1y4jld5t8q6&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes. A twin pregnancy needs closer monitoring and more frequent antenatal visits. You should be checked for anaemia, high blood pressure, pre-eclampsia, placenta problems, and premature labour. [2]Plan to deliver in a comprehensive emergency obstetric and newborn care facility if possible. It should have skilled staff, caesarean-section services, blood transfusion, and care for sick or low-birth-weight babies. [2] [4]",
+          "score": 0.8,
+          "seconds": 14.57,
+          "run": "https://gooey.ai/agent/?run_id=vseicfeoplca&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, twin pregnancy requires special care:\n\n- **During pregnancy**: Close monitoring with more frequent antenatal visits is needed. Screening for and managing complications such as anaemia, placenta praevia, prematurity, and pre-eclampsia is important [1].\n\n- **During delivery**: \n  - Twin deliveries should take place in a CEmONC (Comprehensive Emergency Obstetric and Newborn Care) facility if possible [1].\n  - An IV line should be inserted before delivery starts [1].\n  - The first twin is delivered like a single baby. When the cord is cut, a clamp should be left on the placenta side because there may be a blood connection with the second twin [1].\n  - Oxytocin should NOT be given until after the second twin is delivered [1].\n  - After the first twin is born, there's usually a rest period of about 15 minutes (should not exceed 30 minutes) before the second twin arrives [1].\n  - An assistant should hold the second twin in a vertical position to prevent it from turning sideways in the womb [1].\n  - The second twin's heart rate should be closely monitored. If it becomes abnormal, delivery should be sped up [1].\n  - If contractions do not resume within 15-30 minutes, oxytocin may be given to help speed up delivery of the second twin [1].\n\n- **After delivery**: There's a higher risk of bleeding (haemorrhage) due to the uterus not contracting well after twin birth, so oxytocin is routinely given after both babies are born, and antibiotics may be needed if internal procedures were performed [1].\n\n**Important**: If you are pregnant with twins, please visit a health facility for proper antenatal care and plan for delivery at a facility equipped to handle multiple births safely [1].\n\n1. Essential obstetric and newborn care.pdf, page 131 https://gooey.ai/2/6bdPK",
+          "score": 0.6,
+          "seconds": 15.17,
+          "run": "https://gooey.ai/agent/?run_id=0jkvajh5w6cd&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, twin pregnancies need special care:\n\n- **More frequent antenatal visits** with close monitoring [1]- **Screening and management** of complications like anaemia, placenta praevia, prematurity, and pre-eclampsia [1]- **Delivery should happen at a CEmONC facility** (a facility equipped for emergency obstetric care), if possible [1]- During delivery, an **IV line should be inserted** before birth starts [1]- After the first twin is born, wait for a **rest period** (usually 15 minutes, not more than 30 minutes) before the second twin delivers; contractions and heart rate of the second twin are monitored during this time [1]- If the first baby is lying **transverse** (sideways), a caesarean section is needed [1]- **Do not give oxytocin** until after the second twin is born [1]\n\nIf you're pregnant with twins, make sure to attend all antenatal visits and plan to deliver at a well-equipped facility.\n\n1. Essential obstetric and newborn care.pdf, page 131 https://gooey.ai/2/6bdPK",
+          "score": 0.6,
+          "seconds": 14.77,
+          "run": "https://gooey.ai/agent/?run_id=cknm0ez2ce1p&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes. A twin pregnancy needs special care.\n\n- You need close monitoring and more frequent antenatal visits. [1]- You should be screened for complications such as anaemia, placenta praevia, prematurity, and pre-eclampsia. [1]- Plan to deliver in a CEmONC facility if possible. [1]This is a hospital that can do caesarean section, blood transfusion, and care for small or sick newborns. [4]- An IV line will be inserted before delivery starts. [1]- After the first twin is born, the second twin must be monitored closely and delivered within a short time. [1]- There is a higher risk of heavy bleeding after delivery, so skilled care is very important. [1]",
+          "score": 0.8,
+          "seconds": 15.67,
+          "run": "https://gooey.ai/agent/?run_id=c3oby5obnewd&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes. Twin pregnancy needs special care.\n\n**During pregnancy:**\n- You need close monitoring and more frequent antenatal visits. [1]- You should be screened for complications such as anaemia, placenta praevia, prematurity, and pre-eclampsia. [1]- Blood pressure, weight, fundal height, and foetal heart tones should be checked at every visit. [3]**During delivery:**\n- You should deliver in a hospital with comprehensive emergency obstetric care (CEmONC facility), if possible. [1] [2]- This is because twin delivery carries higher risks, including heavy bleeding after birth. [1] [2]\n\nPlease attend antenatal care regularly and plan to deliver at a well-equipped health facility.",
+          "score": 0.8,
+          "seconds": 16.27,
+          "run": "https://gooey.ai/agent/?run_id=8k2buh5xpvhe&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, you need special care. You should have close monitoring and more frequent antenatal consultations. You need screening for anaemia, placenta praevia, prematurity, and pre-eclampsia. Delivery should take place in a CEmONC facility if possible [1].",
+          "score": 0.8,
+          "seconds": 25.94,
+          "run": "https://gooey.ai/agent/?run_id=ansqw3y42bgh&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, you need special care because you are carrying twins. Twin pregnancy is a high risk for pre-eclampsia. You should take calcium supplements during pregnancy [2]. You also need a personalized birth plan and may need to deliver at a facility that can handle complications [2].",
+          "score": 0.4,
+          "seconds": 33.75,
+          "run": "https://gooey.ai/agent/?run_id=6kpgn9k5q0c4&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, a twin pregnancy requires special care and close monitoring [2]. \n\nKey recommendations include:\n- Attend more frequent antenatal check-ups [2].\n- Get screened for complications such as anaemia, placenta praevia, prematurity, and pre-eclampsia [2].\n- Take calcium supplements starting at your first antenatal visit to reduce the risk of pre-eclampsia [1].\n- Plan to give birth at a Comprehensive Emergency Obstetric and Newborn Care (CEmONC) facility if possible [2].\n\n1. Essential obstetric and newborn care.pdf, page 22 https://gooey.ai/2/bJy2N\n2. Essential obstetric and newborn care.pdf, page 131 https://gooey.ai/2/6bdPK",
+          "score": 0.8,
+          "seconds": 15.87,
+          "run": "https://gooey.ai/agent/?run_id=comkq9h4ieh2&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        },
+        {
+          "text": "Yes, a twin pregnancy requires special care and close monitoring [3]. \n\n- You will need more frequent antenatal visits [3].\n- You will be screened and managed for complications such as anaemia, placenta praevia, prematurity, and pre-eclampsia [3].\n- Calcium supplementation is recommended if you have low calcium intake to reduce the risk of pre-eclampsia [2].\n- Delivery should ideally take place in a comprehensive emergency obstetric care (CEmONC) facility [3].\n\n2. Essential obstetric and newborn care.pdf, page 22 https://gooey.ai/2/bJy2N\n3. Essential obstetric and newborn care.pdf, page 131 https://gooey.ai/2/6bdPK",
+          "score": 0.8,
+          "seconds": 16.75,
+          "run": "https://gooey.ai/agent/?run_id=z1h1z7dxs08i&uid=cUAiCwAzwuXMB6Sr0RD9aScCEG22"
+        }
+      ]
+    }
+  ]
+}

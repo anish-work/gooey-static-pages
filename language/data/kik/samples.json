@@ -1,7 +1,7 @@
 {
   "language": "Kikuyu",
   "evaluationDate": "2026-08-30",
-  "source": "evaluation-latest.csv",
+  "source": "kikuyu/2026-08-30.csv",
   "workflow": "Gemini 3.1 Pro + Kikuyu Whisper v2",
   "totalQuestions": 24,
   "samples": [

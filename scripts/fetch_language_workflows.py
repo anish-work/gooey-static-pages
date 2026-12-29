@@ -7,7 +7,7 @@
 Reads `hero.bulk_url` from language/_src/languages/<slug>.json (the language's own bulk evaluation run),
 lists the saved workflows that run compared, in run order, and writes
 language/data/<code>/workflows-<snapshot>.json. Run order matches the "(N <title>) Run URL" columns
-of evaluation-latest.csv, which is how the build pairs each chain with its workflow.
+of the evaluation's CSV (`chains` in evaluation-<snapshot>.json), which is how the build pairs each chain with its workflow.
 
 A workflow can be edited after the evaluation (for example moved to a newer model). Each entry keeps
 the title it had in the evaluation (`tested_as`), its title when fetched (`title_now`) and the
@@ -16,7 +16,6 @@ marked `retitled`, and the page links `eval_run` instead, so the link shows the 
 """
 from __future__ import annotations
 
-import csv
 import datetime
 import html
 import json
@@ -32,11 +31,10 @@ BULK_RE = re.compile(r"^https://gooey\.ai/bulk/[a-z0-9-]+/$")
 RUN_URL_RE = re.compile(r'run_urls:[0-9a-f-]+" value="&quot;(https://gooey\.ai/[^&"]+)&quot;".*?<p>(.*?)</p>', re.S)
 
 
-def tested_runs(code: str) -> list[tuple[str, str]]:
+def tested_runs(code: str, snapshot: str) -> list[tuple[str, str]]:
     """(title in the evaluation, its run URL for the first question), in run order."""
-    with (DATA / code / "evaluation-latest.csv").open(encoding="utf-8-sig", newline="") as f:
-        first = next(csv.DictReader(f))
-    return [(c[1:-len(") Run URL")], first[c].strip()) for c in first if c.startswith("(") and c.endswith(") Run URL")]
+    doc = json.loads((DATA / code / f"evaluation-{snapshot}.json").read_text(encoding="utf-8"))
+    return [(c["title"], c["first_run"]) for c in doc["chains"]]
 
 
 def norm(s: str) -> str:
@@ -52,9 +50,9 @@ def fetch(slug: str) -> int:
     req = urllib.request.Request(url, headers={"User-Agent": "gooey-static-pages/fetch_language_workflows"})
     body = urllib.request.urlopen(req, timeout=60).read().decode("utf-8")
     found = [(u, html.unescape(re.sub(r"<[^>]+>", "", t)).strip()) for u, t in RUN_URL_RE.findall(body)]
-    tested = tested_runs(page["code"])
+    tested = tested_runs(page["code"], page["snapshot"])
     if not found or len(found) != len(tested):
-        print(f"{slug}: the bulk run lists {len(found)} workflows but evaluation-latest.csv has {len(tested)} chains",
+        print(f"{slug}: the bulk run lists {len(found)} workflows but the evaluation has {len(tested)} chains",
               file=sys.stderr)
         return 1
     workflows = [{"tested_as": t, "title_now": now, "retitled": norm(now) != norm(t), "url": u, "eval_run": run}

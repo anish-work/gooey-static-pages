@@ -1,7 +1,7 @@
 {
   "language": "Kinyarwanda",
   "evaluationDate": "2026-08-30",
-  "source": "evaluation-latest.csv",
+  "source": "kinyarwanda/2026-08-30.csv",
   "workflow": "GPT-5.6 Sol + Omnilingual",
   "totalQuestions": 24,
   "samples": [

@@ -1,0 +1,387 @@
+{
+  "language": "Kinyarwanda",
+  "date": "2026-08-30",
+  "source": {
+    "file": "kinyarwanda/2026-08-30.csv",
+    "sha256": "eeccb4505caa8513dceaa5efc19ff6e989f74619ef17c467c7fe8197139f159e"
+  },
+  "questions": 24,
+  "questions_sha256": "339e02c8f20655d431b19f2a0bf5d1ecd2c5105018962ed70e35557f52a945d7",
+  "chains": [
+    {
+      "name": "Gemini 3.1 Pro",
+      "title": "0 Gemini 3.1 Pro - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=q050e16njazj&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.9,
+      "latency": 8.88
+    },
+    {
+      "name": "Gemini 3.1 Pro + Omni",
+      "title": "1 Gemini 3.1 Pro + Omni - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=c12lxt3qzcvl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.86,
+      "latency": 9.48
+    },
+    {
+      "name": "Gemini 3.1 Pro + Intron",
+      "title": "2 Gemini 3.1 Pro + Intron - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=8ulgdinonahw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.86,
+      "latency": 10.7
+    },
+    {
+      "name": "GPT 5.6 Sol + Omni",
+      "title": "3 GPT 5.6 Sol + Omni - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=ygbvsard49h2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.85,
+      "latency": 6.94
+    },
+    {
+      "name": "GPT 5.6 Sol + Intron",
+      "title": "4 GPT 5.6 Sol + Intron - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=8cukzu7ls87v&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.81,
+      "latency": 8.65
+    },
+    {
+      "name": "Claude Sonnet 5 + Omni",
+      "title": "5 Claude Sonnet 5  + Omni - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=6uyetnpbsa7q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.82,
+      "latency": 7.11
+    },
+    {
+      "name": "Claude Sonnet 5 + Intron",
+      "title": "6 Claude Sonnet 5 + Intron - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=8czj7im5fp9j&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.87,
+      "latency": 8.85
+    },
+    {
+      "name": "Kimi K3 + Omni",
+      "title": "7 Kimi K3 + Omni - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=cok14kjus2wk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.78,
+      "latency": 6.71
+    },
+    {
+      "name": "Kimi K3 + Intron",
+      "title": "8 Kimi K3 + Intron - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=ly42l83jx9i8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.68,
+      "latency": 8.47
+    },
+    {
+      "name": "DeepSeek V4 + Omni",
+      "title": "9 DeepSeek V4 + Omni - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=xf04t5ru0ci6&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.92,
+      "latency": 7.14
+    },
+    {
+      "name": "DeepSeek V4 + Intron",
+      "title": "10 DeepSeek V4 + Intron - Kinyarwanda",
+      "first_run": "https://gooey.ai/agent/?run_id=2z9hzotfe4a5&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.85,
+      "latency": 8.53
+    }
+  ],
+  "rows": [
+    {
+      "question": 3,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/f51c98dc-8f29-11f0-b9e2-02420a0001fa/Generic_Q5_RW_B05.m4a.wav",
+      "target": "Ni uruhe rurimi rwemewe n’amategeko muri Kenya?",
+      "source": "What is the official language of Kenya?",
+      "answers": [
+        {
+          "text": "The official languages in Kenya are English and Swahili.",
+          "score": 1.0,
+          "seconds": 7.55,
+          "run": "https://gooey.ai/agent/?run_id=xyyh9b9wzp9p&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The official languages of Kenya are English and Swahili.",
+          "score": 1.0,
+          "seconds": 8.56,
+          "run": "https://gooey.ai/agent/?run_id=tjqyfo018qv9&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The official languages of Kenya are English and Swahili.",
+          "score": 1.0,
+          "seconds": 9.45,
+          "run": "https://gooey.ai/agent/?run_id=sjdx7a96avje&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The official languages of Kenya are English and Swahili.",
+          "score": 1.0,
+          "seconds": 5.1,
+          "run": "https://gooey.ai/agent/?run_id=wvuvdf2hrx5n&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The official languages of Kenya are Swahili and English.",
+          "score": 1.0,
+          "seconds": 7.14,
+          "run": "https://gooey.ai/agent/?run_id=l1d2fyal82um&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Swahili and English are Kenya's official languages.",
+          "score": 1.0,
+          "seconds": 5.83,
+          "run": "https://gooey.ai/agent/?run_id=yo2jbcz1ydyy&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "English and Swahili are the official languages of Kenya.",
+          "score": 1.0,
+          "seconds": 8.3,
+          "run": "https://gooey.ai/agent/?run_id=p29woh5e3xmj&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Kenya's official languages are English and Kiswahili.",
+          "score": 1.0,
+          "seconds": 6.14,
+          "run": "https://gooey.ai/agent/?run_id=ihx4015pjfp4&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The official languages of Kenya are English and Kiswahili.",
+          "score": 1.0,
+          "seconds": 10.87,
+          "run": "https://gooey.ai/agent/?run_id=fr1n1sfffzyg&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "English and Swahili are the official languages of Kenya.",
+          "score": 1.0,
+          "seconds": 7.21,
+          "run": "https://gooey.ai/agent/?run_id=7bdsan6mfw12&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "English and Swahili are the official languages of Kenya.",
+          "score": 1.0,
+          "seconds": 8.62,
+          "run": "https://gooey.ai/agent/?run_id=3lewcwb049xo&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    },
+    {
+      "question": 11,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/2f2ecd18-8f2c-11f0-b8b7-02420a0001f9/Generic_Q14_RW_B06.opus.wav",
+      "target": "Vuga igihugu kimwe mu bihugu bihana imbibi na Kenya.",
+      "source": "Name any one of Kenya’s neighboring countries.",
+      "answers": [
+        {
+          "text": "Tanzania is one country that borders Kenya.",
+          "score": 1.0,
+          "seconds": 8.84,
+          "run": "https://gooey.ai/agent/?run_id=uz17ql3gl6ar&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Tanzania shares a border with Kenya.",
+          "score": 1.0,
+          "seconds": 9.25,
+          "run": "https://gooey.ai/agent/?run_id=v5yw5w5wxnyc&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda borders Kenya.",
+          "score": 1.0,
+          "seconds": 11.02,
+          "run": "https://gooey.ai/agent/?run_id=s5vwbm7dvcrc&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda borders Kenya.",
+          "score": 1.0,
+          "seconds": 8.69,
+          "run": "https://gooey.ai/agent/?run_id=jehmd7b994k0&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda borders Kenya.",
+          "score": 1.0,
+          "seconds": 8.16,
+          "run": "https://gooey.ai/agent/?run_id=usuuu71fa2ay&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Ethiopia",
+          "score": 1.0,
+          "seconds": 7.73,
+          "run": "https://gooey.ai/agent/?run_id=mlyk4pazbkiw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda is one country that borders Kenya.",
+          "score": 1.0,
+          "seconds": 8.63,
+          "run": "https://gooey.ai/agent/?run_id=4yaf0h0xkfh2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda is one of the countries that shares a border with Kenya.",
+          "score": 1.0,
+          "seconds": 5.19,
+          "run": "https://gooey.ai/agent/?run_id=fi1i7r17p5c6&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda is one country that shares a border with Kenya.",
+          "score": 1.0,
+          "seconds": 8.87,
+          "run": "https://gooey.ai/agent/?run_id=04t7ket9zc68&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "One country bordering Kenya is Uganda.",
+          "score": 1.0,
+          "seconds": 8.79,
+          "run": "https://gooey.ai/agent/?run_id=21rrh7llf79h&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Uganda.",
+          "score": 1.0,
+          "seconds": 8.26,
+          "run": "https://gooey.ai/agent/?run_id=tbgen5rkjoom&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    },
+    {
+      "question": 18,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/50f07fe0-8f2d-11f0-ab14-02420a0001fa/Generic_Q22_RW_B10.m4a.wav",
+      "target": "Ni he hantu ndanga-mateka mu majyaruguru ya Kenya haboneka ibimenyetso by’inkomoko n’ihindagurika rya muntu?",
+      "source": "Which major archaeological site in northern Kenya provides evidence of early human evolution?",
+      "answers": [
+        {
+          "text": "The Turkana Basin, specifically the Koobi Fora region, is the historical site in northern Kenya known for its extensive evidence of human origins and evolution.",
+          "score": 0.8,
+          "seconds": 10.74,
+          "run": "https://gooey.ai/agent/?run_id=fhfnbcwdamd1&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The historical place in northern Kenya where evidence of human evolution is found is the Lake Turkana basin, specifically the Koobi Fora site.",
+          "score": 0.8,
+          "seconds": 10.58,
+          "run": "https://gooey.ai/agent/?run_id=q3wt5s9r1fc9&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Evidence of human origins and evolution in northern Kenya is found at the Lake Turkana basin, specifically at the Koobi Fora site.",
+          "score": 0.8,
+          "seconds": 21.82,
+          "run": "https://gooey.ai/agent/?run_id=39t3klodihil&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Koobi Fora, near Lake Turkana in northern Kenya.",
+          "score": 0.8,
+          "seconds": 8.63,
+          "run": "https://gooey.ai/agent/?run_id=p9exawh8izpg&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Koobi Fora, near Lake Turkana in northern Kenya.",
+          "score": 0.8,
+          "seconds": 9.16,
+          "run": "https://gooey.ai/agent/?run_id=601en1tfmk9q&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Sibiloi National Park (around Lake Turkana) in northern Kenya.",
+          "score": 0.0,
+          "seconds": 8.13,
+          "run": "https://gooey.ai/agent/?run_id=muw8f7ffhk5s&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The Turkana Basin (Lake Turkana region) in northern Kenya, known for fossil evidence of human origin and evolution.",
+          "score": 0.4,
+          "seconds": 8.98,
+          "run": "https://gooey.ai/agent/?run_id=dbs6mwr1pjhk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Lake Turkana (the Turkana Basin, including Koobi Fora) in northern Kenya is the famous site where fossils showing evidence of human origins and evolution have been discovered.",
+          "score": 0.6,
+          "seconds": 7.56,
+          "run": "https://gooey.ai/agent/?run_id=pvhkhu12ejqw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The Lake Turkana Basin in northern Kenya, particularly Koobi Fora in Sibiloi National Park, contains famous fossil sites showing evidence of human origins and evolution.",
+          "score": 0.8,
+          "seconds": 9.13,
+          "run": "https://gooey.ai/agent/?run_id=kakenogxtzkn&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Koobi Fora in northern Kenya has fossils showing human evolution.",
+          "score": 1.0,
+          "seconds": 7.92,
+          "run": "https://gooey.ai/agent/?run_id=uw6ykbmuaifl&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Koobi Fora near Lake Turkana in northern Kenya holds fossils and stone tools showing human origins and evolution.",
+          "score": 0.8,
+          "seconds": 8.5,
+          "run": "https://gooey.ai/agent/?run_id=1jn1b23nx2rj&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    },
+    {
+      "question": 24,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/a6ebafb8-db32-11f0-86f2-02420a0001e9/Health_Q18_RW_B09.wav.wav",
+      "target": "Ni gute imiti igabanya ububabare (aspirine) igira uruhare mu kuvura kw’amaraso?",
+      "source": "How does aspirin affect the coagulation process?",
+      "answers": [
+        {
+          "text": "Aspirin helps prevent blood clots by stopping platelets from clumping together.",
+          "score": 0.8,
+          "seconds": 8.99,
+          "run": "https://gooey.ai/agent/?run_id=rqcd26c0fqqu&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin prevents blood clots by stopping platelets from sticking together.",
+          "score": 0.8,
+          "seconds": 11.77,
+          "run": "https://gooey.ai/agent/?run_id=d7okevo25985&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin acts as a blood thinner by preventing platelets from sticking together to form harmful blood clots.",
+          "score": 0.8,
+          "seconds": 59.92,
+          "run": "https://gooey.ai/agent/?run_id=fvh7tvjqgnlt&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin reduces platelet clumping, helping prevent blood clots, but it can increase bleeding risk.",
+          "score": 0.6,
+          "seconds": 16.13,
+          "run": "https://gooey.ai/agent/?run_id=64lolz7h240g&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin reduces blood clot formation by preventing platelets from sticking together, helping prevent heart attacks and strokes but increasing bleeding risk.",
+          "score": 0.6,
+          "seconds": 9.33,
+          "run": "https://gooey.ai/agent/?run_id=4a2h6j2t2mes&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin thins the blood by preventing platelets from clumping together, which reduces the risk of blood clots.",
+          "score": 0.8,
+          "seconds": 7.42,
+          "run": "https://gooey.ai/agent/?run_id=btdiskz2vi4o&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin thins the blood by preventing platelets from clumping together, which reduces blood clot formation.",
+          "score": 0.8,
+          "seconds": 7.98,
+          "run": "https://gooey.ai/agent/?run_id=c90oeasyky8z&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin works as a blood thinner by preventing platelets from clumping together, which helps prevent blood clots, heart attacks, and strokes in addition to relieving pain.",
+          "score": 0.6,
+          "seconds": 6.94,
+          "run": "https://gooey.ai/agent/?run_id=uws5ajie6uzw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin works by blocking COX enzymes, which reduces prostaglandins to relieve pain and prevents platelets from clumping together, thereby thinning the blood and reducing clot formation.",
+          "score": 1.0,
+          "seconds": 8.58,
+          "run": "https://gooey.ai/agent/?run_id=jadijev1o2em&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin reduces blood clotting by preventing platelets from sticking together, which helps treat conditions like heart attacks and strokes.",
+          "score": 0.6,
+          "seconds": 7.88,
+          "run": "https://gooey.ai/agent/?run_id=tfhnie47i1l9&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Aspirin thins the blood by preventing platelets from clumping, which reduces clot formation.",
+          "score": 0.8,
+          "seconds": 8.77,
+          "run": "https://gooey.ai/agent/?run_id=lthcxsbxg0ct&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    }
+  ]
+}

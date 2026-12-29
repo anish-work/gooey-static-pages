@@ -1,7 +1,7 @@
 {
   "language": "Swahili",
   "evaluationDate": "2026-12-21",
-  "source": "evaluation-latest.csv",
+  "source": "swahili/2026-12-21.csv",
   "workflow": "Claude Fable 5.2 + Gemini Transcribe",
   "totalQuestions": 184,
   "samples": [

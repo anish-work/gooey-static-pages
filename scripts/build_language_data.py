@@ -2,13 +2,14 @@
 """Turn a Gooey.AI evaluator CSV into the data files a /language/<name> page reads.
 
     python3 scripts/build_language_data.py \\
-        --csv ~/Downloads/hausa-evaluator-30.csv --code hau --lang Hausa --country NG \\
-        --date 2026-08-30 --samples 5,12,14 --sample-chain 0
+        --csv ../language-eval/hausa/2026-08-30.csv --code hau --lang Hausa \\
+        --samples 5,12,14 --sample-chain 0
+
+Run this locally: the CSVs are private and live in their own repo, one <language>/<YYYY-MM-DD>.csv per evaluation.
 
 Writes language/data/<code>/:
 
-    evaluation-latest.csv        the evaluator CSV, unchanged
-    summary-<date>.csv           accuracy (mean semantic similarity) and latency (median run time) per chain
+    evaluation-<date>.json       scores per chain, and the questions the pages show (scripts/import_evaluation.py)
     pricing-<date>.json          observed whole-workflow run cost, from the public run pages in the CSV
     ecocost-<date>.json          EcoCost CO2e for the text-model step, from the same run pages
     samples.json (+ audio/)      the question cards shown on the page
@@ -24,19 +25,16 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures as cf
-import csv
 import datetime
 import json
 import pathlib
 import re
-import shutil
 import statistics
 import subprocess
 import sys
 import urllib.request
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
-csv.field_size_limit(10**8)
+from import_evaluation import ROOT, column, import_csv, pretty, read_csv, score_column, workflows
 
 DIRECT_AUDIO_REASON = (
     "Direct-audio inference is outside the current EcoCost methodology scope; "
@@ -44,27 +42,6 @@ DIRECT_AUDIO_REASON = (
 )
 NO_RESULT_REASON = "The public Gooey.AI run records contain no EcoCost result for this text model."
 METHODOLOGY_URL = "https://github.com/GooeyAI/ecocost/blob/main/METHODOLOGY.md"
-
-
-def pretty(name: str) -> str:
-    """CSV workflow name -> the name the page and the JSON files use."""
-    name = name.replace("GPT 5.6 Sol", "GPT-5.6 Sol")
-    return re.sub(r"\+ Omni$", "+ Omnilingual", name)
-
-
-def workflows(rows: list[dict], lang: str) -> dict[int, str]:
-    found = {}
-    for col in rows[0]:
-        m = re.fullmatch(r"\((\d+) (.+?) - %s\) Run URL" % re.escape(lang), col)
-        if m:
-            found[int(m.group(1))] = m.group(2)
-    if not found:
-        raise SystemExit(f"no '(N chain - {lang}) Run URL' columns found; is --lang right?")
-    return found
-
-
-def column(rows, idx, name, suffix, lang):
-    return f"({idx} {name} - {lang}) {suffix}"
 
 
 def fetch_run(url: str) -> dict:
@@ -96,7 +73,7 @@ def fetch_run(url: str) -> dict:
 def fetch_all(rows, wf, lang, cache_path: pathlib.Path) -> dict:
     cache = json.loads(cache_path.read_text()) if cache_path.exists() else {}
     cache = {k: v for k, v in cache.items() if v.get("run_cost_usd") is not None}  # retry runs read without a cost
-    jobs = [(i, int(r["ID"]), r[column(rows, i, name, "Run URL", lang)])
+    jobs = [(i, int(r["ID"]), r[column(i, name, "Run URL", lang)])
             for i, name in wf.items() for r in rows]
     todo = [j for j in jobs if f"{j[0]}|{j[1]}" not in cache]
     print(f"{len(jobs)} runs, {len(todo)} to fetch")
@@ -111,23 +88,6 @@ def fetch_all(rows, wf, lang, cache_path: pathlib.Path) -> dict:
     if failed:
         raise SystemExit(f"{len(failed)} run pages failed to load (re-run to retry): {failed[:5]}")
     return cache
-
-
-def write_summary(out, rows, wf, lang, args):
-    lines = []
-    max_latency = 0
-    for i, name in wf.items():
-        score_col = next(k for k in rows[0] if k.startswith(f"Compare Semantics Similarity - Output Text - {i} "))
-        acc = statistics.mean(float(r[score_col]) for r in rows if r[score_col].strip())
-        lat = statistics.median(float(r[column(rows, i, name, "Run Time", lang)]) for r in rows)
-        max_latency = max(max_latency, lat)
-        lines.append(f"{pretty(name)},{acc:.8f},{lat:.3f}")
-    top = 2 * (int(max_latency // 2) + 1)
-    slug = args.lang.lower()
-    header = [f"# title: {args.lang} Evaluation of Audio AI Models", f"# country: {args.country}", "# byline: Gooey.AI",
-              f"# date: {args.date}", f"# url: Gooey.AI/language/{slug}", "# x: Accuracy, 0, 1, 0.1",
-              f"# y: Latency, 0, {top}, 2", "Workflow,Accuracy (mean),Latency (median)"]
-    (out / f"summary-{args.date}.csv").write_text("\n".join(header + lines) + "\n", encoding="utf-8")
 
 
 def wf_label(i, name):
@@ -150,7 +110,7 @@ def write_pricing(out, rows, wf, cache, args, snapshot):
                      for r, c in zip(rows, runs)]})
     n = len(rows)
     doc = {
-        "schema_version": 1, "benchmark_date": args.date, "snapshot_date": snapshot, "source_csv": "evaluation-latest.csv",
+        "schema_version": 1, "benchmark_date": args.date, "snapshot_date": snapshot, "source_csv": args.source,
         "source": "Whole-workflow run_cost_usd records embedded in the public Gooey.AI run pages listed in the source CSV.",
         "currency": "USD",
         "normalization": f"For each workflow, take the arithmetic mean of the {n} observed whole-workflow run costs and multiply by 1,000 questions.",
@@ -187,7 +147,7 @@ def write_ecocost(out, rows, wf, cache, args, snapshot):
                 "reasons": sorted({r for e in eco for r in e["reasons"]}), "run_ids": run_ids})
     n = len(rows)
     doc = {
-        "schema_version": 1, "benchmark_date": args.date, "snapshot_date": snapshot, "source_csv": "evaluation-latest.csv",
+        "schema_version": 1, "benchmark_date": args.date, "snapshot_date": snapshot, "source_csv": args.source,
         "source": "EcoCost records embedded in the public Gooey.AI run pages listed in the source CSV.",
         "methodology_url": METHODOLOGY_URL, "method_version": None,
         "method_version_note": "The public Gooey.AI run records do not expose an EcoCost method version.",
@@ -200,7 +160,7 @@ def write_ecocost(out, rows, wf, cache, args, snapshot):
 def write_samples(out, rows, wf, lang, args):
     chain = args.sample_chain
     name = wf[chain]
-    score_col = next(k for k in rows[0] if k.startswith(f"Compare Semantics Similarity - Output Text - {chain} "))
+    score_col = score_column(rows, chain)
     by_id = {r["ID"]: r for r in rows}
     audio_dir = out / "audio"
     samples = []
@@ -229,35 +189,38 @@ def write_samples(out, rows, wf, lang, args):
             "questionNumber": int(q), "category": section.split(" - ")[-1] if " - " in section else section,
             "audioUrl": url, "audioDurationSeconds": round(dur, 3),
             "transcript": r["Question_Target"], "questionEnglish": r["Question_Source"],
-            "answer": r[column(rows, chain, name, "Output Text", lang)],
+            "answer": r[column(chain, name, "Output Text", lang)],
             "expertAnswer": r["reference_answer"], "score": round(float(r[score_col]) * 100),
-            "runtimeSeconds": float(r[column(rows, chain, name, "Run Time", lang)]),
-            "runUrl": r[column(rows, chain, name, "Run URL", lang)]})
-    doc = {"language": args.lang, "evaluationDate": args.date, "source": "evaluation-latest.csv",
+            "runtimeSeconds": float(r[column(chain, name, "Run Time", lang)]),
+            "runUrl": r[column(chain, name, "Run URL", lang)]})
+    doc = {"language": args.lang, "evaluationDate": args.date, "source": args.source,
            "workflow": pretty(name), "totalQuestions": len(rows), "samples": samples}
     (out / "samples.json").write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n")
 
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--csv", required=True, type=pathlib.Path)
+    ap.add_argument("--csv", required=True, type=pathlib.Path, help="<language>/<YYYY-MM-DD>.csv in the language-eval repo")
     ap.add_argument("--code", required=True, help="data folder name, e.g. hau")
     ap.add_argument("--lang", required=True, help="name used in the CSV columns, e.g. Hausa")
-    ap.add_argument("--country", required=True, help="ISO code for the summary header, e.g. NG")
-    ap.add_argument("--date", required=True, help="benchmark date, YYYY-MM-DD")
     ap.add_argument("--samples", help="comma-separated question IDs to show as sample cards")
     ap.add_argument("--sample-chain", type=int, default=0, help="chain index whose answers the sample cards show")
     ap.add_argument("--cache", type=pathlib.Path, default=pathlib.Path("/tmp/language-runs-cache.json"))
     args = ap.parse_args()
 
-    rows = list(csv.DictReader(open(args.csv, encoding="utf-8", newline="")))
+    args.date = args.csv.stem
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", args.date):
+        raise SystemExit(f"{args.csv.name}: name the CSV by the evaluation's date, <YYYY-MM-DD>.csv")
+    args.source = f"{args.csv.resolve().parent.name}/{args.csv.name}"
+
+    rows = read_csv(args.csv)
     wf = workflows(rows, args.lang)
     out = ROOT / "language" / "data" / args.code
     out.mkdir(parents=True, exist_ok=True)
     snapshot = datetime.date.today().isoformat()
 
-    shutil.copyfile(args.csv, out / "evaluation-latest.csv")
-    write_summary(out, rows, wf, args.lang, args)
+    shown = {1, *(int(q) for q in (args.samples or "").split(",") if q)}   # 1: the default hero voice note
+    import_csv(args.csv, args.code, args.lang, args.date, shown)
     cache = fetch_all(rows, wf, args.lang, args.cache)
     write_pricing(out, rows, wf, cache, args, snapshot)
     write_ecocost(out, rows, wf, cache, args, snapshot)

@@ -1,7 +1,7 @@
 {
   "language": "Hausa",
   "evaluationDate": "2026-08-30",
-  "source": "evaluation-latest.csv",
+  "source": "hausa/2026-08-30.csv",
   "workflow": "Gemini 3.1 Pro",
   "totalQuestions": 30,
   "samples": [

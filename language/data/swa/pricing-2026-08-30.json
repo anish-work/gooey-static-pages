@@ -2,7 +2,7 @@
   "schema_version": 1,
   "benchmark_date": "2026-08-30",
   "snapshot_date": "2026-11-03",
-  "source_csv": "evaluation-latest.csv",
+  "source_csv": "swahili/2026-08-30.csv",
   "source": "Whole-workflow run_cost_usd records embedded in the public Gooey.AI run pages listed in the source CSV.",
   "currency": "USD",
   "normalization": "For each workflow, take the arithmetic mean of the 24 observed whole-workflow run costs and multiply by 1,000 questions.",

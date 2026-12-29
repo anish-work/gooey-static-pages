@@ -8,7 +8,8 @@ The language, ai-agent, speech-to-text, model and model EcoCost pages are Astro 
 
   * a chain uses a model or speech engine language/_src/registry.json has no logo / name for;
   * a built page (dist/) or the shared script points at an image or data file that doesn't exist;
-  * an old Python-built copy of one of these pages is still in the repo.
+  * an old Python-built copy of one of these pages is still in the repo;
+  * a raw evaluation CSV is under language/, which is served: they are private (scripts/import_evaluation.py).
 
 All of them are covered: /language/<name>, /language/<name>/ai-agent, /language/<name>/speech-to-text,
 /models/<model>/<language> and /models/<model>/ecocost, and the links between them (every internal link resolves, no
@@ -163,6 +164,10 @@ def main() -> int:
            *(build.ROOT / "models").glob("*/*/index.html")]
     for page in sorted(old):
         problems.append(f"{page.relative_to(build.ROOT)}: this page is built by Astro now; delete this file")
+
+    for path in sorted(LANG.rglob("*.csv")):
+        problems.append(f"{path.relative_to(build.ROOT)}: evaluation CSVs are private; move it to the language-eval repo and "
+                        "run scripts/import_evaluation.py")
 
     if problems:
         print("\n".join(problems))

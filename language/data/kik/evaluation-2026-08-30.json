@@ -1,0 +1,363 @@
+{
+  "language": "Kikuyu",
+  "date": "2026-08-30",
+  "source": {
+    "file": "kikuyu/2026-08-30.csv",
+    "sha256": "1351c53f0ca116600472551e6f82a65739b2cd86fad28296cefe2d0737a69585"
+  },
+  "questions": 24,
+  "questions_sha256": "702f9ce9cf77987d4b3c0bfaf860a457035cdd2f8eaa12c246f13a2df89863eb",
+  "chains": [
+    {
+      "name": "Gemini 3.1 Pro",
+      "title": "0 Gemini 3.1 Pro - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=a9hs3s7t2gvk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.725,
+      "latency": 15.11
+    },
+    {
+      "name": "Gemini 3.1 Pro + Omnilingual",
+      "title": "1 Gemini 3.1 Pro + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=63zrdb7moytu&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.725,
+      "latency": 11.78
+    },
+    {
+      "name": "Gemini 3.1 Pro + Kikuyu Whisper v2",
+      "title": "2 Gemini 3.1 Pro + Kikuyu Whisper V2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=7v33dzwghikw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.85833333,
+      "latency": 9.455
+    },
+    {
+      "name": "GPT 5.6 Sol + Omnilingual",
+      "title": "3 GPT 5.6 Sol + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=x8n9mh915s5z&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.675,
+      "latency": 8.43
+    },
+    {
+      "name": "GPT 5.6 Sol + Kikuyu Whisper v2",
+      "title": "4 GPT 5.6 Sol + Kikuyu Whisper v2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=892bpbvpm0km&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.825,
+      "latency": 7.68
+    },
+    {
+      "name": "Claude Sonnet 5 + Omnilingual",
+      "title": "5 Claude Sonnet 5 + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=vdtnw9zmwvmb&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.43333333,
+      "latency": 7.43
+    },
+    {
+      "name": "Claude Sonnet 5 + Kikuyu Whisper v2",
+      "title": "6 Claude Sonnet 5 + Kikuyu Whisper v2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=zl7vngsvy6ro&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.63333333,
+      "latency": 6.285
+    },
+    {
+      "name": "Kimi K3 + Omnilingual",
+      "title": "7 Kimi K3 + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=g4bpttf0ui4l&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.375,
+      "latency": 8.9
+    },
+    {
+      "name": "Kimi K3 + Kikuyu Whisper v2",
+      "title": "8 Kimi K3 + Kikuyu Whisper v2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=6rjpebwhln1h&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.525,
+      "latency": 7.865
+    },
+    {
+      "name": "DeepSeek V4 + Omnilingual",
+      "title": "9 DeepSeek V4 + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=9z7ue3sk2cjh&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.40833333,
+      "latency": 8.2
+    },
+    {
+      "name": "DeepSeek V4 + Kikuyu Whisper v2",
+      "title": "10 DeepSeek V4 + Kikuyu Whisper v2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=ttehy0dylt8z&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.6,
+      "latency": 7.765
+    },
+    {
+      "name": "Gemini 3.7 Flash + Omnilingual",
+      "title": "11 Gemini 3.7 Flash + Omni - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=tdm9xvddm6dr&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.61666667,
+      "latency": 8.16
+    },
+    {
+      "name": "Gemini 3.7 Flash + Kikuyu Whisper v2",
+      "title": "12 Gemini 3.7 Flash + Kikuyu Whisper v2 - Kikuyu",
+      "first_run": "https://gooey.ai/agent/?run_id=p9x97bqnf9rv&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2",
+      "accuracy": 0.81666667,
+      "latency": 7.06
+    }
+  ],
+  "rows": [
+    {
+      "question": 1,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/f8c09150-8f24-11f0-9a2d-02420a0001fc/Generic_Q2_KI_C01.opus.wav",
+      "target": "Mũciĩ mũnene wa Kenya nĩ ũrĩkũ?",
+      "source": "What is the capital city of Kenya?",
+      "answers": [
+        {
+          "text": "The capital city of Kenya is Nairobi.",
+          "score": 1.0,
+          "seconds": 24.33,
+          "run": "https://gooey.ai/agent/?run_id=a9hs3s7t2gvk&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "I don't know.",
+          "score": 0.0,
+          "seconds": 34.72,
+          "run": "https://gooey.ai/agent/?run_id=63zrdb7moytu&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The capital city of Kenya is Nairobi.",
+          "score": 1.0,
+          "seconds": 8.98,
+          "run": "https://gooey.ai/agent/?run_id=7v33dzwghikw&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The largest river in Kenya is the Tana River.",
+          "score": 0.0,
+          "seconds": 8.5,
+          "run": "https://gooey.ai/agent/?run_id=x8n9mh915s5z&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Kenya’s capital city is Nairobi.",
+          "score": 1.0,
+          "seconds": 7.28,
+          "run": "https://gooey.ai/agent/?run_id=892bpbvpm0km&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The capital city of Kenya is Nairobi.",
+          "score": 1.0,
+          "seconds": 6.04,
+          "run": "https://gooey.ai/agent/?run_id=vdtnw9zmwvmb&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Nairobi is the capital city of Kenya.",
+          "score": 1.0,
+          "seconds": 5.95,
+          "run": "https://gooey.ai/agent/?run_id=zl7vngsvy6ro&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "I don't know what \"ũhĩ\" means—could you please clarify your question?",
+          "score": 0.0,
+          "seconds": 53.11,
+          "run": "https://gooey.ai/agent/?run_id=g4bpttf0ui4l&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The largest city in Kenya is Nairobi.",
+          "score": 0.4,
+          "seconds": 5.7,
+          "run": "https://gooey.ai/agent/?run_id=6rjpebwhln1h&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The longest river in Kenya is the Tana River.",
+          "score": 0.0,
+          "seconds": 5.29,
+          "run": "https://gooey.ai/agent/?run_id=9z7ue3sk2cjh&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Nairobi.",
+          "score": 1.0,
+          "seconds": 5.38,
+          "run": "https://gooey.ai/agent/?run_id=ttehy0dylt8z&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The biggest river in Kenya is the Tana River.",
+          "score": 0.0,
+          "seconds": 7.21,
+          "run": "https://gooey.ai/agent/?run_id=tdm9xvddm6dr&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The capital city of Kenya is Nairobi.",
+          "score": 1.0,
+          "seconds": 6.44,
+          "run": "https://gooey.ai/agent/?run_id=p9x97bqnf9rv&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    },
+    {
+      "question": 16,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/7e78c744-8f26-11f0-9b44-02420a0001f9/Generic_Q19_C03.opus.wav",
+      "target": "Gweta Mũkenya ũrĩa wahotanire ngerenwa ya Nobel Peace Prize ũrĩa wambĩrĩirie Green Belt Movement.",
+      "source": "Name the Kenyan Nobel Peace Prize laureate who founded the Green Belt Movement.",
+      "answers": [
+        {
+          "text": "Wangari Maathai is the Kenyan who founded the Green Belt Movement and won the Nobel Peace Prize.",
+          "score": 0.8,
+          "seconds": 10.85,
+          "run": "https://gooey.ai/agent/?run_id=m6er7qiuzjfr&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai is the Kenyan who won the Nobel Peace Prize and founded the Green Belt Movement.",
+          "score": 0.8,
+          "seconds": 11.88,
+          "run": "https://gooey.ai/agent/?run_id=p51x3ys8j3v2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai is the Kenyan who won the Nobel Peace Prize and started the Green Belt Movement.",
+          "score": 0.8,
+          "seconds": 9.53,
+          "run": "https://gooey.ai/agent/?run_id=r5npjitii7dg&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai.",
+          "score": 1.0,
+          "seconds": 6.69,
+          "run": "https://gooey.ai/agent/?run_id=2dzdfcg7m0rp&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai won the Nobel Peace Prize and founded the Green Belt Movement.",
+          "score": 0.8,
+          "seconds": 166.44,
+          "run": "https://gooey.ai/agent/?run_id=bg9jk36a230s&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai founded the Green Belt Movement and won the Nobel Peace Prize.",
+          "score": 0.8,
+          "seconds": 9.42,
+          "run": "https://gooey.ai/agent/?run_id=xdegol7mx4nf&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai founded the Green Belt Movement and won the Nobel Peace Prize.",
+          "score": 0.8,
+          "seconds": 8.51,
+          "run": "https://gooey.ai/agent/?run_id=iqbz0k0rk9gu&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai, who won the Nobel Peace Prize in 2004, founded the Green Belt Movement.",
+          "score": 0.6,
+          "seconds": 9.96,
+          "run": "https://gooey.ai/agent/?run_id=bbuaekle3ike&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai, who won the Nobel Peace Prize in 2004, founded the Green Belt Movement.",
+          "score": 0.6,
+          "seconds": 10.28,
+          "run": "https://gooey.ai/agent/?run_id=x6zva72kds3b&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai.",
+          "score": 1.0,
+          "seconds": 7.63,
+          "run": "https://gooey.ai/agent/?run_id=i4q99fchy1p8&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Wangari Maathai.",
+          "score": 1.0,
+          "seconds": 7.52,
+          "run": "https://gooey.ai/agent/?run_id=0v1g9ik7jtjx&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The Kenyan who won the Nobel Peace Prize and founded the Green Belt Movement is Professor Wangari Maathai.",
+          "score": 0.8,
+          "seconds": 7.29,
+          "run": "https://gooey.ai/agent/?run_id=i2ops5n9j2o2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The Kenyan who won the Nobel Peace Prize and founded the Green Belt Movement is Wangari Maathai.",
+          "score": 0.8,
+          "seconds": 6.56,
+          "run": "https://gooey.ai/agent/?run_id=6sngbrl6pctu&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    },
+    {
+      "question": 19,
+      "audio": "https://storage.googleapis.com/dara-c1b52.appspot.com/daras_ai/media/da0b71ce-8f26-11f0-9b44-02420a0001f9/Generic_Q27_KI_C05.opus.wav",
+      "target": "Gweta ndemu ĩrĩa nene ĩheyanaga hinya wa thitima ya maaĩ kuuma Rũũĩ rwa Tana.",
+      "source": "Name the major dam that supplies hydroelectric power from the Tana River.",
+      "answers": [
+        {
+          "text": "The large dam on the Tana River that provides hydroelectric power is the Masinga Dam.",
+          "score": 0.0,
+          "seconds": 13.4,
+          "run": "https://gooey.ai/agent/?run_id=9s1huad2cvof&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The large dam that provides hydroelectric power from the Tana River is called the Masinga Dam.",
+          "score": 0.0,
+          "seconds": 19.22,
+          "run": "https://gooey.ai/agent/?run_id=o1szg1ebm7wh&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The large dam on the Tana River that provides hydroelectric power is called the Masinga Dam.",
+          "score": 0.0,
+          "seconds": 12.77,
+          "run": "https://gooey.ai/agent/?run_id=g3frv2aogu5d&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The large dam on the Tana River is Masinga Dam.",
+          "score": 0.0,
+          "seconds": 8.6,
+          "run": "https://gooey.ai/agent/?run_id=0rxwcc1f9acf&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "It is Masinga Dam.",
+          "score": 0.0,
+          "seconds": 8.39,
+          "run": "https://gooey.ai/agent/?run_id=y93fvx57mlgs&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Masinga Dam is the largest dam that generates power along the Tana River.",
+          "score": 0.0,
+          "seconds": 11.6,
+          "run": "https://gooey.ai/agent/?run_id=u6q6hgf3xu8b&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The largest hydroelectric dam on the Tana River is the Kiambere Dam.",
+          "score": 1.0,
+          "seconds": 8.66,
+          "run": "https://gooey.ai/agent/?run_id=eybv66p8eot9&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Masinga Dam — it is the largest dam on the Tana River, generating hydroelectric power as part of the Seven Forks Scheme.",
+          "score": 0.0,
+          "seconds": 10.75,
+          "run": "https://gooey.ai/agent/?run_id=7tsgejpbi18p&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The large machine that generates electricity from flowing river water is called a hydroelectric turbine (found in a hydroelectric power plant).",
+          "score": 0.0,
+          "seconds": 8.53,
+          "run": "https://gooey.ai/agent/?run_id=8m81pwuctw06&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "Masinga Dam.",
+          "score": 0.0,
+          "seconds": 10.04,
+          "run": "https://gooey.ai/agent/?run_id=6eqqmrroxfb2&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "A turbine.",
+          "score": 0.0,
+          "seconds": 12.3,
+          "run": "https://gooey.ai/agent/?run_id=evnm7o1hci20&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The largest hydroelectric dam on the Tana River is Masinga Dam.",
+          "score": 0.0,
+          "seconds": 8.16,
+          "run": "https://gooey.ai/agent/?run_id=3426lmxn84l9&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        },
+        {
+          "text": "The largest hydroelectric dam on the Tana River is Masinga Dam.",
+          "score": 0.0,
+          "seconds": 6.94,
+          "run": "https://gooey.ai/agent/?run_id=drazxjgtf0an&uid=t1ZBqSAGpsV8dgKvqW8n8TPtRhF2"
+        }
+      ]
+    }
+  ]
+}

@@ -10,9 +10,8 @@ names, hero voice note, chart geometry (metric_charts), axis ranges and notes; "
 pick?" columns (pick_columns); "labs", the featured labs, ids from labs.json (lab_slides); "faq", verified dataset
 context for the shared, data-driven FAQ; "agent" for the ai-agent page and "stt" for the speech-to-text page.
 
-The numbers come straight from the data files in language/data/<code>/ (summary CSV, pricing JSON, EcoCost JSON),
-so the chart, table, hero sentence and hero "recommended chain" card can't disagree with the data. Models and speech
-engines (logos, makers, short names) are in language/_src/registry.json.
+The numbers come straight from the JSON files in language/data/<code>/ (evaluation, pricing, EcoCost), so the chart,
+table, hero sentence and hero "recommended chain" card can't disagree with the data. Models and speech engines (logos, makers, short names) are in language/_src/registry.json.
 
 The ai-agent and speech-to-text pages are Astro pages too (src/pages/language/[slug]/ai-agent/ and speech-to-text/),
 filled from agent_parts() and stt_parts() the same way. Everything on them that is not wording (recommended chains,
@@ -23,7 +22,6 @@ scripts/build_model_ecocost.py.
 
 from __future__ import annotations
 
-import csv
 import json
 import math
 import pathlib
@@ -72,28 +70,44 @@ SPEECH_FILES = {s: v["logo"] for s, v in REGISTRY["speech"].items()}
 SOVEREIGN_MODELS = {m for m, v in json.loads((SRC / "models.json").read_text(encoding="utf-8")).items() if v["open"]}
 SOVEREIGN_SPEECH = {s for s, v in REGISTRY["speech"].items() if v.get("self_host")}
 DIRECT_AUDIO = "Built-in audio"
-# Some summary CSVs abbreviate the speech step ("Omni"); the page always shows the full name.
+# Some evaluations abbreviate the speech step ("Omni"); the page always shows the full name.
 SPEECH_ALIASES = {a: s for s, v in REGISTRY["speech"].items() for a in v.get("aliases", [])}
 
+
+def full_name(chain: str) -> str:
+    """A chain's name with its speech step spelled out ("Kimi K3 + Omni" -> "Kimi K3 + Omnilingual")."""
+    model, _, speech = chain.partition(" + ")
+    return f"{model} + {SPEECH_ALIASES.get(speech, speech)}" if speech else model
+
+
+def evaluation(code: str, date: str) -> dict:
+    """One evaluation's scores and the questions the pages show; scripts/import_evaluation.py writes it from the raw CSV."""
+    return json.loads((DATA / code / f"evaluation-{date}.json").read_text(encoding="utf-8"))
+
+
+def evaluation_row(page: dict, question: int) -> dict:
+    for row in evaluation(page["code"], page["snapshot"])["rows"]:
+        if row["question"] == question:
+            return row
+    raise SystemExit(f"{page['slug']}: question {question} is not in evaluation-{page['snapshot']}.json; "
+                     "run scripts/import_evaluation.py on its CSV")
+
+
 def norm(name: str) -> str:
-    """Match workflow names across the CSV ("GPT 5.6 Sol") and the JSON files ("GPT-5.6 Sol (direct audio)")."""
+    """Match workflow names across the data files ("GPT 5.6 Sol", "GPT-5.6 Sol (direct audio)")."""
     name = name.replace("(direct audio)", "").replace("-", " ")
     return re.sub(r"\s+", " ", name).strip().lower()
 
 
 def chains_for(page: dict) -> tuple[list, list, list]:
-    """Aggregate summary CSV + pricing + EcoCost into the arrays the shared script reads."""
+    """Aggregate evaluation + pricing + EcoCost into the arrays the shared script reads."""
     d = DATA / page["code"]
     snap = page["snapshot"]
     rows = []
-    with open(d / f"summary-{snap}.csv", encoding="utf-8", newline="") as f:
-        lines = [l for l in f if not l.startswith("#") and l.strip()]
-    for r in csv.DictReader(lines):
-        wf = r["Workflow"].strip()
+    for c in evaluation(page["code"], snap)["chains"]:
+        wf = full_name(c["name"])
         model, _, speech = wf.partition(" + ")
-        speech = SPEECH_ALIASES.get(speech, speech)
-        wf = f"{model} + {speech}" if speech else model
-        rows.append((wf, model, speech or DIRECT_AUDIO, float(r["Accuracy (mean)"]), float(r["Latency (median)"])))
+        rows.append((wf, model, speech or DIRECT_AUDIO, c["accuracy"], c["latency"]))
 
     price = {norm(w["workflow"]): w for w in json.loads((d / f"pricing-{snap}.json").read_text())["workflows"]}
     eco = {norm(w["workflow"]): w for w in json.loads((d / f"ecocost-{snap}.json").read_text())["workflows"]}
@@ -104,7 +118,7 @@ def chains_for(page: dict) -> tuple[list, list, list]:
     for wf, model, speech, acc, time in rows:
         key = norm(wf)
         if key not in price or key not in eco:
-            raise SystemExit(f"{page['slug']}: '{wf}' is in the summary CSV but missing from the pricing or EcoCost JSON")
+            raise SystemExit(f"{page['slug']}: '{wf}' is in the evaluation JSON but missing from the pricing or EcoCost JSON")
         csv_rows.append([model, speech, acc, time, model in models and speech in speech_ok])
         pricing.append(round(price[key]["cost_usd_per_1000"], 4))
         e = eco[key]
@@ -243,12 +257,10 @@ def archive_for(page: dict) -> list:
     """Older evaluations for the date menu: the Index and response time only (cost and CO2e were not recorded)."""
     out = []
     for a in page.get("archive", []):
-        with open(DATA / page["code"] / f"summary-{a['snapshot']}.csv", encoding="utf-8", newline="") as f:
-            lines = [l for l in f if not l.startswith("#") and l.strip()]
         rows = []
-        for r in csv.DictReader(lines):
-            model, _, speech = r["Workflow"].strip().partition(" + ")
-            rows.append([model, speech or DIRECT_AUDIO, float(r["Accuracy (mean)"]), float(r["Latency (median)"]), False])
+        for c in evaluation(page["code"], a["snapshot"])["chains"]:
+            model, _, speech = c["name"].partition(" + ")
+            rows.append([model, speech or DIRECT_AUDIO, c["accuracy"], c["latency"], False])
         out.append({"id": a["snapshot"], "label": a["label"], "csv": rows, "x": a["x"], "xTicks": a["xTicks"],
                     "score": a["score"], "note": a["note"]})
     return out
@@ -297,27 +309,18 @@ def hero_top(page: dict, csv_rows: list, pricing: list, ecocost: list) -> dict:
             "evalUrl": page["hero"]["bulk_url"]}
 
 
-AUDIO_RE = re.compile(r"\.(wav|mp3|m4a|opus|ogg)(\?|$)", re.I)
-
-
 def hero_row(page: dict) -> tuple[int, dict]:
     """The evaluation row the hero voice note is built from: `hero.voice.question` in the content file when set (pick a
     question that is not about one country), otherwise row 1."""
     n = page["hero"].get("voice", {}).get("question", 1)
-    with (DATA / page["code"] / "evaluation-latest.csv").open(encoding="utf-8-sig") as f:
-        rows = list(csv.DictReader(f))
-    if not 1 <= n <= len(rows):
-        raise SystemExit(f"{page['slug']}: hero.voice.question {n} is not an evaluation row (1-{len(rows)})")
-    return n, rows[n - 1]
+    return n, evaluation_row(page, n)
 
 
 def hero_question(page: dict) -> int:
     """The question the hero voice note plays: the hero row (see hero_row) when its recording is a direct audio
     file and it has its text, otherwise the first sample card."""
     n, row = hero_row(page)
-    target = row.get("Prompt_Target") or row.get("Question_Target") or ""
-    source = row.get("question") or row.get("Prompt_Source") or row.get("Question_Source") or ""
-    if AUDIO_RE.search(row.get("input_audio", "")) and target and source:
+    if row["audio"] and row["target"] and row["source"]:
         return n
     return json.loads((DATA / page["code"] / "samples.json").read_text())["samples"][0]["questionNumber"]
 
@@ -333,11 +336,8 @@ def voice_note(page: dict) -> dict:
     a real question from the evaluation: the hero row (see hero_row) when its recording is a direct audio file,
     otherwise the first sample card (whose audio is stored with the data)."""
     _, row = hero_row(page)
-    audio = row.get("input_audio", "")
-    target = row.get("Prompt_Target") or row.get("Question_Target") or ""
-    source = row.get("question") or row.get("Prompt_Source") or row.get("Question_Source") or ""
-    if AUDIO_RE.search(audio) and target and source:
-        return {"audio": audio, "text": target.strip(), "sub": source.strip(), "time": "", "wave": WAVE, "played": WAVE_PLAYED}
+    if row["audio"] and row["target"] and row["source"]:
+        return {"audio": row["audio"], "text": row["target"], "sub": row["source"], "time": "", "wave": WAVE, "played": WAVE_PLAYED}
     first = json.loads((DATA / page["code"] / "samples.json").read_text())["samples"][0]
     secs = round(first["audioDurationSeconds"])
     return {"audio": first["audioUrl"], "text": first["transcript"], "sub": first["questionEnglish"],
@@ -576,13 +576,11 @@ def hub_seo(page: dict, csv_rows: list, faq: list[tuple[str, str]]) -> str:
     }, f"{title}: {top} scored {score} out of 100, the highest of {n} AI chains tested on {q} spoken {lang} questions.")
     dataset = {
         "@type": "Dataset", "@id": seo.url(path) + "#dataset", "name": f"{lang} AI evaluation, {page['updated']}",
-        "description": (f"Questions, reference answers, scores and run links for {n} AI chains answering {q} spoken {lang} "
+        "description": (f"Scores, response times and sample answers for {n} AI chains answering {q} spoken {lang} "
                         f"questions, from the Gooey.AI {lang} evaluation."),
         "url": seo.url(path), "creator": {"@id": seo.ORG["@id"]}, "publisher": {"@id": seo.ORG["@id"]},
         "dateModified": page["snapshot"], "isAccessibleForFree": True,
         "variableMeasured": [f"{lang} Index", "Median response time (seconds)"],
-        "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv",
-                          "contentUrl": f"{seo.ASSETS}language/data/{page['code']}/evaluation-latest.csv"}],
     }
     seo_title = seo.fit(f"{title}: {page['snapshot'][:4]} Voice AI Benchmark{seo.BRAND}",
                         f"{title}: Voice AI Benchmark{seo.BRAND}", f"{title}{seo.BRAND}", hi=seo.TITLE_MAX, what="title")
@@ -943,9 +941,7 @@ def stt_parts(slug: str) -> dict:
 
     samples = json.loads((DATA / page["code"] / "samples.json").read_text())
     sample = samples["samples"][0]
-    with (DATA / page["code"] / "evaluation-latest.csv").open(encoding="utf-8-sig", newline="") as f:
-        eval_rows = list(csv.DictReader(f))
-    expert_of = lambda q: (eval_rows[q - 1].get("Prompt_Target") or eval_rows[q - 1].get("Question_Target") or "").strip()
+    expert_of = lambda q: evaluation_row(page, q)["target"]
     tpath = DATA / page["code"] / f"transcripts-{page['snapshot']}.json"
     if not tpath.exists():
         raise SystemExit(f"{slug} speech-to-text: {tpath.relative_to(ROOT)} is missing; "

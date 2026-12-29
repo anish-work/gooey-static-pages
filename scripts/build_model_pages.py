@@ -7,12 +7,12 @@ component per section (src/components/language/model/). One page exists for ever
 
 Inputs, all shared with the language and ai-agent pages:
 
-    language/data/<code>/               summary CSV, pricing + EcoCost JSON, evaluator CSV, samples.json
+    language/data/<code>/               evaluation, pricing and EcoCost JSON, samples.json
     language/_src/languages/<slug>.json language name, country, data folder, hero voice note, run URL, updated date
     language/_src/models.json           per-model facts: maker, open weights, hosting regions, previous version
 
 Everything on a page is computed from the data: ranks among the models, the comparison table, the three sample
-answers (this model's best chain, from the evaluator CSV), cost and CO2e, the FAQ. A section needs data we do not
+answers (this model's best chain, from the evaluation JSON), cost and CO2e, the FAQ. A section needs data we do not
 have yet is simply left out (the Figma frame's translation / transcription scores, for one).
 
 "What changed since <previous model>" (src/components/language/model/Changed.astro) is shown only when both are true:
@@ -24,8 +24,8 @@ have yet is simply left out (the Figma frame's translation / transcription score
 
      "on" (optional) is when it was replaced; "notes" (optional) are the "In the answers" lines, per language,
      each ["good" | "info", text].
-  2. An archived snapshot of the language (its content file's "archive", data/<code>/summary-<date>.csv) has a chain of the
-     replaced model, and its evaluation-<date>.csv asked the same questions as the current run. The chain with the
+  2. An archived snapshot of the language (its content file's "archive", data/<code>/evaluation-<date>.json) has a chain of the
+     replaced model, and asked the same questions as the current run. The chain with the
      same speech recognition as this model's best chain is used (like for like), else that model's best chain.
 
 Otherwise the section, its sentence in the comparison paragraph and its FAQ answer are left out.
@@ -33,7 +33,6 @@ Otherwise the section, its sentence in the comparison paragraph and its FAQ answ
 
 from __future__ import annotations
 
-import csv
 import html
 import json
 import math
@@ -46,7 +45,6 @@ import build_language_pages as b  # noqa: E402
 import seo  # noqa: E402
 
 ROOT, LANG, SRC = b.ROOT, b.LANG, b.SRC
-csv.field_size_limit(10**8)
 MODELS = json.loads((SRC / "models.json").read_text(encoding="utf-8"))
 DOCS_EVAL = "https://docs.gooey.ai/speech-and-language/how-to-use-asr/how-to-create-language-evaluation-for-asr"
 CONTACT = "https://gooey.ai/contact/"
@@ -82,32 +80,24 @@ def languages() -> dict[str, dict]:
     return out
 
 
-def questions(path: pathlib.Path) -> set[str] | None:
-    if not path.exists():
-        return None
-    rows = list(csv.DictReader(open(path, encoding="utf-8-sig", newline="")))
-    col = next((k for k in ("Prompt_Target", "Question_Target", "Prompt_Source", "Prompt") if rows and k in rows[0]), None)
-    return {r[col].strip() for r in rows} if col else None
-
-
 def archived_runs(code: str, page: dict) -> list[dict]:
     """Older snapshots of a language ("archive" in its content file), newest first, that asked the same questions as the current
-    run: each with its chains' scores and response times. A snapshot whose questions differ, or can't be checked, is
+    run: each with its chains' scores and response times. A snapshot whose questions differ is
     skipped, so its numbers are never set beside today's."""
-    now = questions(b.DATA / code / "evaluation-latest.csv")
+    now = b.evaluation(code, page["snapshot"])["questions_sha256"]
     out = []
     for a in sorted(page.get("archive", []), key=lambda a: a["snapshot"], reverse=True):
         snap = a["snapshot"]
-        if not now or questions(b.DATA / code / f"evaluation-{snap}.csv") != now:
+        old = b.evaluation(code, snap)
+        if old["questions_sha256"] != now:
             continue
-        lines = [l for l in open(b.DATA / code / f"summary-{snap}.csv", encoding="utf-8") if not l.startswith("#") and l.strip()]
         chains = []
-        for r in csv.DictReader(lines):
-            model, _, speech = r["Workflow"].strip().partition(" + ")
+        for c in old["chains"]:
+            model, _, speech = c["name"].partition(" + ")
             speech = b.SPEECH_ALIASES.get(speech, speech) or b.DIRECT_AUDIO
-            acc = float(r["Accuracy (mean)"])
+            acc = c["accuracy"]
             chains.append({"model": model, "speech": speech, "acc": acc, "score": round(acc * 100 + 1e-9),
-                           "time": float(r["Latency (median)"])})
+                           "time": c["latency"]})
         out.append({"snapshot": snap, "label": a["label"], "month": month_short(snap), "chains": chains})
     return out
 
@@ -163,38 +153,17 @@ def month_year(updated: str) -> str:
     return f"{months[m.group(1)]} {m.group(2)}" if m else updated
 
 
-def chain_outputs(code: str, lang: str) -> tuple[list[dict], dict[str, int]]:
-    """Evaluator CSV rows, and normalised chain name -> chain index in its columns."""
-    rows = list(csv.DictReader(open(b.DATA / code / "evaluation-latest.csv", encoding="utf-8", newline="")))
-    index = {}
-    for col in rows[0]:
-        m = re.fullmatch(r"\((\d+) (.+?) - %s\) Run URL" % re.escape(lang), col)
-        if m:
-            name = m.group(2)
-            head, _, speech = name.partition(" + ")
-            name = head + (f" + {b.SPEECH_ALIASES.get(speech, speech)}" if speech else "")
-            index[b.norm(name)] = int(m.group(1))
-    return rows, index
-
-
 def samples_for(L: dict, chain: dict) -> dict:
-    """The language's three sample questions, answered by `chain`, from the evaluator CSV."""
+    """The language's sample questions, answered by `chain`."""
     base = json.loads((b.DATA / L["code"] / "samples.json").read_text())
-    rows, index = chain_outputs(L["code"], L["lang"])
+    ev = b.evaluation(L["code"], L["snapshot"])
     key = b.norm(chain["model"] + ("" if chain["speech"] == b.DIRECT_AUDIO else f" + {chain['speech']}"))
-    i = index[key]
-    col = lambda suffix: next(c for c in rows[0] if re.fullmatch(r"\(%d .+? - %s\) %s" % (i, re.escape(L["lang"]), suffix), c))
-    # a language whose Index is an overall score (Swahili) has "Overall Score" columns; the cards show that score
-    sem = next((c for c in rows[0] if c.startswith(f"Overall Score - Output Text - {i} ")), None) or \
-        next(c for c in rows[0] if c.startswith(f"Compare Semantics Similarity - Output Text - {i} "))
+    i = [b.norm(b.full_name(c["name"])) for c in ev["chains"]].index(key)
+    rows = {r["question"]: r for r in ev["rows"]}
     out = []
     for s in base["samples"]:
-        row = rows[s["questionNumber"] - 1]
-        answer = row[col("Output Text")].strip()
-        answer = re.sub(r"<think>.*?</think>", "", answer, flags=re.S).strip() or answer   # some models return their reasoning
-        answer = re.sub(r'^🎧:\s*"[^"]*"\s*', "", answer).strip() or answer  # drop the transcript line some chains prepend
-        out.append({**s, "answer": answer, "score": round(float(row[sem]) * 100),
-                    "runtimeSeconds": float(row[col("Run Time")]), "runUrl": row[col("Run URL")]})
+        a = rows[s["questionNumber"]]["answers"][i]
+        out.append({**s, "answer": a["text"], "score": round(a["score"] * 100), "runtimeSeconds": a["seconds"], "runUrl": a["run"]})
     return {"totalQuestions": base["totalQuestions"], "samples": out}
 
 

@@ -158,7 +158,7 @@ section components. Each language is **one content file** plus its data; no page
   `language/_src/labs.json`), and the `faq`, `agent` and `stt` blocks. `scripts/language_faq.py` generates the
   standard questions and answers from benchmark data and the verified dataset context in `faq` (not manually
   maintained answers or hosting claims). The shared evaluation-method answer includes a clinical-safety caveat on
-  every language page. Numbers come from `language/data/<code>/` (summary CSV, pricing and EcoCost JSON), so counts
+  every language page. Numbers come from `language/data/<code>/` (evaluation, pricing and EcoCost JSON), so counts
   and charts can't disagree with the data.
 - Footer language list: `language/_src/languages.json`.
 - A model or speech engine the pages don't know yet (logo, maker, short name, label size, ring colour) is added once
@@ -183,7 +183,7 @@ language's data. Its hero reuses the language page's voice note (`VoiceNote.astr
 audio player (`renderTranscriptPlayer` in `language/assets/language-samples.js`): pick a voice note and a
 recognizer, and its transcript appears as the clip plays. What each recognizer heard is saved by
 `python3 scripts/fetch_language_transcripts.py [slug]` to `language/data/<code>/transcripts-<snapshot>.json`; the
-expert transcript is `Prompt_Target` in `evaluation-latest.csv`, and the build compares the two word by word. Its step-1 illustration is
+expert transcript is the question's `target` in `evaluation-<snapshot>.json`, and the build compares the two word by word. Its step-1 illustration is
 `language/assets/speech-to-text/step1.*` (webp, jpg or png); a labelled placeholder shows until it exists. The
 language page's "Speech to text" card links to it once the `stt` block exists, and shows "Results coming soon" until then.
 
@@ -245,10 +245,23 @@ front matter (checked by `src/content.config.ts`), text in the body. `src/lib/pa
 quotations and section numbers into HTML, `src/pages/research/papers/[slug]/index.astro` is the page, and
 `scripts/build_papers.py` computes its search tags for `prepare_pages.py`. README.md says how to write and add one.
 
+**Raw evaluation CSVs are private: never commit one here.** `language/` is served, and this repo is public. They live in
+a separate private repo, `GooeyAI/language-eval`, as `<language>/<YYYY-MM-DD>.csv`, one file per evaluation, never
+overwritten. A script run locally turns one into `language/data/<code>/evaluation-<date>.json`, which holds the scores
+and only the questions the pages show; everything here, CI included, reads that JSON. `check_language_pages.py` fails
+if a CSV is under `language/`, for example after merging a branch that still has them.
+
+After changing a language's sample questions or `hero.voice.question`, run
+`python3 scripts/import_evaluation.py ../language-eval/<language>/<date>.csv` again. It keeps the scores already
+published for that date (`--rescore` recomputes them).
+
+To add a new evaluation of a language that has pages: commit its CSV to `language-eval`, run step 1 below with it,
+then in the content file set `snapshot` and `updated`, and add the old evaluation to `archive`.
+
 To add a language:
 
-1. `python3 scripts/build_language_data.py --csv <evaluator.csv> --code <xxx> --lang <Name> --country <ISO> --date <YYYY-MM-DD> --samples 3,9,14`
-   writes `language/data/<xxx>/` (summary, pricing, EcoCost, sample cards) from the evaluator CSV
+1. `python3 scripts/build_language_data.py --csv ../language-eval/<language>/<YYYY-MM-DD>.csv --code <xxx> --lang <Name> --samples 3,9,14`
+   writes `language/data/<xxx>/` (evaluation, pricing and EcoCost JSON, sample cards) from the evaluator CSV
    and the public run pages it links to.
 2. Copy an existing `language/_src/languages/<slug>.json` to `<new slug>.json` and edit its wording, chart settings,
    `picks`, `labs` and `agent` block. Ask the team for the language's bulk evaluation run URL and set it as
